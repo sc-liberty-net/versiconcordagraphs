@@ -21,3 +21,4 @@ the check pass.
 - Phone: a picked passage or arc is moved above the sheet (20 Nov 2026). check: function keepInView  in: concordagraph.html
 - Compare and Read In Full links in a link colour, a size up (20 Nov 2026). check: --link:#8DBEE0  in: concordagraph.html
 - The crown emblem on the favicon, icons and card (16 Nov 2026). check: M21.5 21.5 L19.5 9.5  in: icons/favicon.svg
+- Every passage in our own literal English with the KJV beneath; hover a word for its alternatives, select it for the Hebrew or Greek study, as on the Taxes page (26 Nov 2026). check: window.WORDSTUDY  in: wordstudy.js
