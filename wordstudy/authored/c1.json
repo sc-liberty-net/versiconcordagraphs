@@ -1,0 +1,205 @@
+{
+ "id": "c1",
+ "en": [
+  {"t": "And it was", "w": ["01"]}, ", ",
+  {"t": "at the return of", "w": ["02"]}, " ",
+  {"t": "the year", "w": ["03"]}, ", ",
+  {"t": "at the time of", "w": ["04"]}, " ",
+  {"t": "the going out of", "w": ["05"]}, " ",
+  {"t": "the messengers", "w": ["06"]}, ", that ",
+  {"t": "David", "w": ["08"]}, " ",
+  {"t": "sent", "w": ["07"]}, " ",
+  {"t": "Joab", "w": ["10", "09"]}, ", ",
+  {"t": "and", "w": ["11"]}, " ",
+  {"t": "his servants", "w": ["12"]}, " ",
+  {"t": "with him", "w": ["13"]}, ", ",
+  {"t": "and", "w": ["14"]}, " ",
+  {"t": "all", "w": ["15"]}, " ",
+  {"t": "Israel", "w": ["16"]}, "; ",
+  {"t": "and they destroyed", "w": ["17"]}, " ",
+  {"t": "the children of", "w": ["19", "18"]}, " ",
+  {"t": "Ammon", "w": ["20"]}, ", ",
+  {"t": "and they laid siege", "w": ["21"]}, " ",
+  {"t": "to", "w": ["22"]}, " ",
+  {"t": "Rabbah", "w": ["23"]}, ". ",
+  {"t": "And David", "w": ["24"]}, " ",
+  {"t": "was staying", "w": ["25"]}, " ",
+  {"t": "in Jerusalem", "w": ["26"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and it was", "and it came to pass", "now it happened"],
+   "r": "Opens a new episode in the story.",
+   "n": "The verb 'to be' with the prefix Hebrew uses to carry a story forward; the older translations say 'it came to pass'.",
+   "t": ["And it came to pass", "And", "And it came to pass", "And it came to pass", "And it came to pass", "And it cometh to pass", null]
+  },
+  "02": {
+   "s": ["at the return of", "at the turn of", "when ... came round"],
+   "r": "When the year came round again.",
+   "n": "Gesenius gives 'return' and cites this verse; BDB explains the return of the year as that of spring. The BSB's 'In the spring' follows that explanation.",
+   "t": ["after ... was expired", "when ... was expired", "at the return of", "at the return of", "at the return of", "at the revolution of", "In the spring"]
+  },
+  "03": {
+   "s": ["the year"],
+   "r": "The yearly cycle of seasons.",
+   "t": ["the year", "the yeere", "the year", "the year", "the year", "the year", null]
+  },
+  "04": {
+   "s": ["at the time of", "in the season of", "when"],
+   "r": "The usual time of year for what follows.",
+   "n": "BDB lists 'usual time' among the senses of the word.",
+   "t": ["at the time", "in the time", "at the time", "at the time", "at the time", "at the time of", "at the time"]
+  },
+  "05": {
+   "s": ["the going out of", "the going forth of", "the setting out of"],
+   "r": "Setting out from home, here on campaign.",
+   "n": "An infinitive, 'going out'. The Hebrew has no word for 'to battle' or 'to war'; the translations supply it from the context.",
+   "t": ["go forth to battle", "goe forth to battell", "go forth to war", "go out to battle", "go out to battle", "the going out of", "march out to war"]
+  },
+  "06": {
+   "s": ["the messengers", "the kings"],
+   "r": "Those who go out at this season, most likely kings leading their armies.",
+   "n": "The word as written and as STEPBible tags it is 'the messengers', and YLT renders it so. The Septuagint (βασιλέων) and the other translations read 'kings', a word that differs from it in Hebrew by one letter. A reasonable reading is 'kings', which fits David staying at home while his army goes; our English keeps the word in the brief.",
+   "t": ["kings", "Kinges", "kings", "kings", "kings", "the messengers", "kings"]
+  },
+  "07": {
+   "s": ["sent", "sent out", "dispatched"],
+   "r": "David orders the army out under Joab.",
+   "t": ["sent", "sent", "sent", "sent", "sent", "sendeth", "sent out"]
+  },
+  "08": {
+   "s": ["David"],
+   "r": "The king, who sends others to the war instead of going himself.",
+   "n": "Gesenius notes David was very celebrated on account of his wars successfully waged.",
+   "t": ["David", "Dauid", "David", "David", "David", "David", "David"]
+  },
+  "09": {
+   "s": ["(object marker)"],
+   "r": "Marks Joab as the one sent; not translated in English.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "10": {
+   "s": ["Joab"],
+   "r": "David's general, the commander of the army.",
+   "n": "Gesenius explains the name as 'whose father is Jehovah' and names him David's general.",
+   "t": ["Joab", "Ioab", "Joab", "Joab", "Joab", "Joab", "Joab"]
+  },
+  "11": {
+   "s": ["and"],
+   "r": "Adds the king's servants to those sent.",
+   "t": ["and", "and", "and", "and", "and", "and", "and"]
+  },
+  "12": {
+   "s": ["his servants", "his officers", "his men"],
+   "r": "The king's officers and fighting men.",
+   "n": "Our register renders this word 'slave'; here it is 'servants' because, as Gesenius notes, the word is used of the servants of a king, that is, his ministers. The 'his' is likely David's.",
+   "t": ["his servants", "his seruantes", "his servants", "his servants", "his servants", "his servants", "his servants"]
+  },
+  "13": {
+   "s": ["with him", "along with him"],
+   "r": "They go with Joab.",
+   "t": ["with him", "with him", "with him", "with him", "with him", "with him", null]
+  },
+  "14": {
+   "s": ["and"],
+   "r": "Adds the whole people to those sent.",
+   "t": ["and", "and", "and", "and", "and", "and", "with"]
+  },
+  "15": {
+   "s": ["all", "the whole of"],
+   "r": "The full fighting force of the nation.",
+   "t": ["all", "all", "all", "all", "all", "all", "the whole"]
+  },
+  "16": {
+   "s": ["Israel"],
+   "r": "The nation, here its army.",
+   "n": "The BSB makes the sense explicit with 'army of Israel'.",
+   "t": ["Israel", "Israel", "Israel", "Israel", "Israel", "Israel", "army of Israel"]
+  },
+  "17": {
+   "s": ["and they destroyed", "and they ravaged", "and they laid waste"],
+   "r": "The army ruins the land of Ammon.",
+   "n": "Gesenius gives 'to destroy, to ruin', either by laying waste a country or by killing. The Douay-Rheims has 'spoiled'.",
+   "t": ["and they destroyed", "who destroyed", "and they spoiled", "and they destroyed", "and they destroyed", "and they destroy", "They destroyed"]
+  },
+  "18": {
+   "s": ["(object marker)"],
+   "r": "Marks the Ammonites as the ones destroyed; not translated in English.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "19": {
+   "s": ["the children of", "the sons of", "the people of"],
+   "r": "The people descended from Ammon.",
+   "n": "Literally 'the sons of Ammon', the Hebrew way of naming a people. YLT keeps the Hebrew, 'Bene-Ammon'; the BSB says 'the Ammonites'.",
+   "t": ["the children of", "the children of", "the children of", "the children of", "the children of", "the Bene-Ammon", null]
+  },
+  "20": {
+   "s": ["Ammon", "the Ammonites"],
+   "r": "The nation east of the Jordan.",
+   "t": ["Ammon", "Ammon", "Ammon", "Ammon", "Ammon", null, "the Ammonites"]
+  },
+  "21": {
+   "s": ["and they laid siege", "and they besieged", "and they shut in"],
+   "r": "The army hems in Ammon's capital.",
+   "n": "Gesenius gives the root sense 'to straiten, to press upon', and so 'to besiege' a city.",
+   "t": ["and besieged", "and besieged", "and besieged", "and besieged", "and besieged", "and lay siege", "and besieged"]
+  },
+  "22": {
+   "s": ["to", "against", "upon"],
+   "r": "Marks the city as the object of the siege.",
+   "n": "Literally 'upon'; Gesenius records the verb followed by this preposition for besieging a city. Only YLT renders it.",
+   "t": [null, null, null, null, null, "against", null]
+  },
+  "23": {
+   "s": ["Rabbah"],
+   "r": "The capital city of the Ammonites.",
+   "n": "Gesenius explains the name as properly 'capital city' and cites this verse.",
+   "t": ["Rabbah", "Rabbah", "Rabba", "Rabbah", "Rabbah", "Rabbah", "Rabbah"]
+  },
+  "24": {
+   "s": ["and David", "but David", "while David"],
+   "r": "Turns back to the king, set against his army in the field.",
+   "n": "The plain 'and' takes the force of 'but' from the contrast, as most translations show.",
+   "t": ["But David", "but Dauid", "but David", "But David", "But David", "And David", "but David"]
+  },
+  "25": {
+   "s": ["was staying", "remained", "was sitting", "stayed"],
+   "r": "David stays at home while his army fights.",
+   "n": "A participle, describing an ongoing state rather than an event. The verb's first sense, Gesenius notes, is to sit; STEPBible's lexicon lists 'to remain, stay'.",
+   "t": ["tarried still", "remayned", "remained", "tarried", "tarried", "is dwelling", "remained"]
+  },
+  "26": {
+   "s": ["in Jerusalem", "at Jerusalem"],
+   "r": "David's capital, far from the fighting.",
+   "t": ["at Jerusalem", "in Ierusalem", "in Jerusalem", "at Jerusalem", "at Jerusalem", "in Jerusalem", "in Jerusalem"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 1},
+  "02": {"i": [2], "m": 2, "n": "ἐπιστρέψαντος, 'having turned round': the Greek has 'when the year had turned round'."},
+  "03": {"i": [3, 4], "m": 4, "n": "The brief prints ἐνιαθτοῦ, likely a slip for ἐνιαυτοῦ, from ἐνιαυτός, 'year'."},
+  "04": {"i": [5, 6, 7], "m": 7, "n": "The brief prints καιρὸντῆς as one word, likely καιρὸν τῆς, 'the time of'."},
+  "05": {"i": [8], "m": 8, "n": "ἐξοδία, 'a going out, a marching out', the noun of the same root as 'exodus'."},
+  "06": {"i": [9, 10], "m": 10, "n": "βασιλεύς, 'king': the Greek reads 'kings' where the Hebrew as written has 'messengers'."},
+  "07": {"i": [11, 12], "m": 12},
+  "08": {"i": [13], "m": 13},
+  "09": {"i": [14], "m": 14},
+  "10": {"i": [15], "m": 15},
+  "11": {"i": [16], "m": 16},
+  "12": {"i": [17, 18, 19], "m": 18, "n": "παῖς, 'boy, servant'."},
+  "13": {"i": [20, 21], "m": 20},
+  "14": {"i": [22], "m": 22},
+  "15": {"i": [23, 24], "m": 24},
+  "16": {"i": [25], "m": 25},
+  "17": {"i": [26, 27], "m": 27, "n": "διαφθείρω, 'destroy utterly'."},
+  "18": {"i": [28], "m": 28},
+  "19": {"i": [29], "m": 29},
+  "20": {"i": [30], "m": 30},
+  "21": {"i": [31, 32], "m": 32, "n": "διακαθίζω, 'sit down around', that is, besiege."},
+  "22": {"i": [33], "m": 33},
+  "23": {"i": [34], "m": 34},
+  "24": {"i": [35, 36], "m": 36},
+  "25": {"i": [37], "m": 37, "n": "καθίζω, 'sit', the same picture as the Hebrew verb."},
+  "26": {"i": [38, 39], "m": 39}
+ }
+}

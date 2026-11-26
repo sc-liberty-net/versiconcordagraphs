@@ -1,0 +1,154 @@
+{
+ "id": "a11",
+ "en": [
+  {"t": "lest", "w": ["01"]}, " ",
+  {"t": "his heart", "w": ["03"]}, " ",
+  {"t": "be lifted up", "w": ["02"]}, " ",
+  {"t": "above his brothers", "w": ["04"]}, ", ",
+  {"t": "and lest", "w": ["05"]}, " ",
+  {"t": "he turn aside", "w": ["06"]}, " ",
+  {"t": "from", "w": ["07"]}, " ",
+  {"t": "the commandment", "w": ["08"]}, ", ",
+  {"t": "right", "w": ["09"]}, " ",
+  {"t": "or left", "w": ["10"]}, ", ",
+  {"t": "so that", "w": ["11"]}, " ",
+  {"t": "he may prolong", "w": ["12"]}, " ",
+  {"t": "days", "w": ["13"]}, " ",
+  {"t": "over", "w": ["14"]}, " ",
+  {"t": "his kingdom", "w": ["15"]}, ", ",
+  {"t": "he", "w": ["16"]}, " ",
+  {"t": "and his sons", "w": ["17"]}, ", ",
+  {"t": "in the midst of", "w": ["18"]}, " ",
+  {"t": "Israel", "w": ["19"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["lest", "so that ... not", "in order not"],
+   "r": "Gives the first purpose of the king's reading of the law: to keep him from pride.",
+   "n": "Literally 'to not', a negative with 'to'; STEPBible's lexicon gives 'so as not, in order not' for this combination. 'Lest' gives it in one English word.",
+   "t": ["That ... not", "That ... not", "And that ... not", "that ... not", "that ... not", "so that ... not", "Then ... not"]
+  },
+  "02": {
+   "s": ["be lifted up", "be exalted", "rise", "be high"],
+   "r": "The king's heart must not swell with pride.",
+   "n": "Gesenius records the phrase 'the heart is lifted up' as meaning to be proud. The Douay-Rheims adds 'with pride' to make that plain.",
+   "t": ["be ... lifted up", "be ... lifted vp", "be ... lifted up with pride", "be ... lifted up", "be ... lifted up", "is ... high", "will ... be exalted"]
+  },
+  "03": {
+   "s": ["his heart", "his mind"],
+   "r": "The king's inner self, where pride would take root.",
+   "n": "This is the longer form of the word for 'heart'. BDB describes it as the inner man: mind, affections and will.",
+   "t": ["his heart", "his heart", "his heart", "his heart", "his heart", "his heart", "his heart"]
+  },
+  "04": {
+   "s": ["above his brothers", "above his countrymen", "over his kin"],
+   "r": "The king remains one Israelite among his fellow Israelites.",
+   "n": "Literally 'from his brothers', the preposition of comparison, 'more than'. STEPBible tags the noun in the sense 'compatriot', and its lexicon lists 'relative, same tribe'; the BSB has 'countrymen'.",
+   "t": ["above his brethren", "aboue his brethren", "over his brethren", "above his brethren", "above his brethren", "above his brethren", "above his countrymen"]
+  },
+  "05": {
+   "s": ["and lest", "and so that ... not", "nor"],
+   "r": "Gives the second purpose: to keep him in the commandment.",
+   "t": ["and that ... not", "and that ... not", "nor", "and that ... not", "and that ... not", "and so as not", "and ... not"]
+  },
+  "06": {
+   "s": ["turn aside", "depart", "stray", "deviate"],
+   "r": "To leave the path the commandment sets.",
+   "n": "An infinitive, 'to turn aside', with no subject of its own; the 'he' of our English is the king. Gesenius gives 'to turn aside, to go away, to depart', especially from a way.",
+   "t": ["he turn ... aside", "he turne", "decline", "he turn ... aside", "he turn ... aside", "to turn aside", "he will ... turn aside"]
+  },
+  "07": {
+   "s": ["from"],
+   "r": "Marks what he must not leave.",
+   "t": ["from", "from", null, "from", "from", "from", "from"]
+  },
+  "08": {
+   "s": ["the commandment", "the command"],
+   "r": "God's command as a whole, which the king must keep.",
+   "n": "Gesenius notes the word is especially used of the precepts of God. The singular likely stands for the whole body of command.",
+   "t": ["the commandment", "the commandement", null, "the commandment", "the commandment", "the command", "the commandment"]
+  },
+  "09": {
+   "s": ["right", "to the right"],
+   "r": "Turning off the path to one side.",
+   "t": ["to the right hand", "to the right hand", "to the right", "to the right hand", "to the right hand", "right", "to the right"]
+  },
+  "10": {
+   "s": ["or left", "or to the left"],
+   "r": "Turning off to the other side: no swerving at all.",
+   "n": "The Hebrew joins the two with 'and', 'right and left'; English needs 'or' after a negative.",
+   "t": ["or to the left", "or to the left", "or to the left", "or to the left", "or to the left", "or left", "or to the left"]
+  },
+  "11": {
+   "s": ["so that", "in order that", "to the end that"],
+   "r": "Gives the promised result of keeping the law.",
+   "t": ["to the end that", "but that", "that", "to the end that", "to the end that", "so that", "in order that"]
+  },
+  "12": {
+   "s": ["he may prolong", "he may lengthen", "he may continue long"],
+   "r": "The king's reign is to last.",
+   "n": "STEPBible's lexicon gives this form the sense 'to prolong (days)'. The Douay-Rheims and the BSB render the whole phrase as reigning a long time.",
+   "t": ["he may prolong", "he may prolong", "may reign a long time", "he may prolong", "he may prolong", "he prolongeth", "may reign"]
+  },
+  "13": {
+   "s": ["days", "his days", "years"],
+   "r": "The length of his reign.",
+   "n": "The Hebrew has 'days' with no 'his'; the KJV, JPS and ASV supply it.",
+   "t": ["his days", "his daies", null, "his days", "his days", "days", "many years"]
+  },
+  "14": {
+   "s": ["over", "in", "upon"],
+   "r": "The king's days are spent over his kingdom, ruling it.",
+   "n": "The preposition is 'over, upon', as YLT keeps it; most translations say 'in'.",
+   "t": ["in", "in", null, "in", "in", "over", "over"]
+  },
+  "15": {
+   "s": ["his kingdom", "his reign", "his royal rule"],
+   "r": "His royal rule, which is to last for his line.",
+   "n": "With 'over', a reasonable reading is that the word means the realm he rules; Gesenius records both the royal dignity and the country subject to a king.",
+   "t": ["his kingdom", "his kingdom", null, "his kingdom", "his kingdom", "his kingdom", "his kingdom"]
+  },
+  "16": {
+   "s": ["he", "he himself"],
+   "r": "The king himself.",
+   "t": ["he", "he", "he", "he", "he", "he", "he"]
+  },
+  "17": {
+   "s": ["and his sons", "and his descendants", "and his children"],
+   "r": "The king's heirs, who would reign after him.",
+   "n": "STEPBible tags the word here in the sense 'descendant'. A reasonable reading is that the promise reaches to his dynasty.",
+   "t": ["and his children", "and his sonnes", "and his sons", "and his children", "and his children", "and his sons", "and his sons"]
+  },
+  "18": {
+   "s": ["in the midst of", "among", "within"],
+   "r": "The king rules from within Israel, not above it.",
+   "n": "The noun means the inner part or middle; Gesenius says that with 'in' it commonly becomes a preposition. A reasonable reading is that it echoes the first clause: the king is still one among his brothers.",
+   "t": ["in the midst of", "in the middes of", "over", "in the midst of", "in the midst of", "in the midst of", "in"]
+  },
+  "19": {
+   "s": ["Israel"],
+   "r": "The nation the king serves.",
+   "t": ["Israel", "Israel", "Israel", "Israel", "Israel", "Israel", "Israel"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 1},
+  "02": {"i": [2], "m": 2, "n": "ὑψόω, 'lift up, exalt'."},
+  "03": {"i": [3, 4, 5], "m": 4},
+  "04": {"i": [6, 7, 8, 9], "m": 8},
+  "05": {"i": [10, 11], "m": 11},
+  "06": {"i": [12], "m": 12, "n": "παραβαίνω, 'step aside, transgress'."},
+  "07": {"i": [13], "m": 13},
+  "08": {"i": [14, 15], "m": 15, "n": "The Greek has the plural, 'the commandments'."},
+  "09": {"i": [16], "m": 16},
+  "10": {"i": [17, 18], "m": 18},
+  "11": {"i": [19, 20], "m": 19},
+  "12": {"i": [21], "m": 21, "n": "μακροχρονίζω, 'live long, last a long time': one Greek word for 'prolong days'."},
+  "14": {"i": [22], "m": 22},
+  "15": {"i": [23, 24, 25], "m": 24, "n": "ἀρχή, 'rule, dominion': the Greek reads 'over his rule'."},
+  "16": {"i": [26], "m": 26},
+  "17": {"i": [27, 28, 29, 30], "m": 29},
+  "18": {"i": [31, 32], "m": 31},
+  "19": {"i": [33, 34], "m": 34, "n": "ἐν τοῖς υἱοῖς Ἰσραήλ, 'among the sons of Israel'."}
+ }
+}

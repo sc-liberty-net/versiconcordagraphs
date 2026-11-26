@@ -1,0 +1,158 @@
+{
+ "id": "x17",
+ "en": [
+  {"t": "And he said", "w": ["01"]}, " ",
+  {"t": "to his men", "w": ["02"]}, ", “",
+  {"t": "Far be it", "w": ["03"]}, " ",
+  {"t": "for me", "w": ["04"]}, ", ",
+  {"t": "from the LORD", "w": ["05"]}, ", ",
+  {"t": "that", "w": ["06"]}, " ",
+  {"t": "I should do", "w": ["07"]}, " ",
+  {"t": "this", "w": ["10"]}, " ",
+  {"t": "thing", "w": ["09", "08"]}, " ",
+  {"t": "to my lord", "w": ["11"]}, ", ",
+  {"t": "to the anointed of", "w": ["12"]}, " ",
+  {"t": "the LORD", "w": ["13"]}, ", ",
+  {"t": "to stretch out", "w": ["14"]}, " ",
+  {"t": "my hand", "w": ["15"]}, " ",
+  {"t": "against him", "w": ["16"]}, ", ",
+  {"t": "for", "w": ["17"]}, " ",
+  {"t": "he", "w": ["20"]}, " is ",
+  {"t": "the anointed of", "w": ["18"]}, " ",
+  {"t": "the LORD", "w": ["19"]}, ".”"
+ ],
+ "words": {
+  "01": {
+   "s": ["and he said", "so he said"],
+   "r": "David answers his men, who would have him kill Saul.",
+   "t": ["And he said", "And he said", "And he said", "And he said", "And he said", "and he saith", "So he said"]
+  },
+  "02": {
+   "s": ["to his men", "to his followers"],
+   "r": "The fighting men with David.",
+   "t": ["unto his men", "vnto his men", "to his men", "unto his men", "unto his men", "to his men", "to his men"]
+  },
+  "03": {
+   "s": ["far be it", "God forbid", "let it not be", "never"],
+   "r": "A strong refusal: the thing is unthinkable.",
+   "n": "STEPBible's lexicon gives 'far be it (from me), God forbid that, let it not be'; BDB gives 'far be it'. The KJV and most others turn it into 'The Lord forbid'.",
+   "t": ["forbid", "keepe", "be merciful", "forbid", "forbid", "Far be it", "forbid"]
+  },
+  "04": {
+   "s": ["for me", "from me", "to me"],
+   "r": "David himself, the one who refuses.",
+   "n": "Literally 'to me'.",
+   "t": [null, "mee", "unto me", "me", null, "from me", null]
+  },
+  "05": {
+   "s": ["from the LORD", "before the LORD", "by the LORD"],
+   "r": "The LORD stands behind the refusal.",
+   "n": "Literally 'from the LORD'. A reasonable reading is 'far be it from me, as the LORD sees it', calling on the LORD as witness; YLT has 'by Jehovah', and most of the translations make the LORD the subject who forbids.",
+   "t": ["The Lord", "The Lord", "The Lord", "The HaShem", "Jehovah", "by Jehovah", "The LORD"]
+  },
+  "06": {
+   "s": ["that", "if"],
+   "r": "Introduces what David swears not to do.",
+   "n": "The word means 'if'. STEPBible's lexicon lists its use in oaths as 'no, not': 'far be it, if I do this' means 'I will not do it'.",
+   "t": ["that", null, "that", "that", "that", "not", "that"]
+  },
+  "07": {
+   "s": ["I should do", "I would do", "I will do"],
+   "r": "The deed David refuses to commit.",
+   "t": ["I should do", "doing", "I may do", "I should do", "I should do", "I do ... do", "I should do"]
+  },
+  "08": {
+   "s": ["(marks the object)"],
+   "r": "Marks 'this thing' as what David will not do; English has no word for it.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "09": {
+   "s": ["thing", "deed", "matter"],
+   "r": "Killing Saul, as his men urge.",
+   "n": "The word also means 'word'; STEPBible tags it here as 'thing, matter'.",
+   "t": ["thing", "thing", "thing", "thing", "thing", "thing", "thing"]
+  },
+  "10": {
+   "s": ["this", "such a"],
+   "r": "Points to the deed the men propose.",
+   "t": ["this", "that", "such", "this", "this", "this", "such"]
+  },
+  "11": {
+   "s": ["to my lord", "to my master", "to my king"],
+   "r": "Saul, David's king.",
+   "n": "Gesenius records the word used of kings as lords of their subjects. The KJV, Geneva, Douay-Rheims and BSB say 'master'.",
+   "t": ["unto my master", "vnto my master", "to my master", "unto my lord", "unto my lord", "to my lord", "to my master"]
+  },
+  "12": {
+   "s": ["to the anointed of", "to the anointed one of"],
+   "r": "Saul, made king by anointing at the LORD's command.",
+   "n": "Gesenius gives 'Anointed, that is, prince, consecrated by anointing', and in full 'the anointed of Jehovah', for which the Greek translators wrote ὁ Χριστὸς Κυρίου. BDB gives 'king of Israel anointed by divine command'. This is the word that becomes 'Messiah'; our register keeps 'anointed'.",
+   "t": ["anointed", "Anoynted", "anointed", "anointed", "anointed", "to the anointed", "anointed"]
+  },
+  "13": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The one whose anointed Saul is.",
+   "t": ["the Lord’s", "the Lords", "the Lord's", "HaShem'S", "Jehovah’s", "of Jehovah", "the LORD’s"]
+  },
+  "14": {
+   "s": ["to stretch out", "to put forth", "to lift", "to lay"],
+   "r": "To raise a hand to harm him.",
+   "n": "The common verb 'send'; with 'hand' it means to stretch it out. Gesenius gives the phrase with 'hand' as 'to lay hands upon' someone; Geneva and the Douay-Rheims say 'lay'.",
+   "t": ["to stretch forth", "to lay", "to lay", "to put forth", "to put forth", "to put forth", "lift"]
+  },
+  "15": {
+   "s": ["my hand"],
+   "r": "David's hand, the hand that would strike.",
+   "t": ["mine hand", "mine hand", "my hand", "my hand", "my hand", "my hand", "my hand"]
+  },
+  "16": {
+   "s": ["against him", "on him", "upon him"],
+   "r": "Saul, as the one who would be attacked.",
+   "t": ["against him", "vpon him", "upon him", "against him", "against him", "against him", "against him"]
+  },
+  "17": {
+   "s": ["for", "because", "since"],
+   "r": "Gives David's reason.",
+   "t": ["seeing", "for", "because", "seeing", "seeing", "for", "since"]
+  },
+  "18": {
+   "s": ["the anointed of", "the anointed one of"],
+   "r": "Repeated: the reason is Saul's anointing.",
+   "n": "The same phrase as earlier, said twice in one sentence. In the Hebrew the pronoun comes last: 'for the anointed of the LORD is he', as YLT keeps it.",
+   "t": ["the anointed", "the Anoynted", "anointed", "anointed", "anointed", "the anointed", "anointed"]
+  },
+  "19": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The one who anointed him.",
+   "t": ["of the Lord", "of the Lord", "the Lord's", "HaShem'S", "Jehovah’s", "of Jehovah", "the LORD’s"]
+  },
+  "20": {
+   "s": ["he", "he himself"],
+   "r": "Saul.",
+   "t": ["he is", "he is", "he is", "he is", "he is", "he is", "he is"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "2": "Δαυεὶδ (David): the Greek names the speaker; the Hebrew has only 'he said'."
+  },
+  "01": {"i": [0, 1], "m": 1},
+  "02": {"i": [3, 4, 5, 6], "m": 5},
+  "03": {"i": [7], "m": 7, "n": "μηδαμῶς, 'by no means, not at all'."},
+  "04": {"i": [8], "m": 8},
+  "05": {"i": [9, 10], "m": 10, "n": "παρὰ κυρίου, 'from the Lord', keeping the Hebrew 'from'."},
+  "06": {"i": [11], "m": 11, "n": "εἰ, 'if', the oath form copied word for word."},
+  "07": {"i": [12], "m": 12},
+  "09": {"i": [13, 14], "m": 14, "n": "ῥῆμα, 'word, thing', with the same double sense as the Hebrew."},
+  "10": {"i": [15], "m": 15},
+  "12": {"i": [16, 17], "m": 17, "n": "χριστός, 'anointed': the Greek has no word for 'to my lord', and goes straight to 'to the anointed of the Lord'."},
+  "13": {"i": [18], "m": 18},
+  "14": {"i": [19], "m": 19, "lemma": "ἐπιφέρω", "strong": "G2018", "n": "ἐπενέγκαι, 'to bring upon, lay on', from ἐπιφέρω; the brief gives no dictionary form."},
+  "15": {"i": [20, 21], "m": 20},
+  "16": {"i": [22, 23], "m": 22},
+  "17": {"i": [24], "m": 24},
+  "18": {"i": [25], "m": 25},
+  "19": {"i": [26], "m": 26},
+  "20": {"i": [27, 28], "m": 28, "n": "ἐστὶν οὗτος, 'this one is': the Greek supplies the verb 'is'."}
+ }
+}

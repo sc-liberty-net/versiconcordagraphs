@@ -1,0 +1,71 @@
+{
+ "id": "k11",
+ "en": [
+  {"t": "Many", "w": ["01"]}, " are ",
+  {"t": "the plans", "w": ["02"]}, " ",
+  {"t": "in the heart of", "w": ["03"]}, " ",
+  {"t": "a man", "w": ["04"]}, ", ",
+  {"t": "but the counsel of", "w": ["05"]}, " ",
+  {"t": "the LORD", "w": ["06"]}, ", ",
+  {"t": "it", "w": ["07"]}, " ",
+  {"t": "will stand", "w": ["08"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["many", "numerous", "abundant"],
+   "r": "A man has a great number of plans.",
+   "n": "Placed first in the Hebrew, as YLT keeps it: the many plans are set against the one counsel of the LORD.",
+   "t": ["many", "Many", "many", "many", "many", "Many", "Many"]
+  },
+  "02": {
+   "s": ["the plans", "the devices", "the thoughts", "the schemes"],
+   "r": "What people intend and work out for themselves.",
+   "n": "Gesenius gives 'that which any one meditates, purposes, or plots, a counsel, a project', and cites this verse.",
+   "t": ["devices", "deuises", "thoughts", "devices", "devices", "the purposes", "plans"]
+  },
+  "03": {
+   "s": ["in the heart of", "in the mind of"],
+   "r": "Plans are formed inside a person, in the mind.",
+   "n": "BDB lists the heart as the mind and the seat of resolutions of the will, which is the sense here.",
+   "t": ["in ... heart", "in ... heart", "in the heart of", "in ... heart", "in ... heart", "in ... heart", "in ... heart"]
+  },
+  "04": {
+   "s": ["a man", "a person", "anyone"],
+   "r": "Any human being, as against God.",
+   "n": "The brief's lexicon includes 'human being, person (in contrast to God)', the sense here; STEPBible's gloss is 'a person'.",
+   "t": ["a man’s", "a mans", "a man", "a man's", "a man’s", "a man's", "a man’s"]
+  },
+  "05": {
+   "s": ["but the counsel of", "and the counsel of", "but the purpose of"],
+   "r": "The LORD's purpose, set against all the human plans.",
+   "n": "The Hebrew has only 'and', as YLT keeps it; the contrast makes 'but' the closer English. STEPBible glosses the noun here as 'purpose'.",
+   "t": ["nevertheless the counsel of", "but the counsell of", "but the will of", "but the counsel of", "But the counsel of", "And the counsel of", "but the purpose of"]
+  },
+  "06": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "07": {
+   "s": ["it", "that", "it alone"],
+   "r": "Points back to the LORD's counsel with emphasis.",
+   "n": "The pronoun repeats the subject: 'the counsel of the LORD, it will stand'. The brief's lexicon lists 'resuming subj with emphasis' as a use.",
+   "t": ["that", null, null, "that", "that", "it", null]
+  },
+  "08": {
+   "s": ["will stand", "will prevail", "will be established", "will stand firm"],
+   "r": "God's purpose holds and comes to pass.",
+   "n": "The verb is 'arise, stand up'; STEPBible's tag here is the 'establish, stand firm' sense, and BDB includes 'stand'. It is a different verb from the one for standing still, though English uses 'stand' for both.",
+   "t": ["shall stand", "shall stand", "shall stand firm", "shall stand", "shall stand", "standeth", "will prevail"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0},
+  "02": {"i": [1], "m": 1, "n": "λογισμός, 'reasoning, calculation'."},
+  "03": {"i": [2, 3], "m": 3},
+  "04": {"i": [4], "m": 4, "n": "ἀνήρ, 'man'."},
+  "05": {"i": [5, 6, 7], "m": 7, "n": "ἡ δὲ βουλή, 'but the counsel': the Greek's δέ makes the contrast the Hebrew leaves to 'and'. The brief marks ἡ as a form of εἰμί; here it is the article."},
+  "06": {"i": [8, 9], "m": 9, "n": "The Greek translators wrote κύριος, 'Lord', for the divine name."},
+  "08": {"i": [10, 11, 12, 13], "m": 13, "n": "εἰς τὸν αἰῶνα μένει, 'remains forever': the Greek adds 'forever', and uses μένω, 'remain', for 'will stand'."}
+ }
+}

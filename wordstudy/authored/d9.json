@@ -1,0 +1,67 @@
+{
+ "id": "d9",
+ "en": [
+  {"t": "Woe to", "w": ["01"]}, " ",
+  {"t": "those who enact", "w": ["02"]}, " ",
+  {"t": "statutes of", "w": ["03"]}, " ",
+  {"t": "wickedness", "w": ["04"]}, ", ",
+  {"t": "and the writers", "w": ["05"]}, " ",
+  {"t": "who have written", "w": ["07"]}, " ",
+  {"t": "trouble", "w": ["06"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["woe to", "ah", "alas for"],
+   "r": "A cry of threatened judgement against the lawmakers.",
+   "n": "Gesenius lists the threatening sense first, 'ho! woe!', and cites this verse among its examples. Our 'to' is English; the Hebrew joins the cry directly to the people named.",
+   "t": ["Woe", "Woe", "Woe", "Woe", "Woe", "Woe", "Woe"]
+  },
+  "02": {
+   "s": ["those who enact", "those who decree", "those who inscribe", "the lawgivers"],
+   "r": "Those with the power to make law, who use it for wrong.",
+   "n": "Gesenius gives the root sense as TO CUT, TO CUT INTO, and BDB 'of a law, engrave, inscribe', figuratively 'enact, decree'. The Hebrew repeats the root in the next word, 'those decreeing decrees', as YLT keeps it. We use 'enact' and 'statutes' to keep this word apart from the other Hebrew words our register renders 'decree'.",
+   "t": ["them that decree", "them that decree", "them that make", "them that decree", "them that decree", "those decreeing", "those who enact"]
+  },
+  "03": {
+   "s": ["statutes of", "decrees of", "laws of", "enactments of"],
+   "r": "The written laws these rulers lay down.",
+   "n": "Gesenius records this noun only in the plural construct, 'decrees, things determined', and cites this verse for it.",
+   "t": ["decrees", "decrees", "laws", "decrees", "decrees", "decrees of", "statutes"]
+  },
+  "04": {
+   "s": ["wickedness", "iniquity", "injustice", "trouble"],
+   "r": "The laws themselves are wicked.",
+   "n": "The brief's lexicon gives 'trouble, wickedness, sorrow'. The KJV and its line turn it into an adjective, 'unrighteous decrees'; YLT keeps the noun.",
+   "t": ["unrighteous", "wicked", "wicked", "unrighteous", "unrighteous", "iniquity", "unjust"]
+  },
+  "05": {
+   "s": ["and the writers", "and those who write", "and the scribes"],
+   "r": "The officials who put the unjust laws into writing.",
+   "n": "A participle of the verb 'to write' used as a noun. The brief's lexicon records 'to decree' among the senses of this verb, so writing here is itself an act of law.",
+   "t": ["and that write", "and write", "and when they write", "and to the writers", "and to the writers", "And writers", "and issue"]
+  },
+  "06": {
+   "s": ["trouble", "oppression", "misery", "mischief"],
+   "r": "What the written laws produce: hardship laid on others.",
+   "n": "BDB gives 'trouble, labour, toil' and notes the use 'as done to others'. Gesenius records that some render it 'sin, wickedness'. The translations split between the two, 'grievousness' and 'perverseness'.",
+   "t": ["grievousness", "grieuous things", "injustice", "iniquity", "perverseness", "perverseness", "oppressive decrees"]
+  },
+  "07": {
+   "s": ["who have written", "who write", "who have prescribed"],
+   "r": "They have already put the trouble into law.",
+   "n": "A perfect, 'they have written', joined to 'writers' without a word for 'who'. The KJV and YLT take it as 'prescribed', the writing of an order.",
+   "t": ["which they have prescribed", null, "write", "that write", "that write", "who have prescribed", null]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "5": "γὰρ (for): added by the Greek translators, who make the second line explain the first."
+  },
+  "01": {"i": [0], "m": 0},
+  "02": {"i": [1, 2], "m": 2, "n": "τοῖς γράφουσιν, 'to those who write': the Greek uses γράφω, 'write', here as well as for the Hebrew 'write' later, so the distinction between enacting and writing is lost."},
+  "04": {"i": [3], "m": 3, "n": "πονηρία, 'wickedness'; the Greek uses it again for 'trouble' below."},
+  "05": {"i": [4], "m": 4},
+  "06": {"i": [6], "m": 6},
+  "07": {"i": [7], "m": 7}
+ }
+}

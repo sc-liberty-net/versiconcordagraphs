@@ -1,0 +1,95 @@
+{
+ "id": "g17",
+ "en": [
+  {"t": "Those who see you", "w": ["01"]}, " ",
+  {"t": "will stare", "w": ["03"]}, " ",
+  {"t": "at you", "w": ["02"]}, "; ",
+  {"t": "they will consider", "w": ["05"]}, " ",
+  {"t": "you", "w": ["04"]}, ": “",
+  {"t": "Is this", "w": ["06"]}, " ",
+  {"t": "the man", "w": ["07"]}, " ",
+  {"t": "who made the earth tremble", "w": ["08", "09"]}, ", ",
+  {"t": "who made kingdoms shake", "w": ["10", "11"]}, "?”"
+ ],
+ "words": {
+  "01": {
+   "s": ["those who see you", "your onlookers", "your beholders"],
+   "r": "Those who look on the fallen king.",
+   "n": "A participle with 'you' attached: literally 'your seers', as YLT's 'thy beholders' keeps it.",
+   "t": ["They that see thee", "They that see thee", "They that shall see thee", "They that saw thee", "They that see thee", "Thy beholders", "Those who see you"]
+  },
+  "02": {
+   "s": ["at you", "toward you", "upon you"],
+   "r": "The fallen king as the one stared at.",
+   "n": "In the Hebrew 'to you' comes before the verb in both clauses, 'to you they stare, to you they consider', so that the king stays at the centre. YLT keeps that order.",
+   "t": ["upon thee", "vpon thee", "toward thee", "upon thee", "at thee", "to thee", null]
+  },
+  "03": {
+   "s": ["will stare", "will gaze", "will look intently"],
+   "r": "A long, fixed look of astonishment.",
+   "n": "Gesenius gives 'to behold, to look at', followed by 'to', and cites this verse. A rare verb; the brief counts three verses using it.",
+   "t": ["shall narrowly look", "shall looke", "shall turn", "do narrowly look", "shall gaze", "look", "will stare"]
+  },
+  "04": {
+   "s": ["you", "at you"],
+   "r": "Again the king, the object of their scrutiny.",
+   "t": ["thee", "thee", "thee", "at thee", "thee", "to thee", "your fate"]
+  },
+  "05": {
+   "s": ["they will consider", "they will look closely at", "they will ponder", "they will scrutinise"],
+   "r": "To look hard, trying to make sense of what they see.",
+   "n": "The verb is the one for discerning and understanding; Gesenius gives its root sense as 'to distinguish, to separate', and so 'to consider'. This reflexive form suggests a close, careful look.",
+   "t": ["and consider", "and consider", "and behold", "they gaze earnestly", "they shall consider", "they attend", "they will ponder"]
+  },
+  "06": {
+   "s": ["is this", "can this be"],
+   "r": "The onlookers' question of disbelief.",
+   "n": "The question prefix sits on 'this'; no verb is written, so 'is' belongs to the English.",
+   "t": ["Is this", "Is this", "Is this", "Is this", "Is this", "Is this", "Is this"]
+  },
+  "07": {
+   "s": ["the man", "the one"],
+   "r": "The king, now seen to be only a man.",
+   "n": "A reasonable reading is that 'the man' is the sting of the question: the one who seemed beyond human limits is only a man.",
+   "t": ["the man", "the man", "the man", "the man", "the man", "the man", "the man"]
+  },
+  "08": {
+   "s": ["who made tremble", "who shook", "who disturbed", "who agitated"],
+   "r": "His power once made the whole earth quake.",
+   "n": "A causative participle of the verb 'to tremble, be agitated', so 'causing to tremble'. Gesenius gives the root sense 'to be moved, disturbed'. English puts 'the earth' inside the phrase, so our English joins the two Hebrew words in one piece.",
+   "t": ["that made ... to tremble", "that made ... to tremble", "that troubled", "that made ... to tremble", "that made ... to tremble", "causing ... to tremble", "who shook"]
+  },
+  "09": {
+   "s": ["the earth", "the land", "the world"],
+   "r": "The whole earth, shaken by this king.",
+   "t": ["the earth", "the earth", "the earth", "the earth", "the earth", "the earth", "the earth"]
+  },
+  "10": {
+   "s": ["who made shake", "who shook", "who made quake"],
+   "r": "His power once rattled whole kingdoms.",
+   "n": "A second causative participle, 'causing to shake'. Gesenius says the primary notion of the root lies in noise and crashing. The BSB swaps the two verbs.",
+   "t": ["that did shake", "and that did shake", "that shook", "that did shake", "that did shake", "Shaking", "made ... tremble"]
+  },
+  "11": {
+   "s": ["kingdoms", "realms", "dominions"],
+   "r": "The realms of other kings, shaken by this one.",
+   "n": "Gesenius gives 'a kingdom, dominion', used both of royal dignity and of the country subject to a king.",
+   "t": ["kingdoms", "the kingdomes", "kingdoms", "kingdoms", "kingdoms", "kingdoms", "the kingdoms"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "6": "καὶ (and): with ἐροῦσιν, part of a clause the Greek has in place of 'to you they consider'.",
+   "7": "ἐροῦσιν (they will say): the Greek has 'and they will say' where the Hebrew has 'to you they consider'; nothing in the Hebrew answers to it."
+  },
+  "01": {"i": [0, 1, 2], "m": 1, "n": "οἱ ἰδόντες σε, 'those who saw you'; the brief gives no dictionary form for ἰδόντες."},
+  "02": {"i": [4, 5], "m": 5},
+  "03": {"i": [3], "m": 3, "n": "θαυμάζω, 'marvel, wonder': the Greek has 'they will marvel at you' for 'they will stare at you'."},
+  "06": {"i": [8], "m": 8, "n": "Οὗτος, 'this': the Greek states it, 'This is the man', where the Hebrew asks."},
+  "07": {"i": [9, 10], "m": 10},
+  "08": {"i": [11, 12], "m": 12, "n": "παροξύνω, 'provoke, stir up'."},
+  "09": {"i": [13, 14], "m": 14},
+  "10": {"i": [15], "m": 15},
+  "11": {"i": [16], "m": 16, "n": "βασιλεῖς, 'kings', where the Hebrew has 'kingdoms'."}
+ }
+}

@@ -1,0 +1,75 @@
+{
+ "id": "p11",
+ "en": [
+  {"t": "Better is", "w": ["01"]}, " ",
+  {"t": "one slow to anger", "w": ["02", "03"]}, " ",
+  {"t": "than a warrior", "w": ["04"]}, ", ",
+  {"t": "and one who rules", "w": ["05"]}, " ",
+  {"t": "over his spirit", "w": ["06"]}, " ",
+  {"t": "than one who captures", "w": ["07"]}, " ",
+  {"t": "a city", "w": ["08"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["better is", "better", "more excellent is"],
+   "r": "The patient man is worth more than the strong one.",
+   "n": "The word is 'good'; with 'than' (the prefix on 'warrior') it means 'better', as BDB notes for this construction. The Hebrew sets it first, as YLT does, and it governs both halves of the verse.",
+   "t": ["is better", "is better", "is better", "is better", "is better", "Better is", "is better"]
+  },
+  "02": {
+   "s": ["slow", "long", "patient"],
+   "r": "Slow to grow angry.",
+   "n": "Literally 'long of nostrils': Gesenius gives the word as 'long', and 'slow' in the phrase 'slow to anger', which he glosses with the Greek μακρόθυμος, the root of the New Testament word for patience. Our English joins this word and the next in 'one slow to anger'.",
+   "t": ["He that is slow", "He that is slowe", "The patient man", "He that is slow", "He that is slow", "the slow", "He who is slow"]
+  },
+  "03": {
+   "s": ["to anger", "of temper"],
+   "r": "Anger, which in the patient man is long in coming.",
+   "n": "The word is 'nostrils' in the dual form; Gesenius explains that it means first the nose and then anger, from the hard breathing of an angry man.",
+   "t": ["to anger", "vnto anger", null, "to anger", "to anger", "to anger", "to anger"]
+  },
+  "04": {
+   "s": ["than a warrior", "than the mighty", "than a hero", "than a strong man"],
+   "r": "The fighting man, strong in battle.",
+   "n": "Gesenius gives 'strong, mighty', commonly of a soldier, a hero. The 'than' is a prefix on the word.",
+   "t": ["than the mighty", "then the mightie man", "than the valiant", "than the mighty", "than the mighty", "than the mighty", "than a warrior"]
+  },
+  "05": {
+   "s": ["and one who rules", "and one who has dominion", "and one who masters", "and one who controls"],
+   "r": "The man who governs himself.",
+   "n": "The same verb as for a king's or master's rule; Gesenius records it with this preposition for the thing ruled. Our register keeps 'rule' for it. The BSB's 'controls' gives the sense but loses the word's political weight, which the comparison with taking a city depends on.",
+   "t": ["and he that ruleth", "and hee that ruleth", "and he that ruleth", "and he that ruleth", "And he that ruleth", "And the ruler", "and he who controls"]
+  },
+  "06": {
+   "s": ["over his spirit", "over his temper", "over his own mind"],
+   "r": "His inner temper, the seat of his anger.",
+   "n": "The word means breath, wind, spirit; BDB lists 'temper, disposition' among its senses, which fits beside 'anger' here. Geneva says 'his owne minde', the BSB 'his temper'.",
+   "t": ["his spirit", "his owne minde", "his spirit", "his spirit", "his spirit", "over his spirit", "his temper"]
+  },
+  "07": {
+   "s": ["than one who captures", "than one who takes", "than one who seizes"],
+   "r": "The conqueror who takes a city in war.",
+   "n": "Gesenius gives 'to take', and 'to capture a city'. Once more the 'than' is a prefix, carrying 'better' over from the first half.",
+   "t": ["than he that taketh", "then he that winneth", "than he that taketh", "than he that taketh", "than he that taketh", "than he who is taking", "than one who captures"]
+  },
+  "08": {
+   "s": ["a city", "a town", "a fortified town"],
+   "r": "A walled town, the prize of a conqueror.",
+   "n": "BDB notes the word is used of a fortified place of any size. The Douay-Rheims has the plural, 'cities'.",
+   "t": ["a city", "a citie", "cities", "a city", "a city", "a city", "a city"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "1": "ἀνὴρ (a man): added by the Greek translators; the Hebrew has no noun.",
+   "8": "κρείσσων (better): repeated by the Greek translators; the Hebrew says 'better' once and carries it into the second half."
+  },
+  "01": {"i": [0], "m": 0, "n": "κρείσσων, 'better, stronger'."},
+  "02": {"i": [2], "m": 2, "n": "μακρόθυμος, 'long-tempered, patient', one Greek word for the Hebrew 'long of anger'; the New Testament's μακροθυμία, 'patience', comes from it."},
+  "04": {"i": [3], "m": 3, "n": "ἰσχυρός, 'strong'."},
+  "05": {"i": [4, 5, 6], "m": 6, "n": "κρατέω, 'master, hold fast'."},
+  "06": {"i": [7], "m": 7, "n": "ὀργή, 'anger': the Greek says 'masters his anger' where the Hebrew has 'his spirit'."},
+  "07": {"i": [9], "m": 9, "n": "καταλαμβάνω, 'seize, overtake'."},
+  "08": {"i": [10], "m": 10}
+ }
+}

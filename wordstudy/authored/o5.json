@@ -1,0 +1,134 @@
+{
+ "id": "o5",
+ "en": [
+  {"t": "And who", "w": ["01"]}, " ",
+  {"t": "have eaten", "w": ["02"]}, " ",
+  {"t": "the flesh of", "w": ["03"]}, " ",
+  {"t": "my people", "w": ["04"]}, ", ",
+  {"t": "and their skin", "w": ["05"]}, " ",
+  {"t": "from off them", "w": ["06"]}, " ",
+  {"t": "they have stripped", "w": ["07"]}, ", ",
+  {"t": "and their bones", "w": ["09", "08"]}, " ",
+  {"t": "they have broken in pieces", "w": ["10"]}, ", ",
+  {"t": "and they have chopped", "w": ["11"]}, " ",
+  {"t": "them", "sup": "Supplied in English. The Hebrew leaves the object unstated."}, " up ",
+  {"t": "as", "w": ["12"]}, " ",
+  {"t": "in the pot", "w": ["13"]}, ", ",
+  {"t": "and like meat", "w": ["14"]}, " ",
+  {"t": "in the midst of", "w": ["15"]}, " ",
+  {"t": "a caldron", "w": ["16"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and who", "and those who", "who also"],
+   "r": "Continues the description of the rulers from the verse before.",
+   "t": ["Who", "And", "Who", "Who", "who", "And who", null]
+  },
+  "02": {
+   "s": ["have eaten", "have devoured", "eat"],
+   "r": "The rulers consume the people as if they were food.",
+   "n": "Gesenius gives 'to eat, to devour', and BDB lists a figurative use of oppression. The form is a perfect, 'have eaten'; most translations use the present.",
+   "t": ["eat", "they eate", "have eaten", "eat", "eat", "have eaten", "You eat"]
+  },
+  "03": {
+   "s": ["the flesh of", "the body of"],
+   "r": "The bodies of the people, pictured as meat.",
+   "n": "This is the poetic word for flesh, the same as 'their flesh' in the verse before; BDB lists 'flesh as food'. Gesenius records a second sense, 'a relation by blood', which a reasonable reading may hear here: they eat their own kin.",
+   "t": ["the flesh of", "the flesh of", "the flesh of", "the flesh of", "the flesh of", "the flesh of", "the flesh of"]
+  },
+  "04": {
+   "s": ["my people"],
+   "r": "God's own people, whom the rulers should protect.",
+   "n": "Gesenius notes the word is very often used of Israel as the people of God. The 'my' makes the outrage God's own.",
+   "t": ["my people", "my people", "my people", "my people", "my people", "My people", "my people"]
+  },
+  "05": {
+   "s": ["and their skin", "and their hide"],
+   "r": "The skin of the people, stripped away.",
+   "t": ["their skin", "their skinne", "their skin", "their skin", "their skin", "And their skin", "their skin"]
+  },
+  "06": {
+   "s": ["from off them", "from them", "from upon them"],
+   "r": "Stripped from their bodies.",
+   "t": ["from off them", "from them", "off them", "from off them", "from off them", "from off them", null]
+  },
+  "07": {
+   "s": ["they have stripped", "they have flayed", "they have peeled off"],
+   "r": "The rulers skin the people.",
+   "n": "STEPBible's lexicon lists 'to flay' for this stem. It is a different verb from the 'tearing off' of the verse before; our English keeps them apart.",
+   "t": ["and flay", "and flay off", "and have flayed", "and flay", "and flay", "have stript", "after stripping off"]
+  },
+  "08": {
+   "s": ["and", "and (object marker)"],
+   "r": "Joins the next clause and marks 'their bones' as the object.",
+   "t": ["and", "and", "and", "and", "and", "And", "and"]
+  },
+  "09": {
+   "s": ["their bones"],
+   "r": "Even the bones are not spared.",
+   "n": "In the Hebrew the objects come before their verbs in these clauses, 'their skin ... they have stripped', 'their bones they have broken', as YLT keeps them. Our English keeps that order.",
+   "t": ["their bones", "their bones", "their bones", "their bones", "their bones", "their bones", "their bones"]
+  },
+  "10": {
+   "s": ["they have broken in pieces", "they have crushed", "they have broken up", "they have shattered"],
+   "r": "The bones are broken up as a cook breaks them for the pot.",
+   "n": "Gesenius gives 'to break', and for this stem 'to break (bones)', citing this verse. Elsewhere the root is used of breaking out into joy.",
+   "t": ["they break", "they breake", "have broken", "break", "break", "they have broken", "breaking"]
+  },
+  "11": {
+   "s": ["and they have chopped up", "and they have broken in pieces", "and they have spread out"],
+   "r": "The pieces are cut up for cooking.",
+   "n": "Gesenius gives first 'to break, to break in pieces', citing this verse, and then 'to spread out'. YLT takes the second sense, 'spread out'.",
+   "t": ["and chop ... in pieces", "and chop ... in pieces", "and chopped", "they chop ... in pieces", "and chop ... in pieces", "And they have spread ... out", "You chop ... up"]
+  },
+  "12": {
+   "s": ["as", "just as", "like"],
+   "r": "Introduces the comparison with cooking meat.",
+   "t": ["as", "as", "as", "as that which is", "as", "as", "like"]
+  },
+  "13": {
+   "s": ["in the pot", "for the pot", "in the cooking pot"],
+   "r": "A household cooking pot.",
+   "n": "Gesenius gives 'a pot', so called from boiling and bubbling; BDB gives a household utensil for boiling.",
+   "t": ["for the pot", "for the pot", "for the kettle", "in the pot", "for the pot", "in a pot", "for the cooking pot"]
+  },
+  "14": {
+   "s": ["and like meat", "and like flesh", "and as flesh"],
+   "r": "The people are treated as meat for a meal.",
+   "n": "This is the common Hebrew word for flesh, different from the poetic word earlier in the verse. Our English renders it 'meat' to keep the two apart, as the BSB does.",
+   "t": ["and as flesh", "and as flesh", "and as flesh", "and as flesh", "and as flesh", "And as flesh", "like meat"]
+  },
+  "15": {
+   "s": ["in the midst of", "within", "inside"],
+   "r": "Down inside the caldron.",
+   "t": ["within", "within", "in the midst of", "within", "within", "in the midst of", "in"]
+  },
+  "16": {
+   "s": ["a caldron", "a kettle", "a cooking pot"],
+   "r": "A large cooking pot.",
+   "n": "A rare word; Gesenius gives 'a pot, kettle'. A different word from 'the pot' earlier in the verse.",
+   "t": ["the caldron", "the caldron", "the pot", "the caldron", "the caldron", "a caldron", "a cauldron"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "23": "σάρκας (flesh): added by the Greek translators in the first comparison, 'as flesh into a kettle'; the Hebrew has only 'as in the pot'."
+  },
+  "01": {"i": [0, 1], "m": 1, "n": "ὃν τρόπον, 'in the way that, just as' (the brief prints ὸν): the Greek reads the Hebrew 'and who' as a comparison."},
+  "02": {"i": [2], "m": 2, "n": "κατεσθίω, 'eat up, devour', stronger than the plain verb 'eat'."},
+  "03": {"i": [3, 4], "m": 4},
+  "04": {"i": [5, 6, 7], "m": 6},
+  "05": {"i": [8, 9, 10, 11], "m": 10},
+  "06": {"i": [12, 13], "m": 12},
+  "07": {"i": [14], "m": 14, "lemma": "ἐκδέρω", "n": "ἐξέδειραν, aorist of ἐκδέρω, 'flay'; the brief gives no dictionary form."},
+  "08": {"i": [15], "m": 15},
+  "09": {"i": [16, 17, 18], "m": 17},
+  "10": {"i": [19], "m": 19, "lemma": "συνθλάω", "strong": "G4917", "n": "συνθλάω, 'crush together, shatter'; the brief marks its dictionary form as loose."},
+  "11": {"i": [20, 21], "m": 21, "n": "μελίζω, 'cut limb from limb', a butcher's word: the Greek takes the 'break in pieces' sense."},
+  "12": {"i": [22], "m": 22},
+  "13": {"i": [24, 25], "m": 25, "n": "λέβης, 'kettle, caldron'."},
+  "14": {"i": [26, 27, 28], "m": 28, "n": "κρέας, 'meat', the Greek word for flesh as food."},
+  "15": {"i": [29], "m": 29},
+  "16": {"i": [30], "m": 30, "n": "χύτρα, 'earthen pot'."}
+ }
+}

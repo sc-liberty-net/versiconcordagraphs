@@ -1,0 +1,110 @@
+{
+ "id": "d10",
+ "en": [
+  {"t": "to turn aside", "w": ["01"]}, " ",
+  {"t": "the weak", "w": ["03"]}, " ",
+  {"t": "from judgment", "w": ["02"]}, ", ",
+  {"t": "and to tear away", "w": ["04"]}, " ",
+  {"t": "the justice of", "w": ["05"]}, " ",
+  {"t": "the poor of", "w": ["06"]}, " ",
+  {"t": "my people", "w": ["07"]}, ", ",
+  {"t": "so that widows may be", "w": ["08", "09"]}, " ",
+  {"t": "their spoil", "w": ["10"]}, ", ",
+  {"t": "and", "w": ["11"]}, " ",
+  {"t": "the fatherless", "w": ["12"]}, " ",
+  {"t": "they may plunder", "w": ["13"]}, "!"
+ ],
+ "words": {
+  "01": {
+   "s": ["to turn aside", "to push aside", "to deflect", "to keep back"],
+   "r": "The unjust laws push the weak away from a fair hearing.",
+   "n": "The verb's root sense is 'stretch out, incline'; in this causative form it is to bend or turn something aside. This infinitive continues the woe on the lawmakers in the verse before, and says what their laws do.",
+   "t": ["To turn aside", "To keepe backe", "To oppress", "To turn aside", "to turn aside", "To turn aside", "to deprive"]
+  },
+  "02": {
+   "s": ["from judgment", "from a hearing", "from justice", "from their cause"],
+   "r": "Away from the court where their case would be judged.",
+   "n": "Gesenius gives 'judgment' and 'a cause which is judged', and the brief's lexicon adds 'cause, plea'. A different word from 'justice' in the next line; our English keeps them apart.",
+   "t": ["from judgment", "from iudgement", "in judgment", "from judgment", "from justice", "from judgment", "of fair treatment"]
+  },
+  "03": {
+   "s": ["the weak", "the needy", "the poor", "the lowly"],
+   "r": "People without power or means to defend themselves.",
+   "n": "Gesenius gives 'feeble, weak, powerless', and BDB 'low, weak, poor, thin'. We use 'the weak' to keep this word apart from the word rendered 'poor' in the next line.",
+   "t": ["the needy", "ye poore", "the poor", "the needy", "the needy", "the poor", "the poor"]
+  },
+  "04": {
+   "s": ["and to tear away", "and to rob", "and to seize", "and to take by force"],
+   "r": "The laws take from the poor by force what is rightly theirs.",
+   "n": "Gesenius gives the first sense as to strip off, as skin from flesh, and then to pluck away by open force. YLT's 'take violently away' keeps the force.",
+   "t": ["and to take away", "and to take away", "and do violence to", "and to take away", "and to rob", "And to take violently away", "and withhold"]
+  },
+  "05": {
+   "s": ["the justice of", "the right of", "the cause of", "the due of"],
+   "r": "The fair judgement the poor are owed.",
+   "n": "The brief's lexicon gives 'judgment, justice, ordinance', and BDB includes 'justice, right'. The translations divide between 'the right', 'the judgement' and 'the cause'.",
+   "t": ["the right", "the iudgement", "the cause", "the right", "their right", "the judgment", "justice"]
+  },
+  "06": {
+   "s": ["the poor of", "the afflicted of", "the oppressed of", "the humble of"],
+   "r": "The poor among God's own people, oppressed by the powerful.",
+   "n": "BDB gives 'poor, afflicted, humble, meek', and 'oppressed by rich and powerful'; Gesenius notes it is often joined with the idea of piety. YLT says 'afflicted', the BSB 'oppressed'.",
+   "t": ["from the poor of", "of the poore of", "of the humble of", "of the poor of", "the poor of", "Of the afflicted of", "from the oppressed of"]
+  },
+  "07": {
+   "s": ["my people"],
+   "r": "God speaks: the poor are his people.",
+   "t": ["my people", "my people", "my people", "My people", "my people", "My people", "My people"]
+  },
+  "08": {
+   "s": ["so that ... may be", "to be", "to become"],
+   "r": "States the result the lawmakers aim at.",
+   "n": "An infinitive, 'to be', marking purpose or result; English needs 'so that ... may be' around 'widows', so our English joins the two Hebrew words in one phrase.",
+   "t": ["that ... may be", "that ... may be", "that ... might be", "that ... may be", "that ... may be", "That ... may be", "to make"]
+  },
+  "09": {
+   "s": ["widows"],
+   "r": "Women whose husbands have died, without a protector.",
+   "t": ["widows", "widowes", "widows", "widows", "widows", "widows", "widows"]
+  },
+  "10": {
+   "s": ["their spoil", "their prey", "their booty", "their plunder"],
+   "r": "The widows become goods for the powerful to carry off.",
+   "n": "Gesenius gives 'spoil', and generally 'prey, booty'; it is the word for what is taken in war. Used of the laws' victims, it is a reasonable reading that the prophet pictures lawmaking as a plundering raid.",
+   "t": ["their prey", "their pray", "their prey", "their spoil", "their spoil", "their prey", "their prey"]
+  },
+  "11": {
+   "s": ["and"],
+   "r": "Joins the second victims to the first.",
+   "n": "The 'and' carries the sign that marks the next word as the object of the verb; that sign has no English equivalent.",
+   "t": ["and", "and", "and", "and", "and", null, "and"]
+  },
+  "12": {
+   "s": ["the fatherless", "orphans", "the fatherless ones"],
+   "r": "Children without a father to defend them.",
+   "n": "Gesenius notes the word is used of a child bereaved of the father only.",
+   "t": ["the fatherless", "the fatherlesse", "the fatherless", "the fatherless", "the fatherless", "the fatherless", "orphans"]
+  },
+  "13": {
+   "s": ["they may plunder", "they may despoil", "they may prey on", "they may rob"],
+   "r": "The powerful strip the fatherless of what they have.",
+   "n": "Gesenius gives TO SNATCH AWAY, TO PREY, TO SPOIL. In the Hebrew the object comes first, 'the fatherless they may plunder', as YLT keeps it.",
+   "t": ["that they may rob", "that they may spoyle", "that they might rob", "that they may make ... their prey", "that they may make ... their prey", "they may spoil", "their plunder"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0, "n": "ἐκκλίνοντες, 'turning aside': a participle, describing the lawmakers."},
+  "02": {"i": [1], "m": 1, "n": "κρίσις, 'judgment'."},
+  "03": {"i": [2], "m": 2, "n": "πτωχός, 'poor, beggarly', the common New Testament word for the poor."},
+  "04": {"i": [3, 4], "m": 4, "n": "ἁρπάζω, 'snatch, seize'."},
+  "05": {"i": [5], "m": 5, "n": "κρίμα, 'judgment, decision'."},
+  "06": {"i": [6], "m": 6, "n": "πένης, 'poor, needy'."},
+  "07": {"i": [7, 8, 9], "m": 8},
+  "08": {"i": [10, 11], "m": 11},
+  "09": {"i": [13], "m": 13, "n": "χήρα, 'widow', singular in the Greek."},
+  "10": {"i": [12, 14, 15], "m": 15, "n": "αὐτοῖς ... εἰς ἁρπαγήν, 'for them ... as plunder'. The brief prints εἷς, likely for εἰς, 'into, as'."},
+  "11": {"i": [16], "m": 16},
+  "12": {"i": [17], "m": 17, "n": "ὀρφανός, 'orphan', singular in the Greek."},
+  "13": {"i": [18, 19], "m": 19, "n": "εἰς προνομήν, 'as booty': the Greek has a noun where the Hebrew has the verb 'they may plunder'."}
+ }
+}

@@ -1,0 +1,135 @@
+{
+ "id": "c18",
+ "en": [
+  {"t": "Speak", "w": ["01"]}, ": “",
+  {"t": "Thus", "w": ["02"]}, " ",
+  {"t": "declares", "w": ["03"]}, " ",
+  {"t": "the LORD", "w": ["04"]}, ": ",
+  "And ",
+  {"t": "the corpses of", "w": ["06"]}, " ",
+  {"t": "man", "w": ["07"]}, " ",
+  {"t": "will fall", "w": ["05"]}, " ",
+  {"t": "like dung", "w": ["08"]}, " ",
+  {"t": "on", "w": ["09"]}, " ",
+  {"t": "the face of", "w": ["10"]}, " ",
+  {"t": "the field", "w": ["11"]}, ", ",
+  {"t": "and like a swath", "w": ["12"]}, " ",
+  {"t": "behind", "w": ["13"]}, " ",
+  {"t": "the reaper", "w": ["14"]}, ", ",
+  {"t": "and there is no", "w": ["15"]}, " ",
+  {"t": "one gathering", "w": ["16"]}, ".”"
+ ],
+ "words": {
+  "01": {
+   "s": ["speak", "say", "declare"],
+   "r": "The prophet is told to announce what follows.",
+   "n": "The Septuagint has nothing answering to 'Speak: Thus declares the LORD'; its verse begins with the corpses.",
+   "t": ["Speak", "Speake", "Speak", "Speak", "Speak", "Speak", "Declare"]
+  },
+  "02": {
+   "s": ["thus", "so", "this is what"],
+   "r": "Points to the message that follows.",
+   "n": "Gesenius notes the phrase 'thus says the LORD' is very frequent at the beginning of messages from God, and cites this verse.",
+   "t": ["Thus", "thus", "Thus", "Thus", "Thus", "thus", "this is what"]
+  },
+  "03": {
+   "s": ["declares", "the declaration of", "the utterance of", "says"],
+   "r": "Marks the words as God's own pronouncement.",
+   "n": "The Hebrew is a noun, literally 'Thus, the utterance of the LORD'; YLT keeps it as 'an affirmation of'. The brief's lexicon notes it elsewhere always stands before the divine name. Most translations render it with a verb.",
+   "t": ["saith", "sayth", "saith", "saith", "saith", "an affirmation of", "says"]
+  },
+  "04": {
+   "s": ["the LORD", "Yahweh", "Jehovah"],
+   "r": "The personal name of Israel's God, the speaker of the oracle.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "05": {
+   "s": ["will fall", "will lie", "will drop"],
+   "r": "The dead will fall where they are killed and lie there.",
+   "n": "The 'And' at the start of the sentence is the prefix on this verb, a perfect with 'and' that points forward. The verb is feminine singular, agreeing with 'corpse', which stands for all the dead together.",
+   "t": ["Even ... shall fall", "shall lye", "Even ... shall fall", "And ... fall", "shall fall", "And fallen hath", "will fall"]
+  },
+  "06": {
+   "s": ["the corpses of", "the carcasses of", "the dead bodies of"],
+   "r": "The bodies of the slain, left unburied.",
+   "n": "Singular in form, 'corpse', used collectively. Gesenius gives 'a corpse', of men and of animals, and notes the collective use.",
+   "t": ["the carcases of", "The carkeises of", "the carcass of", "the carcasses of", "The dead bodies of", "the carcase of", "The corpses of"]
+  },
+  "07": {
+   "s": ["man", "people", "humankind", "men"],
+   "r": "Human beings, the people of the land.",
+   "n": "The word for man or mankind; Gesenius notes it is very often used collectively for men, the human race.",
+   "t": ["men", "men", "man", "men", "men", "man", "men"]
+  },
+  "08": {
+   "s": ["like dung", "as dung", "like manure"],
+   "r": "The bodies lie scattered like dung spread on a field.",
+   "n": "The brief's lexicon notes the word is always used of corpses, figuratively.",
+   "t": ["as dung", "euen as the doung", "as dung", "as dung", "as dung", "As dung", "like dung"]
+  },
+  "09": {
+   "s": ["on", "upon", "over"],
+   "r": "Where the bodies fall.",
+   "t": ["upon", "vpon", "upon", "upon", "upon", "on", "upon"]
+  },
+  "10": {
+   "s": ["the face of", "the surface of", "the open"],
+   "r": "The open surface of the ground.",
+   "n": "Literally 'the face of', the Hebrew idiom for a surface. The KJV, ASV, JPS and BSB fold it into 'the open field'.",
+   "t": [null, null, "the face of", null, null, "the face of", null]
+  },
+  "11": {
+   "s": ["the field", "the open country", "the land"],
+   "r": "The open country, where crops are cut.",
+   "t": ["the open field", "the fielde", "the country", "the open field", "the open field", "the field", "the open field"]
+  },
+  "12": {
+   "s": ["and like a swath", "and like cut grain", "and like a sheaf", "and like a handful"],
+   "r": "The bodies lie like grain cut down and left in rows.",
+   "n": "The brief's lexicon and BDB give 'swath, row of fallen grain'; Gesenius gives 'a sheaf', with a bracketed note that it is a bundle of corn before it is bound.",
+   "t": ["and as the handful", "and as the handfull", "and as grass", "and as the handful", "and as the handful", "And as a handful", "like newly cut grain"]
+  },
+  "13": {
+   "s": ["behind", "after", "from behind"],
+   "r": "Left lying where the reaper has passed.",
+   "n": "Literally 'from behind'. The Douay-Rheims has 'behind the back of'.",
+   "t": ["after", "after", "behind the back of", "after", "after", "after", "behind"]
+  },
+  "14": {
+   "s": ["the reaper", "the harvester", "the mower"],
+   "r": "The harvester cutting grain; here a picture of death mowing men down.",
+   "n": "A participle of the verb 'reap', so 'the one reaping'. Gesenius gives 'a reaper' for the participle. Likely the reaper here stands for the one who cuts the people down.",
+   "t": ["the harvestman", "the mower", "the mower", "the harvestman", "the harvestman", "the reaper", "the reaper"]
+  },
+  "15": {
+   "s": ["and there is no", "and none", "with no"],
+   "r": "Denies that anyone will gather the fallen.",
+   "t": ["and none", "and none", "and there is none", "which none", "and none", "And there is none", "with no one"]
+  },
+  "16": {
+   "s": ["one gathering", "one who gathers", "one to gather"],
+   "r": "No one will gather the bodies, as grain is gathered, or bury them.",
+   "n": "A participle, 'one gathering'. The verb is used of gathering in a harvest, so the picture holds: the swaths of the dead are left lying.",
+   "t": ["shall gather them", "shall gather them", "to gather it", "gathereth", "shall gather them", "gathering", "to gather it"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "12": "τῆς (the): part of 'of your land', added by the Greek translators.",
+   "13": "γῆς (land): part of 'of your land', added by the Greek translators; nothing in the Hebrew answers to it.",
+   "14": "ὑμῶν (your): part of 'of your land', added by the Greek translators."
+  },
+  "05": {"i": [0, 1], "m": 1, "n": "ἔσονται, 'will be': the Greek has 'will be' where the Hebrew has 'will fall', and takes it with 'for an example'."},
+  "06": {"i": [2, 3], "m": 3, "n": "νεκρός, 'dead (one)'."},
+  "07": {"i": [4, 5], "m": 5},
+  "08": {"i": [6, 7], "m": 7, "n": "εἰς παράδειγμα, 'for an example': the Greek has no word for dung here."},
+  "09": {"i": [8], "m": 8},
+  "10": {"i": [9], "m": 9},
+  "11": {"i": [10, 11], "m": 11, "n": "πεδίον, 'plain'."},
+  "12": {"i": [15, 16], "m": 16, "n": "χόρτος, 'grass, fodder', as the Douay-Rheims' 'grass' also has it."},
+  "13": {"i": [17], "m": 17},
+  "14": {"i": [18], "m": 18, "n": "θερίζω, 'reap'."},
+  "15": {"i": [19, 20, 21], "m": 20},
+  "16": {"i": [22, 23], "m": 23, "n": "συνάγω, 'gather together'."}
+ }
+}

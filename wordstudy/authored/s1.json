@@ -1,0 +1,177 @@
+{
+ "id": "s1",
+ "en": [
+  {"t": "Why", "w": ["01"]}, " ",
+  {"t": "have you despised", "w": ["02"]}, " ",
+  {"t": "the word of", "w": ["04", "03"]}, " ",
+  {"t": "the LORD", "w": ["05"]}, ", ",
+  {"t": "to do", "w": ["06"]}, " ",
+  {"t": "the evil", "w": ["07"]}, " ",
+  {"t": "in his eyes", "w": ["08"]}, "? ",
+  {"t": "Uriah", "w": ["10", "09"]}, " ",
+  {"t": "the Hittite", "w": ["11"]}, " ",
+  {"t": "you struck down", "w": ["12"]}, " ",
+  {"t": "with the sword", "w": ["13"]}, ", ",
+  {"t": "and his wife", "w": ["15", "14"]}, " ",
+  {"t": "you took", "w": ["16"]}, " ",
+  {"t": "for yourself", "w": ["17"]}, " ",
+  {"t": "as a wife", "w": ["18"]}, ", ",
+  {"t": "and him", "w": ["19"]}, " ",
+  {"t": "you killed", "w": ["20"]}, " ",
+  {"t": "with the sword of", "w": ["21"]}, " ",
+  {"t": "the children of", "w": ["22"]}, " ",
+  {"t": "Ammon", "w": ["23"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["why", "for what reason", "wherefore"],
+   "r": "Nathan's question that opens the charge against David.",
+   "n": "Gesenius explains the word as contracted from 'what is taught?', that is, 'for what reason?'.",
+   "t": ["Wherefore", "Wherefore", "Why therefore", "Wherefore", "Wherefore", "Wherefore", "Why then"]
+  },
+  "02": {
+   "s": ["have you despised", "have you scorned", "have you treated with contempt", "have you made light of"],
+   "r": "David treated God's word as of no account.",
+   "n": "Gesenius gives 'to despise, to contemn', properly 'to trample with the feet', and quotes a use meaning 'he who makes light of (i.e. neglects)'.",
+   "t": ["hast thou despised", "hast thou despised", "hast thou despised", "hast thou despised", "hast thou despised", "hast thou despised", "have you despised"]
+  },
+  "03": {
+   "s": ["(object marker)"],
+   "r": "Marks the word of the LORD as what was despised; not translated in English.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "04": {
+   "s": ["the word of", "the command of", "the commandment of"],
+   "r": "What the LORD has spoken, here his commands.",
+   "n": "BDB lists the word of God as a divine communication in the form of commandments; the KJV and BSB read it that way, 'commandment', 'command'.",
+   "t": ["the commandment of", "the commandement of", "the word of", "the word of", "the word of", "the word of", "the command of"]
+  },
+  "05": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God, whose word David despised.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "06": {
+   "s": ["to do", "by doing", "in doing"],
+   "r": "How the contempt showed itself: in what David did.",
+   "n": "An infinitive with 'to'. STEPBible reads it as 'by doing', explaining the despising, as the BSB does.",
+   "t": ["to do", "to doe", "to do", "to do", "to do", "to do", "by doing"]
+  },
+  "07": {
+   "s": ["the evil", "what is evil", "the wrong"],
+   "r": "The wrong David committed.",
+   "n": "Gesenius notes the phrase 'evil in the eyes of' someone means what displeases him.",
+   "t": ["evil", "euill", "evil", "that which is evil", "that which is evil", "the evil thing", "evil"]
+  },
+  "08": {
+   "s": ["in his eyes", "in his sight", "in my eyes"],
+   "r": "In the LORD's own judgement.",
+   "n": "The brief's word shows 'my eyes', but its transliteration reads 'his eyes'. The translations divide the same way: the Douay-Rheims and JPS have 'my sight', the rest 'his'. Our English follows 'his', a reasonable reading after 'the word of the LORD'.",
+   "t": ["in his sight", "in his sight", "in my sight", "in My sight", "in his sight", "in His eyes", "in His sight"]
+  },
+  "09": {
+   "s": ["(object marker)"],
+   "r": "Marks Uriah as the one struck down; not translated in English.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "10": {
+   "s": ["Uriah"],
+   "r": "Bathsheba's husband, one of David's soldiers.",
+   "n": "Gesenius explains the name as 'flame of Jehovah' and describes him as perfidiously slain by David.",
+   "t": ["Uriah", "Vriah", "Urias", "Uriah", "Uriah", "Uriah", "Uriah"]
+  },
+  "11": {
+   "s": ["the Hittite"],
+   "r": "Uriah's people: a foreigner serving in David's army.",
+   "t": ["the Hittite", "the Hittite", "the Hethite", "the Hittite", "the Hittite", "the Hittite", "the Hittite"]
+  },
+  "12": {
+   "s": ["you struck down", "you struck", "you smote", "you killed"],
+   "r": "David is charged with Uriah's death as though by his own hand.",
+   "n": "The verb is to strike; BDB lists 'smite fatally'. In the Hebrew, Uriah is named before the verb, and so are 'his wife' and 'him' after it: each victim stands first.",
+   "t": ["thou hast killed", "thou hast killed", "Thou hast killed", "thou hast smitten", "thou hast smitten", "thou hast smitten", "You put"]
+  },
+  "13": {
+   "s": ["with the sword", "by the sword"],
+   "r": "The means of Uriah's death.",
+   "t": ["with the sword", "with ye sworde", "with the sword", "with the sword", "with the sword", "by the sword", "to the sword"]
+  },
+  "14": {
+   "s": ["and (object marker)", "and"],
+   "r": "Joins the second charge and marks the wife as what was taken.",
+   "t": ["and", "and", "and", "and", "and", "and", "and"]
+  },
+  "15": {
+   "s": ["his wife", "his woman"],
+   "r": "Bathsheba, still Uriah's wife.",
+   "t": ["his wife", "his wife", "his wife", "his wife", "his wife", "his wife", "his wife"]
+  },
+  "16": {
+   "s": ["you took", "you have taken", "you seized"],
+   "r": "David took Uriah's wife as his own.",
+   "n": "STEPBible's lexicon lists 'marry, take a wife' among the senses of 'take'.",
+   "t": ["hast taken", "hast taken", "hast taken", "thou hast taken", "hast taken", "thou hast taken", "took"]
+  },
+  "17": {
+   "s": ["for yourself", "to yourself"],
+   "r": "David's own gain in the taking.",
+   "t": [null, null, null, null, null, "to thee", null]
+  },
+  "18": {
+   "s": ["as a wife", "to be a wife", "for a wife"],
+   "r": "The status David gave her.",
+   "n": "The same word as 'wife' just before, now with 'to', so the sentence says 'his wife you took to be a wife'.",
+   "t": ["to be thy wife", "to be thy wife", "to be thy wife", "to be thy wife", "to be thy wife", "for a wife", "as your own"]
+  },
+  "19": {
+   "s": ["and him", "and Uriah"],
+   "r": "Uriah again, the one killed.",
+   "t": ["and ... him", "and ... him", "and ... him", "and him", "and ... him", "and him", "him"]
+  },
+  "20": {
+   "s": ["you killed", "you slew", "you murdered"],
+   "r": "Plain killing, with the guilt laid on David.",
+   "n": "BDB says the verb implies ruthless violence, especially private violence. Gesenius cites this very verse for killing by the sword.",
+   "t": ["hast slain", "hast slaine", "hast slain", "thou hast slain", "hast slain", "thou hast slain", "you have slain"]
+  },
+  "21": {
+   "s": ["with the sword of", "by the sword of"],
+   "r": "The enemy's sword, used as David's instrument.",
+   "t": ["with the sword of", "with the sworde of", "with the sword of", "with the sword of", "with the sword of", "by the sword of", "with the sword of"]
+  },
+  "22": {
+   "s": ["the children of", "the sons of", "the people of"],
+   "r": "The Ammonites as a people.",
+   "n": "Literally 'the sons of Ammon', the Hebrew way of naming a people. YLT keeps the Hebrew, 'Bene-Ammon'.",
+   "t": ["the children of", "the children of", "the children of", "the children of", "the children of", "Bene", null]
+  },
+  "23": {
+   "s": ["Ammon", "the Ammonites"],
+   "r": "The enemy nation against whom Israel was at war.",
+   "t": ["Ammon", "Ammon", "Ammon", "Ammon", "Ammon", "Ammon", "the Ammonites"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0, "n": "ὅτι, usually 'that, because'; a reasonable reading is that it stands here for 'why'."},
+  "02": {"i": [1], "m": 1, "n": "φαυλίζω, 'make light of, treat as worthless'."},
+  "04": {"i": [2, 3], "m": 3},
+  "05": {"i": [4], "m": 4, "lemma": "κύριος", "strong": "G2962", "n": "The brief prints Κθρίου, a slip for Κυρίου, 'of the Lord'."},
+  "06": {"i": [5, 6], "m": 6},
+  "07": {"i": [7, 8], "m": 8},
+  "08": {"i": [9, 10, 11], "m": 10, "n": "αὐτοῦ, 'his': the Greek reads 'in his eyes'."},
+  "10": {"i": [12, 13], "m": 13},
+  "11": {"i": [14, 15], "m": 15},
+  "12": {"i": [16], "m": 16},
+  "13": {"i": [17, 18], "m": 18, "n": "ῥομφαία, the word our register renders 'long sword' in the New Testament; here the Greek uses it for the Hebrew 'sword'."},
+  "14": {"i": [19], "m": 19},
+  "15": {"i": [20, 21, 22], "m": 21},
+  "16": {"i": [23], "m": 23, "lemma": "λαμβάνω", "strong": "G2983", "n": "ἕλαβες, aorist of λαμβάνω, 'take'; the brief gives no dictionary form."},
+  "17": {"i": [24], "m": 24},
+  "18": {"i": [25, 26], "m": 26},
+  "19": {"i": [27, 28], "m": 28},
+  "20": {"i": [29], "m": 29},
+  "21": {"i": [30, 31], "m": 31},
+  "22": {"i": [32], "m": 32},
+  "23": {"i": [33], "m": 33}
+ }
+}

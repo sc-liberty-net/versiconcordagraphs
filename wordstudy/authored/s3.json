@@ -1,0 +1,168 @@
+{
+ "id": "s3",
+ "en": [
+  "And ",
+  {"t": "the word of", "w": ["03"]}, " ",
+  {"t": "the LORD", "w": ["04"]}, " ",
+  {"t": "came", "w": ["01"]}, " ",
+  {"t": "to me", "w": ["02"]}, ", ",
+  {"t": "saying", "w": ["05"]}, ", ‘",
+  {"t": "Blood", "w": ["06"]}, " ",
+  {"t": "in abundance", "w": ["07"]}, " ",
+  {"t": "you have shed", "w": ["08"]}, ", ",
+  {"t": "and great wars", "w": ["09", "10"]}, " ",
+  {"t": "you have made", "w": ["11"]}, ". ",
+  {"t": "You will not build", "w": ["13", "12"]}, " ",
+  {"t": "a house", "w": ["14"]}, " ",
+  {"t": "for my name", "w": ["15"]}, ", ",
+  {"t": "for", "w": ["16"]}, " ",
+  {"t": "much", "w": ["18"]}, " ",
+  {"t": "blood", "w": ["17"]}, " ",
+  {"t": "you have shed", "w": ["19"]}, " ",
+  {"t": "on the earth", "w": ["20"]}, " ",
+  {"t": "before me", "w": ["21"]}, ".’"
+ ],
+ "words": {
+  "01": {
+   "s": ["came", "was", "happened"],
+   "r": "God's message reached David.",
+   "n": "Literally 'and it was', the verb 'to be' in the form Hebrew uses to carry a story forward. The 'And' at the start of our English is its prefix; English puts the subject first, so the verb follows 'the LORD'.",
+   "t": ["But ... came", "But ... came", "But ... came", "But ... came", "But ... came", "and ... is", "but ... came"]
+  },
+  "02": {
+   "s": ["to me", "upon me", "against me"],
+   "r": "David, who is telling Solomon what God said to him.",
+   "n": "Literally 'upon me'. YLT reads it as 'against me', a sense STEPBible's lexicon lists for this preposition; the other translations have 'to me'.",
+   "t": ["to me", "to me", "to me", "to me", "to me", "against me", "to me"]
+  },
+  "03": {
+   "s": ["the word of", "a message from", "this word of"],
+   "r": "A message from God.",
+   "n": "BDB lists the word of God as a divine communication in the form of commandments, prophecy and words of help.",
+   "t": ["the word of", "the worde of", "the word of", "the word of", "the word of", "the word of", "this word of"]
+  },
+  "04": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God, the speaker.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "05": {
+   "s": ["saying", "as follows"],
+   "r": "Introduces the words God spoke.",
+   "t": ["saying", "saying", "saying", "saying", "saying", "saying", null]
+  },
+  "06": {
+   "s": ["blood", "bloodshed"],
+   "r": "Human lives taken in killing.",
+   "n": "BDB equates the blood of man or animal with the life. In the Hebrew 'blood' comes first in its clause for emphasis, as YLT keeps it.",
+   "t": ["blood", "blood", "blood", "blood", "blood", "Blood", "blood"]
+  },
+  "07": {
+   "s": ["in abundance", "abundantly", "much", "in great quantity"],
+   "r": "Not a little blood, but a great deal.",
+   "n": "Literally 'to abundance'; Gesenius notes that with 'to' the noun works as an adverb, 'much'.",
+   "t": ["abundantly", "much", "much", "abundantly", "abundantly", "in abundance", "much"]
+  },
+  "08": {
+   "s": ["you have shed", "you have poured out", "you have spilled"],
+   "r": "David has killed many.",
+   "n": "The verb is 'to pour out'; Gesenius explains 'to pour out blood' as 'to commit slaughter'.",
+   "t": ["Thou hast shed", "Thou hast shed", "Thou hast shed", "Thou hast shed", "Thou hast shed", "thou hast shed", "You have shed"]
+  },
+  "09": {
+   "s": ["and wars", "and battles"],
+   "r": "David's campaigns of war.",
+   "n": "Gesenius notes the word began as a verbal noun, 'a fighting', and so 'battle' and 'war'. Geneva and the Douay-Rheims say 'battles'. English puts 'great' before 'wars', so our English joins the two Hebrew words in one piece.",
+   "t": ["and ... wars", "and ... battels", "and ... battles", "and ... wars", "and ... wars", "and ... wars", "and ... wars"]
+  },
+  "10": {
+   "s": ["great", "large", "mighty"],
+   "r": "Wars on a large scale.",
+   "t": ["great", "great", "many", "great", "great", "great", "great"]
+  },
+  "11": {
+   "s": ["you have made", "you have waged", "you have fought"],
+   "r": "David has carried on these wars.",
+   "n": "Under the word for war, Gesenius records this verb with it as the idiom 'to wage war'.",
+   "t": ["hast made", "hast made", "fought", "hast made", "hast made", "thou hast made", "waged"]
+  },
+  "12": {
+   "s": ["not"],
+   "r": "Refuses David the task of building.",
+   "t": ["not", "not", "not", "not", "not", "not", "not"]
+  },
+  "13": {
+   "s": ["you will build", "you may build", "you are to build"],
+   "r": "Building the temple is denied to David.",
+   "n": "The form is imperfect, which with 'not' can be a prohibition or a plain future; most of the translations have 'shalt not'.",
+   "t": ["thou shalt ... build", "thou shalt ... builde", "thou cannot ... build", "thou shalt ... build", "thou shalt ... build", "thou dost ... build", "You are ... to build"]
+  },
+  "14": {
+   "s": ["a house", "a temple"],
+   "r": "The temple, God's house.",
+   "t": ["an house", "an house", "house", "a house", "a house", "a house", "a house"]
+  },
+  "15": {
+   "s": ["for my name", "to my name", "in my honour"],
+   "r": "A house dedicated to God and bearing his name.",
+   "n": "STEPBible's lexicon gives 'reputation, fame, glory' among the senses of 'name', and BDB lists its use of a place of worship.",
+   "t": ["unto my name", "vnto my Name", "to my name", "unto My name", "unto my name", "to My name", "for My Name"]
+  },
+  "16": {
+   "s": ["for", "because", "since"],
+   "r": "Gives the reason for the refusal.",
+   "t": ["because", "for", "after", "because", "because", "for", "because"]
+  },
+  "17": {
+   "s": ["blood", "bloodshed"],
+   "r": "Lives taken, said again for emphasis.",
+   "n": "Here the word is plural, 'bloods'; STEPBible marks the plural. A reasonable reading is that the plural stands for many acts of bloodshed.",
+   "t": ["blood", "blood", "blood", "blood", "blood", "blood", "blood"]
+  },
+  "18": {
+   "s": ["much", "many", "great"],
+   "r": "The great amount of blood shed.",
+   "t": ["much", "much", "so much", "much", "much", "much", "so much"]
+  },
+  "19": {
+   "s": ["you have shed", "you have poured out"],
+   "r": "The same verb as before, repeated.",
+   "t": ["thou hast shed", "thou hast shead", "shedding", "thou hast shed", "thou hast shed", "thou hast shed", "you have shed"]
+  },
+  "20": {
+   "s": ["on the earth", "to the ground", "on the ground"],
+   "r": "Blood poured out on the ground.",
+   "n": "The word has the ending that marks direction, 'earthward', as YLT's 'to the earth' keeps it.",
+   "t": ["upon the earth", "vpon the earth", null, "upon the earth", "upon the earth", "to the earth", "on the ground"]
+  },
+  "21": {
+   "s": ["before me", "in my sight", "in my presence"],
+   "r": "Under God's own eyes.",
+   "n": "Literally 'to my face'.",
+   "t": ["in my sight", "in my sight", "before me", "in My sight", "in my sight", "before Me", "before Me"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 1, "lemma": "γίνομαι", "strong": "G1096", "n": "ἐγένετο, aorist of γίνομαι, 'come to be'; the brief gives no dictionary form."},
+  "02": {"i": [2], "m": 2},
+  "03": {"i": [3], "m": 3},
+  "04": {"i": [4], "m": 4},
+  "05": {"i": [5], "m": 5},
+  "06": {"i": [6], "m": 6},
+  "07": {"i": [7, 8], "m": 8, "n": "εἰς πλῆθος, 'in abundance', keeps the Hebrew phrase."},
+  "08": {"i": [9], "m": 9, "lemma": "ἐκχέω", "strong": "G1632", "n": "ἐξέχεας, aorist of ἐκχέω, 'pour out'; the brief gives no dictionary form."},
+  "09": {"i": [10, 11], "m": 11, "n": "πόλεμος, 'war', the New Testament word."},
+  "10": {"i": [12], "m": 12},
+  "11": {"i": [13], "m": 13},
+  "12": {"i": [14], "m": 14},
+  "13": {"i": [15], "m": 15},
+  "14": {"i": [16], "m": 16},
+  "15": {"i": [17, 18, 19], "m": 18},
+  "16": {"i": [20], "m": 20},
+  "17": {"i": [21], "m": 21, "n": "αἵματα, plural, as in the Hebrew."},
+  "18": {"i": [22], "m": 22},
+  "19": {"i": [23], "m": 23, "lemma": "ἐκχέω", "strong": "G1632", "n": "ἐξέχεας again; the brief gives no dictionary form."},
+  "20": {"i": [24, 25, 26], "m": 26},
+  "21": {"i": [27, 28], "m": 27}
+ }
+}

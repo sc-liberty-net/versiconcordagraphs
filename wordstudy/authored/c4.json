@@ -1,0 +1,192 @@
+{
+ "id": "c4",
+ "en": [
+  "And ",
+  {"t": "Hazael", "w": ["02"]}, " ",
+  {"t": "said", "w": ["01"]}, ", “",
+  {"t": "Why", "w": ["03"]}, " ",
+  {"t": "is my lord", "w": ["04"]}, " ",
+  {"t": "weeping", "w": ["05"]}, "?” ",
+  {"t": "And he said", "w": ["06"]}, ", “",
+  {"t": "Because", "w": ["07"]}, " ",
+  {"t": "I know", "w": ["08"]}, " ",
+  {"t": "the evil", "w": ["14"]}, " ",
+  {"t": "that", "w": ["10", "09"]}, " ",
+  {"t": "you will do", "w": ["11"]}, " ",
+  {"t": "to the children of", "w": ["12"]}, " ",
+  {"t": "Israel", "w": ["13"]}, ": ",
+  {"t": "their fortresses", "w": ["15"]}, " ",
+  {"t": "you will send", "w": ["16"]}, " ",
+  {"t": "into the fire", "w": ["17"]}, ", ",
+  {"t": "and their young men", "w": ["18"]}, " ",
+  {"t": "with the sword", "w": ["19"]}, " ",
+  {"t": "you will kill", "w": ["20"]}, ", ",
+  {"t": "and their children", "w": ["21"]}, " ",
+  {"t": "you will dash in pieces", "w": ["22"]}, ", ",
+  {"t": "and their pregnant women", "w": ["23"]}, " ",
+  {"t": "you will rip open", "w": ["24"]}, ".”"
+ ],
+ "words": {
+  "01": {
+   "s": ["said", "asked"],
+   "r": "Hazael questions the prophet.",
+   "n": "The 'And' at the start of our English is the prefix on this verb, the form Hebrew uses to carry a story forward.",
+   "t": ["said", "sayde", "said", "said", "said", "saith", "asked"]
+  },
+  "02": {
+   "s": ["Hazael"],
+   "r": "The Syrian official who will become king and make war on Israel.",
+   "n": "STEPBible's lexicon describes him as a king of Syria, sent by his master Ben-hadad to the prophet Elisha, and gives the name as 'one who sees God'.",
+   "t": ["Hazael", "Hazael", "Hazael", "Hazael", "Hazael", "Hazael", "Hazael"]
+  },
+  "03": {
+   "s": ["why", "wherefore", "for what reason"],
+   "r": "Hazael asks the reason for the prophet's tears.",
+   "n": "Gesenius explains the word as a contraction meaning 'what is taught?', that is, 'for what reason?'.",
+   "t": ["Why", "Why", "Why", "Why", "Why", "Wherefore", "Why"]
+  },
+  "04": {
+   "s": ["my lord", "my master"],
+   "r": "A respectful address to Elisha.",
+   "n": "Hebrew has no verb 'is'; English supplies it with 'weeping'.",
+   "t": ["my lord", "my lord", "my lord", "my lord", "my lord", "my lord", "my lord"]
+  },
+  "05": {
+   "s": ["weeping", "crying", "in tears"],
+   "r": "Elisha is weeping as he looks at Hazael.",
+   "n": "A participle: the weeping is going on as Hazael speaks.",
+   "t": ["weepeth", "weepeth", "doth ... weep", "weepeth", "weepeth", "is ... weeping", "is ... weeping"]
+  },
+  "06": {
+   "s": ["and he said", "and he answered"],
+   "r": "Elisha replies.",
+   "n": "The Hebrew does not name the speaker; the BSB supplies 'Elisha'.",
+   "t": ["And he answered", "And he answered", "And he said", "And he answered", "And he answered", "and he saith", "Elisha replied"]
+  },
+  "07": {
+   "s": ["because", "for"],
+   "r": "Gives the reason for the weeping.",
+   "t": ["Because", "Because", "Because", "Because", "Because", "Because", "Because"]
+  },
+  "08": {
+   "s": ["I know", "I have come to know", "I see"],
+   "r": "The prophet knows ahead of time what Hazael will do.",
+   "n": "The form is perfect, 'I have known', as YLT keeps it; English uses the present for knowledge already gained. Gesenius ties the verb to the Greek for 'to see', and so 'to perceive, to know'.",
+   "t": ["I know", "I knowe", "I know", "I know", "I know", "I have known", "I know"]
+  },
+  "09": {
+   "s": ["(object marker)"],
+   "r": "Marks what follows as what Elisha knows; not translated in English.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "10": {
+   "s": ["that", "what", "which"],
+   "r": "Introduces what Hazael will do.",
+   "n": "Literally 'what you will do to the children of Israel, evil': the word 'evil' comes last in the Hebrew. Our English moves it forward, as the translations do.",
+   "t": ["that", "that", "that", "that", "that", "that", null]
+  },
+  "11": {
+   "s": ["you will do", "you will bring"],
+   "r": "Hazael's future acts against Israel.",
+   "t": ["thou wilt do", "thou shalt do", "thou wilt do", "thou wilt do", "thou wilt do", "thou dost", "you will do"]
+  },
+  "12": {
+   "s": ["to the children of", "to the sons of", "to the people of"],
+   "r": "The people of Israel, the ones who will suffer.",
+   "t": ["unto the children of", "vnto the children of", "to the children of", "unto the children of", "unto the children of", "to the sons of", "to the Israelites"]
+  },
+  "13": {
+   "s": ["Israel"],
+   "r": "The northern kingdom and its people.",
+   "t": ["Israel", "Israel", "Israel", "Israel", "Israel", "Israel", null]
+  },
+  "14": {
+   "s": ["the evil", "harm", "the calamity", "the misery"],
+   "r": "The suffering Hazael will inflict.",
+   "n": "STEPBible's lexicon gives 'evil, misery, distress, injury'; here it is harm done, not wickedness in the abstract.",
+   "t": ["the evil", "the euill", "the evil", "the evil", "the evil", "the evil", "the evil"]
+  },
+  "15": {
+   "s": ["their fortresses", "their strongholds", "their fortified cities"],
+   "r": "Israel's walled towns and forts.",
+   "n": "Gesenius gives 'defence' of a city, 'fortress', and so 'a fortified city'.",
+   "t": ["their strong holds", "their strong cities", "Their strong cities", "their strongholds", "their strongholds", "their fenced places", "their fortresses"]
+  },
+  "16": {
+   "s": ["you will send", "you will set", "you will consign"],
+   "r": "With 'into the fire': Hazael will burn them.",
+   "n": "The common verb 'send'; STEPBible tags this use as a separate sense, 'burn, send (to fire)'. YLT keeps 'send'; the others say 'set on fire' or 'burn'.",
+   "t": ["wilt thou set on", "shalt thou set on", "thou wilt burn", "wilt thou set on", "wilt thou set on", "thou dost send", "You will set"]
+  },
+  "17": {
+   "s": ["into the fire", "on fire", "with fire"],
+   "r": "Fire as the means of destruction.",
+   "n": "Literally 'in the fire'.",
+   "t": ["fire", "fire", "with fire", "fire", "fire", "into fire", "fire"]
+  },
+  "18": {
+   "s": ["and their young men", "and their youths"],
+   "r": "Israel's young men of fighting age.",
+   "n": "Gesenius says the word denotes a young man of mature age, but unmarried.",
+   "t": ["and their young men", "and their yong men", "and their young men", "and their young men", "and their young men", "and their young men", "their young men"]
+  },
+  "19": {
+   "s": ["with the sword", "by the sword"],
+   "r": "The weapon of their killing.",
+   "t": ["with the sword", "with the sworde", "with the sword", "with the sword", "with the sword", "with sword", "with the sword"]
+  },
+  "20": {
+   "s": ["you will kill", "you will slay"],
+   "r": "Hazael's army will slaughter them.",
+   "n": "Gesenius records the verb for the slaughter of enemies in war as well as for murder; BDB notes it implies ruthless violence.",
+   "t": ["wilt thou slay", "shalt thou slay", "thou wilt kill", "wilt thou slay", "wilt thou slay", "thou dost slay", "kill"]
+  },
+  "21": {
+   "s": ["and their children", "and their little ones", "and their infants"],
+   "r": "Israel's young children.",
+   "n": "Gesenius gives 'a boy, a child' and calls it a poetic word, distinct from the word for a nursing infant.",
+   "t": ["their children", "their infantes", "their children", "their little ones", "their little ones", "and their sucklings", "their little ones"]
+  },
+  "22": {
+   "s": ["you will dash in pieces", "you will dash to death", "you will smash"],
+   "r": "The children will be killed by being dashed down.",
+   "n": "Gesenius gives 'to break in pieces', specially to kill children by dashing them against a rock, and cites this verse. Geneva adds 'against the stones'.",
+   "t": ["and wilt dash", "and shalt dash", "and thou wilt dash", "and wilt dash in pieces", "and wilt dash in pieces", "thou dost dash to pieces", "dash ... to pieces"]
+  },
+  "23": {
+   "s": ["and their pregnant women", "and their women with child"],
+   "r": "Israel's women who are carrying children.",
+   "t": ["their women with child", "their women with child", "their pregnant women", "their women with child", "their women with child", "and their pregnant women", "their pregnant women"]
+  },
+  "24": {
+   "s": ["you will rip open", "you will split open", "you will tear open"],
+   "r": "The pregnant women will be cut open, the last act in the list.",
+   "n": "Gesenius gives 'to cleave asunder' and lists ripping up women with child among its uses. Geneva has 'rent in pieces'.",
+   "t": ["and rip up", "and rent in pieces", "and rip up", "and rip up", "and rip up", "thou dost rip up", "and rip open"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0, "n": "The brief's Greek has no verb 'said' here, only καί, 'and'."},
+  "02": {"i": [1], "m": 1},
+  "03": {"i": [2, 3], "m": 2, "n": "Τί ὅτι, 'why is it that'."},
+  "04": {"i": [4, 5, 6], "m": 5},
+  "05": {"i": [7], "m": 7, "n": "κλαίω, 'weep'."},
+  "06": {"i": [8, 9], "m": 9, "lemma": "εἶπον", "strong": "G2036", "n": "εἶπεν, 'said'; the brief gives no dictionary form."},
+  "07": {"i": [10], "m": 10},
+  "08": {"i": [11], "m": 11},
+  "10": {"i": [12], "m": 12, "n": "ὅσα, 'all that, whatever'. The brief's Greek has no verb for 'you will do'."},
+  "12": {"i": [13], "m": 13},
+  "13": {"i": [14], "m": 14},
+  "14": {"i": [15], "m": 15, "n": "κακός, 'evil', plural: 'evils'."},
+  "15": {"i": [16, 17, 18], "m": 17, "n": "ὀχύρωμα, 'stronghold, fortress'."},
+  "16": {"i": [19], "m": 19, "n": "ἐξαποστέλλω, 'send out': the Greek keeps the Hebrew's 'send', as YLT does."},
+  "17": {"i": [20, 21], "m": 21},
+  "18": {"i": [22, 23, 24, 25], "m": 24, "n": "ἐκλεκτός, 'chosen, choice': likely the translators heard the Hebrew word for 'young man' as 'chosen ones'."},
+  "19": {"i": [26, 27], "m": 27, "n": "ῥομφαία, the word our register renders 'long sword' in the New Testament."},
+  "20": {"i": [28], "m": 28, "n": "ἀποκτείνω, 'kill'."},
+  "21": {"i": [29, 30, 31, 32], "m": 31, "n": "νήπιος, 'infant, little child'."},
+  "22": {"i": [33], "m": 33, "n": "ἐνσείω, 'shake, dash against'."},
+  "23": {"i": [34, 35, 36, 37, 38, 39], "m": 37, "n": "τὰς ἐν γαστρὶ ἐχούσας, 'those having in the womb', the Greek idiom for pregnant women."},
+  "24": {"i": [40], "m": 40, "n": "ἀναρρήγνυμι, 'break open, rip up'."}
+ }
+}

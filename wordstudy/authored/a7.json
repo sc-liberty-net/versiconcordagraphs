@@ -1,0 +1,99 @@
+{
+ "id": "a7",
+ "en": [
+  {"t": "And we will be", "w": ["01"]}, ", ",
+  {"t": "even", "w": ["02"]}, " ",
+  {"t": "we", "w": ["03"]}, ", ",
+  {"t": "like all", "w": ["04"]}, " ",
+  {"t": "the nations", "w": ["05"]}, "; and ",
+  {"t": "our king", "w": ["07"]}, " ",
+  {"t": "will judge us", "w": ["06"]}, ", ",
+  {"t": "and will go out", "w": ["08"]}, " ",
+  {"t": "before us", "w": ["09"]}, ", ",
+  {"t": "and will fight", "w": ["10"]}, " ",
+  {"t": "our wars", "w": ["12", "11"]}, ".”"
+ ],
+ "words": {
+  "01": {
+   "s": ["and we will be", "so that we may be", "and we will become"],
+   "r": "What the people want to become by having a king.",
+   "n": "A perfect with 'and', which here looks forward: 'and we will be'. The KJV, JPS and ASV read it as a purpose, 'that we may be'; YLT renders it as a past, 'we have been'.",
+   "t": ["may be", "will be", "will be", "may be", "may be", "have been", "will be"]
+  },
+  "02": {
+   "s": ["even", "also", "too"],
+   "r": "Stresses 'we': Israel too, not only the others.",
+   "n": "Gesenius notes that when a word is repeated for emphasis this particle stands between, as here: 'we will be, even we'.",
+   "t": ["also", "also", "also", "also", "also", "even", null]
+  },
+  "03": {
+   "s": ["we", "we ourselves"],
+   "r": "The people of Israel, named for emphasis.",
+   "n": "The verb already says 'we'; the pronoun is added, which STEPBible's lexicon says is usually for emphasis.",
+   "t": ["we", "we", "we", "we", "we", "we", "we"]
+  },
+  "04": {
+   "s": ["like all", "as all"],
+   "r": "They want to be no different from every other people.",
+   "n": "Gesenius cites the verb 'be' with 'like' for becoming like someone, and so sharing what happens to them.",
+   "t": ["like all", "like all", "like all", "like all", "like all", "like all", "like all"]
+  },
+  "05": {
+   "s": ["the nations", "the peoples"],
+   "r": "The peoples around Israel, who have kings.",
+   "t": ["the nations", "other nations", "nations", "the nations", "the nations", "the nations", "the other nations"]
+  },
+  "06": {
+   "s": ["will judge us", "will govern us", "will rule us"],
+   "r": "The first task they give their king: to govern them.",
+   "n": "The 'and' before 'our king' in our English is the prefix on this verb. BDB gives 'judge, govern', with deciding controversies and executing law among its senses.",
+   "t": ["may judge us", "shall iudge vs", "shall judge us", "may judge us", "may judge us", "hath judged us", "to judge us"]
+  },
+  "07": {
+   "s": ["our king"],
+   "r": "The king they ask for, claimed already as theirs.",
+   "t": ["our king", "our King", "our king", "our king", "our king", "our king", "a king"]
+  },
+  "08": {
+   "s": ["and will go out", "and will march out", "and will lead out"],
+   "r": "The king is to march out at their head.",
+   "t": ["and go out", "and goe out", "and go out", "and go out", "and go out", "and gone out", "to go out"]
+  },
+  "09": {
+   "s": ["before us", "at our head", "in front of us"],
+   "r": "Leading the army from the front.",
+   "n": "Literally 'to the face of us'; the noun is 'face', used as a preposition 'before'.",
+   "t": ["before us", "before vs", "before us", "before us", "before us", "before us", "before us"]
+  },
+  "10": {
+   "s": ["and will fight", "and will wage"],
+   "r": "The king is to do their fighting.",
+   "n": "STEPBible's lexicon gives this form the sense 'engage in battle, wage war'.",
+   "t": ["and fight", "and fight", "and fight", "and fight", "and fight", "and fought", "and to fight"]
+  },
+  "11": {
+   "s": ["(marks the object)"],
+   "r": "Marks 'our wars' as what the king will fight; English has no word for it.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "12": {
+   "s": ["our wars", "our battles"],
+   "r": "Their wars, which they want a king to lead.",
+   "n": "Our register renders the word 'war', and 'battle' where it is one fight; here the plural covers whatever wars come, so 'wars', though every translation says 'battles'. Gesenius notes the word began as a verbal noun, 'a fighting'.",
+   "t": ["our battles", "our battels", "our battles", "our battles", "our battles", "our battles", "our battles"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 1, "lemma": "εἰμί", "strong": "G1510", "n": "ἐσόμεθα, future of εἰμί, 'we will be'; the brief gives no dictionary form."},
+  "02": {"i": [2], "m": 2},
+  "03": {"i": [3], "m": 3},
+  "04": {"i": [4, 5], "m": 5},
+  "05": {"i": [6, 7], "m": 7},
+  "06": {"i": [8, 9, 10], "m": 9, "n": "δικάζω, 'judge, give judgement'."},
+  "07": {"i": [11, 12], "m": 11},
+  "08": {"i": [13, 14], "m": 14},
+  "09": {"i": [15, 16], "m": 15},
+  "10": {"i": [17, 18], "m": 18, "n": "πολεμέω, 'make war', the verb from πόλεμος, 'war'."},
+  "12": {"i": [19, 20, 21], "m": 20, "n": "The brief prints τὼν πολεμον, likely τὸν πόλεμον, 'our war': the Greek has the singular, 'war', where the Hebrew has the plural."}
+ }
+}

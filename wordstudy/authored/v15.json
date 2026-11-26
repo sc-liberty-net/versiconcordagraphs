@@ -1,0 +1,58 @@
+{
+ "id": "v15",
+ "en": [
+  {"t": "Simeon", "w": ["01"]}, " ",
+  {"t": "and Levi", "w": ["02"]}, " ",
+  {"t": "are brothers", "w": ["03"]}, "; ",
+  {"t": "weapons of", "w": ["04"]}, " ",
+  {"t": "violence", "w": ["05"]}, " ",
+  {"t": "are", "sup": "Supplied in English. The Hebrew sets the two phrases side by side with no verb."}, " ",
+  {"t": "their swords", "w": ["06"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["Simeon"],
+   "r": "Jacob's second son by Leah, addressed in Jacob's last words.",
+   "n": "Gesenius explains the name as 'hearing with acceptance'.",
+   "t": ["Simeon", "Simeon", "Simeon", "Simeon", "Simeon", "Simeon", "Simeon"]
+  },
+  "02": {
+   "s": ["and Levi"],
+   "r": "Jacob's third son by Leah, named with Simeon.",
+   "n": "Gesenius explains the name as 'adhesion', or 'garland, crown'.",
+   "t": ["and Levi", "and Leui", "and Levi", "and Levi", "and Levi", "and Levi", "and Levi"]
+  },
+  "03": {
+   "s": ["are brothers", "are brethren", "are kin"],
+   "r": "Brothers by birth, and alike in what they did.",
+   "n": "Hebrew has no verb 'are'; English needs it. STEPBible's lexicon lists a figurative sense of resemblance, and a reasonable reading is that both senses are in play: brothers in blood and in deed. Geneva adds 'in euill'.",
+   "t": ["are brethren", "brethren", "brethren", "are brethren", "are brethren", "are brethren", "are brothers"]
+  },
+  "04": {
+   "s": ["weapons of", "instruments of", "implements of"],
+   "r": "Tools used for violence.",
+   "n": "The word covers any article or implement; BDB lists 'implement of hunting and (especially) war, = weapon'.",
+   "t": ["instruments of", "the instruments of", "vessels of", "weapons of", "Weapons of", "Instruments of", "weapons of"]
+  },
+  "05": {
+   "s": ["violence", "wrong", "cruelty", "outrage"],
+   "r": "Violent wrong done to others.",
+   "n": "Gesenius gives 'violence, wrong, oppression' and cites this verse. The KJV's 'cruelty' and the Douay-Rheims' 'iniquity' are narrower.",
+   "t": ["cruelty", "crueltie", "iniquity", "violence", "violence", "violence", "violence"]
+  },
+  "06": {
+   "s": ["their swords", "their weapons", "their plans"],
+   "r": "A rare word, most likely their swords.",
+   "n": "The word occurs only here, and STEPBible's lexicon says its meaning is uncertain. Gesenius gives 'perhaps swords', translating this verse 'weapons of outrage (are) their swords', and records Jerome's 'their arms'. The translations disagree widely: 'habitations' (KJV), 'kinship' (JPS), 'espousals' (YLT).",
+   "t": ["in their habitations", "in their habitations", "waging war", "their kinship", "their swords", "their espousals", "their swords"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0},
+  "02": {"i": [1, 2], "m": 2},
+  "03": {"i": [3], "m": 3},
+  "04": {"i": [4], "m": 4, "lemma": "συντελέω", "strong": "G4931", "n": "συνετέλεσαν, 'they accomplished, brought to an end': a verb where the Hebrew has the noun 'weapons'. Likely the translators read the same consonants as a verb meaning 'finish'."},
+  "05": {"i": [5], "m": 5, "n": "ἀδικία, 'injustice, wrongdoing'."},
+  "06": {"i": [6, 7, 8], "m": 7, "n": "ἐξ αἱρέσεως αὐτῶν, 'out of their choice': the Greek reads this rare word quite differently from 'swords'."}
+ }
+}

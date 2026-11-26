@@ -1,0 +1,145 @@
+{
+ "id": "x15",
+ "en": [
+  {"t": "And he said", "w": ["01"]}, ", “",
+  {"t": "You will not strike down", "w": ["03", "02"]}, ". ",
+  {"t": "Those whom", "w": ["04"]}, " ",
+  {"t": "you have taken captive", "w": ["05"]}, " ",
+  {"t": "with your sword", "w": ["06"]}, " ",
+  {"t": "and with your bow", "w": ["07"]}, ", are ",
+  {"t": "you", "w": ["08"]}, " ",
+  {"t": "striking down", "w": ["09"]}, "? ",
+  {"t": "Set", "w": ["10"]}, " ",
+  {"t": "bread", "w": ["11"]}, " ",
+  {"t": "and water", "w": ["12"]}, " ",
+  {"t": "before them", "w": ["13"]}, ", ",
+  {"t": "so they may eat", "w": ["14"]}, " ",
+  {"t": "and drink", "w": ["15"]}, " ",
+  {"t": "and go", "w": ["16"]}, " ",
+  {"t": "to", "w": ["17"]}, " ",
+  {"t": "their master", "w": ["18"]}, ".”"
+ ],
+ "words": {
+  "01": {
+   "s": ["and he said", "and he answered", "and he replied"],
+   "r": "Elisha answers the king of Israel, who has asked whether he should kill the captured Arameans.",
+   "n": "The verb is the plain 'say', with the prefix Hebrew uses to carry a story forward. Most of the translations make it 'answered' because it is a reply.",
+   "t": ["And he answered", "And he answered", "And he said", "And he answered", "And he answered", "And he saith", "he replied"]
+  },
+  "02": {
+   "s": ["not", "you must not"],
+   "r": "Forbids the killing outright.",
+   "n": "Gesenius describes this negative, like the Greek οὐ, as an absolute negation; with this verb form it makes a firm prohibition.",
+   "t": ["not", "not", "not", "not", "not", "not", "Do not"]
+  },
+  "03": {
+   "s": ["strike down", "strike", "kill", "smite"],
+   "r": "To kill the prisoners.",
+   "n": "Gesenius gives TO SMITE, TO STRIKE. BDB separates a single blow that does not kill from smiting fatally; here the fatal sense is meant, as the Douay-Rheims and BSB 'kill' show. The Hebrew has no 'them'; the translations supply it, and our English, like YLT, does not.",
+   "t": ["Thou shalt ... smite", "Thou shalt ... smite", "Thou shalt ... kill", "Thou shalt ... smite", "Thou shalt ... smite", "Thou dost ... smite", "kill"]
+  },
+  "04": {
+   "s": ["those whom", "the ones that", "whom"],
+   "r": "Points to men the king would have captured himself, in battle.",
+   "n": "The prefix on this word marks a question, so the whole clause asks whether the king kills even his own war captives. A reasonable reading is that he does not, so he has still less right to kill men the LORD has handed over. The Douay-Rheims turns the question into a statement: 'thou didst not take them'.",
+   "t": ["those whom", "them that", "them", "those whom", "those whom", "those whom", "those"]
+  },
+  "05": {
+   "s": ["you have taken captive", "you have captured", "you have led away captive"],
+   "r": "Men taken prisoner in war by the king's own fighting.",
+   "n": "Gesenius gives TO TAKE, or LEAD AWAY CAPTIVE, and under Genesis 31:26, 'captives of the sword', that is, taken in war, compares this verse.",
+   "t": ["thou hast taken captive", "thou hast taken", "thou didst ... take", "hast thou taken captive", "thou hast taken captive", "thou hast taken captive", "you have captured"]
+  },
+  "06": {
+   "s": ["with your sword", "by your sword"],
+   "r": "The king's own weapon in battle.",
+   "t": ["with thy sword", "with thy sworde", "with thy sword", "with thy sword", "with thy sword", "with thy sword", "with your own sword"]
+  },
+  "07": {
+   "s": ["and with your bow", "or with your bow"],
+   "r": "The second weapon of war, the archer's.",
+   "t": ["and with thy bow", "and with thy bowe", "or thy bow", "and with thy bow", "and with thy bow", "and with thy bow", "or bow"]
+  },
+  "08": {
+   "s": ["you", "you yourself"],
+   "r": "The king, named again with emphasis.",
+   "n": "Hebrew does not need the pronoun with a participle in a question like this; spelling it out puts weight on the king himself.",
+   "t": ["thou", "thou", "thou", "thou", "thou", "thou", "you"]
+  },
+  "09": {
+   "s": ["striking down", "killing", "smiting"],
+   "r": "Whether the king kills even his own captives.",
+   "n": "The same verb as 'strike down' earlier, now a participle: 'are you a striker of them?', a present habit or practice. Geneva adds a 'not' and reads it as a statement that the king does kill his war captives.",
+   "t": ["wouldest ... smite", "doest ... smite", "mayst kill", "wouldest smite", "wouldest ... smite", "smiting", "Would ... kill"]
+  },
+  "10": {
+   "s": ["set", "put", "place"],
+   "r": "A command to serve them a meal.",
+   "t": ["set", "set", "set", "set", "set", "set", "Set"]
+  },
+  "11": {
+   "s": ["bread", "food"],
+   "r": "Food for the prisoners.",
+   "n": "Gesenius gives 'food' as the first sense, of men and of beasts; the BSB's 'food' follows that.",
+   "t": ["bread", "bread", "bread", "bread", "bread", "bread", "food"]
+  },
+  "12": {
+   "s": ["and water"],
+   "r": "Drink for the prisoners.",
+   "t": ["and water", "and water", "and water", "and water", "and water", "and water", "and water"]
+  },
+  "13": {
+   "s": ["before them", "in front of them"],
+   "r": "Set out in front of them, as a host serves guests.",
+   "n": "Literally 'to the face of them'.",
+   "t": ["before them", "before them", "before them", "before them", "before them", "before them", "before them"]
+  },
+  "14": {
+   "s": ["so they may eat", "and let them eat", "that they may eat"],
+   "r": "The first purpose of the meal.",
+   "n": "Literally 'and they will eat'; after a command the 'and' gives the purpose. YLT keeps the plain 'and they eat'.",
+   "t": ["that they may eat", "that they may eate", "that they may eat", "that they may eat", "that they may eat", "and they eat", "that they may eat"]
+  },
+  "15": {
+   "s": ["and drink", "and they may drink"],
+   "r": "The second purpose of the meal.",
+   "t": ["and drink", "and drinke", "and drink", "and drink", "and drink", "and drink", "and drink"]
+  },
+  "16": {
+   "s": ["and go", "and go back", "and return"],
+   "r": "They are to be let go home.",
+   "t": ["and go", "and goe", "and go", "and go", "and go", "and go", "and then return"]
+  },
+  "17": {
+   "s": ["to", "back to"],
+   "r": "Marks where they go.",
+   "t": ["to", "to", "to", "to", "to", "unto", "to"]
+  },
+  "18": {
+   "s": ["their master", "their lord", "their king"],
+   "r": "The king of Aram, who sent them.",
+   "n": "The form is plural, 'their masters'. BDB lists an intensive plural of rank for this word, which fits one master, their king.",
+   "t": ["their master", "their master", "their master", "their master", "their master", "their lord", "their master"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 1},
+  "02": {"i": [2], "m": 2},
+  "03": {"i": [3], "m": 3, "n": "πατάσσω, 'strike, smite'."},
+  "04": {"i": [4, 5, 6], "m": 6, "lemma": "ὅς", "strong": "G3739", "n": "εἰ μὴ οὓς, 'except those whom': the Greek reads the question as an exception, 'you shall not strike, except those you took captive'. The brief marks ὅς as a loose form; οὓς is its plural."},
+  "05": {"i": [7], "m": 7, "lemma": "αἰχμαλωτεύω", "strong": "G0162", "n": "The brief prints a broken word, ῄψμαλώἐν; likely ᾐχμαλώτευσας, 'you took captive', from αἰχμαλωτεύω."},
+  "06": {"i": [8, 9], "m": 8, "n": "ῥομφαία, the word our register renders 'long sword' in the New Testament, here for the ordinary Hebrew word for sword."},
+  "07": {"i": [10, 11, 12], "m": 11},
+  "08": {"i": [13], "m": 13},
+  "09": {"i": [14], "m": 14, "n": "τύπτω, 'strike, beat': a different verb from the πατάσσω earlier, where the Hebrew repeats one verb."},
+  "10": {"i": [15], "m": 15, "n": "παρατίθημι, 'set before', the word for serving a meal."},
+  "11": {"i": [16], "m": 16, "n": "ἄρτους, 'loaves', plural."},
+  "12": {"i": [17, 18], "m": 18},
+  "13": {"i": [19, 20], "m": 19},
+  "14": {"i": [21, 22], "m": 22, "lemma": "ἐσθίω", "strong": "G2068", "n": "φαγέτωσαν, 'let them eat', a form of ἐσθίω; the brief gives no dictionary form."},
+  "15": {"i": [23, 24], "m": 24},
+  "16": {"i": [25, 26], "m": 26, "lemma": "ἀπέρχομαι", "strong": "G0565", "n": "ἀπελθέτωσαν, 'let them go away', from ἀπέρχομαι; the brief gives no dictionary form."},
+  "17": {"i": [27], "m": 27},
+  "18": {"i": [28, 29, 30], "m": 29, "n": "κύριος, 'lord', singular, where the Hebrew has the plural of rank."}
+ }
+}

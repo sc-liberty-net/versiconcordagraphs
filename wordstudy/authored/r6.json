@@ -1,0 +1,58 @@
+{
+ "id": "r6",
+ "en": [
+  {"t": "A horse", "w": ["01"]}, " ",
+  {"t": "is prepared", "w": ["02"]}, " ",
+  {"t": "for the day of", "w": ["03"]}, " ",
+  {"t": "battle", "w": ["04"]}, ", ",
+  {"t": "but to the LORD", "w": ["05"]}, " ",
+  {"t": "belongs", "sup": "Supplied in English. The Hebrew says only 'and to the LORD the victory', with no verb."}, " ",
+  {"t": "the victory", "w": ["06"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["a horse", "the horse", "the warhorse"],
+   "r": "The warhorse, standing for all military preparation.",
+   "n": "No article in the Hebrew: 'a horse', any horse readied for war.",
+   "t": ["The horse", "The horse", "The horse", "The horse", "The horse", "A horse", "A horse"]
+  },
+  "02": {
+   "s": ["is prepared", "is made ready", "is equipped"],
+   "r": "Got ready for battle, as is right and necessary.",
+   "n": "A passive participle of the verb whose root sense, in Gesenius, is to stand upright, and so to set up or establish; BDB records the sense 'so as to be ready'. The verse does not condemn the preparing, a reasonable reading given that the second half only says where the outcome lies.",
+   "t": ["is prepared", "is prepared", "is prepared", "is prepared", "is prepared", "is prepared", "is prepared"]
+  },
+  "03": {
+   "s": ["for the day of", "against the day of", "for a day of"],
+   "r": "The day the fighting comes.",
+   "n": "No article in the Hebrew, literally 'for a day of battle', as YLT has it.",
+   "t": ["against the day of", "against the day of", "for the day of", "against the day of", "against the day of", "for a day of", "for the day of"]
+  },
+  "04": {
+   "s": ["battle", "war", "fighting"],
+   "r": "A single fight between armies.",
+   "n": "Gesenius notes the word began as a verbal noun, 'a fighting', and from there 'battle' and 'war'. With 'day of' it is one battle, so our register's 'battle'.",
+   "t": ["battle", "battell", "battle", "battle", "battle", "battle", "battle"]
+  },
+  "05": {
+   "s": ["but to the LORD", "but the LORD's", "and with the LORD"],
+   "r": "The outcome is in God's hands, not the horse's.",
+   "n": "The prefix 'to' marks possession: the victory is the LORD's. The joining word is 'and'; set against the first half it means 'but'.",
+   "t": ["but ... of the Lord", "but ... of the Lord", "but the Lord", "but ... of HaShem", "But ... of Jehovah", "And ... of Jehovah", "but ... of the LORD"]
+  },
+  "06": {
+   "s": ["the victory", "the deliverance", "the salvation", "the safety"],
+   "r": "Winning the battle, and with it rescue.",
+   "n": "Gesenius gives two senses, 'deliverance, help, welfare' and 'victory'; STEPBible tags this occurrence 'victory'. The Hebrew has the article, 'the victory', the one that decides the day.",
+   "t": ["safety", "saluation", "safety", "victory", "victory", "the deliverance", "victory"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0},
+  "02": {"i": [1], "m": 1, "n": "ἑτοιμάζω, 'make ready', the New Testament verb for preparing."},
+  "03": {"i": [2, 3], "m": 3},
+  "04": {"i": [4], "m": 4, "n": "πολέμου, 'of war': πόλεμος, which our register renders 'war', or 'battle' where it is one fight."},
+  "05": {"i": [5, 6, 7], "m": 7, "n": "παρὰ δὲ κυρίου, 'but from the Lord': the Greek makes the help come from the Lord, where the Hebrew says it belongs to him."},
+  "06": {"i": [8, 9], "m": 9, "n": "βοήθεια, 'help'."}
+ }
+}

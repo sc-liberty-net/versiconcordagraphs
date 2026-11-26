@@ -1,0 +1,76 @@
+{
+ "id": "k10",
+ "en": [
+  {"t": "The counsel of", "w": ["01"]}, " ",
+  {"t": "the LORD", "w": ["02"]}, " ",
+  {"t": "stands", "w": ["04"]}, " ",
+  {"t": "forever", "w": ["03"]}, ", ",
+  {"t": "the plans of", "w": ["05"]}, " ",
+  {"t": "his heart", "w": ["06"]}, " ",
+  {"t": "to generation", "w": ["07"]}, " ",
+  {"t": "and generation", "w": ["08"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["the counsel of", "the purpose of", "the plan of"],
+   "r": "What the LORD has resolved to do, set against the nations' counsel.",
+   "n": "Gesenius records that the word is especially used of the counsel or purpose of God.",
+   "t": ["The counsel of", "The counsell of", "the counsel of", "The counsel of", "The counsel of", "The counsel of", "The counsel of"]
+  },
+  "02": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God, whose counsel this is.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "03": {
+   "s": ["forever", "for all time", "to the age"],
+   "r": "Without end: no time comes when the counsel fails.",
+   "n": "Literally 'to the age'. BDB gives 'indefinite futurity', with a preposition 'for ever, always', and notes it sometimes means 'during the lifetime'; here, set beside 'generation and generation', it is without limit. In the Hebrew it comes before the verb, as YLT keeps it.",
+   "t": ["for ever", "for euer", "for ever", "for ever", "for ever", "to the age", "forever"]
+  },
+  "04": {
+   "s": ["stands", "endures", "remains", "stands firm"],
+   "r": "God's counsel stays in place and is carried out.",
+   "n": "The brief's lexicon gives 'to stand, remain, endure'. The form is imperfect, which can be present or future; Geneva reads 'shall stand'.",
+   "t": ["standeth", "shall stand", "standeth", "standeth", "standeth fast", "standeth", "stands"]
+  },
+  "05": {
+   "s": ["the plans of", "the purposes of", "the thoughts of", "the designs of"],
+   "r": "What God intends, the inner side of his counsel.",
+   "n": "The same word as 'the plans of peoples' in the verse before, now used of God's plans, which stand where theirs fail.",
+   "t": ["the thoughts of", "the thoughts of", "the thoughts of", "the thoughts of", "The thoughts of", "The thoughts of", "the purposes of"]
+  },
+  "06": {
+   "s": ["his heart", "his mind", "his will"],
+   "r": "God's own mind and will.",
+   "n": "BDB lists among the senses 'inclinations, resolutions, and determinations of the will', the sense here.",
+   "t": ["his heart", "his heart", "his heart", "His heart", "his heart", "His heart", "His heart"]
+  },
+  "07": {
+   "s": ["to generation", "to every generation", "to age"],
+   "r": "Each generation in turn.",
+   "n": "Literally 'to generation and generation', the doubled noun meaning one generation after another. All the translations render the pair as 'to all generations', so their renderings stand here and the next word is left empty.",
+   "t": ["to all generations", "throughout all ages", "to all generations", "to all generations", "to all generations", "to all generations", "to all generations"]
+  },
+  "08": {
+   "s": ["and generation", "and to the next", "after generation"],
+   "r": "The next generation, and so on without end.",
+   "t": [null, null, null, null, null, null, null]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "0": "Τῷ (to, of): with the next word, the psalm's heading 'Of David', which the brief prints at this verse; nothing in this verse's Hebrew answers to it.",
+   "1": "Δαυείδ (David): part of the heading 'Of David'; not part of this verse.",
+   "3": "δὲ (but): added by the Greek translators to set God's counsel against the nations'."
+  },
+  "01": {"i": [2, 4], "m": 4, "n": "βουλή, 'counsel', the word the Greek used for the nations' counsel in the verse before."},
+  "02": {"i": [5, 6], "m": 6, "n": "The Greek translators wrote κύριος, 'Lord', for the divine name."},
+  "03": {"i": [7, 8, 9], "m": 9, "n": "εἰς τὸν αἰῶνα, 'into the age': the Greek keeps the Hebrew's picture."},
+  "04": {"i": [10], "m": 10, "n": "μένω, 'remain, abide'."},
+  "05": {"i": [11], "m": 11},
+  "06": {"i": [12, 13, 14], "m": 13},
+  "07": {"i": [15, 16], "m": 16, "n": "ἀπὸ γενεῶν εἰς γενεάς, 'from generations to generations': the Greek turns 'to generation and generation' into 'from ... to'."},
+  "08": {"i": [17, 18], "m": 18}
+ }
+}

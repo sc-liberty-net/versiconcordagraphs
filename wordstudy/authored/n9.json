@@ -1,0 +1,69 @@
+{
+ "id": "n9",
+ "en": [
+  {"t": "He will not cry out", "w": ["02", "01"]}, ", ",
+  {"t": "nor", "w": ["03"]}, " ",
+  {"t": "lift up", "w": ["04"]}, ", ",
+  {"t": "nor", "w": ["05"]}, " ",
+  {"t": "make heard", "w": ["06"]}, " ",
+  {"t": "his voice", "w": ["08"]}, " ",
+  {"t": "in the street", "w": ["07"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["not", "never"],
+   "r": "Denies that the servant will raise an outcry.",
+   "n": "Gesenius notes this negative expresses an absolute negation. It is repeated three times in the verse, once for each verb.",
+   "t": ["not", "not", "not", "not", "not", "not", "not"]
+  },
+  "02": {
+   "s": ["he will cry out", "he will shout", "he will clamour"],
+   "r": "The servant will not shout to draw attention or stir up a crowd.",
+   "n": "Gesenius gives 'to cry out, especially for aid'; the brief lexicon also lists 'to make outcry, clamour', which fits a public figure here. Our English joins the verb and its 'not' in one phrase.",
+   "t": ["He shall ... cry", "He shall ... crie", "He shall ... cry", "He shall ... cry", "He will ... cry", "He doth ... cry", "He will ... cry out"]
+  },
+  "03": {
+   "s": ["nor", "and not", "or"],
+   "r": "Adds the second denial.",
+   "t": ["nor", "nor", "nor", "nor", "nor", "nor", "or"]
+  },
+  "04": {
+   "s": ["lift up", "raise", "raise his voice"],
+   "r": "He will not raise his voice.",
+   "n": "The verb has no object in the Hebrew; STEPBible tags this use as lifting the voice, and a reasonable reading is that 'his voice' at the end of the verse serves this verb too, as the ASV and BSB take it. The Douay-Rheims reads it as 'have respect to person', likely taking it as the idiom 'lift the face', show favour.",
+   "t": ["lift up", "lift vp", "have respect to person", "lift up", "lift up", "lift up", "raise"]
+  },
+  "05": {
+   "s": ["nor", "and not", "neither"],
+   "r": "Adds the third denial.",
+   "t": ["nor", "nor", "neither", "nor", "nor", "Nor", "nor"]
+  },
+  "06": {
+   "s": ["make heard", "cause to be heard", "proclaim"],
+   "r": "He will not make his voice carry through the public places.",
+   "n": "The causative form of 'to hear': 'make heard'. Its object, 'his voice', comes last in the Hebrew, after 'in the street'.",
+   "t": ["cause ... to be heard", "cause ... to be heard", "shall ... be heard", "cause ... to be heard", "cause ... to be heard", "cause ... to be heard", "make ... heard"]
+  },
+  "07": {
+   "s": ["in the street", "outside", "abroad", "in public"],
+   "r": "Out in the open, where crowds gather.",
+   "n": "Gesenius explains the word as properly the outside of a house, and so the street. The Douay-Rheims's 'abroad' keeps the sense 'outside'.",
+   "t": ["in the street", "in the streete", "abroad", "in the street", "in the street", "in the street", "in the streets"]
+  },
+  "08": {
+   "s": ["his voice", "his shout", "his cry"],
+   "r": "The servant's own voice, kept quiet.",
+   "t": ["his voice", "his voice", "his voice", "his voice", "his voice", "his voice", "His voice"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0},
+  "02": {"i": [1], "m": 1, "n": "The brief prints πράξεται and gives no dictionary form; likely a slip for κεκράξεται, from κράζω, 'cry out'."},
+  "03": {"i": [2], "m": 2},
+  "04": {"i": [3], "m": 3, "n": "ἀνίημι, 'let go, loosen', which the brief marks as a loose identification: a different picture from the Hebrew 'lift up'."},
+  "05": {"i": [4], "m": 4},
+  "06": {"i": [5], "m": 5, "n": "ἀκουσθήσεται, 'will be heard': the Greek makes the verb passive, 'nor will his voice be heard', as the Douay-Rheims does."},
+  "07": {"i": [6], "m": 6, "n": "ἔξω, 'outside'."},
+  "08": {"i": [7, 8, 9], "m": 8}
+ }
+}

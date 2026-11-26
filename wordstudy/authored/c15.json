@@ -1,0 +1,129 @@
+{
+ "id": "c15",
+ "en": [
+  {"t": "Not", "w": ["01"]}, " ",
+  {"t": "from a thread", "w": ["02"]}, " ",
+  {"t": "even to", "w": ["03"]}, " ",
+  {"t": "the thong of", "w": ["04"]}, " ",
+  {"t": "a sandal", "w": ["05"]}, ", ",
+  {"t": "no,", "w": ["06"]}, " ",
+  {"t": "I will not take", "w": ["07"]}, " ",
+  {"t": "from anything", "w": ["08"]}, " ",
+  {"t": "that", "w": ["09"]}, " ",
+  {"t": "is yours", "w": ["10"]}, ", ",
+  {"t": "so that you will not say", "w": ["12", "11"]}, ", ‘",
+  {"t": "I", "w": ["13"]}, " ",
+  {"t": "have made rich", "w": ["14"]}, " ",
+  {"t": "Abram", "w": ["16", "15"]}, ".’"
+ ],
+ "words": {
+  "01": {
+   "s": ["not", "surely not", "that not"],
+   "r": "Begins Abram's sworn refusal.",
+   "n": "Literally 'if'. In an oath 'if' stands for 'surely not', the rest of the curse left unsaid; the brief lexicon lists 'oath contexts: no, not', and STEPBible tags this use 'surely no'.",
+   "t": ["That", "That", "That", "that", null, null, "that"]
+  },
+  "02": {
+   "s": ["from a thread", "not even a thread", "from a string"],
+   "r": "The smallest thing he could take.",
+   "n": "BDB gives 'thread, cord, line'.",
+   "t": ["from a thread", "a threde", "from the very woof thread", "a thread", "a thread", "from a thread", "even a thread"]
+  },
+  "03": {
+   "s": ["even to", "and up to", "or even"],
+   "r": "Runs from the least thing to the next least.",
+   "n": "Literally 'and up to'. With 'from' before it, the pair means 'from ... to', covering everything in between.",
+   "t": ["even to", "or", "unto", "nor", "nor", "even unto", "or"]
+  },
+  "04": {
+   "s": ["the thong of", "the strap of", "the latchet of"],
+   "r": "The strap that ties a sandal.",
+   "n": "Gesenius gives 'latchet of a shoe' and notes it is used proverbially, in this verse, of anything of little value.",
+   "t": ["a shoelatchet", "shoolatchet", "latchet", "latchet", "latchet", "latchet", "a strap"]
+  },
+  "05": {
+   "s": ["a sandal", "a shoe"],
+   "r": "Common footwear, a thing of no great worth.",
+   "t": [null, null, "the shoe", "a shoe", "a shoe", "a shoe", "of a sandal"]
+  },
+  "06": {
+   "s": ["no", "and surely not", "and not"],
+   "r": "Repeats the oath for the second, wider refusal.",
+   "n": "Literally 'and if', the oath word a second time. Our English renders it 'no' to keep the two refusals distinct.",
+   "t": ["and that", null, null, "nor", "nor", null, "or"]
+  },
+  "07": {
+   "s": ["I will take", "I will accept", "I will receive"],
+   "r": "Abram refuses to take any share of the spoil.",
+   "n": "The common verb 'take'. The 'not' in our English comes from the oath word, not from a negative in the Hebrew.",
+   "t": ["I will not take", "I will not take", "I will not take", "I will not take", "I will not take", "I take not", "I will not accept"]
+  },
+  "08": {
+   "s": ["from anything", "of anything", "from all"],
+   "r": "Nothing at all of the king's goods.",
+   "n": "Literally 'from all': BDB notes 'all' is often best rendered 'any' or 'every' in English.",
+   "t": ["any thing", "of all", "of any things", "aught", "aught", "of anything", "anything"]
+  },
+  "09": {
+   "s": ["that", "which"],
+   "r": "Introduces whose the goods are.",
+   "t": ["that", "that", "that", "that", "that", "which", "that"]
+  },
+  "10": {
+   "s": ["is yours", "belongs to you"],
+   "r": "Goods belonging to the king of Sodom.",
+   "n": "Literally 'to you', Hebrew's way of saying 'yours'. The brief marks the suffix feminine, but it addresses the king; it is likely a pausal form of the masculine.",
+   "t": ["is thine", "is thine", "are thine", "is thine", "is thine", "thou hast", "belongs to you"]
+  },
+  "11": {
+   "s": ["and not", "lest", "so that not"],
+   "r": "Introduces what Abram wants to prevent.",
+   "t": ["lest", "lest", "lest", "lest", "lest", "that ... not", "lest"]
+  },
+  "12": {
+   "s": ["you will say", "you should say", "you could say"],
+   "r": "The boast the king of Sodom might make.",
+   "t": ["thou shouldest say", "thou shouldest say", "thou say", "thou shouldest say", "thou shouldest say", "thou say", "you should say"]
+  },
+  "13": {
+   "s": ["I", "I myself"],
+   "r": "The king of Sodom, as the imagined boaster.",
+   "n": "The pronoun is written out, though the verb already says 'I'; the brief lexicon notes it is usually for emphasis. YLT shows it by repeating 'I'.",
+   "t": ["I", "I", "I", "I", "I", "I", "I"]
+  },
+  "14": {
+   "s": ["have made rich", "have enriched", "made wealthy"],
+   "r": "The claim Abram refuses to let anyone make.",
+   "n": "The brief lexicon gives this stem as 'to make rich'. Gesenius gives the root sense 'to prosper', and specially 'to be rich'.",
+   "t": ["have made ... rich", "haue made ... riche", "have enriched", "have made ... rich", "have made ... rich", "have made ... rich", "have made ... rich"]
+  },
+  "15": {
+   "s": ["(object marker, no English equivalent)"],
+   "r": "Marks Abram as the one made rich.",
+   "n": "This small word marks a definite direct object and has no English equivalent; it is counted here with 'Abram'.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "16": {
+   "s": ["Abram"],
+   "r": "Abram, who will owe his wealth to no king.",
+   "t": ["Abram", "Abram", "Abram", "Abram", "Abram", "Abram", "Abram"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "13": "ὅτι: marks the start of quoted speech; nothing in the Hebrew answers to it."
+  },
+  "01": {"i": [0], "m": 0, "n": "εἰ, 'if': the Greek keeps the Hebrew oath form word for word."},
+  "02": {"i": [1, 2], "m": 2, "n": "σπαρτίον, 'a small cord'."},
+  "03": {"i": [3], "m": 3},
+  "04": {"i": [4], "m": 4, "n": "σφαιρωτήρ, 'a strap, fastening'; the Greek has no word for 'sandal'."},
+  "07": {"i": [5], "m": 5},
+  "08": {"i": [6, 7], "m": 7},
+  "10": {"i": [8, 9], "m": 9, "lemma": "σός", "n": "τῶν σῶν, 'of the things that are yours', from σός; the brief gives no dictionary form."},
+  "11": {"i": [10, 11], "m": 11},
+  "12": {"i": [12], "m": 12},
+  "13": {"i": [14], "m": 14},
+  "14": {"i": [15], "m": 15, "n": "πλουτίζω, 'make rich'."},
+  "16": {"i": [16, 17], "m": 17}
+ }
+}

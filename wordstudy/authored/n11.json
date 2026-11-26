@@ -1,0 +1,179 @@
+{
+ "id": "n11",
+ "en": [
+  {"t": "Rejoice", "w": ["01"]}, " ",
+  {"t": "greatly", "w": ["02"]}, ", ",
+  {"t": "daughter of", "w": ["03"]}, " ",
+  {"t": "Zion", "w": ["04"]}, "! ",
+  {"t": "Shout", "w": ["05"]}, ", ",
+  {"t": "daughter of", "w": ["06"]}, " ",
+  {"t": "Jerusalem", "w": ["07"]}, "! ",
+  {"t": "Look", "w": ["08"]}, ", ",
+  {"t": "your king", "w": ["09"]}, " ",
+  {"t": "comes", "w": ["10"]}, " ",
+  {"t": "to you", "w": ["11"]}, "; ",
+  {"t": "righteous", "w": ["12"]}, " ",
+  {"t": "and saved", "w": ["13"]}, " is ",
+  {"t": "he", "w": ["14"]}, ", ",
+  {"t": "poor", "w": ["15"]}, " ",
+  {"t": "and riding", "w": ["16"]}, " ",
+  {"t": "on", "w": ["17"]}, " ",
+  {"t": "a donkey", "w": ["18"]}, ", ",
+  {"t": "and on", "w": ["19"]}, " ",
+  {"t": "a colt", "w": ["20"]}, ", ",
+  {"t": "the foal of", "w": ["21"]}, " ",
+  {"t": "she-donkeys", "w": ["22"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["rejoice", "exult", "be glad"],
+   "r": "A call to the city to break into joy.",
+   "n": "Gesenius explains the root as 'to go in a circle', like an Arabic word for dancing, and so 'to leap for joy, to rejoice'. The command is feminine, addressed to the 'daughter'.",
+   "t": ["Rejoice", "Reioyce", "Rejoice", "Rejoice", "Rejoice", "Rejoice", "Rejoice"]
+  },
+  "02": {
+   "s": ["greatly", "exceedingly", "very much"],
+   "r": "Joy without restraint.",
+   "n": "Gesenius gives the word first as a noun, 'strength, force', and so 'exceedingly'.",
+   "t": ["greatly", "greatly", "greatly", "greatly", "greatly", "exceedingly", "greatly"]
+  },
+  "03": {
+   "s": ["daughter of", "O daughter of"],
+   "r": "Zion personified as a young woman.",
+   "n": "BDB records the word with the name of a city as a poetic personification of the city or its people. The translations add 'O' to mark the address; Geneva writes 'daughter Zion'.",
+   "t": ["O daughter of", "O daughter", "O daughter of", "O daughter of", "O daughter of", "O daughter of", "O Daughter of"]
+  },
+  "04": {
+   "s": ["Zion"],
+   "r": "Jerusalem, named by its hill.",
+   "n": "Gesenius identifies Zion as the higher, southern hill on which Jerusalem was built; the brief lexicon calls it another name for Jerusalem, especially in the prophets.",
+   "t": ["Zion", "Zion", "Sion", "Zion", "Zion", "Zion", "Zion"]
+  },
+  "05": {
+   "s": ["shout", "shout for joy", "shout in triumph", "raise a shout"],
+   "r": "A loud cry of joy at the king's arrival.",
+   "n": "BDB gives 'raise a shout'; the brief lexicon lists, among others, a war-cry and a shout of triumph over enemies. Beside 'rejoice' it is a shout of joy, but the battlefield sense is likely heard behind it, as the BSB's 'shout in triumph' suggests.",
+   "t": ["shout", "shoute for ioy", "shout for joy", "shout", "shout", "Shout", "Shout in triumph"]
+  },
+  "06": {
+   "s": ["daughter of", "O daughter of"],
+   "r": "Jerusalem personified, in parallel with Zion.",
+   "t": ["O daughter of", "O daughter", "O daughter of", "O daughter of", "O daughter of", "O daughter of", "O Daughter of"]
+  },
+  "07": {
+   "s": ["Jerusalem"],
+   "r": "The city that receives its king.",
+   "t": ["Jerusalem", "Ierusalem", "Jerusalem", "Jerusalem", "Jerusalem", "Jerusalem", "Jerusalem"]
+  },
+  "08": {
+   "s": ["look", "see", "behold", "lo"],
+   "r": "Points to the king as he arrives.",
+   "t": ["behold", "beholde", "BEHOLD", "behold", "behold", "Lo", "See"]
+  },
+  "09": {
+   "s": ["your king", "your own king"],
+   "r": "Zion's own king, not a foreign conqueror.",
+   "n": "The 'your' is feminine, the daughter's king.",
+   "t": ["thy King", "thy King", "THY KING", "thy king", "thy king", "thy King", "your King"]
+  },
+  "10": {
+   "s": ["comes", "is coming", "will come"],
+   "r": "The king is on his way to the city.",
+   "n": "The form is imperfect, which can be present or future; the Douay-Rheims reads 'will come'.",
+   "t": ["cometh", "commeth", "will come", "cometh", "cometh", "doth come", "comes"]
+  },
+  "11": {
+   "s": ["to you", "for you"],
+   "r": "He comes to Zion herself.",
+   "t": ["unto thee", "vnto thee", "to thee", "unto thee", "unto thee", "to thee", "to you"]
+  },
+  "12": {
+   "s": ["righteous", "just", "in the right"],
+   "r": "A king who does right and keeps justice.",
+   "n": "Gesenius gives 'just, righteous', used of a judge or king who maintains the right and dispenses justice.",
+   "t": ["just", "iust", "the just", "triumphant", "just", "Righteous", "righteous"]
+  },
+  "13": {
+   "s": ["and saved", "and victorious", "and delivered", "and having salvation"],
+   "r": "A king who has been given deliverance and victory.",
+   "n": "A passive participle, 'saved, delivered'; the brief lexicon and BDB both list 'victorious, saved in battle' for this form. The KJV's 'having salvation' and the Douay-Rheims's 'saviour' turn it active; our English keeps the passive with Geneva and YLT, since the king's victory is given him.",
+   "t": ["and having salvation", "and saued himselfe", "and saviour", "and victorious", "and having salvation", "and saved", "and victorious"]
+  },
+  "14": {
+   "s": ["he", "he himself"],
+   "r": "The king, named after the words that describe him.",
+   "n": "In the Hebrew the pronoun follows the two adjectives: 'righteous and saved he'. Our English keeps the order with 'is', as YLT does.",
+   "t": ["he", "he", "he", "he", "he", "He", null]
+  },
+  "15": {
+   "s": ["poor", "humble", "lowly", "afflicted", "meek"],
+   "r": "A king without royal display, humble in bearing.",
+   "n": "Our register keeps 'poor' for this word, but Gesenius cites this very verse for a second sense, 'meek, mild', and BDB lists 'humble, meek'. A reasonable reading is that the king is humble rather than destitute; YLT keeps the root sense with 'Afflicted'.",
+   "t": ["lowly", "poore", "poor", "lowly", "lowly", "Afflicted", "humble"]
+  },
+  "16": {
+   "s": ["and riding", "and mounted", "and seated"],
+   "r": "He enters on an animal, not on foot.",
+   "n": "A participle, 'riding'. Gesenius records the verb with this preposition for the animal ridden.",
+   "t": ["and riding", "and riding", "and riding", "and riding", "and riding", "and riding", "and riding"]
+  },
+  "17": {
+   "s": ["on", "upon"],
+   "r": "The mount he rides.",
+   "t": ["upon", "vpon", "upon", "upon", "upon", "on", "on"]
+  },
+  "18": {
+   "s": ["a donkey", "an ass"],
+   "r": "A working animal, not a horse of war.",
+   "n": "BDB lists the donkey as property, as used for riding, as a beast of burden and in farm work. A reasonable reading is that a king riding one comes in peace, not as a warrior.",
+   "t": ["an ass", "an asse", "an ass", "an ass", "an ass", "an ass", "a donkey"]
+  },
+  "19": {
+   "s": ["and on", "even on", "that is, on"],
+   "r": "Names the same animal again more exactly.",
+   "n": "JPS and the ASV read the 'and' as 'even', so that the colt is the same animal as the donkey, a reasonable reading of the Hebrew parallel.",
+   "t": ["and upon", "and vpon", "and upon", "even upon", "even upon", "And on", "on"]
+  },
+  "20": {
+   "s": ["a colt", "a young donkey", "a male donkey"],
+   "r": "A young male donkey.",
+   "n": "Gesenius gives 'a young ass, the foal of an ass', citing this verse, and notes the word is sometimes used of a full-grown ass; BDB gives 'male ass'.",
+   "t": ["a colt", "a colt", "a colt", "a colt", "a colt", "a colt", "a colt"]
+  },
+  "21": {
+   "s": ["the foal of", "the young of", "a son of"],
+   "r": "Born of a she-donkey: a young animal.",
+   "n": "Literally 'a son of', the usual Hebrew way of saying the young of an animal, as BDB records; YLT keeps 'a son of'.",
+   "t": ["the foal of", "the foale of", "the foal of", "the foal of", "the foal of", "a son of", "the foal of"]
+  },
+  "22": {
+   "s": ["she-donkeys", "she-asses", "a donkey"],
+   "r": "Female donkeys: the colt is a donkey's young.",
+   "n": "The word is plural, 'she-donkeys', likely a general plural meaning the colt's kind; most translations make it singular. Gesenius gives 'a she-ass, so called from its slowness'.",
+   "t": ["an ass", "an asse", "an ass", "an ass", "an ass", "she-asses", "a donkey"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0, "n": "χαίρω, 'rejoice'."},
+  "02": {"i": [1], "m": 1},
+  "03": {"i": [2], "m": 2},
+  "04": {"i": [3], "m": 3},
+  "05": {"i": [4], "m": 4, "n": "κηρύσσω, 'proclaim, herald', the New Testament verb for preaching, in place of the Hebrew 'shout'."},
+  "06": {"i": [5], "m": 5},
+  "07": {"i": [6], "m": 6},
+  "08": {"i": [7], "m": 7},
+  "09": {"i": [8, 9, 10], "m": 9, "n": "βασιλεύς, 'king'."},
+  "10": {"i": [11], "m": 11},
+  "11": {"i": [12], "m": 12},
+  "12": {"i": [13], "m": 13, "n": "δίκαιος, 'righteous, just'."},
+  "13": {"i": [14, 15], "m": 15, "n": "σῴζων, 'saving': the Greek makes the king the one who saves, where the Hebrew has him saved."},
+  "14": {"i": [16], "m": 16},
+  "15": {"i": [17], "m": 17, "n": "πραΰς, 'gentle, meek', the New Testament word for meekness: the Greek takes the 'meek' sense that Gesenius gives for this verse."},
+  "16": {"i": [18, 19], "m": 19, "n": "ἐπιβαίνω, 'mount, go up on'; the participle is perfect, 'having mounted'."},
+  "17": {"i": [20], "m": 20},
+  "18": {"i": [21], "m": 21, "n": "ὑποζύγιον, 'beast under the yoke', a pack animal."},
+  "19": {"i": [22], "m": 22, "n": "The Greek has only 'and', with no second 'on'."},
+  "20": {"i": [23], "m": 23, "n": "πῶλος, 'colt, foal'."},
+  "21": {"i": [24], "m": 24, "n": "νέος, 'young': the Greek gives the sense of 'son of she-donkeys' in one word, 'a young colt'."}
+ }
+}

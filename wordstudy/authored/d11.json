@@ -1,0 +1,174 @@
+{
+ "id": "d11",
+ "en": [
+  "And ",
+  {"t": "Jezebel", "w": ["03"]}, " ",
+  {"t": "his wife", "w": ["04"]}, " ",
+  {"t": "said", "w": ["01"]}, " ",
+  {"t": "to him", "w": ["02"]}, ", “",
+  {"t": "Is it you who", "w": ["05"]}, " ",
+  {"t": "now", "w": ["06"]}, " ",
+  {"t": "exercise", "w": ["07"]}, " ",
+  {"t": "royal rule", "w": ["08"]}, " ",
+  {"t": "over", "w": ["09"]}, " ",
+  {"t": "Israel", "w": ["10"]}, "? ",
+  {"t": "Arise", "w": ["11"]}, ", ",
+  {"t": "eat", "w": ["12"]}, " ",
+  {"t": "bread", "w": ["13"]}, ", ",
+  {"t": "and let your heart be glad", "w": ["14", "15"]}, ". ",
+  {"t": "I", "w": ["16"]}, " ",
+  {"t": "will give", "w": ["17"]}, " ",
+  {"t": "to you", "w": ["18"]}, " ",
+  {"t": "the vineyard of", "w": ["20", "19"]}, " ",
+  {"t": "Naboth", "w": ["21"]}, " ",
+  {"t": "the Jezreelite", "w": ["22"]}, ".”"
+ ],
+ "words": {
+  "01": {
+   "s": ["said", "spoke", "answered"],
+   "r": "Jezebel answers Ahab's sulking over the refused vineyard.",
+   "n": "The 'And' at the start of our English is the prefix on this verb, the form Hebrew uses to carry a story forward. English puts the subject first, so the verb follows 'Jezebel his wife'.",
+   "t": ["said", "sayde", "said", "said", "said", "saith", "said"]
+  },
+  "02": {
+   "s": ["to him"],
+   "r": "Addressed to Ahab, her husband the king.",
+   "t": ["unto him", "vnto him", "to him", "unto him", "unto him", "unto him", "to him"]
+  },
+  "03": {
+   "s": ["Jezebel"],
+   "r": "Ahab's queen, daughter of the king of Tyre.",
+   "n": "Gesenius explains the name as probably 'without cohabitation', that is chaste, and describes her as the daughter of Ethbaal, king of Tyre, infamous for her idolatry and persecution of the prophets.",
+   "t": ["Jezebel", "Iezebel", "Jezabel", "Jezebel", "Jezebel", "Jezebel", "Jezebel"]
+  },
+  "04": {
+   "s": ["his wife"],
+   "r": "Ahab's wife and queen.",
+   "t": ["his wife", "his wife", "his wife", "his wife", "his wife", "his wife", "his wife"]
+  },
+  "05": {
+   "s": ["is it you who", "you", "you yourself"],
+   "r": "Ahab, singled out with emphasis: you are the king.",
+   "n": "The Hebrew sets the pronoun 'you' first, where the verb alone would do; our 'Is it you who' carries that emphasis. Whether the words are a question or an exclamation is not marked: most translations ask a question, YLT exclaims, and the DRC turns it into a statement.",
+   "t": ["thou", "thou", "Thou", "thou", "thou", "Thou", "you"]
+  },
+  "06": {
+   "s": ["now", "at present", "indeed"],
+   "r": "As things stand, while he sulks.",
+   "t": ["now", "nowe", null, "now", "now", "now", null]
+  },
+  "07": {
+   "s": ["exercise", "practise", "do", "carry out"],
+   "r": "To act the part of king, to use the power he has.",
+   "n": "The common verb 'do, make'. With the next word Gesenius gives the phrase as 'to exercise rule, to reign', citing this verse. The BSB adds 'not', 'Do you not reign', which the Hebrew does not have.",
+   "t": ["Dost ... govern", "Doest ... gouerne", "governest well", "Dost ... govern", "Dost ... govern", "dost execute", "Do you not reign"]
+  },
+  "08": {
+   "s": ["royal rule", "kingship", "the kingdom", "dominion"],
+   "r": "The office and power of a king, which Ahab holds and does not use.",
+   "n": "Our register renders this word 'kingdom'; here it is the rule, not the realm, so we say 'royal rule'. The brief's lexicon gives 'kingship, royalty, kingly office', and Gesenius 'kingdom, dominion'. The KJV and its line say 'govern the kingdom of Israel'.",
+   "t": ["the kingdom of", "the kingdome of", "the kingdom of", "the kingdom of", "the kingdom of", "rule", null]
+  },
+  "09": {
+   "s": ["over", "upon"],
+   "r": "Marks Israel as the realm ruled.",
+   "t": [null, null, null, null, null, "over", "over"]
+  },
+  "10": {
+   "s": ["Israel"],
+   "r": "The northern kingdom, over which Ahab is king.",
+   "t": ["Israel", "Israel", "Israel", "Israel", "Israel", "Israel", "Israel"]
+  },
+  "11": {
+   "s": ["arise", "get up", "rise"],
+   "r": "Jezebel tells Ahab to get up from his bed.",
+   "t": ["arise", "vp", "Arise", "arise", "arise", "rise", "Get up"]
+  },
+  "12": {
+   "s": ["eat"],
+   "r": "Stop refusing food.",
+   "t": ["eat", "eate", "eat", "eat", "eat", "eat", "eat"]
+  },
+  "13": {
+   "s": ["bread", "food", "a meal"],
+   "r": "Food in general, a meal.",
+   "n": "BDB calls bread 'the ordinary food of early Hebrews', and the word can mean food in general; STEPBible glosses it 'food' here.",
+   "t": ["bread", "bread", "bread", "bread", "bread", "bread", "some food"]
+  },
+  "14": {
+   "s": ["and let ... be glad", "and let ... be merry", "and let it be well with", "and cheer up"],
+   "r": "Jezebel tells Ahab to be cheerful again.",
+   "n": "Literally 'and let it be good', with 'your heart' as the subject. The 'heart be glad' sense is listed in the brief's lexicon, 'to be glad, be joyful'. English needs 'your heart' inside the phrase, so our English joins the two Hebrew words.",
+   "t": ["and let ... be merry", "and be of good cheere", "and be of good cheer", "and let ... be merry", "and let ... be merry", "and let ... be glad", "and be cheerful"]
+  },
+  "15": {
+   "s": ["your heart", "your spirits", "you"],
+   "r": "Ahab's inner self, now sullen.",
+   "t": ["thine heart", null, null, "thy heart", "thy heart", "thy heart", null]
+  },
+  "16": {
+   "s": ["I", "I myself"],
+   "r": "Jezebel, with emphasis: she will do what he will not.",
+   "n": "The pronoun is written out, which the brief's lexicon notes is usually for emphasis. A reasonable reading is the contrast with Ahab: if he will not act as king, she will.",
+   "t": ["I", "I", "I", "I", "I", "I", "I"]
+  },
+  "17": {
+   "s": ["will give", "will get", "will hand over"],
+   "r": "She promises to obtain the vineyard for him.",
+   "t": ["will give", "will giue", "will give", "will give", "will give", "do give", "will get"]
+  },
+  "18": {
+   "s": ["to you", "you"],
+   "r": "For Ahab.",
+   "t": ["thee", "thee", "thee", "thee", "thee", "to thee", "you"]
+  },
+  "19": {
+   "s": ["(object marker)"],
+   "r": "Marks the vineyard as the thing given; not translated in English.",
+   "n": "The brief's lexicon describes it as the sign of the definite direct object, not translated in English. Our English includes it in 'the vineyard of'.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "20": {
+   "s": ["the vineyard of", "the vine garden of"],
+   "r": "Naboth's family vineyard, which he had refused to sell.",
+   "t": ["the vineyard of", "the vineyard of", "the vineyard of", "the vineyard of", "the vineyard of", "the vineyard of", "the vineyard of"]
+  },
+  "21": {
+   "s": ["Naboth"],
+   "r": "The owner of the vineyard.",
+   "n": "Gesenius explains the name as 'fruit, produce', and names him a Jezreelite put to death by the artifices of Ahab, with the bracketed correction 'rather of Jezebel'.",
+   "t": ["Naboth", "Naboth", "Naboth", "Naboth", "Naboth", "Naboth", "Naboth"]
+  },
+  "22": {
+   "s": ["the Jezreelite", "of Jezreel"],
+   "r": "A man of the town of Jezreel.",
+   "t": ["the Jezreelite", "the Izreelite", "the Jezrahelite", "the Jezreelite", "the Jezreelite", "the Jezreelite", "the Jezreelite"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "10": "οὕτως (so, thus): added by the Greek translators: 'do you now so act as king'."
+  },
+  "01": {"i": [0, 1], "m": 1},
+  "02": {"i": [2, 3], "m": 2},
+  "03": {"i": [4], "m": 4},
+  "04": {"i": [5, 6, 7], "m": 6},
+  "05": {"i": [8], "m": 8},
+  "06": {"i": [9], "m": 9},
+  "07": {"i": [11], "m": 11, "n": "ποιέω, 'make, do'."},
+  "08": {"i": [12], "m": 12, "n": "βασιλέα, 'king': the Greek reads 'do you make a king', where the Hebrew has 'do kingship'."},
+  "09": {"i": [13], "m": 13},
+  "10": {"i": [14], "m": 14},
+  "11": {"i": [15], "m": 15},
+  "12": {"i": [16], "m": 16},
+  "13": {"i": [17], "m": 17},
+  "14": {"i": [18, 20], "m": 20, "lemma": "γίνομαι", "strong": "G1096", "n": "γενοῦ, imperative of γίνομαι, 'become, be'; the brief gives no dictionary form. With σαυτοῦ it makes 'be yourself', likely 'come to yourself', where the Hebrew has 'let your heart be glad'."},
+  "15": {"i": [19], "m": 19},
+  "16": {"i": [21], "m": 21},
+  "17": {"i": [22], "m": 22},
+  "18": {"i": [23], "m": 23},
+  "20": {"i": [24, 25], "m": 25},
+  "21": {"i": [26], "m": 26},
+  "22": {"i": [27, 28], "m": 28, "n": "The brief prints Ἰσραηλείτου, 'the Israelite', where the Hebrew has 'the Jezreelite'."}
+ }
+}

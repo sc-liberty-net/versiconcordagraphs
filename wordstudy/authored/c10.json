@@ -1,0 +1,98 @@
+{
+ "id": "c10",
+ "en": [
+  {"t": "The hands of", "w": ["01"]}, " ",
+  {"t": "compassionate", "w": ["03"]}, " ",
+  {"t": "women", "w": ["02"]}, " ",
+  {"t": "have boiled", "w": ["04"]}, " ",
+  {"t": "their children", "w": ["05"]}, "; ",
+  {"t": "they have become", "w": ["06"]}, " ",
+  {"t": "food", "w": ["07"]}, " ",
+  {"t": "for them", "w": ["08"]}, " ",
+  {"t": "in the breaking of", "w": ["09"]}, " ",
+  {"t": "the daughter of", "w": ["10"]}, " ",
+  {"t": "my people", "w": ["11"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["the hands of", "the very hands of"],
+   "r": "The mothers' own hands did the cooking.",
+   "n": "The noun is dual, the pair of hands. Naming the hands puts the deed on the women themselves.",
+   "t": ["The hands", "The hands", "The hands", "The hands", "The hands", "The hands", "The hands"]
+  },
+  "02": {
+   "s": ["women", "mothers"],
+   "r": "The mothers of Jerusalem in the famine.",
+   "t": ["women", "women", "women", "of women", "women", "women", "women"]
+  },
+  "03": {
+   "s": ["compassionate", "tender-hearted", "merciful", "pitiful"],
+   "r": "Women who by nature were tender toward their children.",
+   "n": "Gesenius gives 'merciful, compassionate' and cites this verse; STEPBible counts this as its only use. The word sharpens the horror: these were tender women. 'Pitiful' in the older translations means 'full of pity'.",
+   "t": ["of the pitiful", "of the pitifull", "of the pitiful", "full of compassion", "of the pitiful", "of merciful", "of compassionate"]
+  },
+  "04": {
+   "s": ["have boiled", "have cooked", "have stewed"],
+   "r": "The mothers cooked their children for food.",
+   "n": "The same verb as in the Samaria siege story: Gesenius gives 'to be cooked' with fire, and this stem is the active 'boil, cook'. 'Sodden' is the old past participle of 'seethe'.",
+   "t": ["have sodden", "haue sodden", "have sodden", "have sodden", "have boiled", "have boiled", "have cooked"]
+  },
+  "05": {
+   "s": ["their children", "their own children", "their young ones"],
+   "r": "The women's own children.",
+   "n": "Gesenius gives 'one born, a son', and in the plural 'children'. 'Their' is feminine, pointing back to the women; the 'own' in the translations is added for emphasis.",
+   "t": ["their own children", "their owne children", "their own children", "their own children", "their own children", "their own children", "their own children"]
+  },
+  "06": {
+   "s": ["they have become", "they were", "they have been"],
+   "r": "The children came to be food.",
+   "n": "The verb 'to be' with 'for' means 'to become': 'they became food'.",
+   "t": ["they were", "were", "they were", "they were", "They were", "They have been", "became"]
+  },
+  "07": {
+   "s": ["food", "eating", "meat"],
+   "r": "Something to eat.",
+   "n": "Literally 'for eating', from a rare verb that Gesenius gives as 'to eat', related to a root meaning 'to cut'. The older 'meat' means food in general.",
+   "t": ["meat", "meate", "meat", "food", "food", "for food", "food"]
+  },
+  "08": {
+   "s": ["for them", "to them"],
+   "r": "The women ate what they cooked.",
+   "n": "The suffix is masculine in form though it points to the women; that is a reasonable reading of the context.",
+   "t": ["their", "their", "their", "their", "their", "to them", "their"]
+  },
+  "09": {
+   "s": ["in the breaking of", "in the ruin of", "in the destruction of", "in the shattering of"],
+   "r": "The fall and ruin of Jerusalem.",
+   "n": "The noun means a breaking, fracture or crushing; BDB gives 'breaking, fracture, crushing, breach, crash'. Every translation here says 'destruction'; our English keeps the picture of something broken.",
+   "t": ["in the destruction", "in the destruction", "in the destruction", "in the destruction", "in the destruction", "In the destruction", "in the destruction"]
+  },
+  "10": {
+   "s": ["the daughter of"],
+   "r": "Jerusalem's people, spoken of as a daughter.",
+   "n": "BDB records the use of 'daughter' with the name of a city or people as a poetic personification of its inhabitants.",
+   "t": ["of the daughter", "of the daughter", "of the daughter", "of the daughter", "of the daughter", "of the daughter", "of the daughter"]
+  },
+  "11": {
+   "s": ["my people"],
+   "r": "The poet's own people, Israel in Jerusalem.",
+   "t": ["of my people", "of my people", "of my people", "of my people", "of my people", "of my people", "of my people"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "0": "Ἰώδ: the name of the letter yod, marking this verse's place in the alphabetic poem, as the Douay-Rheims's 'Jod.' also does. It is not a word of the verse."
+  },
+  "01": {"i": [1], "m": 1},
+  "02": {"i": [2], "m": 2},
+  "03": {"i": [3], "m": 3, "n": "οἰκτίρμων, 'compassionate'."},
+  "04": {"i": [4], "m": 4, "lemma": "ἕψω", "n": "ἥψησαν, from ἕψω, 'boil'; the brief gives no dictionary form."},
+  "05": {"i": [5, 6, 7], "m": 6, "n": "παιδίον, 'little child'."},
+  "06": {"i": [8], "m": 8},
+  "07": {"i": [9, 10], "m": 10, "n": "εἰς βρῶσιν, 'for food', keeps the Hebrew's 'for'."},
+  "08": {"i": [11], "m": 11, "n": "αὐταῖς is feminine, 'for them (the women)'."},
+  "09": {"i": [12, 13, 14], "m": 14, "n": "σύντριμμα, 'a crushing, ruin', from a verb meaning to shatter: the Greek keeps the picture of breaking."},
+  "10": {"i": [15, 16], "m": 16},
+  "11": {"i": [17, 18], "m": 17}
+ }
+}

@@ -1,0 +1,128 @@
+{
+ "id": "n14",
+ "en": [
+  {"t": "He was hard pressed", "w": ["01"]}, ", ",
+  {"t": "and he", "w": ["02"]}, " ",
+  {"t": "was afflicted", "w": ["03"]}, ", ",
+  {"t": "and he did not open", "w": ["05", "04"]}, " ",
+  {"t": "his mouth", "w": ["06"]}, "; ",
+  {"t": "like a lamb", "w": ["07"]}, " ",
+  {"t": "to the slaughter", "w": ["08"]}, " ",
+  {"t": "he is led", "w": ["09"]}, ", ",
+  {"t": "and like a ewe", "w": ["10"]}, " ",
+  {"t": "before", "w": ["11"]}, " ",
+  {"t": "her shearers", "w": ["12"]}, " ",
+  {"t": "is silent", "w": ["13"]}, ", ",
+  {"t": "and he did not open", "w": ["15", "14"]}, " ",
+  {"t": "his mouth", "w": ["16"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["he was hard pressed", "he was oppressed", "he was driven", "it was exacted"],
+   "r": "He is pressed hard, as a driver presses a labourer or a creditor a debtor.",
+   "n": "This is נָגַשׂ, the verb whose participle is 'taskmaster'; Gesenius gives 'to impel, to urge, to drive' a labourer to work, and also to demand a debt or tribute. In this passive form the brief lexicon gives 'to be hard pressed'. YLT's 'It hath been exacted' takes the debt sense.",
+   "t": ["He was oppressed", "Hee was oppressed", "He was offered", "He was oppressed", "He was oppressed", "It hath been exacted", "He was oppressed"]
+  },
+  "02": {
+   "s": ["and he", "yet he", "though he"],
+   "r": "Turns to the sufferer himself, with the pronoun stated for emphasis.",
+   "t": ["and he", "and he", null, "though he", "yet when he", "and he", "and"]
+  },
+  "03": {
+   "s": ["was afflicted", "humbled himself", "was bowed down", "was humbled"],
+   "r": "He is brought low under the pressure put on him.",
+   "n": "The form is a passive participle; the brief lexicon gives both 'to be afflicted, be humbled' and 'to humble oneself, bow down' for it, which is why JPS reads 'he humbled himself'. YLT's 'hath answered' likely takes it as a different verb spelled with the same letters.",
+   "t": ["was afflicted", "was afflicted", "because it was his own will", "humbled himself", "was afflicted", "hath answered", "afflicted"]
+  },
+  "04": {
+   "s": ["and not", "yet not"],
+   "r": "Denies that he spoke in protest.",
+   "t": ["yet ... not", "yet ... not", "and ... not", "and ... not", "not", "And ... not", "yet ... not"]
+  },
+  "05": {
+   "s": ["he did not open", "he would not open", "he does not open"],
+   "r": "He says nothing against those who press him.",
+   "n": "The 'and' and the 'not' in our English are the word before. The form is imperfect, which can describe ongoing or repeated action; the KJV and YLT make the second occurrence present, 'openeth not'.",
+   "t": ["he opened", "did he ... open", "he opened", "opened", "he opened", "he openeth", "He did ... open"]
+  },
+  "06": {
+   "s": ["his mouth"],
+   "r": "His mouth, as the organ of speech.",
+   "n": "Gesenius notes that 'to open the mouth' is used especially of speaking after silence.",
+   "t": ["his mouth", "his mouth", "his mouth", "his mouth", "his mouth", "his mouth", "His mouth"]
+  },
+  "07": {
+   "s": ["like a lamb", "like a sheep", "as one of the flock"],
+   "r": "He goes as quietly as a young animal of the flock.",
+   "n": "The word means one animal of a flock, sheep or goat; the brief lexicon lists 'lamb, sheep'. The 'like' is a prefix on the word.",
+   "t": ["as a lamb", "as a sheepe", "as a sheep", "as a lamb", "as a lamb", "As a lamb", "like a lamb"]
+  },
+  "08": {
+   "s": ["to the slaughter", "to the slaughtering", "to be slaughtered"],
+   "r": "Where the animal is being taken: to be killed.",
+   "t": ["to the slaughter", "to the slaughter", "to the slaughter", "to the slaughter", "to the slaughter", "to the slaughter", "to the slaughter"]
+  },
+  "09": {
+   "s": ["he is led", "he is brought", "he is carried along"],
+   "r": "He is led away without resisting.",
+   "n": "A passive form, 'be brought, be led'. In the Hebrew it comes after 'to the slaughter', and our English keeps that order, as YLT does.",
+   "t": ["he is brought", "hee is brought", "he shall be led", "that is led", "that is led", "he is brought", "He was led"]
+  },
+  "10": {
+   "s": ["and like a ewe", "and like a sheep", "and as a ewe"],
+   "r": "A second picture: a female sheep under the shears.",
+   "n": "A different word from the one rendered 'lamb': this one means a ewe, and is feminine, as are 'her shearers' and 'is silent'.",
+   "t": ["and as a sheep", "and as a sheepe", "as a lamb", "and as a sheep", "and as a sheep", "And as a sheep", "and as a sheep"]
+  },
+  "11": {
+   "s": ["before", "in front of", "in the presence of"],
+   "r": "In front of those shearing her.",
+   "n": "Literally 'to the face of', the noun 'face' used as a preposition.",
+   "t": ["before", "before", "before", "before", "before", "before", "before"]
+  },
+  "12": {
+   "s": ["her shearers", "those shearing her", "her shearer"],
+   "r": "The men cutting her fleece.",
+   "t": ["her shearers", "her shearer", "his shearer", "her shearers", "its shearers", "its shearers", "her shearers"]
+  },
+  "13": {
+   "s": ["is silent", "is mute", "is dumb"],
+   "r": "The ewe makes no sound.",
+   "n": "Gesenius gives the root sense 'to bind', and in this form the tongue as bound: 'to be dumb, to be silent'.",
+   "t": ["is dumb", "is dumme", "shall be dumb", "is dumb", "is dumb", "is dumb", "is silent"]
+  },
+  "14": {
+   "s": ["and not", "so not"],
+   "r": "Repeats the denial that he spoke.",
+   "t": ["so ... not", "so ... not", "and ... shall not", "yea ... not", "so ... not", "And ... not", "so ... not"]
+  },
+  "15": {
+   "s": ["he did not open", "he would not open", "he does not open"],
+   "r": "The silence is stated a second time.",
+   "n": "The same words as earlier in the verse, repeated so that the verse ends as it began.",
+   "t": ["he openeth", "he openeth", "he shall ... open", "he opened", "he opened", "he openeth", "He did ... open"]
+  },
+  "16": {
+   "s": ["his mouth"],
+   "r": "His mouth, again as the organ of speech.",
+   "t": ["his mouth", "his mouth", "his mouth", "his mouth", "his mouth", "his mouth", "His mouth"]
+  }
+ },
+ "lxx": {
+  "02": {"i": [0, 1], "m": 1},
+  "03": {"i": [2, 3, 4], "m": 4, "lemma": "κακόω", "strong": "G2559", "n": "διὰ τὸ κεκακῶσθαι, 'because of having been ill-treated', from κακόω, 'to harm'; the brief leaves the dictionary form blank. The Greek has nothing separate for 'he was hard pressed'."},
+  "04": {"i": [5], "m": 5},
+  "05": {"i": [6], "m": 6},
+  "06": {"i": [7, 8], "m": 8},
+  "07": {"i": [9, 10], "m": 10, "n": "πρόβατον, 'sheep', for the first animal."},
+  "08": {"i": [11, 12], "m": 12},
+  "09": {"i": [13], "m": 13, "lemma": "ἄγω", "strong": "G0071", "n": "ἤχθη, 'he was led', from ἄγω; the brief leaves the dictionary form blank."},
+  "10": {"i": [14, 15, 16], "m": 16, "n": "ἀμνός, 'lamb', for the ewe: the Greek swaps the pictures, sheep first and lamb second."},
+  "11": {"i": [17], "m": 17},
+  "12": {"i": [18, 19, 20], "m": 19, "n": "τοῦ κείραντος αὐτὸν, 'the one shearing it': a single shearer, where the Hebrew has shearers."},
+  "13": {"i": [21], "m": 21, "n": "ἄφωνος, 'voiceless'."},
+  "14": {"i": [22, 23], "m": 23},
+  "15": {"i": [24], "m": 24},
+  "16": {"i": [25, 26, 27], "m": 26}
+ }
+}

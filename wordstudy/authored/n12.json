@@ -1,0 +1,159 @@
+{
+ "id": "n12",
+ "en": [
+  {"t": "And I will cut off", "w": ["01"]}, " ",
+  {"t": "the chariot", "w": ["02"]}, " ",
+  {"t": "from Ephraim", "w": ["03"]}, " ",
+  {"t": "and the horse", "w": ["04"]}, " ",
+  {"t": "from Jerusalem", "w": ["05"]}, ", and ",
+  {"t": "the bow of", "w": ["07"]}, " ",
+  {"t": "war", "w": ["08"]}, " ",
+  {"t": "will be cut off", "w": ["06"]}, "; ",
+  {"t": "and he will speak", "w": ["09"]}, " ",
+  {"t": "peace", "w": ["10"]}, " ",
+  {"t": "to the nations", "w": ["11"]}, ", ",
+  {"t": "and his rule", "w": ["12"]}, " ",
+  {"t": "will be", "sup": "Supplied in English. The Hebrew has no verb in this clause."}, " ",
+  {"t": "from sea", "w": ["13"]}, " ",
+  {"t": "to", "w": ["14"]}, " ",
+  {"t": "sea", "w": ["15"]}, ", ",
+  {"t": "and from the River", "w": ["16"]}, " ",
+  {"t": "to", "w": ["17"]}, " ",
+  {"t": "the ends of", "w": ["18"]}, " ",
+  {"t": "the earth", "w": ["19"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and I will cut off", "and I will destroy", "and I will remove"],
+   "r": "God himself will do away with Israel's war machinery.",
+   "n": "Gesenius gives 'to cut, to cut off'; BDB adds 'destroy the life of'. The form is a perfect with 'and', which here looks forward, though YLT renders it as a past, 'have cut off'. God speaks in the first person; the Greek makes it 'he will destroy'.",
+   "t": ["And I will cut off", "And I wil cut off", "And I will destroy", "And I will cut off", "And I will cut off", "And I have cut off", "And I will cut off"]
+  },
+  "02": {
+   "s": ["the chariot", "chariotry", "the chariots"],
+   "r": "The war chariots, the heavy arm of a kingdom's army.",
+   "n": "Singular in form but, as Gesenius notes, commonly collective, especially of military chariots; BDB gives 'chariotry'. Geneva has the plural 'charets'.",
+   "t": ["the chariot", "the charets", "the chariot", "the chariot", "the chariot", "the chariot", "the chariot"]
+  },
+  "03": {
+   "s": ["from Ephraim", "out of Ephraim"],
+   "r": "From the northern kingdom.",
+   "n": "BDB records Ephraim as a name for the northern kingdom of Israel, from Ephraim as the largest and strongest tribe in it. With Jerusalem it names both halves of the old kingdom.",
+   "t": ["from Ephraim", "from Ephraim", "out of Ephraim", "from Ephraim", "from Ephraim", "from Ephraim", "from Ephraim"]
+  },
+  "04": {
+   "s": ["and the horse", "and the war-horse", "and horses"],
+   "r": "The cavalry and chariot horses of war.",
+   "n": "Singular, likely collective like 'chariot'. The brief lexicon lists 'chariot horses' among its senses.",
+   "t": ["and the horse", "and the horse", "and the horse", "and the horse", "and the horse", "And the horse", "and the horse"]
+  },
+  "05": {
+   "s": ["from Jerusalem", "out of Jerusalem"],
+   "r": "From the capital of the south.",
+   "t": ["from Jerusalem", "from Ierusalem", "out of Jerusalem", "from Jerusalem", "from Jerusalem", "from Jerusalem", "from Jerusalem"]
+  },
+  "06": {
+   "s": ["and will be cut off", "and will be destroyed", "and will be broken"],
+   "r": "The bow will be removed along with chariot and horse.",
+   "n": "The same verb as 'I will cut off', now passive, with 'and' prefixed: the 'and' before 'the bow' in our English is that prefix. The verb comes first in the Hebrew, as YLT keeps: 'cut off hath been the bow'. Geneva, the Douay-Rheims and the BSB say 'broken'.",
+   "t": ["and ... shall be cut off", "shalbe broken", "and ... shall be broken", "and ... shall be cut off", "and ... shall be cut off", "Yea, cut off hath been", "and ... will be broken"]
+  },
+  "07": {
+   "s": ["the bow of", "the bow for"],
+   "r": "The archer's weapon, here standing for the army's weapons.",
+   "t": ["the ... bow", "the bowe", "the bow", "the ... bow", "the ... bow", "the bow", "the bow"]
+  },
+  "08": {
+   "s": ["war", "battle"],
+   "r": "Marks the bow as a weapon of war, not of hunting.",
+   "n": "Literally 'the bow of war'; the KJV makes it 'the battle bow'. Our register gives 'war' for this word except where one fight is meant.",
+   "t": ["battle", "of the battel", "for war", "battle", "battle", "of battle", "of war"]
+  },
+  "09": {
+   "s": ["and he will speak", "and he will proclaim", "and he will declare", "and he will promise"],
+   "r": "The king announces peace to the nations.",
+   "n": "The speaker changes from 'I' to 'he', likely the king of the verse before. The brief lexicon includes 'declare' and 'promise' among the verb's senses; the BSB says 'proclaim'.",
+   "t": ["and he shall speak", "and he shall speake", "and he shall speak", "and he shall speak", "and he shall speak", "And he hath spoken", "Then He will proclaim"]
+  },
+  "10": {
+   "s": ["peace", "well-being", "wholeness"],
+   "r": "Peace in place of the war machinery just removed.",
+   "n": "BDB gives 'completeness, soundness, welfare, peace'.",
+   "t": ["peace", "peace", "peace", "peace", "peace", "peace", "peace"]
+  },
+  "11": {
+   "s": ["to the nations", "to the peoples", "to the Gentiles"],
+   "r": "The other peoples of the earth, beyond Israel.",
+   "n": "The brief lexicon notes the word is usually used of non-Hebrew peoples, which is why the KJV says 'heathen' and the Douay-Rheims 'Gentiles'.",
+   "t": ["unto the heathen", "vnto the heathen", "to the Gentiles", "unto the nations", "unto the nations", "to nations", "to the nations"]
+  },
+  "12": {
+   "s": ["and his rule", "and his dominion", "and his reign"],
+   "r": "The extent of the king's rule.",
+   "n": "A rare noun (STEPBible counts two verses) from the verb our register renders 'rule', so our English says 'rule', as YLT does; most translations say 'dominion'.",
+   "t": ["and his dominion", "and his dominion", "and his power", "and his dominion", "and his dominion", "And his rule", "His dominion"]
+  },
+  "13": {
+   "s": ["from sea", "from the sea"],
+   "r": "From one sea at the edge of the known world.",
+   "t": ["from sea", "from sea", "from sea", "from sea", "from sea", "from sea", "from sea"]
+  },
+  "14": {
+   "s": ["to", "as far as", "even to"],
+   "r": "Marks the far limit of the rule.",
+   "t": ["even to", "vnto", "to", "to", "to", "unto", "to"]
+  },
+  "15": {
+   "s": ["sea", "the sea"],
+   "r": "The opposite sea: a reasonable reading is that the phrase means the whole breadth of the world.",
+   "t": ["sea", "sea", "sea", "sea", "sea", "sea", "sea"]
+  },
+  "16": {
+   "s": ["and from the River", "and from the Euphrates", "and from the stream"],
+   "r": "From the great river, the Euphrates.",
+   "n": "The brief lexicon notes that the word, meaning 'stream, river', is used as another name of the Euphrates; the BSB names it. The Douay-Rheims has 'rivers'.",
+   "t": ["and from the river", "and from the Riuer", "and from the rivers", "and from the River", "and from the River", "And from the river", "and from the Euphrates"]
+  },
+  "17": {
+   "s": ["to", "as far as", "even to"],
+   "r": "Marks the second far limit.",
+   "t": ["even to", "to", "even to", "to", "to", "unto", "to"]
+  },
+  "18": {
+   "s": ["the ends of", "the farthest bounds of", "the edges of"],
+   "r": "The farthest limits of the world.",
+   "n": "Gesenius gives the word as 'cessation', and so 'end, extremity', and explains 'ends of the earth' as poetic and hyperbolic for the extreme limits of the earth.",
+   "t": ["the ends of", "the end of", "the end of", "the ends of", "the ends of", "the ends of", "the ends of"]
+  },
+  "19": {
+   "s": ["the earth", "the land"],
+   "r": "The whole earth, as the reach of the king's rule.",
+   "n": "The word means both 'earth' and 'land'; Geneva reads 'the land'. Beside 'the ends of', the whole earth is likely meant.",
+   "t": ["the earth", "the land", "the earth", "the earth", "the earth", "earth", "the earth"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "14": "πλῆθος (multitude): the Greek reads 'and a multitude and peace from the nations' where the Hebrew has 'and he will speak peace to the nations'; nothing in our Hebrew answers to this word, and a reasonable guess is that the translators read the consonants differently.",
+   "21": "τὶ: printed so in the brief, with no dictionary form; it answers to nothing in the Hebrew and may be a damaged word."
+  },
+  "01": {"i": [0, 1], "m": 1, "n": "ἐξολεθρεύω, 'destroy utterly'; third person in the Greek, 'he will destroy'."},
+  "02": {"i": [2], "m": 2, "n": "ἅρμα, 'chariot', plural here."},
+  "03": {"i": [3, 4], "m": 4},
+  "04": {"i": [5, 6], "m": 6, "n": "ἵππος, 'horse'."},
+  "05": {"i": [7, 8], "m": 8},
+  "06": {"i": [9, 10], "m": 10, "n": "The same verb as at the start, now passive."},
+  "07": {"i": [11], "m": 11},
+  "08": {"i": [12], "m": 12, "n": "πολεμικός, 'of war', an adjective: 'a war bow'."},
+  "09": {"i": [13], "m": 13, "n": "Only the 'and' is matched: the Greek has no verb 'speak' here. From this point the Greek follows the Hebrew loosely."},
+  "10": {"i": [15, 16], "m": 16},
+  "11": {"i": [17, 18], "m": 18, "n": "ἐξ ἐθνῶν, 'from the nations', where the Hebrew has 'to the nations'."},
+  "12": {"i": [19, 20], "m": 20, "n": "κατάρχω, 'rule over', a verb where the Hebrew has the noun 'his rule'."},
+  "13": {"i": [22], "m": 22, "n": "ὑδάτων, 'waters', where the Hebrew has 'from sea'."},
+  "14": {"i": [23], "m": 23},
+  "15": {"i": [24], "m": 24},
+  "16": {"i": [25, 26], "m": 26, "n": "ποταμῶν, 'rivers', plural, which the Douay-Rheims follows."},
+  "18": {"i": [27], "m": 27, "n": "διεκβολή, 'outlet, passage'."},
+  "19": {"i": [28], "m": 28}
+ }
+}

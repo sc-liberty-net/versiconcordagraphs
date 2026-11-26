@@ -1,0 +1,107 @@
+{
+ "id": "x3",
+ "en": [
+  {"t": "Mine", "w": ["01"]}, " are ",
+  {"t": "vengeance", "w": ["02"]}, " ",
+  {"t": "and recompense", "w": ["03"]}, ", ",
+  {"t": "at the time", "w": ["04"]}, " ",
+  {"t": "their foot", "w": ["06"]}, " ",
+  {"t": "will slip", "w": ["05"]}, "; ",
+  {"t": "for", "w": ["07"]}, " ",
+  {"t": "near", "w": ["08"]}, " is ",
+  {"t": "the day of", "w": ["09"]}, " ",
+  {"t": "their calamity", "w": ["10"]}, ", and ",
+  {"t": "the things prepared", "w": ["12"]}, " ",
+  {"t": "for them", "w": ["13"]}, " ",
+  {"t": "will hasten", "w": ["11"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["mine", "to me", "belonging to me"],
+   "r": "God claims vengeance as his own right.",
+   "n": "Literally 'to me', with no verb: 'to me vengeance and recompense'. It stands first for emphasis, as YLT keeps it, 'Mine are'.",
+   "t": ["To me", "mine", "is mine", "is Mine", "is mine", "Mine", "is Mine"]
+  },
+  "02": {
+   "s": ["vengeance", "retribution", "requital"],
+   "r": "Punishment of the wrongdoer, taken by God.",
+   "n": "Gesenius gives 'vengeance, revenge' and cites this verse; BDB's first use is vengeance taken by God. Our register keeps 'vengeance', not 'revenge'.",
+   "t": ["vengeance", "Vengeance", "Revenge", "Vengeance", "Vengeance", "vengeance", "Vengeance"]
+  },
+  "03": {
+   "s": ["and recompense", "and repayment", "and requital", "and retribution"],
+   "r": "Paying back in full what is owed for the wrong.",
+   "n": "A rare noun; the brief counts only one verse using it. STEPBible's lexicon gives 'recompense, requital'. The Douay-Rheims and BSB make it a verb, 'I will repay'.",
+   "t": ["and recompence", "and recompence", "and I will repay", "and recompense", "and recompense", "and recompense", "I will repay"]
+  },
+  "04": {
+   "s": ["at the time", "in due time", "for the time when"],
+   "r": "The moment appointed for their fall.",
+   "n": "Literally 'to a time', which the translations render 'in due time' or 'at the time when'.",
+   "t": ["in due time", "in due time", "in due time", "against the time when", "At the time when", "At the due time", "In due time"]
+  },
+  "05": {
+   "s": ["will slip", "will slide", "will totter", "will give way"],
+   "r": "Their footing will fail and they will fall.",
+   "n": "Gesenius gives 'to totter, to shake', used of mountains, of kingdoms and of persons.",
+   "t": ["shall slide", "shall slide", "may slide", "shall slip", "shall slide", "doth ... slide", "will slip"]
+  },
+  "06": {
+   "s": ["their foot", "their feet"],
+   "r": "The footing of God's enemies.",
+   "t": ["their foot", "their foote", "their foot", "their foot", "their foot", "their foot", "their foot"]
+  },
+  "07": {
+   "s": ["for", "because"],
+   "r": "Gives the reason: their ruin is close.",
+   "t": ["for", "for", null, "for", "For", "For", "for"]
+  },
+  "08": {
+   "s": ["near", "at hand", "close"],
+   "r": "Their ruin is close in time.",
+   "n": "BDB lists the word of place, of person and of time; here it is time. In the Hebrew 'near' comes first, as YLT keeps it.",
+   "t": ["is at hand", "is at hand", "is at hand", "is at hand", "is at hand", "near", "is near"]
+  },
+  "09": {
+   "s": ["the day of", "a day of", "the time of"],
+   "r": "The appointed day of their downfall.",
+   "t": ["the day of", "the day of", "the day of", "the day of", "the day of", "a day of", "day of"]
+  },
+  "10": {
+   "s": ["their calamity", "their disaster", "their ruin", "their destruction"],
+   "r": "The disaster that will crush them.",
+   "n": "Gesenius explains the word as properly 'a burden, load' by which one is crushed, and so 'heavy misfortune, calamity' and 'destruction, ruin'. Geneva has 'destruction'.",
+   "t": ["their calamity", "their destruction", "destruction", "their calamity", "their calamity", "their calamity", "their ... disaster"]
+  },
+  "11": {
+   "s": ["will hasten", "will make haste", "will come quickly", "will rush on"],
+   "r": "Their doom is coming fast.",
+   "n": "The 'and' before 'the things prepared' in our English is the prefix on this verb, which comes first in the Hebrew clause. It is a perfect with 'and', which here looks forward.",
+   "t": ["and ... make haste", "and ... make haste", "and ... makes haste", "and ... shall make haste", "And ... shall make haste", "And haste do", "and ... is coming quickly"]
+  },
+  "12": {
+   "s": ["the things prepared", "what is in store", "the things impending", "their doom"],
+   "r": "What is already made ready for them.",
+   "n": "A plural adjective, 'ready, prepared'; Gesenius gives the plural as 'the things which are ready for any one, i.e. impending, destined', citing this verse.",
+   "t": ["the things that shall come", "the things that shall come", "the time", "the things that are to come", "the things that are to come", "things prepared", "their doom"]
+  },
+  "13": {
+   "s": ["for them", "upon them"],
+   "r": "God's enemies, for whom the doom is prepared.",
+   "t": ["upon them", "vpon them", null, "upon them", "upon them", "for them", null]
+  }
+ },
+ "lxx": {
+  "02": {"i": [2], "m": 2, "n": "ἐκδίκησις, 'vengeance', the word our register renders 'vengeance' in the New Testament. The brief prints ἐκδικήσεω, a broken form, likely ἐκδικήσεως."},
+  "04": {"i": [0, 1], "m": 1, "n": "ἐν ἡμέρᾳ, 'in a day': the Greek reads 'in a day of vengeance'. A reasonable reading is that this answers to the Hebrew 'at the time'. The brief's Greek is this verse but shorter: it has nothing for 'to me' or 'recompense', so those Hebrew words are left unpaired."},
+  "05": {"i": [3, 4], "m": 4, "n": "ὅταν σφαλῇ, 'when it slips'."},
+  "06": {"i": [5, 6], "m": 6, "n": "ὁ πούς, 'the foot': the Greek has no 'their'."},
+  "07": {"i": [7], "m": 7},
+  "08": {"i": [8], "m": 8},
+  "09": {"i": [9], "m": 9},
+  "10": {"i": [10, 11], "m": 10, "n": "ἀπώλεια, 'destruction', printed ἀπωλίας in the brief; αὐτοῖς, 'for them', stands for the Hebrew 'their'."},
+  "11": {"i": [12, 13], "m": 13, "n": "πάρειμι, 'be present': the Greek has 'are at hand' where the Hebrew has 'will hasten'."},
+  "12": {"i": [14], "m": 14, "n": "ἕτοιμα, 'ready things', keeps the Hebrew sense."},
+  "13": {"i": [15], "m": 15, "n": "ὑμῖν, 'for you', where the Hebrew has 'for them'."}
+ }
+}

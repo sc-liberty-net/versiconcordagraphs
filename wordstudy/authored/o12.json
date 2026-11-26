@@ -1,0 +1,78 @@
+{
+ "id": "o12",
+ "en": [
+  {"t": "May he judge", "w": ["01"]}, " ",
+  {"t": "the poor of", "w": ["02"]}, " ",
+  {"t": "the people", "w": ["03"]}, "; ",
+  {"t": "may he save", "w": ["04"]}, " ",
+  {"t": "the children of", "w": ["05"]}, " ",
+  {"t": "the needy", "w": ["06"]}, ", ",
+  {"t": "and may he crush", "w": ["07"]}, " ",
+  {"t": "the oppressor", "w": ["08"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["may he judge", "may he vindicate", "may he defend", "he will judge"],
+   "r": "The king is to give the poor a just hearing and see them righted.",
+   "n": "The form is imperfect, which can be a future or a wish; in a prayer for the king, as this psalm is, a reasonable reading is a wish, as JPS and BSB take it. The brief lexicon lists 'vindicating' among the verb's senses, which the BSB follows.",
+   "t": ["He shall judge", "He shall iudge", "He shall judge", "May he judge", "He will judge", "He judgeth", "May he vindicate"]
+  },
+  "02": {
+   "s": ["the poor of", "the afflicted of", "the humble of"],
+   "r": "Those among the people who are poor and pressed down.",
+   "n": "BDB gives 'poor, afflicted, humble, meek', and adds 'oppressed by rich and powerful', which fits the oppressor at the end of the verse. Gesenius notes it often carries the added idea of piety.",
+   "t": ["the poor of", "the poore of", "the poor of", "the poor of", "the poor of", "the poor of", "the afflicted among"]
+  },
+  "03": {
+   "s": ["the people", "the nation"],
+   "r": "The king's own people.",
+   "n": "There is no 'the' in the Hebrew, but the word is joined to the one before, 'poor of people', which English renders 'the poor of the people'.",
+   "t": ["the people", "the people", "the people", "the people", "the people", "the people", "the people"]
+  },
+  "04": {
+   "s": ["may he save", "may he deliver", "may he rescue", "he will save"],
+   "r": "The king is to rescue the needy from those who prey on them.",
+   "n": "Gesenius explains the root as being spacious or broad, applied to deliverance from dangers and distresses; BDB says 'properly placed in freedom'.",
+   "t": ["he shall save", "he shall saue", "he shall save", "save", "He will save", "Giveth deliverance", "may he save"]
+  },
+  "05": {
+   "s": ["the children of", "the sons of"],
+   "r": "The needy themselves, called their 'sons'.",
+   "n": "Gesenius cites this verse: 'sons of the needy' stands for 'the needy'. The preposition 'to' on the word marks the object of saving; YLT keeps it, 'to the sons of'.",
+   "t": ["the children of", "the children of", "the children of", "the children of", "the children of", "to the sons of", "the children of"]
+  },
+  "06": {
+   "s": ["the needy", "the poor", "those in want"],
+   "r": "People in want and without help.",
+   "n": "Gesenius gives 'needy, poor', so called from the idea of needing, and a second sense 'oppressed, wretched'.",
+   "t": ["the needy", "the needie", "the poor", "the needy", "the needy", "the needy", "the needy"]
+  },
+  "07": {
+   "s": ["and may he crush", "and may he break in pieces", "and may he shatter"],
+   "r": "The king is to break the power of the oppressor.",
+   "n": "Gesenius gives 'to break in pieces, to crush' and cites this verse. Geneva softens it to 'subdue', the Douay-Rheims to 'humble'.",
+   "t": ["and shall break in pieces", "and shall subdue", "and he shall humble", "and crush", "And will break in pieces", "And bruiseth", "and crush"]
+  },
+  "08": {
+   "s": ["the oppressor", "the extortioner", "the one who wrongs"],
+   "r": "Whoever exploits the poor and needy.",
+   "n": "A participle, 'one who oppresses'. Gesenius gives 'to oppress, to treat anyone unjustly or violently', used of the needy and helpless and of a king toward his subjects. BDB adds 'extort'.",
+   "t": ["the oppressor", "the oppressor", "the oppressor", "the oppressor", "the oppressor", "the oppressor", "the oppressor"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "0": "ἐν (in): with the next word, 'in righteousness'; nothing in this verse's Hebrew answers to it.",
+   "1": "δικαιοσύνῃ (righteousness): 'in righteousness', with no counterpart in this verse's Hebrew.",
+   "7": "καὶ (and): added by the Greek translators; the Hebrew has no 'and' before 'save'."
+  },
+  "01": {"i": [2], "m": 2},
+  "02": {"i": [3, 4], "m": 4, "n": "πτωχός, 'poor, beggarly', the New Testament word for the poor."},
+  "03": {"i": [5, 6], "m": 6},
+  "04": {"i": [8], "m": 8, "n": "σώσεις is printed so, 'you will save', a second person where the Hebrew has the third; it may be a slip for σώσει."},
+  "05": {"i": [9, 10], "m": 10},
+  "06": {"i": [11, 12], "m": 12, "n": "The brief prints πενήταων, likely a slip for πενήτων, from πένης, 'poor, needy'."},
+  "07": {"i": [13, 14], "m": 14, "lemma": "ταπεινόω", "strong": "G5013", "n": "ταπεινώσει, 'he will humble, bring low', from ταπεινόω; the brief's dictionary form, ταπείνωσις, is the noun."},
+  "08": {"i": [15], "m": 15, "n": "The brief prints συκοβάντην, likely a slip for συκοφάντην, from συκοφάντης, 'false accuser, extortioner', the word behind English 'sycophant'."}
+ }
+}

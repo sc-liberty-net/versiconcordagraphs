@@ -1,0 +1,59 @@
+{
+ "id": "g13",
+ "en": [
+  {"t": "And now", "w": ["01"]}, ", ",
+  {"t": "kings", "w": ["02"]}, ", ",
+  {"t": "be wise", "w": ["03"]}, "; ",
+  {"t": "accept correction", "w": ["04"]}, ", ",
+  {"t": "judges of", "w": ["05"]}, " ",
+  {"t": "the earth", "w": ["06"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and now", "now therefore", "so now", "therefore"],
+   "r": "Draws the conclusion from what the psalm has said.",
+   "n": "BDB records 'now' used in drawing a conclusion, which is its use here.",
+   "t": ["now therefore", "nowe therefore", "And now", "Now therefore", "Now therefore", "And now", "Therefore"]
+  },
+  "02": {
+   "s": ["kings", "O kings", "you kings"],
+   "r": "The kings of the earth, addressed directly.",
+   "t": ["O ye kings", "ye Kings", "O ye kings", "O ye kings", "O ye kings", "O kings", "O kings"]
+  },
+  "03": {
+   "s": ["be wise", "act wisely", "be prudent", "show insight"],
+   "r": "Use good sense, given who it is they oppose.",
+   "n": "Gesenius gives the root sense 'to look at', and figuratively 'to be prudent, to act prudently'. The form is an imperative plural.",
+   "t": ["Be wise", "Be wise", "understand", "be wise", "be wise", "act wisely", "be wise"]
+  },
+  "04": {
+   "s": ["accept correction", "be instructed", "be warned", "be disciplined"],
+   "r": "Let yourselves be set right before you are punished.",
+   "n": "Gesenius gives the main sense 'to correct by blows, to chastise'; in this form the brief lexicon gives 'to let oneself be chastened or corrected or admonished'. 'Be instructed' (KJV, ASV, YLT) softens it.",
+   "t": ["be instructed", "be learned", "receive instruction", "be admonished", "Be instructed", "Be instructed", "be admonished"]
+  },
+  "05": {
+   "s": ["judges of", "rulers of", "governors of"],
+   "r": "Those who govern the earth, in parallel with the kings.",
+   "n": "A participle of the verb 'to judge'; BDB gives 'judge, govern'. Set beside 'kings', it likely means those who rule.",
+   "t": ["ye judges of", "ye Iudges of", "you that judge", "ye judges of", "ye judges of", "O judges of", "O judges of"]
+  },
+  "06": {
+   "s": ["the earth", "the land"],
+   "r": "The whole earth, as earlier in the psalm.",
+   "n": "The Hebrew has no article, 'judges of earth', as YLT keeps it.",
+   "t": ["the earth", "the earth", "the earth", "the earth", "the earth", "earth", "the earth"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "5": "πάντες (all): 'all who judge the earth'; nothing in the Hebrew answers to it."
+  },
+  "01": {"i": [0, 1], "m": 1},
+  "02": {"i": [2], "m": 2},
+  "03": {"i": [3], "m": 3, "lemma": "συνίημι", "strong": "G4920", "n": "σύνετε, 'understand', from συνίημι; the brief leaves the dictionary form blank. The Douay-Rheims follows this reading."},
+  "04": {"i": [4], "m": 4, "n": "παιδεύθητε, 'be trained, be disciplined', from παιδεύω, the verb for bringing up a child."},
+  "05": {"i": [6, 7], "m": 7, "n": "οἱ κρίνοντες, 'those who judge'."},
+  "06": {"i": [8, 9], "m": 9}
+ }
+}

@@ -1,0 +1,133 @@
+{
+ "id": "a5",
+ "en": [
+  "And ",
+  {"t": "they said", "w": ["01"]}, " ",
+  {"t": "to him", "w": ["02"]}, ", “",
+  {"t": "Look", "w": ["03"]}, ", ",
+  {"t": "you", "w": ["04"]}, " ",
+  {"t": "have grown old", "w": ["05"]}, ", ",
+  {"t": "and your sons", "w": ["06"]}, " ",
+  {"t": "have not walked", "w": ["08", "07"]}, " ",
+  {"t": "in your ways", "w": ["09"]}, ". ",
+  {"t": "Now", "w": ["10"]}, " ",
+  {"t": "appoint", "w": ["11"]}, " ",
+  {"t": "for us", "w": ["12"]}, " ",
+  {"t": "a king", "w": ["13"]}, " ",
+  {"t": "to judge us", "w": ["14"]}, ", ",
+  {"t": "like all", "w": ["15"]}, " ",
+  {"t": "the nations", "w": ["16"]}, ".”"
+ ],
+ "words": {
+  "01": {
+   "s": ["they said", "they told"],
+   "r": "The elders of Israel speak to Samuel.",
+   "n": "The 'And' at the start of our English is the prefix on this verb, the form Hebrew uses to carry a story forward.",
+   "t": ["said", "said", "they said", "they said", "they said", "say", "they said"]
+  },
+  "02": {
+   "s": ["to him"],
+   "r": "Samuel, the judge they come to.",
+   "t": ["unto him", "vnto him", "to him", "unto him", "unto him", "unto him", null]
+  },
+  "03": {
+   "s": ["look", "see", "here"],
+   "r": "Calls Samuel's attention to the facts they are about to name.",
+   "t": ["Behold", "Beholde", "Behold", "Behold", "Behold", "Lo", "Look"]
+  },
+  "04": {
+   "s": ["you"],
+   "r": "Samuel, named for emphasis.",
+   "t": ["thou", "thou", "thou", "thou", "thou", "thou", "you"]
+  },
+  "05": {
+   "s": ["have grown old", "are old", "have become aged"],
+   "r": "Samuel's age, the first ground of their request.",
+   "n": "A perfect, 'you have become old', as YLT has it. Gesenius notes that the verb is used of vigorous old age as well as decrepit.",
+   "t": ["art old", "art olde", "art old", "art old", "art old", "hast become aged", "are old"]
+  },
+  "06": {
+   "s": ["and your sons", "and your children"],
+   "r": "Samuel's sons, the heirs to his office.",
+   "t": ["and thy sons", "and thy sonnes", "and thy sons", "and thy sons", "and thy sons", "and thy sons", "and your sons"]
+  },
+  "07": {
+   "s": ["not"],
+   "r": "Denies that the sons live as their father did.",
+   "t": ["not", "not", "not", "not", "not", "not", "not"]
+  },
+  "08": {
+   "s": ["have walked", "walk", "have lived"],
+   "r": "The sons' way of life, the second ground of the request.",
+   "n": "STEPBible tags this use of 'walk' for the figurative sense, manner of life. The form is perfect, 'have not walked', as YLT keeps it.",
+   "t": ["walk", "walke", "walk", "walk", "walk", "have ... walked", "do ... walk"]
+  },
+  "09": {
+   "s": ["in your ways", "in your paths", "as you did"],
+   "r": "Samuel's conduct, which his sons do not follow.",
+   "n": "BDB lists the figurative use of 'way' for the course of life and for moral action and character.",
+   "t": ["in thy ways", "in thy wayes", "in thy ways", "in thy ways", "in thy ways", "in thy ways", "in your ways"]
+  },
+  "10": {
+   "s": ["now", "so now", "therefore"],
+   "r": "Draws the conclusion they want from what they have said.",
+   "n": "BDB records 'now' used in drawing a conclusion, which is its use here.",
+   "t": ["now", "nowe", null, "now", "now", "now", "Now"]
+  },
+  "11": {
+   "s": ["appoint", "set", "make", "put"],
+   "r": "Their demand: that Samuel install a king.",
+   "n": "The verb is the common one for putting or setting something in place; STEPBible tags this use 'appoint'. The imperative has an added ending (STEPBible: paragogic he), likely pressing the request.",
+   "t": ["make", "make", "make", "make", "make", "appoint", "appoint"]
+  },
+  "12": {
+   "s": ["for us", "over us", "us"],
+   "r": "The king is to be theirs.",
+   "t": ["us", "vs", "us", "us", "us", "to us", null]
+  },
+  "13": {
+   "s": ["a king"],
+   "r": "The office they want in place of the judges.",
+   "t": ["a king", "a King", "a king", "a king", "a king", "a king", "a king"]
+  },
+  "14": {
+   "s": ["to judge us", "to govern us", "to rule us"],
+   "r": "The king's task as they see it: to govern them and settle their disputes.",
+   "n": "BDB gives 'judge, govern' and describes the verb as giving law, deciding controversies and executing law. It is the same verb as the title of the judges whom a king would replace, so 'judge' here likely means to govern.",
+   "t": ["to judge us", "to iudge vs", "to judge us", "to judge us", "to judge us", "to judge us", "to judge us"]
+  },
+  "15": {
+   "s": ["like all", "as all"],
+   "r": "They want to be governed as every other nation is.",
+   "t": ["like all", "like all", "as all", "like all", "like all", "like all", "like all"]
+  },
+  "16": {
+   "s": ["the nations", "the peoples", "the other nations"],
+   "r": "The peoples around Israel, who have kings.",
+   "n": "The word usually means the non-Israelite nations, as STEPBible's lexicon records. The BSB's 'other' has no word in the Hebrew.",
+   "t": ["the nations", "nations", "nations", "the nations", "the nations", "the nations", "the other nations"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "16": "καὶ (and): added by the Greek translators before 'now'; nothing in the Hebrew answers to it.",
+   "25": "καὶ (also): with καθὰ, 'just as also'; nothing separate in the Hebrew answers to it."
+  },
+  "01": {"i": [0, 1], "m": 1},
+  "02": {"i": [2], "m": 2},
+  "03": {"i": [3], "m": 3},
+  "04": {"i": [4], "m": 4},
+  "05": {"i": [5], "m": 5, "n": "γεγήρακας, perfect of γηράσκω, 'grow old': the Greek, like the Hebrew, says 'you have grown old'."},
+  "06": {"i": [6, 7, 8, 9], "m": 8},
+  "07": {"i": [10], "m": 10},
+  "08": {"i": [11], "m": 11, "n": "πορεύονται, 'go, walk', in the present: 'do not walk'."},
+  "09": {"i": [12, 13, 14, 15], "m": 14, "n": "The Greek has the singular, 'in your way'."},
+  "10": {"i": [17], "m": 17},
+  "11": {"i": [18], "m": 18, "lemma": "καθίστημι", "strong": "G2525", "n": "κατάστησον, aorist imperative of καθίστημι, 'set over, appoint'; the brief gives no dictionary form."},
+  "12": {"i": [19, 20], "m": 19, "lemma": "ἐπί", "strong": "G1909", "n": "ἐφ’ ἡμᾶς, 'over us', where the Hebrew has 'for us'."},
+  "13": {"i": [21], "m": 21},
+  "14": {"i": [22, 23], "m": 22, "n": "δικάζω, 'judge, give judgement'."},
+  "15": {"i": [24], "m": 24, "n": "καθὰ, 'just as'; the Greek has no word for 'all'."},
+  "16": {"i": [26, 27, 28], "m": 28, "n": "τὰ λοιπὰ ἔθνη, 'the rest of the nations', the reading the BSB's 'other nations' resembles."}
+ }
+}

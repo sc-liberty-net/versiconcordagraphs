@@ -1,0 +1,158 @@
+{
+ "id": "r9",
+ "en": [
+  {"t": "And he answered", "w": ["01"]}, " ",
+  {"t": "and said", "w": ["02"]}, " ",
+  {"t": "to me", "w": ["03"]}, ", ",
+  {"t": "saying", "w": ["04"]}, ", ",
+  {"t": "This", "w": ["05"]}, " ",
+  {"t": "is the word of", "w": ["06"]}, " ",
+  {"t": "the LORD", "w": ["07"]}, " ",
+  {"t": "to", "w": ["08"]}, " ",
+  {"t": "Zerubbabel", "w": ["09"]}, ", ",
+  {"t": "saying", "w": ["10"]}, ": ",
+  {"t": "Not", "w": ["11"]}, " ",
+  {"t": "by strength", "w": ["12"]}, " ",
+  {"t": "and not", "w": ["13"]}, " ",
+  {"t": "by power", "w": ["14"]}, ", ",
+  {"t": "but", "w": ["15", "16"]}, " ",
+  {"t": "by my Spirit", "w": ["17"]}, ", ",
+  {"t": "says", "w": ["18"]}, " ",
+  {"t": "the LORD", "w": ["19"]}, " ",
+  {"t": "of hosts", "w": ["20"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and he answered", "and he replied", "and he responded"],
+   "r": "The one speaking with the prophet replies to him.",
+   "n": "The speaker is not named in this verse. 'Answered and said' is a common Hebrew pairing.",
+   "t": ["Then he answered", "Then he answered", "And he answered", "Then he answered", "Then he answered", "And he answereth", null]
+  },
+  "02": {
+   "s": ["and said", "and spoke"],
+   "r": "He goes on to speak.",
+   "t": ["and spake", "and spake", "and spoke", "and spoke", "and spake", "and speaketh", "So he said"]
+  },
+  "03": {
+   "s": ["to me"],
+   "r": "Addressed to the prophet.",
+   "t": ["unto me", "vnto me", "to me", "unto me", "unto me", "unto me", "to me"]
+  },
+  "04": {
+   "s": ["saying", "as follows"],
+   "r": "Introduces the words spoken.",
+   "n": "Literally 'to say', the form Hebrew uses to open a quotation.",
+   "t": ["saying", "saying", "saying", "saying", "saying", "saying", null]
+  },
+  "05": {
+   "s": ["this"],
+   "r": "Points to the message that follows.",
+   "t": ["This", "This", "This", "This", "This", "This", "This"]
+  },
+  "06": {
+   "s": ["is the word of", "is the message of"],
+   "r": "God's message, sent through the angel.",
+   "n": "BDB records the use 'word of God, as a divine communication'. The Hebrew has no verb; 'is' is English glue.",
+   "t": ["is the word of", "is the word of", "is the word of", "is the word of", "is the word of", "is a word of", "is the word of"]
+  },
+  "07": {
+   "s": ["the LORD", "Yahweh"],
+   "r": "The personal name of Israel's God.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "08": {
+   "s": ["to", "for", "concerning"],
+   "r": "Marks Zerubbabel as the one the message is for.",
+   "t": ["unto", "vnto", "to", "unto", "unto", "unto", "to"]
+  },
+  "09": {
+   "s": ["Zerubbabel"],
+   "r": "The leader from David's line who brought the exiles home.",
+   "n": "Gesenius explains the name as probably 'born at Babylon' or 'scattered to Babylon', and describes him as a descendant of David who brought back the first company of Jews after the exile.",
+   "t": ["Zerubbabel", "Zerubbabel", "Zorobabel", "Zerubbabel", "Zerubbabel", "Zerubbabel", "Zerubbabel"]
+  },
+  "10": {
+   "s": ["saying", "as follows"],
+   "r": "Introduces the words of the message.",
+   "t": ["saying", "saying", "saying", "saying", "saying", "saying", null]
+  },
+  "11": {
+   "s": ["not"],
+   "r": "Rules out the first human means.",
+   "t": ["Not", "Neither", "Not", "Not", "Not", "Not", "Not"]
+  },
+  "12": {
+   "s": ["by strength", "by might", "by an army", "by force"],
+   "r": "Human strength, especially military force.",
+   "n": "This is the word that can mean either 'strength' or 'army'. STEPBible tags it 'strength' here, and Gesenius gives 'strength, power, might (especially warlike)'; the Geneva and Douay-Rheims take the other sense, 'army'. Our register keeps 'strength' for it, as in Psalm 33:17.",
+   "t": ["by might", "by an armie", "with an army", "by might", "by might", "by a force", "by might"]
+  },
+  "13": {
+   "s": ["and not", "nor"],
+   "r": "Rules out the second human means.",
+   "t": ["nor", "nor", "nor", "nor", "nor", "nor", "nor"]
+  },
+  "14": {
+   "s": ["by power", "by strength", "by might"],
+   "r": "Human power of any kind.",
+   "n": "Gesenius gives 'strength, power, might', of men, of animals, and of God. Our English keeps 'power' for this word, as in Psalm 33:16, so it stays apart from 'strength'.",
+   "t": ["by power", "strength", "by might", "by power", "by power", "by power", "by power"]
+  },
+  "15": {
+   "s": ["but", "rather", "except"],
+   "r": "With the next word, turns to the true means.",
+   "n": "This word and the next together, 'but if', make one strong 'but rather' after a negative; the lexicon line gives 'except if, but if'.",
+   "t": ["but", "but", "but", "but", "but", "But", "but"]
+  },
+  "16": {
+   "s": ["(with the word before) but", "except"],
+   "r": "The second half of the pair 'but rather'.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "17": {
+   "s": ["by my Spirit", "by my spirit", "by my breath"],
+   "r": "God's own Spirit, set in place of human strength and power.",
+   "n": "The word means 'wind, breath, spirit'; Gesenius gives first 'spirit, breath'. The 'my' is God speaking, so the capital follows the ASV, YLT and BSB; the KJV and Douay-Rheims leave it lower case.",
+   "t": ["by my spirit", "by my Spirit", "by my spirit", "by My spirit", "by my Spirit", "by My Spirit", "by My Spirit"]
+  },
+  "18": {
+   "s": ["says", "has said", "said"],
+   "r": "Marks the words as the LORD's own.",
+   "n": "The form is perfect, 'has said'; in this set phrase English uses the present. YLT keeps 'said'.",
+   "t": ["saith", "saith", "saith", "saith", "saith", "said", "says"]
+  },
+  "19": {
+   "s": ["the LORD", "Yahweh"],
+   "r": "The personal name of Israel's God.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "20": {
+   "s": ["of hosts", "of armies", "of the heavenly hosts"],
+   "r": "God as commander of all armies, heavenly and earthly.",
+   "n": "The word means 'army, host'; BDB records its use in the name of the LORD as God of war. Set beside 'not by strength', a reasonable reading is that the God of armies here refuses to work by armies.",
+   "t": ["of hosts", "of hostes", "of hosts", "of hosts", "of hosts", "of Hosts", "of Hosts"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 1, "lemma": "ἀποκρίνομαι", "strong": "G0611", "n": "ἀπεκρίθη, aorist of ἀποκρίνομαι, 'answer'; the brief gives no dictionary form."},
+  "02": {"i": [2, 3], "m": 3},
+  "03": {"i": [4, 5], "m": 4},
+  "04": {"i": [6], "m": 6},
+  "05": {"i": [7], "m": 7},
+  "06": {"i": [8, 9], "m": 9, "n": "λόγος, 'word'."},
+  "07": {"i": [10], "m": 10, "n": "The Greek translators wrote κύριος, 'Lord', for the divine name."},
+  "08": {"i": [11], "m": 11},
+  "09": {"i": [12], "m": 12},
+  "10": {"i": [13], "m": 13},
+  "11": {"i": [14], "m": 14},
+  "12": {"i": [15, 16, 17], "m": 16, "n": "ἐν δυνάμει μεγάλῃ, 'by great power': δύναμις, which our register renders 'power' in the New Testament. The Greek adds 'great'."},
+  "13": {"i": [18], "m": 18},
+  "14": {"i": [19, 20], "m": 20, "n": "ἰσχύς, 'strength'."},
+  "15": {"i": [21], "m": 21},
+  "16": {"i": [22], "m": 22, "n": "ἀλλ᾿ ἢ, 'but rather', pairs with the two Hebrew words one for one."},
+  "17": {"i": [23, 24, 25], "m": 24, "n": "πνεῦμα, 'spirit', the New Testament word for the Holy Spirit."},
+  "18": {"i": [26], "m": 26},
+  "19": {"i": [27], "m": 27},
+  "20": {"i": [28], "m": 28, "n": "παντοκράτωρ, 'Almighty, ruler of all': the Greek turns 'of hosts' into a title of universal rule."}
+ }
+}

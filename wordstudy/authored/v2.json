@@ -1,0 +1,90 @@
+{
+ "id": "v2",
+ "en": [
+  {"t": "And he said", "w": ["01"]}, ", “",
+  {"t": "What", "w": ["02"]}, " ",
+  {"t": "have you done", "w": ["03"]}, "? ",
+  {"t": "The voice of", "w": ["04"]}, " ",
+  {"t": "your brother's", "w": ["06"]}, " ",
+  {"t": "blood", "w": ["05"]}, " ",
+  {"t": "is crying out", "w": ["07"]}, " ",
+  {"t": "to me", "w": ["08"]}, " ",
+  {"t": "from", "w": ["09"]}, " ",
+  {"t": "the ground", "w": ["10"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and he said", "and he replied"],
+   "r": "God speaks to Cain after the killing.",
+   "n": "The subject is not named. The Septuagint names it, 'God', and the BSB, 'the LORD'.",
+   "t": ["And he said", "Againe he said", "And he said", "And He said", "And he said", "And He saith", "replied the LORD"]
+  },
+  "02": {
+   "s": ["what", "what is this"],
+   "r": "A question that already knows the answer.",
+   "n": "STEPBible's lexicon lists a rhetorical use of this word; a reasonable reading is that God asks to make Cain face the deed, not to learn of it.",
+   "t": ["What", "What", "What", "What", "What", "What", "What"]
+  },
+  "03": {
+   "s": ["have you done", "did you do"],
+   "r": "Cain's deed, the killing of Abel.",
+   "t": ["hast thou done", "hast thou done", "hast thou done", "hast thou done", "hast thou done", "hast thou done", "have you done"]
+  },
+  "04": {
+   "s": ["the voice of", "the sound of", "the cry of"],
+   "r": "The blood is pictured as having a voice.",
+   "n": "Gesenius records the word for the voice of men crying out, in joy or in sorrow.",
+   "t": ["the voice", "the voyce", "the voice", "the voice", "the voice", "the voice", "The voice"]
+  },
+  "05": {
+   "s": ["blood", "bloods", "shed blood"],
+   "r": "Abel's blood, spilled on the ground.",
+   "n": "The noun is plural, 'bloods', and the verb 'crying out' is plural with it, not singular with 'voice'. BDB records the word used of blood as the life; a reasonable reading is that the plural means blood shed by violence.",
+   "t": ["blood", "blood", "blood", "blood", "blood", "blood", "blood"]
+  },
+  "06": {
+   "s": ["your brother's", "of your brother"],
+   "r": "Abel, named by his kinship to Cain.",
+   "n": "Literally 'the bloods of your brother'.",
+   "t": ["of thy brother’s", "of thy brothers", "of thy brother's", "of thy brother's", "of thy brother’s", "of thy brother's", "of your brother’s"]
+  },
+  "07": {
+   "s": ["is crying out", "cries out", "cries for help", "calls out"],
+   "r": "The blood calls to God for justice.",
+   "n": "Gesenius gives TO CRY OUT, especially for aid. The form is a participle, an ongoing cry; YLT keeps it, 'is crying'.",
+   "t": ["crieth", "cryeth", "crieth", "crieth", "crieth", "is crying", "cries out"]
+  },
+  "08": {
+   "s": ["to me", "unto me"],
+   "r": "God, the one the cry reaches.",
+   "t": ["unto me", "vnto me", "to me", "unto Me", "unto me", "unto Me", "to Me"]
+  },
+  "09": {
+   "s": ["from", "out of"],
+   "r": "Where the cry comes from.",
+   "t": ["from", "from", "from", "from", "from", "from", "from"]
+  },
+  "10": {
+   "s": ["the ground", "the soil", "the earth"],
+   "r": "The soil that took in Abel's blood.",
+   "n": "STEPBible's lexicon gives 'ground' first, the tilled ground that yields food. Geneva and the Douay-Rheims say 'earth'.",
+   "t": ["the ground", "the earth", "the earth", "the ground", "the ground", "the ground", "the ground"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "2": "ὁ (the): with θεός, the subject the Greek supplies.",
+   "3": "θεός (God): added by the Greek translators; the Hebrew does not name the speaker."
+  },
+  "01": {"i": [0, 1], "m": 1},
+  "02": {"i": [4], "m": 4},
+  "03": {"i": [5], "m": 5},
+  "04": {"i": [6], "m": 6, "n": "φωνή, 'voice', the word behind English 'phone'."},
+  "05": {"i": [7], "m": 7, "n": "αἵματος, 'blood', singular, where the Hebrew has the plural."},
+  "06": {"i": [8, 9, 10], "m": 9},
+  "07": {"i": [11], "m": 11, "n": "βοάω, 'cry aloud', singular, agreeing with 'voice'."},
+  "08": {"i": [12, 13], "m": 13},
+  "09": {"i": [14], "m": 14},
+  "10": {"i": [15, 16], "m": 16, "n": "γῆ, 'earth, land', where the Hebrew has its word for the soil."}
+ }
+}

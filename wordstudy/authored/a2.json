@@ -1,0 +1,85 @@
+{
+ "id": "a2",
+ "en": [
+  {"t": "The trees", "w": ["03"]}, " ",
+  {"t": "went", "w": ["02"]}, " ",
+  {"t": "in earnest", "w": ["01"]}, " ",
+  {"t": "to anoint", "w": ["04"]}, " ",
+  {"t": "a king", "w": ["06"]}, " ",
+  {"t": "over them", "w": ["05"]}, "; ",
+  {"t": "and they said", "w": ["07"]}, " ",
+  {"t": "to the olive tree", "w": ["08"]}, ", ‘",
+  {"t": "Reign", "w": ["09"]}, " ",
+  {"t": "over us", "w": ["10"]}, ".’"
+ ],
+ "words": {
+  "01": {
+   "s": ["in earnest", "indeed", "once", "going"],
+   "r": "Strengthens the verb that follows: the trees really did set out.",
+   "n": "This is the infinitive absolute of the same verb, 'going they went', a Hebrew way of stressing an action. A reasonable reading is that it stresses their resolve; the KJV, JPS and ASV turn it into 'on a time', the BSB into 'One day', and YLT into 'diligently'.",
+   "t": ["on a time", null, null, "on a time", "on a time", "diligently", "One day"]
+  },
+  "02": {
+   "s": ["went", "went out", "set out"],
+   "r": "The trees set out on their errand.",
+   "t": ["went forth", "went foorth", "went", "went forth", "went forth", "have ... gone", "set out"]
+  },
+  "03": {
+   "s": ["the trees"],
+   "r": "The trees of Jotham's fable, who want a king of their own.",
+   "t": ["The trees", "The trees", "The trees", "The trees", "The trees", "The trees", "the trees"]
+  },
+  "04": {
+   "s": ["to anoint", "to consecrate"],
+   "r": "To pour oil on a king and so set him in office.",
+   "n": "BDB describes anointing as consecration, a solemn setting apart to an office, always by oil poured on the head. The noun from this verb is מָשִׁיחַ, 'anointed (one)'.",
+   "t": ["to anoint", "to anoynt", "to anoint", "to anoint", "to anoint", "to anoint", "to anoint"]
+  },
+  "05": {
+   "s": ["over them", "for themselves"],
+   "r": "The king is to stand over the trees themselves.",
+   "n": "In the Hebrew 'over them' comes before 'a king', as YLT keeps it.",
+   "t": ["over them", "ouer them", "over them", "over them", "over them", "over them", "for themselves"]
+  },
+  "06": {
+   "s": ["a king"],
+   "r": "The office the trees want to fill.",
+   "n": "BDB lists a use of the word 'in fable', which is this passage's kind of speech.",
+   "t": ["a king", "a King", "a king", "a king", "a king", "a king", "a king"]
+  },
+  "07": {
+   "s": ["and they said", "and they told"],
+   "r": "The trees make their offer.",
+   "t": ["and they said", "and sayde", "and they said", "and they said", "and they said", "and they say", "They said"]
+  },
+  "08": {
+   "s": ["to the olive tree", "to the olive"],
+   "r": "The first tree asked, valued for its oil.",
+   "n": "Gesenius gives both 'an olive' and 'olive tree' for the word and cites this passage for it.",
+   "t": ["unto the olive tree", "vnto the oliue tree", "to the olive tree", "unto the olive-tree", "unto the olive-tree", "to the olive", "to the olive tree"]
+  },
+  "09": {
+   "s": ["reign", "be king", "rule as king"],
+   "r": "The trees ask the olive to take the throne.",
+   "n": "This is מָלַךְ, 'reign, be king'. The imperative carries an extra ending (STEPBible: paragogic he), likely lending the request urgency.",
+   "t": ["Reign thou", "Reigne thou", "Reign thou", "Reign thou", "Reign thou", "Reign thou", "Reign"]
+  },
+  "10": {
+   "s": ["over us"],
+   "r": "The trees, who would be the olive's subjects.",
+   "t": ["over us", "ouer vs", "over us", "over us", "over us", "over us", "over us"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0, "n": "πορευόμενα, 'going': the Greek keeps the Hebrew doubling, 'going, they went'."},
+  "02": {"i": [1], "m": 1},
+  "03": {"i": [2, 3], "m": 3, "n": "ξύλα, properly 'wood, timber', used here for the trees."},
+  "04": {"i": [4, 5], "m": 5, "n": "χρίω, 'anoint', the verb behind χριστός, 'anointed', the word rendered 'Christ' in the New Testament."},
+  "05": {"i": [6, 7], "m": 6, "lemma": "ἐπί", "strong": "G1909", "n": "ἐφ’ ἑαυτὰ, 'over themselves'; the brief gives no dictionary form for ἐφ’, which is ἐπί."},
+  "06": {"i": [8], "m": 8},
+  "07": {"i": [9, 10], "m": 10},
+  "08": {"i": [11, 12], "m": 12},
+  "09": {"i": [13], "m": 13, "n": "βασιλεύω, 'reign', from the same root as βασιλεύς, 'king'."},
+  "10": {"i": [14, 15], "m": 14, "lemma": "ἐπί", "strong": "G1909"}
+ }
+}

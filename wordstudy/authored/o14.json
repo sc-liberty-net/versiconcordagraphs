@@ -1,0 +1,68 @@
+{
+ "id": "o14",
+ "en": [
+  {"t": "Look", "w": ["01"]}, ", ",
+  {"t": "a king", "w": ["04"]}, " ",
+  {"t": "will reign", "w": ["03"]}, " ",
+  {"t": "in righteousness", "w": ["02"]}, ", ",
+  {"t": "and as for princes", "w": ["05"]}, ", ",
+  {"t": "they will govern", "w": ["07"]}, " ",
+  {"t": "in justice", "w": ["06"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["look", "see", "lo"],
+   "r": "Calls attention to the promise that follows.",
+   "n": "Gesenius gives 'lo! behold!'; our register renders it 'look', as for the longer word of the same meaning.",
+   "t": ["Behold", "Behold", "Behold", "Behold", "Behold", "Lo", "Behold"]
+  },
+  "02": {
+   "s": ["in righteousness", "for righteousness", "according to righteousness", "with justice"],
+   "r": "Righteousness is the rule and aim of this king's reign.",
+   "n": "Literally 'to righteousness' or 'for righteousness', as YLT has it: righteousness is what the reign serves. The brief lexicon lists 'righteousness (in government)' of judges, rulers and kings. In the Hebrew it comes first in the clause, before 'will reign'.",
+   "t": ["in righteousness", "in iustice", "in justice", "in righteousness", "in righteousness", "for righteousness", "in righteousness"]
+  },
+  "03": {
+   "s": ["will reign", "will be king", "will rule as king"],
+   "r": "A king will hold the throne.",
+   "n": "The verb made from the noun 'king', so the clause is literally 'a king will be king'. Gesenius gives 'to reign, to be king'.",
+   "t": ["shall reign", "shall reigne", "shall reign", "shall reign", "shall reign", "doth ... reign", "will reign"]
+  },
+  "04": {
+   "s": ["a king"],
+   "r": "A coming king, not named.",
+   "n": "There is no 'the': the verse promises a kind of king rather than naming one.",
+   "t": ["a king", "a King", "a king", "a king", "a king", "a king", "a king"]
+  },
+  "05": {
+   "s": ["and as for princes", "and princes", "and officials", "and rulers"],
+   "r": "The officials who govern under the king.",
+   "n": "Gesenius gives 'leader, commander' first, of soldiers, a city or a prison; BDB 'chieftain, chief, ruler, official, captain, prince'. The 'to' on the word means 'as for', which JPS and YLT keep.",
+   "t": ["and princes", "and the princes", "and princes", "and as for princes", "and princes", "As to princes", "and princes"]
+  },
+  "06": {
+   "s": ["in justice", "for justice", "according to justice", "with judgment"],
+   "r": "Justice is the rule and aim of the princes' government.",
+   "n": "Literally 'to justice' or 'for justice', matching 'for righteousness' in the first half, so that king and princes serve the same two ends.",
+   "t": ["in judgment", "in iudgement", "in judgment", "in justice", "in justice", "for judgment", "with justice"]
+  },
+  "07": {
+   "s": ["they will govern", "they will rule", "they will hold office"],
+   "r": "The princes will exercise their office.",
+   "n": "Gesenius gives 'to be prince, to hold dominion' and cites this verse; the noun 'prince' comes from this root. Our English says 'govern' to keep it apart from the verb rendered 'rule' elsewhere.",
+   "t": ["shall rule", "shall rule", "shall rule", "they shall rule", "shall rule", "they rule", "will rule"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "1": "γὰρ (for): added by the Greek translators; nothing in the Hebrew answers to it."
+  },
+  "01": {"i": [0], "m": 0},
+  "02": {"i": [3], "m": 3, "n": "δίκαιος, 'righteous': the Greek reads 'a righteous king', an adjective where the Hebrew has 'for righteousness'."},
+  "03": {"i": [4], "m": 4, "n": "βασιλεύω, 'reign', from the same root as βασιλεύς, 'king', as in the Hebrew."},
+  "04": {"i": [2], "m": 2},
+  "05": {"i": [5, 6], "m": 6, "n": "ἄρχων, 'ruler', the word our register renders 'ruler' in the New Testament."},
+  "06": {"i": [7, 8], "m": 8, "n": "μετὰ κρίσεως, 'with judgment'."},
+  "07": {"i": [9], "m": 9, "n": "ἄρχω, 'rule', the verb from which ἄρχων comes."}
+ }
+}

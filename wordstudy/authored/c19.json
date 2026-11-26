@@ -1,0 +1,110 @@
+{
+ "id": "c19",
+ "en": [
+  {"t": "And he made me pass", "w": ["01"]}, " ",
+  {"t": "by them", "w": ["02"]}, " ",
+  {"t": "all around", "w": ["03", "04"]}, "; ",
+  {"t": "and look", "w": ["05"]}, ", ",
+  {"t": "they were", "sup": "Supplied in English. The Hebrew has no verb in this clause."}, " ",
+  {"t": "very", "w": ["07"]}, " ",
+  {"t": "many", "w": ["06"]}, " ",
+  {"t": "on", "w": ["08"]}, " ",
+  {"t": "the face of", "w": ["09"]}, " ",
+  {"t": "the valley", "w": ["10"]}, "; ",
+  {"t": "and look", "w": ["11"]}, ", ",
+  {"t": "they were", "sup": "Supplied in English. The Hebrew has no verb in this clause."}, " ",
+  {"t": "very", "w": ["13"]}, " ",
+  {"t": "dry", "w": ["12"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and he made me pass", "and he led me", "and he took me"],
+   "r": "God leads Ezekiel through the field of bones.",
+   "n": "The verb 'pass over, pass by' in its causative form with 'me' attached: literally 'he caused me to pass'. Geneva, the Douay-Rheims and the BSB say 'led me'.",
+   "t": ["And caused me to pass", "And he led me", "And he led me", "and He caused me to pass", "And he caused me to pass", "and He causeth me to pass", "He led me"]
+  },
+  "02": {
+   "s": ["by them", "among them", "over them", "past them"],
+   "r": "The bones Ezekiel is led past and among.",
+   "n": "The preposition usually means 'upon, over'; with a verb of passing it can mean by or over. YLT keeps both, 'over by them'.",
+   "t": ["by them", "by them", "through them", "by them", "by them", "over by them", "among them"]
+  },
+  "03": {
+   "s": ["around", "round about", "in a circuit"],
+   "r": "Ezekiel is taken round on every side of the bones.",
+   "n": "Gesenius gives the noun 'circuit', used as an adverb 'around', and notes that doubled it means 'round about'. Here it is doubled, so our English takes the two words together.",
+   "t": ["round about", "round about", "about", "round about", "round about", "round about", "around"]
+  },
+  "04": {
+   "s": ["all around", "on every side", "round about"],
+   "r": "The repetition stresses that he saw them from every side.",
+   "n": "The same word as before, repeated. The Douay-Rheims renders the pair 'about ... on every side'.",
+   "t": [null, null, "on every side", null, null, "all", "all"]
+  },
+  "05": {
+   "s": ["and look", "and see", "and there"],
+   "r": "Calls attention to what Ezekiel saw.",
+   "n": "BDB notes this particle is very frequent in narrative after verbs of seeing, making the story vivid and letting the reader share the speaker's surprise.",
+   "t": ["and, behold", "and beholde", "now", "and, behold", "and, behold", "and lo", "and I saw"]
+  },
+  "06": {
+   "s": ["many", "numerous", "a great number"],
+   "r": "The bones, many in number.",
+   "n": "Feminine plural, agreeing with the bones of the verse before; the BSB supplies the word 'bones'.",
+   "t": ["many", "many", "many", "many", "many", "many", "many bones"]
+  },
+  "07": {
+   "s": ["very", "exceedingly", "greatly"],
+   "r": "Stresses how many the bones are.",
+   "t": ["very", "very", "very", "very", "very", "very", "a great"]
+  },
+  "08": {
+   "s": ["on", "upon", "over"],
+   "r": "Where the bones lie.",
+   "t": ["in", "in", "upon", "in", "in", "on", "on"]
+  },
+  "09": {
+   "s": ["the face of", "the surface of", "the floor of"],
+   "r": "The open surface of the valley floor.",
+   "n": "Literally 'the face of', the Hebrew idiom for a surface. Several translations fold it into 'the open valley'.",
+   "t": [null, null, "the face of", null, null, "the face of", "the floor of"]
+  },
+  "10": {
+   "s": ["the valley", "the plain", "the broad valley"],
+   "r": "The broad valley where the bones lie.",
+   "n": "Gesenius gives 'a valley' and, more often, 'a plain country, widely extended plain', and cites this chapter for it. Geneva says 'fielde' and the Douay-Rheims 'plain'.",
+   "t": ["the open valley", "the open fielde", "the plain", "the open valley", "the open valley", "the valley", "the valley"]
+  },
+  "11": {
+   "s": ["and look", "and see", "and indeed"],
+   "r": "Calls attention to a second thing Ezekiel saw.",
+   "t": ["and, lo", "and lo", null, "and, lo", "and, lo", "and lo", "and indeed"]
+  },
+  "12": {
+   "s": ["dry", "dried out", "parched"],
+   "r": "Long dead, with no moisture or life left in them.",
+   "n": "Feminine plural, again agreeing with the bones.",
+   "t": ["dry", "drie", "dry", "dry", "dry", "dry", "dry"]
+  },
+  "13": {
+   "s": ["very", "exceedingly", "utterly"],
+   "r": "Stresses how dry the bones are.",
+   "n": "The same word as 'very' earlier, closing the verse in the Hebrew: 'dry, very'.",
+   "t": ["very", "very", "exceeding", "very", "very", "very", "very"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1, 2], "m": 1, "n": "περιάγω, 'lead around'."},
+  "02": {"i": [3, 4], "m": 3},
+  "03": {"i": [5], "m": 5, "n": "κυκλόθεν, 'from all around'."},
+  "04": {"i": [6], "m": 6, "n": "κύκλῳ, 'in a circle': the Greek renders the doubled Hebrew with two different words."},
+  "05": {"i": [7, 8], "m": 8},
+  "06": {"i": [9], "m": 9},
+  "07": {"i": [10], "m": 10},
+  "08": {"i": [11], "m": 11},
+  "09": {"i": [12], "m": 12},
+  "10": {"i": [13, 14], "m": 14, "n": "πεδίον, 'plain', the Greek word Gesenius gives for this Hebrew word."},
+  "12": {"i": [15], "m": 15},
+  "13": {"i": [16], "m": 16}
+ }
+}

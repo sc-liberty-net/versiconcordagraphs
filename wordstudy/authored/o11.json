@@ -1,0 +1,155 @@
+{
+ "id": "o11",
+ "en": [
+  {"t": "He has told", "w": ["01"]}, " ",
+  {"t": "you", "w": ["02"]}, ", ",
+  {"t": "O man", "w": ["03"]}, ", ",
+  {"t": "what", "w": ["04"]}, " is ",
+  {"t": "good", "w": ["05"]}, "; ",
+  {"t": "and what", "w": ["06"]}, " is ",
+  {"t": "the LORD", "w": ["07"]}, " ",
+  {"t": "requiring", "w": ["08"]}, " ",
+  {"t": "of you", "w": ["09"]}, ", ",
+  {"t": "except", "w": ["11", "10"]}, " ",
+  {"t": "to do", "w": ["12"]}, " ",
+  {"t": "justice", "w": ["13"]}, ", ",
+  {"t": "and to love", "w": ["14"]}, " ",
+  {"t": "kindness", "w": ["15"]}, ", ",
+  {"t": "and humbly", "w": ["16"]}, " ",
+  {"t": "to walk", "w": ["17"]}, " ",
+  {"t": "with", "w": ["18"]}, " ",
+  {"t": "your God", "w": ["19"]}, "?"
+ ],
+ "words": {
+  "01": {
+   "s": ["he has told", "he has shown", "he has declared", "it has been told"],
+   "r": "God has already made known what is good; nothing new is needed.",
+   "n": "Gesenius gives the sense 'to bring to the light', hence 'to shew, to tell'. The subject is unstated; a reasonable reading is God, as most translations take it, though JPS makes it impersonal, 'It hath been told'.",
+   "t": ["He hath shewed", "He hath shewed", "I will shew", "It hath been told", "He hath showed", "He hath declared", "He has shown"]
+  },
+  "02": {
+   "s": ["you", "to you"],
+   "r": "The hearer, addressed as one person.",
+   "t": ["thee", "thee", "thee", "thee", "thee", "to thee", "you"]
+  },
+  "03": {
+   "s": ["O man", "O mortal", "O human"],
+   "r": "Any human being, not only an Israelite.",
+   "n": "The word is the general one for a human being or mankind, which the brief lexicon says is its far more frequent sense. STEPBible glosses it 'O humankind'.",
+   "t": ["O man", "O man", "O man", "O man", "O man", "O man", "O man"]
+  },
+  "04": {
+   "s": ["what"],
+   "r": "Introduces the thing that is good.",
+   "t": ["what", "what", "what", "what", "what", "what", "what"]
+  },
+  "05": {
+   "s": ["good", "right", "pleasing"],
+   "r": "What is good in the moral sense, what God approves.",
+   "n": "Gesenius lists the moral sense 'good, kind, upright' beside the physical one. The 'is' is supplied in English; Hebrew needs no verb here.",
+   "t": ["is good", "is good", "is good", "is good", "is good", "is good", "is good"]
+  },
+  "06": {
+   "s": ["and what", "yes, what"],
+   "r": "Opens the second question, about what the LORD asks.",
+   "t": ["and what", "and what", "and what", "and what", "and what", "Yea, what", "And what"]
+  },
+  "07": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God, who makes the demand.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "08": {
+   "s": ["requiring", "seeking", "asking", "demanding"],
+   "r": "What the LORD looks for and asks of a person.",
+   "n": "A participle, 'is requiring', which YLT keeps. BDB lists 'seek, with idea of demanding, require'; Gesenius gives the root picture as treading or beating a path.",
+   "t": ["doth ... require", "requireth", "requireth", "doth require", "doth ... require", "is ... requiring", "does ... require"]
+  },
+  "09": {
+   "s": ["of you", "from you"],
+   "r": "The demand is made of the hearer.",
+   "n": "Literally 'from you'.",
+   "t": ["of thee", "of thee", "of thee", "of thee", "of thee", "of thee", "of you"]
+  },
+  "10": {
+   "s": ["but", "that"],
+   "r": "The first part of the two-word phrase 'except'.",
+   "n": "On its own this particle usually means 'that' or 'for'; joined with the next word it makes one phrase, 'except, but only'.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "11": {
+   "s": ["except", "but", "only", "nothing but"],
+   "r": "Nothing more is asked than the three things that follow.",
+   "n": "With the word before it the phrase means 'except if, but if', as the brief lexicon records. JPS says 'only', Geneva 'surely'.",
+   "t": ["but", "surely", "Verily", "only", "but", "Except", "but"]
+  },
+  "12": {
+   "s": ["to do", "to practise", "to act"],
+   "r": "To carry out, to put into practice.",
+   "t": ["to do", "to doe", "to do", "to do", "to do", "to do", "to act"]
+  },
+  "13": {
+   "s": ["justice", "judgment", "what is right"],
+   "r": "Fair and right dealing, especially toward the weak.",
+   "n": "The noun for judgment and justice. The KJV and others turn the phrase into an adverb, 'to do justly'; the Douay-Rheims and YLT keep the noun, 'judgment'.",
+   "t": ["justly", "iustly", "judgment", "justly", "justly", "judgment", "justly"]
+  },
+  "14": {
+   "s": ["and to love", "and to cherish"],
+   "r": "To hold kindness dear, not only to practise it.",
+   "t": ["and to love", "and to loue", "and to love", "and to love", "and to love", "and love", "to love"]
+  },
+  "15": {
+   "s": ["kindness", "steadfast love", "mercy", "loyalty"],
+   "r": "Faithful kindness shown to others, especially the lowly and needy.",
+   "n": "BDB gives 'goodness, kindness', of men towards men in doing favours, especially to the lowly, needy and miserable. STEPBible glosses it 'covenant loyalty'. The KJV's 'mercy' likely follows the Greek ἔλεος.",
+   "t": ["mercy", "mercie", "mercy", "mercy", "kindness", "kindness", "mercy"]
+  },
+  "16": {
+   "s": ["and humbly", "and modestly", "and lowly"],
+   "r": "Walking with God without pride.",
+   "n": "Gesenius records this form only here, 'to act submissively, modestly', from a root meaning 'to be lowly, submissive, modest'. It comes before 'to walk' in the Hebrew, as in YLT; Geneva makes it a separate act, 'to humble thy selfe'.",
+   "t": ["humbly", "and to humble thy selfe", "solicitous", "humbly", "humbly", "And lowly", "humbly"]
+  },
+  "17": {
+   "s": ["to walk", "to go", "to live"],
+   "r": "To go through life, here in company with God.",
+   "n": "Walking is a common figure for a way of life; the brief lexicon lists 'manner of life' among the verb's senses.",
+   "t": ["and to walk", "to walke", "and to walk", "and to walk", "and to walk", "to walk", "and to walk"]
+  },
+  "18": {
+   "s": ["with", "together with"],
+   "r": "In company with God.",
+   "t": ["with", "with", "with", "with", "with", "with", "with"]
+  },
+  "19": {
+   "s": ["your God"],
+   "r": "The God of the one addressed.",
+   "t": ["thy God", "thy God", "thy God", "thy G-d", "thy God", "thy God", "your God"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "0": "εἰ (if, whether): added by the Greek translators, making the first clause a question, 'has it been told you?'.",
+   "26": "Κυρίου (Lord): added by the Greek translators, 'with the Lord your God'; the Hebrew has only 'your God'."
+  },
+  "01": {"i": [1], "m": 1, "lemma": "ἀναγγέλλω", "strong": "G0312", "n": "ἀνηγγέλη, 'it was announced', a passive: the Greek makes the clause impersonal, as JPS does."},
+  "02": {"i": [2], "m": 2},
+  "03": {"i": [3], "m": 3},
+  "04": {"i": [4], "m": 4},
+  "05": {"i": [5], "m": 5, "n": "καλός, 'good, fine'."},
+  "06": {"i": [6, 7], "m": 7, "lemma": "ἤ", "n": "ἢ τί, 'or what'."},
+  "07": {"i": [8], "m": 8, "n": "The Greek translators wrote κύριος, 'Lord', for the divine name."},
+  "08": {"i": [9], "m": 9, "n": "ἐκζητέω, 'seek out, demand'."},
+  "09": {"i": [10, 11], "m": 10},
+  "11": {"i": [12, 13], "m": 12, "n": "ἀλλʼ ἢ, 'but only', for the Hebrew two-word 'except'."},
+  "12": {"i": [14, 15], "m": 15},
+  "13": {"i": [16], "m": 16, "n": "κρίμα, 'judgment, decision'."},
+  "14": {"i": [17, 18], "m": 18, "n": "ἀγαπάω, the verb 'love' used throughout the New Testament."},
+  "15": {"i": [19], "m": 19, "n": "ἔλεος, 'mercy, pity': the Greek narrows the Hebrew word toward mercy."},
+  "16": {"i": [20, 21, 22], "m": 21, "lemma": "ἕτοιμος", "strong": "G2092", "n": "ἕτοιμον εἶναι, 'to be ready': the Greek reads 'ready to walk with the Lord your God' where the Hebrew has 'humbly'."},
+  "17": {"i": [23, 24], "m": 24},
+  "18": {"i": [25], "m": 25},
+  "19": {"i": [27, 28], "m": 27}
+ }
+}

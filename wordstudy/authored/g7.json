@@ -1,0 +1,151 @@
+{
+ "id": "g7",
+ "en": [
+  {"t": "And it was", "w": ["01"]}, " ",
+  {"t": "in that night", "w": ["02", "03"]}, ", and ",
+  {"t": "the angel of", "w": ["05"]}, " ",
+  {"t": "the LORD", "w": ["06"]}, " ",
+  {"t": "went out", "w": ["04"]}, ", ",
+  {"t": "and struck", "w": ["07"]}, " ",
+  {"t": "in the camp of", "w": ["08"]}, " ",
+  {"t": "Assyria", "w": ["09"]}, " ",
+  {"t": "a hundred", "w": ["10"]}, " ",
+  {"t": "eighty", "w": ["11"]}, " ",
+  {"t": "and five", "w": ["12"]}, " ",
+  {"t": "thousand", "w": ["13"]}, ". ",
+  {"t": "And they rose early", "w": ["14"]}, " ",
+  {"t": "in the morning", "w": ["15"]}, ", ",
+  {"t": "and look", "w": ["16"]}, ", ",
+  {"t": "all of them", "w": ["17"]}, " ",
+  {"t": "were", "sup": "Supplied in English. The Hebrew has no verb here."}, " ",
+  {"t": "dead", "w": ["19"]}, " ",
+  {"t": "corpses", "w": ["18"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and it was", "and it came to pass", "and it happened"],
+   "r": "Opens the account of what happened that night.",
+   "t": ["And it came to pass", "And", "And it came to pass", "And it came to pass", "And it came to pass", "And it cometh to pass", "And"]
+  },
+  "02": {
+   "s": ["in the night", "by night", "during the night"],
+   "r": "The night on which the camp was struck.",
+   "n": "The preposition 'in' and the article are prefixes on the word; 'that' is the next word.",
+   "t": ["night", "night", "night", "night", "night", "in ... night", "night"]
+  },
+  "03": {
+   "s": ["that", "that very", "the same"],
+   "r": "Points to that one particular night.",
+   "n": "The pronoun 'he, it' with the article, which makes it 'that'.",
+   "t": ["that", "the same", "that", "that", "that", "that", "that very"]
+  },
+  "04": {
+   "s": ["went out", "went forth", "came out"],
+   "r": "The angel goes out on his errand.",
+   "n": "The 'and' before 'the angel' in our English is the prefix on this verb, the form Hebrew uses to carry a story forward. English puts the subject first, so the verb follows 'the angel of the LORD'.",
+   "t": ["went out", "went out", "came", "went forth", "went forth", "goeth out", "went out"]
+  },
+  "05": {
+   "s": ["the angel of", "the messenger of", "an angel of"],
+   "r": "The messenger sent by the LORD to act.",
+   "n": "The word means 'one sent, a messenger'; Gesenius gives 'a messenger of God, an angel' as a sense and lists the fuller phrase 'angel of the LORD'. YLT keeps 'messenger'.",
+   "t": ["the angel of", "the Angell of", "an angel of", "the angel of", "the angel of", "a messenger of", "the angel of"]
+  },
+  "06": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God, who sends the angel.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "07": {
+   "s": ["and struck", "and struck down", "and killed", "and smote"],
+   "r": "The angel kills the soldiers in the camp.",
+   "n": "BDB separates a single non-fatal blow from striking fatally; here, as the corpses show, the blow is fatal. The 'and' is a prefix on the verb.",
+   "t": ["and smote", "and smote", "and slew", "and smote", "and smote", "and smiteth", "and struck down"]
+  },
+  "08": {
+   "s": ["in the camp of", "in the army camp of", "in the army of"],
+   "r": "The encampment of the besieging army.",
+   "n": "Gesenius gives 'a camp' of soldiers, and also 'an army' itself.",
+   "t": ["in the camp of", "in the campe of", "in the camp of", "in the camp of", "in the camp of", "in the camp of", "in the camp of"]
+  },
+  "09": {
+   "s": ["Assyria", "Asshur", "the Assyrians"],
+   "r": "The empire whose army is besieging the city.",
+   "n": "The Hebrew is the name Asshur, which Gesenius records used both for the land, Assyria, and for the Assyrians. Geneva and YLT keep 'Asshur'.",
+   "t": ["the Assyrians", "Asshur", "the Assyrians", "the Assyrians", "the Assyrians", "Asshur", "the Assyrians"]
+  },
+  "10": {
+   "s": ["a hundred", "one hundred"],
+   "r": "The first part of the number killed: 185,000 in all.",
+   "n": "The Hebrew gives the number in parts, 'a hundred eighty and five thousand', as YLT keeps it. The BSB writes it in figures.",
+   "t": ["an hundred", "an hundreth", "a hundred", "a hundred", "a hundred", "a hundred", "185,000"]
+  },
+  "11": {
+   "s": ["eighty", "fourscore"],
+   "r": "Part of the number killed.",
+   "t": ["fourscore", "foure score", "eighty", "fourscore", "fourscore", "eighty", null]
+  },
+  "12": {
+   "s": ["and five", "five"],
+   "r": "Part of the number killed.",
+   "t": ["and five", "and fiue", "five", "and five", "and five", "and five", null]
+  },
+  "13": {
+   "s": ["thousand"],
+   "r": "Multiplies the number into thousands.",
+   "n": "The brief lexicon also gives a second sense, a company of men under one leader; here it is the number.",
+   "t": ["thousand", "thousande", "thousand", "thousand", "thousand", "thousand", null]
+  },
+  "14": {
+   "s": ["and they rose early", "and they got up early", "and men rose early"],
+   "r": "The survivors get up at daybreak.",
+   "n": "The verb means 'to rise early in the morning'; the subject is unstated, and JPS and ASV supply 'men'. A reasonable reading is that it means those left alive.",
+   "t": ["they arose early", "they rose earely", "he arose early", "men arose early", "men arose early", "they rise early", "the people got up"]
+  },
+  "15": {
+   "s": ["in the morning", "at daybreak", "the next morning"],
+   "r": "At dawn after the night of the killing.",
+   "t": ["in the morning", "in the morning", "in the morning", "in the morning", "in the morning", "in the morning", "the next morning"]
+  },
+  "16": {
+   "s": ["and look", "and there", "and see"],
+   "r": "Draws the reader into the sight that met them.",
+   "n": "BDB notes this particle is very frequent in narrative, making the story vivid and letting the reader enter into the surprise of those who see it.",
+   "t": ["behold", "behold", "he saw", "behold", "behold", "and lo", "there"]
+  },
+  "17": {
+   "s": ["all of them", "every one of them", "they all"],
+   "r": "Every one of the soldiers struck.",
+   "t": ["all", "all", "all", "all", "these ... all", "all of them", "all"]
+  },
+  "18": {
+   "s": ["corpses", "bodies", "carcasses"],
+   "r": "Dead bodies lying in the camp.",
+   "n": "Gesenius gives 'a carcase, dead body', of men or beasts. Adding 'dead' to it, as here, stresses that nothing was left alive.",
+   "t": ["corpses", "corpses", "the bodies", "corpses", "bodies", "corpses", "bodies"]
+  },
+  "19": {
+   "s": ["dead", "lifeless"],
+   "r": "They had died in the night.",
+   "n": "A participle of the verb 'to die'. In the Hebrew it follows 'corpses'.",
+   "t": ["dead", "dead", "of the dead", "dead", "dead", "dead", "dead"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 1, "lemma": "γίνομαι", "strong": "G1096", "n": "ἐγένετο, 'it happened', from γίνομαι; the brief leaves the dictionary form blank."},
+  "02": {"i": [2], "m": 2},
+  "04": {"i": [3, 4], "m": 4},
+  "05": {"i": [5], "m": 5, "n": "ἄγγελος, 'messenger, angel', the word behind 'angel'."},
+  "06": {"i": [6], "m": 6},
+  "07": {"i": [7, 8], "m": 8},
+  "08": {"i": [9, 10, 11], "m": 11},
+  "09": {"i": [12, 13], "m": 13},
+  "10": {"i": [14], "m": 14},
+  "11": {"i": [15], "m": 15, "n": "The Greek in the brief is damaged here: ὀγδοή is a broken word, and its dictionary form is ὀγδοήκοντα, 'eighty'. Nothing follows for 'and five thousand', and there is nothing for 'that' or 'all of them'; those Hebrew words are left unpaired."},
+  "14": {"i": [16, 17], "m": 17, "lemma": "ὀρθρίζω", "strong": "G3719", "n": "ὤρθρισαν, 'they rose early', from ὀρθρίζω; the brief leaves the dictionary form blank."},
+  "15": {"i": [18, 19], "m": 19},
+  "16": {"i": [20, 21], "m": 21},
+  "18": {"i": [22], "m": 22, "n": "σώματα, 'bodies'."},
+  "19": {"i": [23], "m": 23}
+ }
+}

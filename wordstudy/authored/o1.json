@@ -1,0 +1,151 @@
+{
+ "id": "o1",
+ "en": [
+  {"t": "And again", "w": ["01"]}, " ",
+  {"t": "I", "w": ["02"]}, " ",
+  {"t": "saw", "w": ["03"]}, " ",
+  {"t": "all", "w": ["05", "04"]}, " ",
+  {"t": "the oppressions", "w": ["06"]}, " ",
+  {"t": "that", "w": ["07"]}, " ",
+  {"t": "are done", "w": ["08"]}, " ",
+  {"t": "under", "w": ["09"]}, " ",
+  {"t": "the sun", "w": ["10"]}, ", ",
+  {"t": "and look", "w": ["11"]}, ", ",
+  {"t": "the tears of", "w": ["12"]}, " ",
+  {"t": "the oppressed", "w": ["13"]}, ", ",
+  {"t": "and they had no", "w": ["14", "15"]}, " ",
+  {"t": "comforter", "w": ["16"]}, "; ",
+  {"t": "and from the hand of", "w": ["17"]}, " ",
+  {"t": "their oppressors", "w": ["18"]}, " ",
+  {"t": "was", "sup": "Supplied in English. The Hebrew has no verb in this clause."}, " ",
+  {"t": "power", "w": ["19"]}, ", ",
+  {"t": "and they had no", "w": ["20", "21"]}, " ",
+  {"t": "comforter", "w": ["22"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and again", "and I turned", "and I returned", "once more"],
+   "r": "The Teacher turns once more to look at life under the sun.",
+   "n": "The verb means 'to turn back, return'. STEPBible tags this use 'again', the verb standing beside a second verb to mean 'do again', so our English renders it 'again'; most translations keep 'I returned' or 'I turned'.",
+   "t": ["So I returned", "So I turned", "I turned myself", "But I returned", "Then I returned", "And I have turned", "Again"]
+  },
+  "02": {
+   "s": ["I", "I myself"],
+   "r": "The Teacher himself, the one who looks.",
+   "n": "The pronoun is written out after a verb that already says 'I'. Gesenius lists this verse among those where the pronoun is added in this way, a habit of the later books.",
+   "t": [null, null, null, null, null, null, "I"]
+  },
+  "03": {
+   "s": ["saw", "considered", "looked at", "observed"],
+   "r": "He looks closely at what goes on in the world.",
+   "n": "The 'and' on this verb is the prefix Hebrew uses to carry a story forward; with 'And again' before it, English needs no second 'and'. STEPBible's lexicon lists 'consider' among the senses, the KJV's choice.",
+   "t": ["considered", "considered", "saw", "considered", "saw", "I see", "I considered"]
+  },
+  "04": {
+   "s": ["(object marker)"],
+   "r": "Marks what follows as the object of 'saw'. English has no word for it.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "05": {
+   "s": ["all", "every"],
+   "r": "Every kind of oppression, not a few cases.",
+   "t": ["all", "all", null, "all", "all", "all", "all"]
+  },
+  "06": {
+   "s": ["the oppressions", "the acts of oppression", "the injustices", "the extortions"],
+   "r": "Acts of oppression: wrongs done by the strong to the weak.",
+   "n": "Gesenius gives 'oppressions, injuries' and cites this verse; BDB gives 'oppression, extortion'. The same Hebrew letters stand again two words later, there read as 'the oppressed'.",
+   "t": ["the oppressions", "the oppressions", "the oppressions", "the oppressions", "the oppressions", "the oppressions", "the oppression"]
+  },
+  "07": {
+   "s": ["that", "which"],
+   "r": "Introduces where and how the oppressions happen.",
+   "t": ["that", "that", "that", "that", "that", "that", null]
+  },
+  "08": {
+   "s": ["are done", "are being done", "are committed", "take place"],
+   "r": "The oppressions are going on, being carried out.",
+   "n": "A passive participle, 'being done': the Teacher sees them as ongoing.",
+   "t": ["are done", "are wrought", "are done", "are done", "are done", "are done", "taking place"]
+  },
+  "09": {
+   "s": ["under", "beneath"],
+   "r": "Everywhere beneath the sun, that is, in this world.",
+   "t": ["under", "vnder", "under", "under", "under", "under", "under"]
+  },
+  "10": {
+   "s": ["the sun"],
+   "r": "'Under the sun' is the Teacher's phrase for life in this world.",
+   "t": ["the sun", "the sunne", "the sun", "the sun", "the sun", "the sun", "the sun"]
+  },
+  "11": {
+   "s": ["and look", "and see", "and there"],
+   "r": "Draws the reader to look with him at what he found.",
+   "n": "BDB notes this word is frequent after verbs of seeing, making the narrative vivid and letting the reader share the speaker's surprise.",
+   "t": ["and behold", "and beholde", null, "and behold", "and, behold", "and lo", "I saw"]
+  },
+  "12": {
+   "s": ["the tears of", "the weeping of"],
+   "r": "The grief of those who suffer the oppression.",
+   "n": "The Hebrew is singular, 'the tear of', used as a collective; Gesenius notes the word is commonly collective, 'tears'. YLT keeps the singular.",
+   "t": ["the tears", "the teares", "the tears", "the tears", "the tears", "the tear", "the tears"]
+  },
+  "13": {
+   "s": ["the oppressed", "the wronged", "the victims"],
+   "r": "Those who suffer the oppression.",
+   "n": "STEPBible reads this form as a passive participle, 'oppressed', from the same root as 'the oppressions' earlier. The Douay-Rheims has 'the innocent'.",
+   "t": ["of such as were oppressed", "of the oppressed", "of the innocent", "of such as were oppressed", "of such as were oppressed", "of the oppressed", "of the oppressed"]
+  },
+  "14": {
+   "s": ["and there was no", "and none", "and they had no"],
+   "r": "No one at all stands with them.",
+   "n": "Gesenius explains the word as properly a noun, 'nothing, emptiness', and so 'is not, was not'. With 'to them' it means 'they have no'.",
+   "t": ["and ... no", "and none", "and ... no", "and ... no", "and ... no", "and ... no", "and ... no"]
+  },
+  "15": {
+   "s": ["to them", "for them"],
+   "r": "The oppressed, who have no one to comfort them.",
+   "t": ["they had", "them", "they had", "they had", "they had", "they have", "they had"]
+  },
+  "16": {
+   "s": ["comforter", "one to comfort", "consoler"],
+   "r": "Someone to console them and take up their cause.",
+   "n": "A participle, 'one who comforts'. Gesenius derives the root from a sense 'to pant, to groan', from which come grieving, pitying, and comforting.",
+   "t": ["comforter", "comforteth", "comforter", "comforter", "comforter", "comforter", "comforter"]
+  },
+  "17": {
+   "s": ["and from the hand of", "and on the side of", "and in the hands of"],
+   "r": "The power that comes from the oppressors.",
+   "n": "Literally 'and from the hand of', the hand standing for power, as STEPBible's lexicon records. A reasonable reading is that the force comes from their side, as the KJV's 'on the side of' puts it.",
+   "t": ["and on the side of", "of the hand of", null, "and on the side of", "and on the side of", "and at the hand of", "in the hands of"]
+  },
+  "18": {
+   "s": ["their oppressors", "those who oppress them", "the ones who wrong them"],
+   "r": "Those who treat the weak unjustly and violently.",
+   "n": "Gesenius gives 'to oppress, to act towards, or treat any one unjustly or violently', and cites this verse for the needy and helpless. The word is a participle, 'those oppressing them'.",
+   "t": ["their oppressors", "them that oppresse them", null, "their oppressors", "their oppressors", "their oppressors", "their oppressors"]
+  },
+  "19": {
+   "s": ["power", "force", "violence", "strength"],
+   "r": "The oppressors have the power, and use it as force.",
+   "n": "Gesenius gives 'strength, power, might', and notes this word is used in a bad sense of violence in this verse.",
+   "t": ["power", "the strength", "violence", "power", "power", "power", "the power"]
+  },
+  "20": {
+   "s": ["and there was no", "and none", "and they had no"],
+   "r": "Repeats the first lament: still no one stands with them.",
+   "n": "The same words as before, repeated. A reasonable reading is that the second time it stresses that no one comforts them even against such power.",
+   "t": ["but ... no", "and none", null, "but ... no", "but ... no", "and ... no", "and there was no"]
+  },
+  "21": {
+   "s": ["to them", "for them"],
+   "r": "The oppressed, again without a comforter.",
+   "t": ["they had", "them", null, "they had", "they had", "they have", null]
+  },
+  "22": {
+   "s": ["comforter", "one to comfort", "consoler"],
+   "r": "The same lack as before: no one to console them.",
+   "t": ["comforter", "comforteth", null, "comforter", "comforter", "comforter", "comforter"]
+  }
+ }
+}

@@ -1,0 +1,105 @@
+{
+ "id": "c21",
+ "en": [
+  {"t": "And", "w": ["01"]}, " ",
+  {"t": "the sons of", "w": ["02"]}, " ",
+  {"t": "Zedekiah", "w": ["03"]}, " ",
+  {"t": "they slaughtered", "w": ["04"]}, " ",
+  {"t": "before his eyes", "w": ["05"]}, ", ",
+  {"t": "and", "w": ["06"]}, " ",
+  {"t": "the eyes of", "w": ["07"]}, " ",
+  {"t": "Zedekiah", "w": ["08"]}, " ",
+  {"t": "he blinded", "w": ["09"]}, ", ",
+  {"t": "and he bound him", "w": ["10"]}, " ",
+  {"t": "with bronze fetters", "w": ["11"]}, ", ",
+  {"t": "and he brought him to", "w": ["12"]}, " ",
+  {"t": "Babylon", "w": ["13"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and", "then"],
+   "r": "Joins this act to the capture told before it.",
+   "n": "The 'and' carries a marker of the direct object, which English does not translate. Its place at the front shows the Hebrew puts the sons first, before the verb.",
+   "t": ["And", "And", "And", "And", "And", "And", "And"]
+  },
+  "02": {
+   "s": ["the sons of", "the children of"],
+   "r": "Zedekiah's sons, his heirs to the throne.",
+   "n": "A reasonable reading is that killing the sons ends Zedekiah's line as well as punishing him.",
+   "t": ["the sons of", "the sonnes of", "the sons of", "the sons of", "the sons of", "the sons of", "the sons of"]
+  },
+  "03": {
+   "s": ["Zedekiah"],
+   "r": "The last king of Judah, captured in his flight from Jerusalem.",
+   "n": "Gesenius gives the name's meaning as 'justice of the LORD' and records that it was given him by Nebuchadnezzar instead of his former name. The Douay-Rheims spells it 'Sedecias'.",
+   "t": ["Zedekiah", "Zedekiah", "Sedecias", "Zedekiah", "Zedekiah", "Zedekiah", "Zedekiah"]
+  },
+  "04": {
+   "s": ["they slaughtered", "they slew", "they killed"],
+   "r": "The Babylonians put the sons to death.",
+   "n": "The verb is the one used for slaughtering animals and sacrifices. Gesenius gives that first and lists 'to kill (persons)' as a second sense, citing this verse. YLT and the BSB keep 'slaughter'.",
+   "t": ["they slew", "they slew", "he slew", "they slew", "they slew", "they have slaughtered", "they slaughtered"]
+  },
+  "05": {
+   "s": ["before his eyes", "in his sight", "in front of him"],
+   "r": "Zedekiah is made to watch his sons die.",
+   "n": "Literally 'to his eyes'. The Douay-Rheims has 'before his face'.",
+   "t": ["before his eyes", "before his eyes", "before his face", "before his eyes", "before his eyes", "before his eyes", "before his eyes"]
+  },
+  "06": {
+   "s": ["and", "then"],
+   "r": "Joins the next act of cruelty.",
+   "n": "Again 'and' with the object marker; the eyes come before the verb.",
+   "t": ["and", "and", "and", "and", "and", "and", "Then"]
+  },
+  "07": {
+   "s": ["the eyes of", "the sight of"],
+   "r": "Zedekiah's eyes, the last thing they saw being his sons' death.",
+   "t": ["the eyes of", "the eyes of", "his eyes", "the eyes of", "the eyes of", "the eyes of", "his eyes"]
+  },
+  "08": {
+   "s": ["Zedekiah"],
+   "r": "The king himself, named again.",
+   "t": ["Zedekiah", "Zedekiah", null, "Zedekiah", "Zedekiah", "Zedekiah", null]
+  },
+  "09": {
+   "s": ["he blinded", "he put out", "he made blind"],
+   "r": "Zedekiah is blinded after watching his sons die.",
+   "n": "Gesenius gives 'to blind, to make blind' and cites this verse. The verb is singular, likely the king of Babylon himself, though the translations mostly keep 'they'.",
+   "t": ["put out", "put out", "he put out", "put out", "put out", "he hath blinded", "they put out"]
+  },
+  "10": {
+   "s": ["and he bound him", "and he put him in chains"],
+   "r": "Zedekiah is chained as a prisoner.",
+   "t": ["and bound him", "and bounde him", "and bound him", "and bound him", "and bound him", "and bindeth him", "bound him"]
+  },
+  "11": {
+   "s": ["with bronze fetters", "with fetters of bronze", "with chains", "with shackles"],
+   "r": "Bronze chains for his feet, the mark of a captive.",
+   "n": "The word is 'bronze' (Gesenius: 'brass', i.e. copper), here in the dual form, a pair; the brief's lexicon lists 'fetters (of copper or bronze)' as a sense. The KJV's 'brass' is the older English word for the same metal.",
+   "t": ["with fetters of brass", "in chaines", "with chains", "in fetters", "in fetters", "with brazen fetters", "with bronze shackles"]
+  },
+  "12": {
+   "s": ["and he brought him to", "and he took him to", "and he carried him to"],
+   "r": "Zedekiah is taken away into exile.",
+   "n": "The verb 'come' in its causative form, 'he made him come'. Babylon follows with no preposition, the Hebrew way of marking where to; our English puts 'to' with the verb.",
+   "t": ["and carried him to", "and caried him to", "and brought him to", "and carried him to", "and carried him to", "and they bring him to", "and took him to"]
+  },
+  "13": {
+   "s": ["Babylon", "Babel"],
+   "r": "The capital of the empire that conquered Judah.",
+   "n": "Gesenius explains the name as 'confusion'. Geneva keeps the Hebrew form 'Babel'.",
+   "t": ["Babylon", "Babel", "Babylon", "Babylon", "Babylon", "Babylon", "Babylon"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 0},
+  "02": {"i": [2], "m": 2},
+  "03": {"i": [3], "m": 3, "n": "The brief prints only κίου, likely the end of the Greek form of Zedekiah. The Greek as given lacks 'they slaughtered before his eyes, and the eyes of Zedekiah', so 'sons' runs straight on to 'he blinded'."},
+  "09": {"i": [4], "m": 4, "n": "ἐκτυφλόω, 'blind utterly', marked loose in the brief."},
+  "10": {"i": [5, 6, 7], "m": 6, "lemma": "δέω", "strong": "G1210", "n": "ἔδησεν, 'he bound'; the brief gives no dictionary form."},
+  "11": {"i": [8, 9], "m": 9, "n": "πέδη, 'fetter': the Greek does not say the fetters are bronze."},
+  "12": {"i": [10, 11], "m": 11, "n": "ἄγω, 'lead, bring'."},
+  "13": {"i": [12, 13], "m": 13}
+ }
+}

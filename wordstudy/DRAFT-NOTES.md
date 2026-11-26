@@ -1,0 +1,55 @@
+# Drafting notes: the full run (26 Nov 2026)
+
+Helpers' reports, kept for the consistency pass and for Ethan. Not a ruling: the register in
+GUIDE.md is the ruling.
+
+## Consistency to settle across the corpus
+- גִּבּוֹר: "warrior" (B03: r-ids) vs "mighty men" (B06: c-ids). Pick one.
+- חַיִל: "army" where STEP tags H2428A, "strength" where H2428G (B03). Agrees with the register.
+- כֹּחַ "power"; תְּשׁוּעָה "victory"; רֹב "by the greatness of"; הָמוֹן "multitude"; קָשַׁב "pay attention" (B03).
+- מִלְחָמָה: "war" for warfare, "battle" for one fight; plural after "fight" written "wars" in a7 (B02), though all translations have "battles". Check against the register's own rule (battle where it is one fight).
+- אֲדֹנָי יְהוִה "the Lord GOD" (B06, c20). Add to the register.
+- רוּחַ "breath" (sing.), "winds" (pl.); שִׁלַּח Piel "send away"; פֶּגֶר "corpses", גְּוִיָּה "bodies"; עָמִיר "swath" (B06).
+- חָקַק/חֵקֶק "enact"/"statutes"; דַּל "the weak" vs עָנִי "poor"; מִשְׁפָּט "justice", דִּין "judgment"; שָׁלָל "spoil", בָּזַז "plunder"; פָּרַר "annul", נוּא "frustrate"; עֵצָה "counsel", מַחֲשָׁבָה "plans"; מְלוּכָה "royal rule" in d11 (B07).
+- קָצִין "commander", מִבְצָר "fortress", עֵרֶב "mixed people", קְרָב "war" (B04).
+- אָטָד "bramble", סֵפֶר "scroll", תּוֹרָה "law", אֵת merged into its noun (B02).
+- Aramaic (B01): פְּלַח "serve" vs סְגִד "do homage"; שָׁלְטָן "dominion"; קְיָם "statute", אֱסָר "interdict"; יְקָר "honour"; דְּקַק "shatter"; חֲבַל "be destroyed"; תְּקָף "might", חֵסֶן "power"; מַלְכוּ noted "royal rule" in k7 k8 g2.
+- B01 supplied many Greek dictionary forms (lemma/strong) in g2, u7, u8, d4, d5, g3: spot-check.
+- B05: חָרַם "devote to destruction"; מְלָאכָה "property"; כַּחַשׁ "deceit"; צוּר "lay siege to"; לָשׁוֹן (gold) "wedge". c16: the brief's Gesenius entry is a different verb ("to feel"); the Greek reads it so too, noted.
+- B14: ὑπεροχή "high position"; ἀρχιερεύς pl. "chief priests"; חָנֵף "pollute", כִּפֶּר "atone", שָׁפַךְ "shed", חָמָס "violence"; גִּבּוֹר "a mighty one" in v7 (the third rendering of it: settle). v7 Genesis 10:8: the YLT line stops after "Nimrod" (verse division), so YLT renderings are blank for the rest. v8: Greek damaged ("let us build" missing).
+- B20: μάρτυς "witnesses"; ὑπομονή "endurance"; καλός "honourable" vs ἀγαθός "good"; νικάω "overcome"; ῥαπίζω "slaps"; παραδίδωμι "entrusting" in x10 (1 Pet 2:23) vs "handed over" in h1. x8 Romans 12:19: YLT line stops at "Vengeance is Mine," (second truncated YLT line: check the YLT data across all briefs). x10: DRC "judged him unjustly", noted.
+- ὑπηρέτης "attendants" (h1), σφάζω "slaughtered" (h14) (pilot).
+
+## For Ethan
+- c1, 2 Samuel 11:1: the Hebrew as written reads "messengers"; the margin reading and the
+  translations have "kings". Our English has "the messengers", with "kings" in a note.
+- g4, Jeremiah 27:6: the Greek has no "my servant".
+- v10, Matthew 18:22: drafted "seventy times seven", with "seventy-seven times" in a note.
+  READING.md F3 reads it against Lamech's seventy-sevenfold (Genesis 4:24, v4). Worth
+  checking whether the Septuagint of Genesis 4:24 (in v4's brief) uses the same Greek, and
+  saying so in the note if it does.
+- k28, Luke 17:21: ἐντός drafted "within" you, with "among" in a note. A reading with
+  weight for this topic; Ethan may want to choose.
+- B18: ὀψώνιον "pay" (vs μισθός "wage"); ἔθνη "nations"; στράτευμα "army/armies"; διασείω "shake down"; τέλος "end" with note on "toll"; ἀκοή "reports".
+- B17: ἀρχή "principalities" (pl.), "rule" (sing.) vs ἄρχων "ruler": add to register; κοσμοκράτωρ "world rulers"; αἰών "age"; καταργέω "abolish"; νικάω "overcome"; τέλος "end" (k23), ψυχή "life" (k24).
+- B11: רֹזֵן "princes"; עֶבֶד "servant" in g4 (as c1); נָגַשׂ Niphal "was hard pressed" (n14); חָלַשׁ עַל "triumphed over". g7 2 Kings 19:35: Greek damaged. Five Greek dictionary forms supplied.
+- B15: σφάζω "slaughter"; χιλίαρχος "commanders"; ἀναιρέω "put to death"; ἐμπαίζω "mocked"; μάγος "Magi"; ἁρπάζω "seize" (h2, John 6:15); παρίστημι "provide"; ἐάω "Allow" in h5 (Luke 22:51, sense uncertain, noted).
+- Supplied copula ("is"): pilot g1 and r3 mark it `sup` (italic); B12 (x2, x3) writes it as plain glue. Settle one way.
+- B12: עַד עוֹלָם after "not" "ever"; נֵצַח "forever"; "Thus said the LORD"; בְּנֵי עַמּוֹן "the children of Ammon". s1 2 Sam 12:9: written "my eyes", read "his" (followed "his", noted).
+- B09/B10: שַׂר "prince(s)"; שָׂרַר "govern"; מִשְׂרָה "dominion"; רֹמַח "lances" vs חֲנִית "spears"; עֲגָלָה "wagons"; חֶסֶד "kindness"; קְרָב "war" (merges with מִלְחָמָה); עָנִי "poor" in Zech 9:9 with Gesenius's "meek" noted.
+- B13: נָכָה "strike down"; הָרַג "kill"; אָדוֹן "master"/"my lord"; גְּדוּד "raiding bands"; חָשַׁב "plan". v1 Genesis 4:8: STEP's text has "let us go into the field", which KJV/Geneva/JPS/ASV lack; noted.
+- B16: ἀνίστημι "rose up"/"stood up"; διαλύω "were dispersed"; ἀφίστημι "withdraw"; βουλή "plan"; συνέδριον "council"; Ναζωραῖος "the Nazarene".
+- B08: שָׁלַט "domineer", רָדָה "dominate"; חָזְקָה "force"; פֶּרֶךְ "harshness"; שְׁאֵר "flesh" vs בָּשָׂר "meat" (o5); נָהַם "growling".
+- B19: κυριεύω "lord over"; ἐξουσιάζω "hold authority over"; δυνάστης "potentates"; ἡγέομαι "the one leading".
+- B21: φονεύω "murder"; μάχη/μάχομαι "quarrels"/"quarrel"; πολεμέω "wage war"; στρατεύομαι "campaign"; ναός "sanctuary"; ἀφίημι "forgive".
+
+## Septuagint and numbering
+- Fixed in extract.py: STEPBible's bracket keys ("Php.2.7[2.8]") were dropped, so Philippians
+  2:8 lost "being found in fashion as a man". Such words now go to the bracketed (English)
+  verse. Only n8 changed. The same pattern is in Biblography's extract.py (Taxes): an
+  unrelated problem, for the Room.
+- Fixed in sources.py: 1 Samuel 24:6 is Swete 24:7 (x17).
+- Fixed in sources.py: Proverbs 19:21 is Swete 19:18 (k11).
+- Partial Greek, paired with a note: c2, c3, c4, c6, c21, d1, u6, r5; extra words from a
+  neighbouring verse put in _extra: a9 (Deut 17:16), c17 (Nahum 3:3), k10 (psalm heading).
+- a10, a11: the Greek has ἀρχή, "rule", for "throne"/"kingdom".

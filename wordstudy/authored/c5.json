@@ -1,0 +1,160 @@
+{
+ "id": "c5",
+ "en": [
+  {"t": "Thus", "w": ["01"]}, " ",
+  {"t": "said", "w": ["02"]}, " ",
+  {"t": "the LORD", "w": ["03"]}, ": “",
+  {"t": "For", "w": ["04"]}, " ",
+  {"t": "three", "w": ["05"]}, " ",
+  {"t": "transgressions of", "w": ["06"]}, " ",
+  {"t": "the children of", "w": ["07"]}, " ",
+  {"t": "Ammon", "w": ["08"]}, ", ",
+  {"t": "and for", "w": ["09"]}, " ",
+  {"t": "four", "w": ["10"]}, ", ",
+  {"t": "I will not turn it back", "w": ["12", "11"]}, ", ",
+  {"t": "because", "w": ["13"]}, " ",
+  {"t": "they ripped open", "w": ["14"]}, " ",
+  {"t": "the pregnant women of", "w": ["15"]}, " ",
+  {"t": "Gilead", "w": ["16"]}, ", ",
+  {"t": "so as", "w": ["17"]}, " ",
+  {"t": "to enlarge", "w": ["18"]}, " ",
+  {"t": "their border", "w": ["20", "19"]}, ".”"
+ ],
+ "words": {
+  "01": {
+   "s": ["thus", "so", "this is what"],
+   "r": "Introduces the words of God that follow.",
+   "n": "Gesenius notes the phrase 'thus says Jehovah' is especially frequent at the beginning of communications from God.",
+   "t": ["Thus", "Thus", "Thus", "Thus", "Thus", "Thus", "This is what"]
+  },
+  "02": {
+   "s": ["said", "says", "has said"],
+   "r": "The LORD has spoken this sentence against Ammon.",
+   "n": "The form is perfect, 'said', as YLT keeps it; the others use the present, as English does for a message being delivered.",
+   "t": ["saith", "sayth", "saith", "saith", "saith", "said", "says"]
+  },
+  "03": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God, judge of the nations.",
+   "t": ["the Lord", "ye Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "04": {
+   "s": ["for", "on account of", "because of"],
+   "r": "Gives the ground of the judgement.",
+   "t": ["For", "For", "For", "For", "For", "For", "For"]
+  },
+  "05": {
+   "s": ["three"],
+   "r": "The first number of the counting pattern.",
+   "n": "'Three, and four' is likely a pattern of speech meaning sin heaped on sin, with the last one then named.",
+   "t": ["three", "three", "three", "three", "three", "three", "three"]
+  },
+  "06": {
+   "s": ["transgressions of", "rebellions of", "crimes of"],
+   "r": "Ammon's crimes, here against another nation.",
+   "n": "Gesenius gives 'defection, rebellion' and 'trespass', and says it appears to be a stronger word than the common word for sin. STEPBible's lexicon lists transgression of nation against nation. The Douay-Rheims has 'crimes'.",
+   "t": ["transgressions of", "transgressions of", "crimes of", "transgressions of", "transgressions of", "transgressions of", "transgressions of"]
+  },
+  "07": {
+   "s": ["the children of", "the sons of", "the people of"],
+   "r": "The people descended from Ammon.",
+   "n": "Literally 'the sons of Ammon', the Hebrew way of naming a people.",
+   "t": ["the children of", "the children of", "the children of", "the children of", "the children of", "the sons of", null]
+  },
+  "08": {
+   "s": ["Ammon", "the Ammonites"],
+   "r": "The nation east of the Jordan.",
+   "t": ["Ammon", "Ammon", "Ammon", "Ammon", "Ammon", "Ammon", "the Ammonites"]
+  },
+  "09": {
+   "s": ["and for", "yes, for", "even for"],
+   "r": "Adds one more to the count.",
+   "t": ["and for", "and for", "and for", "yea, for", "yea, for", "And for", "even"]
+  },
+  "10": {
+   "s": ["four"],
+   "r": "The count goes past full measure.",
+   "t": ["four", "foure", "four", "four", "four", "four", "four"]
+  },
+  "11": {
+   "s": ["not"],
+   "r": "Refuses any turning back of the judgement.",
+   "t": ["not", "not", "not", "not", "not", "not", "not"]
+  },
+  "12": {
+   "s": ["I will turn it back", "I will revoke it", "I will reverse it"],
+   "r": "God will not withdraw the sentence.",
+   "n": "The causative of the verb 'turn, return': 'cause it to turn back'. The 'it' is not named; the KJV and ASV supply 'the punishment', the BSB 'My judgment', and the Douay-Rheims reads 'him'.",
+   "t": ["I will ... turn away the punishment thereof", "I will ... turne to it", "I will ... convert him", "I will ... reverse it", "I will ... turn away the punishment thereof", "I do ... reverse it", "I will ... revoke My judgment"]
+  },
+  "13": {
+   "s": ["because", "because of", "on account of"],
+   "r": "Introduces the crime that seals the sentence.",
+   "n": "The same preposition as the 'for' of 'for three', here with the sense 'on account of'.",
+   "t": ["because", "because", "because", "because", "because", "Because of", "because"]
+  },
+  "14": {
+   "s": ["they ripped open", "they split open", "their ripping up"],
+   "r": "Ammon's soldiers cut open the women.",
+   "n": "An infinitive with 'their', literally 'their ripping open', as YLT keeps it. Gesenius gives 'to cleave asunder' and lists ripping up women with child among the verb's uses.",
+   "t": ["they have ripped up", "they haue ript vp", "he hath ripped up", "they have ripped up", "they have ripped up", "their ripping up", "they ripped open"]
+  },
+  "15": {
+   "s": ["the pregnant women of", "the women with child of", "the pregnant ones of"],
+   "r": "Women of Gilead carrying children.",
+   "n": "An adjective, 'pregnant', standing for the women themselves; YLT keeps 'the pregnant ones'.",
+   "t": ["the women with child of", "the women with child of", "the women with child of", "the women with child of", "the women with child of", "the pregnant ones of", "the pregnant women of"]
+  },
+  "16": {
+   "s": ["Gilead"],
+   "r": "Israelite land east of the Jordan, bordering Ammon.",
+   "n": "STEPBible's lexicon describes it as a mountainous region bounded on the south by Moab and Ammon; Gesenius gives the sense of the name as 'hard, stony region'.",
+   "t": ["Gilead", "Gilead", "Galaad", "Gilead", "Gilead", "Gilead", "Gilead"]
+  },
+  "17": {
+   "s": ["so as", "in order", "for the purpose of"],
+   "r": "States what the atrocity was for.",
+   "n": "Gesenius explains the word as properly a noun, 'purpose, intent'.",
+   "t": ["that", "that", null, "that", "that", null, "in order"]
+  },
+  "18": {
+   "s": ["to enlarge", "to widen", "to extend"],
+   "r": "To take more land.",
+   "n": "The causative of the verb 'be wide': 'make wide'.",
+   "t": ["they might enlarge", "they might enlarge", "to enlarge", "they might enlarge", "they may enlarge", "To enlarge", "to enlarge"]
+  },
+  "19": {
+   "s": ["(object marker)"],
+   "r": "Marks the border as what is enlarged; not translated in English.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "20": {
+   "s": ["their border", "their territory", "their boundary"],
+   "r": "Ammon's frontier, pushed into Gilead.",
+   "n": "Gesenius gives 'boundary, limit', and also the space within it; the BSB takes the second, 'territory'. A reasonable reading is that killing the unborn emptied the land for Ammon to take.",
+   "t": ["their border", "their border", "his border", "their border", "their border", "their border", "their territory"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0, "lemma": "ὅδε", "strong": "G3592", "n": "Τάδε, 'these things', from ὅδε; the brief gives no dictionary form."},
+  "02": {"i": [1], "m": 1},
+  "03": {"i": [2], "m": 2, "n": "κύριος, 'Lord', for the divine name."},
+  "04": {"i": [3, 4], "m": 3},
+  "05": {"i": [5], "m": 5},
+  "06": {"i": [6], "m": 6, "n": "ἀσέβεια, 'ungodliness, impiety'."},
+  "07": {"i": [7], "m": 7},
+  "08": {"i": [8], "m": 8},
+  "09": {"i": [9, 10, 11], "m": 10},
+  "10": {"i": [12], "m": 12},
+  "11": {"i": [13], "m": 13},
+  "12": {"i": [14, 15], "m": 14, "n": "ἀποστρέφω, 'turn away': 'I will not turn him away'."},
+  "13": {"i": [16, 17], "m": 16, "n": "ἀνθ᾽ ὧν, 'in return for which, because'."},
+  "14": {"i": [18], "m": 18, "n": "ἀνασχίζω, 'rip up'."},
+  "15": {"i": [19, 20, 21, 22], "m": 21, "n": "τὰς ἐν γαστρὶ ἐχούσας, 'those having in the womb', the Greek idiom for pregnant women."},
+  "16": {"i": [23, 24], "m": 24, "n": "'Of the Gileadites': the Greek names the people, not the land."},
+  "17": {"i": [25], "m": 25},
+  "18": {"i": [26], "m": 26, "n": "ἐμπλατύνω, 'broaden'."},
+  "19": {"i": [27], "m": 27},
+  "20": {"i": [28, 29], "m": 28, "n": "ὅριον, 'boundary', plural here."}
+ }
+}

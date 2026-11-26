@@ -1,0 +1,96 @@
+{
+ "id": "n10",
+ "en": [
+  "A ",
+  {"t": "crushed", "w": ["02"]}, " ",
+  {"t": "reed", "w": ["01"]}, " ",
+  {"t": "he will not break", "w": ["04", "03"]}, ", ",
+  {"t": "and a dim wick", "w": ["05", "06"]}, " ",
+  {"t": "he will not quench", "w": ["08", "07"]}, "; ",
+  {"t": "in truth", "w": ["09"]}, " ",
+  {"t": "he will bring forth", "w": ["10"]}, " ",
+  {"t": "justice", "w": ["11"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["reed", "cane", "stalk"],
+   "r": "A marsh reed, a picture of the weak and damaged.",
+   "n": "Gesenius gives 'cane, reed', specially a reed growing in rivers and marshes, and cites this verse. In the Hebrew the reed comes first, placed before its verb for emphasis.",
+   "t": ["A ... reed", "A ... reede", "The ... reed", "A ... reed", "A ... reed", "A ... reed", "A ... reed"]
+  },
+  "02": {
+   "s": ["crushed", "bruised", "cracked", "bent"],
+   "r": "Already cracked, close to snapping.",
+   "n": "Gesenius cites this verse, 'a crushed reed', glossing it with the German for a reed bent in, and says it differs from the verb 'break' that follows, which he gives as 'to break off'. The brief lexicon adds the figurative sense 'to oppress'.",
+   "t": ["bruised", "bruised", "bruised", "bruised", "bruised", "bruised", "bruised"]
+  },
+  "03": {
+   "s": ["not", "never"],
+   "r": "Denies that he will finish off the weak.",
+   "t": ["not", "not", "not", "not", "not", "not", "not"]
+  },
+  "04": {
+   "s": ["he will break", "he will snap", "he will break off"],
+   "r": "He will not complete the breaking of what is cracked.",
+   "n": "Gesenius gives 'to break, to break to pieces' and cites this verse. Our English joins the verb and its 'not' in one phrase.",
+   "t": ["shall he ... break", "shall hee ... breake", "he shall ... break", "shall he ... break", "will he ... break", "he breaketh", "He will ... break"]
+  },
+  "05": {
+   "s": ["and a wick", "and flax", "and a lamp-wick"],
+   "r": "A lamp's wick of flax, close to going out.",
+   "n": "The word is 'flax'; BDB and the brief lexicon both list its use for a lamp's wick. The KJV, Geneva, Douay-Rheims and YLT keep 'flax'. Our English joins this word and the next in 'a dim wick'.",
+   "t": ["and the ... flax", "and the ... flaxe", "and ... flax", "and the ... wick", "and a ... wick", "And ... flax", "and a ... wick"]
+  },
+  "06": {
+   "s": ["dim", "faint", "dimly burning", "failing"],
+   "r": "Burning with only a little flame left.",
+   "n": "Gesenius gives 'failing, weak', specially of a wick burning with very little flame, almost gone out, citing this verse. 'Smoking' in the KJV and its neighbours likely follows the Greek.",
+   "t": ["smoking", "smoking", "smoking", "dimly burning", "dimly burning", "dim", "smoldering"]
+  },
+  "07": {
+   "s": ["not", "never"],
+   "r": "Denies that he will put out the failing flame.",
+   "t": ["not", "not", "not", "not", "not", "not", "not"]
+  },
+  "08": {
+   "s": ["he will quench", "he will put out", "he will extinguish", "he will snuff out"],
+   "r": "He will not put out what is barely burning.",
+   "n": "Gesenius gives 'to be extinguished, quenched', properly of fire and of a lamp; this stem is the active 'quench'. The verb carries an 'it' that points back to the wick, which English need not repeat: 'a dim wick, he will not quench it'.",
+   "t": ["shall he ... quench", "shall he ... quench", "he shall ... quench", "shall he ... quench", "will he ... quench", "he quencheth", "He will ... extinguish"]
+  },
+  "09": {
+   "s": ["in truth", "faithfully", "according to truth", "to truth"],
+   "r": "His bringing of justice will be true and reliable.",
+   "n": "Literally 'to truth', as YLT keeps; the KJV says 'unto truth'. Gesenius gives the word first as 'firmness, stability', then 'faithfulness', and the brief lexicon adds 'truth'; the BSB's 'faithfully' follows the second sense.",
+   "t": ["unto truth", "in trueth", "unto truth", "according to the truth", "in truth", "To truth", "faithfully"]
+  },
+  "10": {
+   "s": ["he will bring forth", "he will bring out", "he will make go forth", "he will establish"],
+   "r": "He will bring justice out into the world.",
+   "n": "The causative form of 'to go out': 'make go out', which JPS keeps with 'make the right to go forth'.",
+   "t": ["he shall bring forth", "he shall bring foorth", "he shall bring forth", "he shall make ... to go forth", "he will bring forth", "he bringeth forth", "He will ... bring forth"]
+  },
+  "11": {
+   "s": ["justice", "judgment", "right"],
+   "r": "Right judgement, given to those who need it.",
+   "n": "The word covers both the act of judging and the right it gives; BDB lists 'justice, right, rectitude'. The KJV and YLT say 'judgment', JPS 'the right'.",
+   "t": ["judgment", "iudgement", "judgment", "the right", "justice", "judgment", "justice"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "9": "ἀλλὰ (but): added by the Greek translators; the Hebrew has no conjunction before the last clause."
+  },
+  "01": {"i": [0], "m": 0, "n": "κάλαμος, 'reed'."},
+  "02": {"i": [1], "m": 1, "lemma": "συνθλάω", "strong": "G4917", "n": "συντεθλασμένον, perfect passive participle of συνθλάω, 'crush'; the brief gives no dictionary form."},
+  "03": {"i": [2], "m": 2},
+  "04": {"i": [3], "m": 3, "n": "συντρίβω, 'shatter, crush'."},
+  "05": {"i": [4, 5], "m": 5, "n": "λίνον, 'flax, linen', also a lamp-wick."},
+  "06": {"i": [6], "m": 6, "n": "καπνίζω, 'smoke': the Greek 'smoking flax' is likely the source of the KJV's wording."},
+  "07": {"i": [7], "m": 7, "n": "The brief prints οὗ; likely the negative οὐ."},
+  "08": {"i": [8], "m": 8, "lemma": "σβέννυμι", "strong": "G4570", "n": "σβέσει, future of σβέννυμι, 'quench'; the brief gives no dictionary form."},
+  "09": {"i": [10, 11], "m": 11, "n": "εἰς ἀλήθειαν, 'to truth', keeping the Hebrew preposition."},
+  "10": {"i": [12], "m": 12, "lemma": "ἐκφέρω", "strong": "G1627", "n": "ἐξοίσει, future of ἐκφέρω, 'bring out'; the brief gives no dictionary form."},
+  "11": {"i": [13], "m": 13, "n": "κρίσις, 'judgment'."}
+ }
+}

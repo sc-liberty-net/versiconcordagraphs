@@ -1,0 +1,215 @@
+{
+ "id": "r8",
+ "en": [
+  {"t": "And he said", "w": ["01"]}, ": ",
+  {"t": "Pay attention", "w": ["02"]}, ", ",
+  {"t": "all", "w": ["03"]}, " ",
+  {"t": "Judah", "w": ["04"]}, ", ",
+  {"t": "and inhabitants of", "w": ["05"]}, " ",
+  {"t": "Jerusalem", "w": ["06"]}, ", ",
+  {"t": "and King", "w": ["07"]}, " ",
+  {"t": "Jehoshaphat", "w": ["08"]}, ": ",
+  {"t": "Thus", "w": ["09"]}, " ",
+  {"t": "says", "w": ["10"]}, " ",
+  {"t": "the LORD", "w": ["11"]}, " ",
+  {"t": "to you", "w": ["12"]}, ": ",
+  {"t": "As for you", "w": ["13"]}, ", ",
+  {"t": "do not", "w": ["14"]}, " ",
+  {"t": "be afraid", "w": ["15"]}, ", ",
+  {"t": "and do not", "w": ["16"]}, " ",
+  {"t": "be dismayed", "w": ["17"]}, " ",
+  {"t": "because of", "w": ["18"]}, " ",
+  {"t": "this", "w": ["21"]}, " ",
+  {"t": "great", "w": ["20"]}, " ",
+  {"t": "multitude", "w": ["19"]}, ", ",
+  {"t": "for", "w": ["22"]}, " ",
+  {"t": "the battle", "w": ["25"]}, " ",
+  {"t": "is not", "w": ["23"]}, " ",
+  {"t": "yours", "w": ["24"]}, ", ",
+  {"t": "but", "w": ["26"]}, " ",
+  {"t": "God's", "w": ["27"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and he said", "and he spoke"],
+   "r": "The speaker addresses the people gathered before the battle.",
+   "n": "The speaker is not named in this verse.",
+   "t": ["And he said", "And he said", "And he said", "and he said", "and he said", "and he saith", "And he said"]
+  },
+  "02": {
+   "s": ["pay attention", "listen", "hearken", "attend"],
+   "r": "A call to listen closely to what follows.",
+   "n": "Gesenius takes the original idea to be sharpening, as of an animal pricking up its ears. The form is a plural command.",
+   "t": ["Hearken ye", "Hearken ye", "Attend ye", "Hearken ye", "Hearken ye", "Attend", "Listen"]
+  },
+  "03": {
+   "s": ["all", "the whole of"],
+   "r": "Every person of Judah gathered there.",
+   "t": ["all", "all", "all", "all", "all", "all", "all"]
+  },
+  "04": {
+   "s": ["Judah"],
+   "r": "The southern kingdom and its people.",
+   "t": ["Judah", "Iudah", "Juda", "Judah", "Judah", "Judah", "Judah"]
+  },
+  "05": {
+   "s": ["and inhabitants of", "and those who live in", "and residents of"],
+   "r": "The people of the capital.",
+   "n": "A participle of the verb 'sit, dwell': literally 'the ones dwelling in'.",
+   "t": ["and ye inhabitants of", "and ye inhabitantes of", "and you that dwell in", "and ye inhabitants of", "and ye inhabitants of", "and ye inhabitants of", "and"]
+  },
+  "06": {
+   "s": ["Jerusalem"],
+   "r": "The capital city of Judah.",
+   "t": ["Jerusalem", "Ierusalem", "Jerusalem", "Jerusalem", "Jerusalem", "Jerusalem", "Jerusalem"]
+  },
+  "07": {
+   "s": ["and King", "and the king", "and O king"],
+   "r": "The reigning king, addressed with his people.",
+   "n": "The Hebrew has 'and the king', the article marking direct address.",
+   "t": ["and thou king", "and thou, King", "and thou king", "and thou king", "and thou king", "and O king", "King"]
+  },
+  "08": {
+   "s": ["Jehoshaphat"],
+   "r": "King of Judah, facing the invading army.",
+   "n": "Gesenius explains the name as 'whom Jehovah judges', that is, whose cause he pleads.",
+   "t": ["Jehoshaphat", "Iehoshaphat", "Josaphat", "Jehoshaphat", "Jehoshaphat", "Jehoshaphat", "Jehoshaphat"]
+  },
+  "09": {
+   "s": ["thus", "so", "this is what"],
+   "r": "Introduces God's words.",
+   "n": "Gesenius notes the phrase 'thus says' is very frequent, especially at the beginning of communications from God.",
+   "t": ["Thus", "thus", "Thus", "thus", "Thus", "Thus", "This is what"]
+  },
+  "10": {
+   "s": ["says", "has said", "said"],
+   "r": "The LORD's message, delivered through the speaker.",
+   "n": "The form is perfect, 'has said'; in this set phrase English uses the present, 'thus says'. YLT keeps 'said'.",
+   "t": ["saith", "saith", "saith", "saith", "saith", "said", "says"]
+  },
+  "11": {
+   "s": ["the LORD", "Yahweh"],
+   "r": "The personal name of Israel's God.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "12": {
+   "s": ["to you"],
+   "r": "Addressed to all who are gathered.",
+   "n": "The pronoun is plural.",
+   "t": ["unto you", "vnto you", "to you", "unto you", "unto you", "to you", null]
+  },
+  "13": {
+   "s": ["as for you", "you", "you yourselves"],
+   "r": "Turns the command directly on the hearers.",
+   "n": "The pronoun 'you' is written out as a separate word, which gives it weight; JPS and ASV keep it as 'Fear not ye'.",
+   "t": [null, "you", "ye", "ye", "ye", "Ye", null]
+  },
+  "14": {
+   "s": ["do not", "let not"],
+   "r": "Forbids their fear.",
+   "n": "This is the negative used with a wish or prohibition, 'do not, let not', as the lexicon line describes it.",
+   "t": ["not", "not", "not", "not", "not", "not", "Do not"]
+  },
+  "15": {
+   "s": ["be afraid", "fear"],
+   "r": "Fear of the army coming against them.",
+   "t": ["Be ... afraid", "Feare", "Fear", "Fear", "Fear", "fear", "be afraid"]
+  },
+  "16": {
+   "s": ["and do not", "nor"],
+   "r": "Adds a second prohibition.",
+   "t": ["nor", "neither", "and be not", "neither", "neither", "nor", "or"]
+  },
+  "17": {
+   "s": ["be dismayed", "be shattered", "lose heart", "be terrified"],
+   "r": "To be broken down by fear.",
+   "n": "Gesenius gives the root sense 'to break', and from it 'to be broken down with fear'. It is a stronger word than 'be afraid'.",
+   "t": ["dismayed", "be afraide", "dismayed", "be dismayed", "be dismayed", "are afraid", "discouraged"]
+  },
+  "18": {
+   "s": ["because of", "before", "at the face of"],
+   "r": "The cause of their fear: the army facing them.",
+   "n": "Literally 'from the face of', a compound STEPBible tags as 'because of'. YLT keeps 'of the face of'.",
+   "t": ["by reason of", "for", "at", "by reason of", "by reason of", "of the face of", "because of"]
+  },
+  "19": {
+   "s": ["multitude", "horde", "army", "crowd"],
+   "r": "The great invading army.",
+   "n": "Gesenius gives first 'the sound, noise', especially of a multitude, and then 'a multitude of men'. The word likely carries the noise of a vast army on the move. BSB has 'army'.",
+   "t": ["multitude", "multitude", "multitude", "multitude", "multitude", "multitude", "army"]
+  },
+  "20": {
+   "s": ["great", "vast", "numerous"],
+   "r": "The army's size.",
+   "t": ["great", "great", null, "great", "great", "great", "vast"]
+  },
+  "21": {
+   "s": ["this"],
+   "r": "The army now marching against them.",
+   "t": ["this", "this", "this", "this", "this", "this", "this"]
+  },
+  "22": {
+   "s": ["for", "because"],
+   "r": "Gives the reason they need not fear.",
+   "t": ["for", "for", "for", "for", "for", "for", "for"]
+  },
+  "23": {
+   "s": ["is not", "does not belong"],
+   "r": "Denies that the battle is theirs.",
+   "t": ["is not", "is not", "is not", "is not", "is not", "not", "does not"]
+  },
+  "24": {
+   "s": ["yours", "to you", "your own"],
+   "r": "The battle does not rest on them.",
+   "n": "Literally 'to you', the prefix marking possession; in the Hebrew it comes before 'the battle': 'not to you is the battle'.",
+   "t": ["yours", "yours", "yours", "yours", "yours", "for you", "belong to you"]
+  },
+  "25": {
+   "s": ["the battle", "the fight", "the war"],
+   "r": "The coming fight with the invaders.",
+   "n": "Here it is one fight, so our register's 'battle'.",
+   "t": ["the battle", "the battel", "the battle", "the battle", "the battle", "the battle", "the battle"]
+  },
+  "26": {
+   "s": ["but", "rather"],
+   "r": "Turns from the denial to whose battle it is.",
+   "n": "After a negative this particle means 'but'; the lexicon line lists that sense.",
+   "t": ["but", "but", "but", "but", "but", "but", "but"]
+  },
+  "27": {
+   "s": ["God's", "to God"],
+   "r": "God will fight it himself.",
+   "n": "Literally 'to God', the same possessive prefix as 'to you'.",
+   "t": ["God’s", "Gods", "God's", "G-d's", "God’s", "for God", "to God"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 1},
+  "02": {"i": [2], "m": 2, "n": "ἀκούω, 'hear'."},
+  "03": {"i": [3], "m": 3},
+  "04": {"i": [4], "m": 4},
+  "05": {"i": [5, 6, 7], "m": 7, "n": "κατοικέω, 'dwell'."},
+  "06": {"i": [8], "m": 8},
+  "07": {"i": [9, 10, 11], "m": 11},
+  "08": {"i": [12], "m": 12},
+  "09": {"i": [13], "m": 13, "lemma": "ὅδε", "strong": "G3592", "n": "τάδε, 'these things', from ὅδε; the brief gives no dictionary form. τάδε λέγει, 'thus says', is the Greek's set phrase for a message from God."},
+  "10": {"i": [14], "m": 14},
+  "11": {"i": [15], "m": 15, "n": "The Greek translators wrote κύριος, 'Lord', for the divine name."},
+  "12": {"i": [16], "m": 16},
+  "13": {"i": [17], "m": 17, "n": "αὐτοῖς, 'yourselves' with ὑμῖν: the Greek keeps the emphasis of the separate pronoun."},
+  "14": {"i": [18], "m": 18},
+  "15": {"i": [19], "m": 19},
+  "16": {"i": [20], "m": 20},
+  "17": {"i": [21], "m": 21, "n": "πτοέω, 'terrify'."},
+  "18": {"i": [22, 23], "m": 23, "n": "ἀπὸ προσώπου, 'from the face of', keeping the Hebrew idiom."},
+  "19": {"i": [24, 25], "m": 25, "n": "ὄχλος, 'crowd', the usual Gospel word for the crowds."},
+  "20": {"i": [26, 27], "m": 27},
+  "21": {"i": [28], "m": 28},
+  "22": {"i": [29], "m": 29},
+  "23": {"i": [30], "m": 30},
+  "24": {"i": [31, 32], "m": 31},
+  "25": {"i": [33, 34], "m": 34, "n": "παράταξις, 'battle line, battle array'."},
+  "26": {"i": [35, 36], "m": 35},
+  "27": {"i": [37, 38], "m": 38}
+ }
+}

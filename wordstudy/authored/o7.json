@@ -1,0 +1,102 @@
+{
+ "id": "o7",
+ "en": [
+  {"t": "Her princes", "w": ["01"]}, " ",
+  {"t": "in her midst", "w": ["02"]}, " ",
+  {"t": "are like wolves", "w": ["03"]}, " ",
+  {"t": "tearing", "w": ["04"]}, " ",
+  {"t": "prey", "w": ["05"]}, ", ",
+  {"t": "to shed", "w": ["06"]}, " ",
+  {"t": "blood", "w": ["07"]}, ", ",
+  {"t": "to destroy", "w": ["08"]}, " ",
+  {"t": "lives", "w": ["09"]}, ", ",
+  {"t": "so as", "w": ["10"]}, " ",
+  {"t": "to gain", "w": ["11"]}, " ",
+  {"t": "unjust gain", "w": ["12"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["her princes", "her officials", "her rulers", "her leaders"],
+   "r": "The city's ruling officials, who should protect it.",
+   "n": "Gesenius gives 'leader, commander' and 'prince', in the plural 'nobles, courtiers'; BDB adds 'official'. The BSB's 'officials' is likely closest to who they were. 'Her' is the city, feminine in Hebrew.",
+   "t": ["Her princes", "Her princes", "Her princes", "Her princes", "Her princes", "Its princes", "Her officials"]
+  },
+  "02": {
+   "s": ["in her midst", "within her", "among her"],
+   "r": "Inside the city itself, not foreign enemies.",
+   "n": "Gesenius gives 'the interior, midst', and notes that with 'in' it becomes a preposition, 'in the middle, among'.",
+   "t": ["in the midst thereof", "in the mids thereof", "in the midst of her", "in the midst thereof", "in the midst thereof", "in its midst", "within her"]
+  },
+  "03": {
+   "s": ["are like wolves", "are as wolves"],
+   "r": "The rulers behave like beasts that prey on the flock.",
+   "n": "Gesenius suggests the wolf may be so named because it frightens the flock. The Hebrew has no verb; 'are' is the English the sentence needs.",
+   "t": ["are like wolves", "are like wolues", "are like wolves", "are like wolves", "are like wolves", "are as wolves", "are like wolves"]
+  },
+  "04": {
+   "s": ["tearing", "rending", "ravening", "tearing in pieces"],
+   "r": "Ripping their victims apart as a wild beast does.",
+   "n": "Gesenius gives 'to pull, tear, in pieces as a wild beast'. The next word, 'prey', is from the same root: 'tearers of torn prey'.",
+   "t": ["ravening", "rauening", "ravening", "ravening", "ravening", "Tearing", "tearing"]
+  },
+  "05": {
+   "s": ["prey", "the prey", "victims"],
+   "r": "What the wolves catch and tear, here the people.",
+   "n": "Gesenius gives 'an animal torn in pieces, the prey of a wild beast'.",
+   "t": ["the prey", "the praye", "the prey", "the prey", "the prey", "prey", "their prey"]
+  },
+  "06": {
+   "s": ["to shed", "to pour out", "shedding"],
+   "r": "To kill, pouring out blood.",
+   "n": "Gesenius gives 'to pour, to pour out', and 'to pour out blood, i.e. to commit slaughter'.",
+   "t": ["to shed", "to shed", "to shed", "to shed", "to shed", "to shed", "shedding"]
+  },
+  "07": {
+   "s": ["blood"],
+   "r": "The blood of those they kill.",
+   "t": ["blood", "blood", "blood", "blood", "blood", "blood", "blood"]
+  },
+  "08": {
+   "s": ["to destroy", "to bring to ruin", "to make perish", "destroying"],
+   "r": "To bring people to ruin and death.",
+   "n": "STEPBible's lexicon lists 'to destroy, kill, cause to perish' for this stem. The plain stem of the same verb means 'be lost, perish'.",
+   "t": ["and to destroy", "and to destroy", "and to destroy", "and to destroy", "and to destroy", "to destroy", "and destroying"]
+  },
+  "09": {
+   "s": ["lives", "souls", "persons", "people"],
+   "r": "Human lives, the people they ruin.",
+   "n": "The word means 'soul' or 'life'; here, with 'destroy', it is the lives of persons. BDB lists this verse under the plural meaning 'persons'. The older translations say 'souls'.",
+   "t": ["souls", "soules", "souls", "souls", "souls", "souls", "lives"]
+  },
+  "10": {
+   "s": ["so as", "in order", "for the sake of"],
+   "r": "Gives the purpose of the killing.",
+   "n": "Gesenius explains the word as properly a noun, 'purpose, intent', always used as a particle with 'to'.",
+   "t": [null, "for", null, "so as", "that", "For the sake of", "for"]
+  },
+  "11": {
+   "s": ["to gain", "to get", "to make a profit"],
+   "r": "To enrich themselves by violence.",
+   "n": "Gesenius gives the root sense 'to cut in pieces, to break'; STEPBible's lexicon lists 'to gain wrongfully or by violence'. The verb and the noun after it are from the same root: literally 'to gain gain'.",
+   "t": ["to get", "couetous", "to run after", "to get", "they may get", "gaining", null]
+  },
+  "12": {
+   "s": ["unjust gain", "dishonest gain", "plunder", "profit by violence"],
+   "r": "Profit taken by force or fraud: the motive behind the killing.",
+   "n": "Gesenius gives 'rapine, prey', also applied to the rapine of kings and nobles who despoil a people, and so 'any unjust gain'. BDB gives 'gain made by violence, unjust gain'.",
+   "t": ["dishonest gain", "lucre", "gains", "dishonest gain", "dishonest gain", "dishonest gain", "dishonest gain"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1, 2], "m": 1, "n": "ἄρχων, 'ruler', where the Hebrew has 'princes'."},
+  "02": {"i": [3, 4, 5], "m": 4},
+  "03": {"i": [6, 7], "m": 7},
+  "04": {"i": [8], "m": 8, "n": "ἁρπάζω, 'seize, snatch away'."},
+  "05": {"i": [9], "m": 9, "n": "ἅρπαγμα, 'plunder', from the same root as the verb before it."},
+  "06": {"i": [10, 11], "m": 11, "n": "τοῦ ἐκχέαι, 'so as to pour out'."},
+  "07": {"i": [12], "m": 12, "n": "The Greek text in our source is shorter here: it has nothing for 'to destroy lives', so those two Hebrew words are left unpaired."},
+  "10": {"i": [13], "m": 13, "n": "ὅπως, 'so that'."},
+  "11": {"i": [15], "m": 15, "n": "πλεονεκτέω, 'take advantage, get more than one's share': covetous gain."},
+  "12": {"i": [14], "m": 14, "n": "πλεονεξία, 'greed, covetousness'; the Greek reads 'that they may get greedy gain by greed', the noun first."}
+ }
+}

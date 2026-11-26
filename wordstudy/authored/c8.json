@@ -1,0 +1,116 @@
+{
+ "id": "c8",
+ "en": [
+  {"t": "And we boiled", "w": ["01"]}, " ",
+  {"t": "my son", "w": ["03", "02"]}, ", ",
+  {"t": "and we ate him", "w": ["04"]}, "; ",
+  {"t": "and I said", "w": ["05"]}, " ",
+  {"t": "to her", "w": ["06"]}, " ",
+  {"t": "on the next day", "w": ["07", "08"]}, ", ‘",
+  {"t": "Give", "w": ["09"]}, " ",
+  {"t": "your son", "w": ["11", "10"]}, ", ",
+  {"t": "that we may eat him", "w": ["12"]}, ".’ ",
+  {"t": "And she hid", "w": ["13"]}, " ",
+  {"t": "her son", "w": ["15", "14"]}, ".”"
+ ],
+ "words": {
+  "01": {
+   "s": ["and we boiled", "and we cooked", "and we stewed"],
+   "r": "The two women cooked the first child.",
+   "n": "Gesenius gives the root sense 'to be cooked' with fire, and also 'ripened'; this form is the active one, to boil or cook. Geneva's 'sod' is the old past tense of 'seethe'.",
+   "t": ["we boiled", "we sod", "we boiled", "we boiled", "we boiled", "we boil", "we boiled"]
+  },
+  "02": {
+   "s": ["(object marker, no English equivalent)"],
+   "r": "Marks the son as what was boiled.",
+   "n": "This small word marks a definite direct object and has no English equivalent; it is counted here with 'my son'.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "03": {
+   "s": ["my son", "my child"],
+   "r": "The speaker's own son, eaten first.",
+   "t": ["my son", "my sonne", "my son", "my son", "my son", "my son", "my son"]
+  },
+  "04": {
+   "s": ["and we ate him", "and we devoured him"],
+   "r": "They kept the first half of the pact.",
+   "n": "The ordinary verb for eating food, with 'him' attached. The story is told flatly, without comment.",
+   "t": ["and did eat him", "and did eate him", "and ate him", "and did eat him", "and did eat him", "and eat him", "and ate him"]
+  },
+  "05": {
+   "s": ["and I said", "and I told"],
+   "r": "The speaker claims the second half of the pact.",
+   "t": ["and I said", "and I saide", "And I said", "and I said", "and I said", "and I say", "I said"]
+  },
+  "06": {
+   "s": ["to her"],
+   "r": "The other mother.",
+   "t": ["unto her", "to her", "to her", "unto her", "unto her", "unto her", "to her"]
+  },
+  "07": {
+   "s": ["on the day", "the day"],
+   "r": "The day after the first child was eaten.",
+   "n": "Literally 'on the day, the other', that is, the following day. Our English joins it with the next word.",
+   "t": ["on the ... day", "the day", "on the ... day", "on the ... day", "on the ... day", "on the ... day", "the ... day"]
+  },
+  "08": {
+   "s": ["next", "other", "following"],
+   "r": "Marks the day as the following one.",
+   "n": "The word means 'other, another'; with 'day' it means the next day.",
+   "t": ["next", "after", "next", "next", "next", "next", "next"]
+  },
+  "09": {
+   "s": ["give", "hand over", "give up"],
+   "r": "The same demand the other woman had made at first.",
+   "t": ["Give", "Giue", "Give", "Give", "Give", "Give", "Give up"]
+  },
+  "10": {
+   "s": ["(object marker, no English equivalent)"],
+   "r": "Marks the son as what is to be given.",
+   "n": "This small word marks a definite direct object and has no English equivalent; it is counted here with 'your son'.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "11": {
+   "s": ["your son", "your child"],
+   "r": "The other woman's son, owed under the pact.",
+   "t": ["thy son", "thy sonne", "thy son", "thy son", "thy son", "thy son", "your son"]
+  },
+  "12": {
+   "s": ["that we may eat him", "and we will eat him"],
+   "r": "The purpose of the demand, as in her first words to the king.",
+   "n": "Literally 'and we will eat him', the form that after a command states its purpose. The wording repeats the other woman's proposal exactly.",
+   "t": ["that we may eat him", "that we may eate him", "that we may eat him", "that we may eat him", "that we may eat him", "and we eat him", "that we may eat him"]
+  },
+  "13": {
+   "s": ["and she hid", "but she hid", "and she has hidden"],
+   "r": "The other mother kept her son from being eaten.",
+   "n": "The form carries the story forward, 'and she hid'; the translations render it as a perfect, 'she hath hid', since the hiding explains why the speaker comes to the king. STEPBible's lexicon gives 'to hide' for this active stem.",
+   "t": ["and she hath hid", "but she hath hid", "And she hath hid", "and she hath hid", "and she hath hid", "and she hideth", "But she had hidden"]
+  },
+  "14": {
+   "s": ["(object marker, no English equivalent)"],
+   "r": "Marks the son as what was hidden.",
+   "n": "This small word marks a definite direct object and has no English equivalent; it is counted here with 'her son'.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "15": {
+   "s": ["her son", "her child"],
+   "r": "The child who was hidden and so not eaten.",
+   "t": ["her son", "her sonne", "her son", "her son", "her son", "her son", "her son"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 1, "lemma": "ἕψω", "n": "ἡψήσαμεν, from ἕψω, 'boil'; the brief gives no dictionary form."},
+  "03": {"i": [2, 3, 4], "m": 3},
+  "04": {"i": [5, 6, 7], "m": 6},
+  "05": {"i": [8, 9], "m": 9},
+  "06": {"i": [10, 11], "m": 10},
+  "07": {"i": [12, 13], "m": 13},
+  "08": {"i": [14, 15], "m": 15, "n": "δεύτερος, 'second': 'on the second day'."},
+  "09": {"i": [16], "m": 16},
+  "11": {"i": [17, 18, 19], "m": 18},
+  "12": {"i": [20, 21, 22], "m": 21},
+  "13": {"i": [23, 24], "m": 24, "lemma": "κρύπτω", "strong": "G2928", "n": "ἔκρυψεν, aorist of κρύπτω, 'hide'; the brief gives no dictionary form."},
+  "15": {"i": [25, 26, 27], "m": 26}
+ }
+}

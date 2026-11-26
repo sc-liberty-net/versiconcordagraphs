@@ -1,0 +1,132 @@
+{
+ "id": "a10",
+ "en": [
+  {"t": "And it will be", "w": ["01"]}, ", ",
+  {"t": "when he sits", "w": ["02"]}, " ",
+  {"t": "on", "w": ["03"]}, " ",
+  {"t": "the throne of", "w": ["04"]}, " ",
+  {"t": "his kingdom", "w": ["05"]}, ", ",
+  {"t": "that he will write", "w": ["06"]}, " ",
+  {"t": "for himself", "w": ["07"]}, " ",
+  {"t": "a copy of", "w": ["09", "08"]}, " ",
+  {"t": "this", "w": ["11"]}, " ",
+  {"t": "law", "w": ["10"]}, " ",
+  {"t": "on", "w": ["12"]}, " ",
+  {"t": "a scroll", "w": ["13"]}, ", ",
+  {"t": "from before", "w": ["14"]}, " ",
+  {"t": "the priests", "w": ["15"]}, ", ",
+  {"t": "the Levites", "w": ["16"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and it will be", "and it shall come to pass"],
+   "r": "Introduces what is to happen once there is a king.",
+   "n": "A perfect with 'and', which in a law like this looks forward. YLT renders it as a past, 'it hath been'.",
+   "t": ["And it shall be", "And", null, "And it shall be", "And it shall be", "And it hath been", null]
+  },
+  "02": {
+   "s": ["when he sits", "when he is seated", "when he takes his seat"],
+   "r": "When the king has taken the throne.",
+   "n": "An infinitive with 'when' and 'his': literally 'at his sitting'. Gesenius gives 'to sit, to sit down' and 'to be seated' with 'upon'.",
+   "t": ["when he sitteth", "when he shall sit", "after he is raised", "when he sitteth", "when he sitteth", "when he sitteth", "When he is seated"]
+  },
+  "03": {
+   "s": ["on", "upon"],
+   "r": "Places the king on his throne.",
+   "t": ["upon", "vpon", "to", "upon", "upon", "on", "on"]
+  },
+  "04": {
+   "s": ["the throne of", "the seat of"],
+   "r": "The royal seat, the sign of his office.",
+   "n": "Gesenius describes a lofty seat covered with a canopy, and so a royal throne; STEPBible's lexicon adds the figurative sense 'royal dignity, authority, power'.",
+   "t": ["the throne of", "the throne of", "the throne of", "the throne of", "the throne of", "the throne of", "throne"]
+  },
+  "05": {
+   "s": ["his kingdom", "his reign", "his royal rule"],
+   "r": "His royal rule, of which the throne is the seat.",
+   "n": "Gesenius says the word is used both of the royal dignity and of the country subject to a king. Here it likely means the rule rather than the realm, as the BSB's 'royal throne' takes it.",
+   "t": ["his kingdom", "his kingdo", "his kingdom", "his kingdom", "his kingdom", "his kingdom", "his royal"]
+  },
+  "06": {
+   "s": ["that he will write", "he shall write", "he must write"],
+   "r": "The king's first duty: to write out the law himself.",
+   "n": "Literally 'and he will write'; the 'and' carries the main clause after 'when', and English uses 'that' as the KJV does.",
+   "t": ["that he shall write", "then shall he write", "he shall copy out", "that he shall write", "that he shall write", "that he hath written", "he must write"]
+  },
+  "07": {
+   "s": ["for himself", "his own"],
+   "r": "The copy is to be the king's own.",
+   "t": ["him", "him", "to himself", "him", "him", "for himself", "for himself"]
+  },
+  "08": {
+   "s": ["(marks the object)"],
+   "r": "Marks 'a copy' as what the king writes; English has no word for it.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "09": {
+   "s": ["a copy of", "a duplicate of", "a second copy of"],
+   "r": "A written copy of the law.",
+   "n": "The word means a double or second; BDB lists 'written copy of law' as a sense. The Greek took it as 'a second law', δευτερονόμιον, which the Douay-Rheims follows with 'the Deuteronomy'; Geneva's 'repeted' is near that.",
+   "t": ["a copy of", "repeted", "the Deuteronomy of", "a copy of", "a copy of", "the copy of", "a copy of"]
+  },
+  "10": {
+   "s": ["law", "instruction", "teaching"],
+   "r": "The body of God's commands that the king must keep.",
+   "n": "BDB gives 'direction, instruction, law', noting that the word is properly 'direction'. The BSB has 'instruction'.",
+   "t": ["law", "Law", "law", "law", "law", "law", "instruction"]
+  },
+  "11": {
+   "s": ["this"],
+   "r": "Points to the law being given here.",
+   "n": "In the Hebrew 'this' follows its noun: 'the law the this'.",
+   "t": ["this", "this", "this", "this", "this", "this", "this"]
+  },
+  "12": {
+   "s": ["on", "in", "upon"],
+   "r": "The material written on.",
+   "n": "Gesenius notes that this verb takes 'upon' for the material written on.",
+   "t": ["in", "in", "in", "in", "in", "on", "on"]
+  },
+  "13": {
+   "s": ["a scroll", "a book", "a document"],
+   "r": "The scroll on which the copy is written.",
+   "n": "The general word for a writing, document or book; STEPBible glosses it 'scroll' here. A book of this time was likely a scroll, which is why we prefer the word.",
+   "t": ["a book", "a booke", "a volume", "a book", "a book", "a book", "a scroll"]
+  },
+  "14": {
+   "s": ["from before", "from the presence of", "from what is kept by"],
+   "r": "The copy is made from the text in the priests' keeping.",
+   "n": "Three parts: 'from', 'to', and 'face', literally 'from to the face of'. A reasonable reading, as the KJV's 'out of that which is before' takes it, is that he copies from the text the priests keep.",
+   "t": ["out of that which is before", "by", null, "out of that which is before", "out of that which is before", "from that before", "in the presence of"]
+  },
+  "15": {
+   "s": ["the priests"],
+   "r": "The priests, keepers of the law.",
+   "t": ["the priests", "the Priests", "the priests", "the priests", "the priests", "the priests", "priests"]
+  },
+  "16": {
+   "s": ["the Levites", "the Levitical"],
+   "r": "Names the priests as Levites, of the tribe of Levi.",
+   "n": "The two nouns stand side by side, 'the priests, the Levites'. The BSB makes the second an adjective, 'the Levitical priests'.",
+   "t": ["the Levites", "of the Leuites", "of the Levitical tribe", "the Levites", "the Levites", "the Levites", "the Levitical"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "1": "καὶ: a second 'and' printed in the brief; likely a duplication, and nothing in the Hebrew answers to it."
+  },
+  "01": {"i": [0], "m": 0},
+  "02": {"i": [2, 3], "m": 3, "n": "ὅταν καθίσῃ, 'whenever he sits'."},
+  "03": {"i": [4], "m": 4},
+  "05": {"i": [5, 6, 7], "m": 6, "n": "ἀρχή, 'rule, dominion': the Greek has no word for 'throne' and reads 'upon his rule'."},
+  "06": {"i": [8, 9], "m": 9},
+  "07": {"i": [10], "m": 10},
+  "09": {"i": [11, 12], "m": 12, "n": "δευτερονόμιον, 'second law', standing for both 'copy' and 'law' in the Hebrew. It is the source of the book's name, Deuteronomy."},
+  "11": {"i": [13], "m": 13},
+  "12": {"i": [14], "m": 14},
+  "13": {"i": [15], "m": 15, "n": "βιβλίον, 'book, scroll'."},
+  "14": {"i": [16], "m": 16, "n": "παρὰ, 'from beside', that is, from the priests."},
+  "15": {"i": [17, 18], "m": 18},
+  "16": {"i": [19, 20], "m": 20}
+ }
+}

@@ -47,9 +47,13 @@ def tagged_rows(fileprefix, code):
         path = glob.glob(os.path.join(DATA, "lemma-data", fileprefix + "*"))[0]
         rows = {}
         for line in open(path, encoding="utf-8"):
-            m = re.match(r"^([1-3]?[A-Za-z]+\.\d+\.\d+)(\([^)]*\))?#", line)
+            # STEPBible writes "Php.2.7[2.8]#11" for a word its Greek edition puts in 2:7 and the
+            # English Bibles in 2:8. The corpus uses English numbering, so such a word goes to the
+            # bracketed verse (26 Nov 2026: Philippians 2:8 had lost "being found in fashion as a man").
+            m = re.match(r"^([1-3]?[A-Za-z]+)(\.\d+\.\d+)(\([^)]*\))?(?:\[(\d+\.\d+)\])?#", line)
             if m:
-                rows.setdefault(m.group(1), []).append(line.rstrip("\n").split("\t"))
+                key = m.group(1) + ("." + m.group(4) if m.group(4) else m.group(2))
+                rows.setdefault(key, []).append(line.rstrip("\n").split("\t"))
         _files[fileprefix] = rows
     return _files[fileprefix].get(code, [])
 

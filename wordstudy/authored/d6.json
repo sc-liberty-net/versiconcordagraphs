@@ -1,0 +1,226 @@
+{
+ "id": "d6",
+ "en": [
+  "And ",
+  {"t": "letters", "w": ["02"]}, " ",
+  {"t": "were sent", "w": ["01"]}, " ",
+  {"t": "by the hand of", "w": ["03"]}, " ",
+  {"t": "the runners", "w": ["04"]}, " ",
+  {"t": "to", "w": ["05"]}, " ",
+  {"t": "all", "w": ["06"]}, " ",
+  {"t": "the provinces of", "w": ["07"]}, " ",
+  {"t": "the king", "w": ["08"]}, ", ",
+  {"t": "to annihilate", "w": ["09"]}, ", ",
+  {"t": "to kill", "w": ["10"]}, ", ",
+  {"t": "and to destroy", "w": ["11"]}, " ",
+  {"t": "all", "w": ["13", "12"]}, " ",
+  {"t": "the Jews", "w": ["14"]}, ", ",
+  {"t": "from young", "w": ["15"]}, " ",
+  {"t": "even to", "w": ["16"]}, " ",
+  {"t": "old", "w": ["17"]}, ", ",
+  {"t": "little ones", "w": ["18"]}, " ",
+  {"t": "and women", "w": ["19"]}, ", ",
+  {"t": "on one day", "w": ["20", "21"]}, ", ",
+  {"t": "on the thirteenth", "w": ["22", "23"]}, " ",
+  {"t": "of the twelfth month", "w": ["24", "25", "26"]}, ", ",
+  {"t": "that is", "w": ["27"]}, " ",
+  {"t": "the month of", "w": ["28"]}, " ",
+  {"t": "Adar", "w": ["29"]}, ", and ",
+  {"t": "to plunder", "w": ["31"]}, " ",
+  {"t": "their spoil", "w": ["30"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["were sent", "were dispatched", "being sent"],
+   "r": "The royal letters go out under the king's authority.",
+   "n": "An infinitive absolute of the passive, 'and a sending', used in place of a finite verb; Gesenius cites this verse for the form. The 'And' at the start of our English is its prefix; YLT keeps the infinitive, 'and letters to be sent'.",
+   "t": ["were sent", "were sent", "Were sent", "were sent", "were sent", "to be sent", "were sent"]
+  },
+  "02": {
+   "s": ["letters", "documents", "written orders", "dispatches"],
+   "r": "The written royal orders carried across the empire.",
+   "n": "The brief's lexicon gives 'missive, document', and among its senses 'letter (of instruction), written order, ... written decree'. The DRC leaves the word out.",
+   "t": ["the letters", "the letters", null, "letters", "letters", "letters", "the letters"]
+  },
+  "03": {
+   "s": ["by the hand of", "by", "through"],
+   "r": "The couriers are the means by which the letters travel.",
+   "n": "Literally 'in the hand of', the usual Hebrew way of saying 'by means of' a person.",
+   "t": ["by", "by", "by", "by", "by", "by the hand of", "by"]
+  },
+  "04": {
+   "s": ["the runners", "the couriers", "the posts", "the messengers"],
+   "r": "The royal couriers who carried the king's letters.",
+   "n": "A participle of the verb 'run' used as a noun; the brief's lexicon lists 'runners' and 'messenger' for it. The KJV's 'posts' are couriers.",
+   "t": ["posts", "postes", "messengers", "posts", "posts", "the runners", "couriers"]
+  },
+  "05": {
+   "s": ["to", "into", "unto"],
+   "r": "Marks where the letters are sent.",
+   "t": ["into", "into", "to", "into", "into", "unto", "to"]
+  },
+  "06": {
+   "s": ["all", "every", "each of"],
+   "r": "Not one province is left out.",
+   "t": ["all", "all", "all", "all", "all", "all", "each of"]
+  },
+  "07": {
+   "s": ["the provinces of", "the districts of", "the satrapies of"],
+   "r": "The administrative regions of the Persian empire.",
+   "n": "Gesenius derives the word from the root 'to judge', so properly 'jurisdiction', and explains it as a province under a prefect or viceroy, as in the provinces and satrapies of Persia.",
+   "t": ["provinces", "prouinces", "provinces", "provinces", "provinces", "provinces of", "provinces"]
+  },
+  "08": {
+   "s": ["the king", "the royal"],
+   "r": "The Persian king, in whose name the letters are sent.",
+   "t": ["the king’s", "the Kings", "the king's", "the king's", "the king’s", "the king", "the royal"]
+  },
+  "09": {
+   "s": ["to annihilate", "to exterminate", "to wipe out", "to destroy"],
+   "r": "The first of three verbs: the order is to wipe out a whole people.",
+   "n": "The brief's lexicon gives the causative form as 'to annihilate, exterminate', and Gesenius 'to destroy persons and peoples'. It is the strongest of the three verbs, so our English uses 'annihilate' to keep it apart from 'destroy' below.",
+   "t": ["to destroy", "to roote out", null, "to destroy", "to destroy", "to cut off", "to destroy"]
+  },
+  "10": {
+   "s": ["to kill", "to slay", "to murder"],
+   "r": "To put to death.",
+   "n": "BDB notes this verb implies ruthless violence, especially private violence.",
+   "t": ["to kill", "to kill", "to kill", "to slay", "to slay", "to slay", "kill"]
+  },
+  "11": {
+   "s": ["and to destroy", "and to cause to perish", "and to wipe out"],
+   "r": "To make them perish entirely.",
+   "n": "The verb means 'perish'; in this form, 'to destroy, cause to perish', as the KJV renders it. Three verbs in a row leave no room for survivors.",
+   "t": ["and to cause to perish", "and to destroy", "and destroy", "and to cause to perish", "and to cause to perish", "and to destroy", "and annihilate"]
+  },
+  "12": {
+   "s": ["(object marker)"],
+   "r": "Marks the Jews as the ones to be destroyed; not translated in English.",
+   "n": "The brief's lexicon describes it as the sign of the definite direct object, not translated in English. Our English includes it in 'all'.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "13": {
+   "s": ["all", "every one of"],
+   "r": "Every Jew without exception.",
+   "t": ["all", "all", "all", "all", "all", "all", "all"]
+  },
+  "14": {
+   "s": ["the Jews"],
+   "r": "The Jewish people throughout the empire.",
+   "n": "Gesenius notes that in the later Hebrew the word was applied to any Israelite, not only to one of the kingdom of Judah.",
+   "t": ["Jews", "the Iewes", "the Jews", "Jews", "Jews", "the Jews", "the Jews"]
+  },
+  "15": {
+   "s": ["from young", "from the youth", "from boy"],
+   "r": "Beginning with the youngest men.",
+   "n": "With 'even to old' it makes the Hebrew way of saying 'everyone': 'from young even to old'. The noun means a boy or youth; Gesenius notes it is used from a newborn to a young man of about twenty.",
+   "t": ["both young", "both yong", "both young", "both young", "both young", "from young", "young"]
+  },
+  "16": {
+   "s": ["even to", "and up to", "and to", "as far as"],
+   "r": "Completes the range from youngest to oldest.",
+   "t": ["and", "and", "and", "and", "and", "even unto", "and"]
+  },
+  "17": {
+   "s": ["old", "the old man", "the aged"],
+   "r": "Up to the oldest men.",
+   "t": ["old", "olde", "old", "old", "old", "old", "old"]
+  },
+  "18": {
+   "s": ["little ones", "little children", "children", "infants"],
+   "r": "Small children, included in the order.",
+   "n": "Gesenius gives 'little children, boys and girls', a collective noun, and notes it sometimes extends to the whole family.",
+   "t": ["little children", "children", "little children", "little children", "little children", "infant", "children"]
+  },
+  "19": {
+   "s": ["and women", "and wives"],
+   "r": "Women too are to be killed.",
+   "t": ["and women", "and women", "and women", "and women", "and women", "and women", "women"]
+  },
+  "20": {
+   "s": ["on one day", "in one day", "on a single day"],
+   "r": "The killing is set for a single appointed day.",
+   "n": "English needs 'one' before 'day', so our English joins the two Hebrew words, 'on day one', in one phrase.",
+   "t": ["in ... day", "in ... day", "in ... day", "in ... day", "in ... day", "on ... day", "on a ... day"]
+  },
+  "21": {
+   "s": ["one", "a single"],
+   "r": "Only one day: the whole empire acts at once.",
+   "t": ["one", "one", "one", "one", "one", "one", "single"]
+  },
+  "22": {
+   "s": ["on the thirteenth", "on day thirteen"],
+   "r": "The appointed date.",
+   "n": "Literally 'on three ten': Hebrew makes thirteen from 'three' and 'ten'. Our English joins the two words in one phrase.",
+   "t": ["upon the thirteenth", "vpon the thirteenth", "on the thirteenth", "upon the thirteenth", "upon the thirteenth", "on the thirteenth", "the thirteenth"]
+  },
+  "23": {
+   "s": ["ten", "-teen"],
+   "r": "The 'ten' in 'thirteen'.",
+   "n": "Gesenius records that this form is used only in numbers compounded with ten, eleven to nineteen.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "24": {
+   "s": ["of the month", "of month"],
+   "r": "Introduces which month is meant.",
+   "n": "Gesenius gives the first sense as 'the new moon', and so the lunar month, which began with it.",
+   "t": ["of the ... month", "of the ... moneth", "of the ... month", "of the ... month", "of the ... month", "of the ... month", "month"]
+  },
+  "25": {
+   "s": ["twelfth", "two"],
+   "r": "The 'two' in 'twelve'.",
+   "n": "Literally 'of month two ten', that is the twelfth month. Our English joins the three words in one phrase.",
+   "t": ["twelfth", "twelft", "twelfth", "twelfth", "twelfth", "twelfth", "the twelfth"]
+  },
+  "26": {
+   "s": ["ten", "-teen"],
+   "r": "The 'ten' in 'twelve'.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "27": {
+   "s": ["that is", "which is", "it is"],
+   "r": "Introduces the month's name.",
+   "t": ["which is", "which is", "which is called", "which is", "which is", "it is", null]
+  },
+  "28": {
+   "s": ["the month of"],
+   "r": "Names the month.",
+   "t": ["the month", "the moneth", null, "the month", "the month", "the month of", null]
+  },
+  "29": {
+   "s": ["Adar"],
+   "r": "The twelfth month of the Hebrew year.",
+   "n": "Gesenius places it from the new moon of March to that of April, and notes the Rabbins' reckoning a month earlier; he calls the etymology uncertain.",
+   "t": ["Adar", "Adar", "Adar", "Adar", "Adar", "Adar", "Adar"]
+  },
+  "30": {
+   "s": ["their spoil", "their goods", "their possessions", "their booty"],
+   "r": "Everything the Jews own, to be seized.",
+   "n": "Gesenius gives 'spoil', and generally 'prey, booty'. The 'and' before it is its prefix, which our English moves ahead of 'to plunder'. In the Hebrew the noun comes first: 'and their spoil to plunder', as YLT keeps it.",
+   "t": ["and ... the spoil of them", "and ... them as a pray", "and ... their goods", "and ... the spoil of them", "and ... the spoil of them", "and their spoil", "and ... their possessions"]
+  },
+  "31": {
+   "s": ["to plunder", "to seize", "to take as booty"],
+   "r": "The killers may keep what they take.",
+   "n": "Gesenius gives TO SNATCH AWAY, TO PREY, TO TAKE A PREY, TO SPOIL. With 'spoil' it makes a pair of related words: 'to plunder their spoil'.",
+   "t": ["to take ... for a prey", "to spoyle", "to make a spoil of", "to take ... for a prey", "to take ... for a prey", "to seize", "to plunder"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 1, "lemma": "ἀποστέλλω", "strong": "G0649", "n": "ἀπεστάλη, aorist passive of ἀποστέλλω, 'send'; the brief gives no dictionary form."},
+  "04": {"i": [2, 3], "m": 3, "n": "διὰ βιβλιαφόρων, 'by letter-carriers': one Greek word covers both 'letters' and 'runners'."},
+  "05": {"i": [4], "m": 4},
+  "07": {"i": [5, 7], "m": 7, "n": "τὴν ... βασιλείαν, 'the kingdom': the Greek has 'into the kingdom of Artaxerxes' for 'to all the provinces of the king'."},
+  "08": {"i": [6], "m": 6, "n": "Ἀρταξέρξης: the Greek names the king Artaxerxes."},
+  "09": {"i": [8], "m": 8, "n": "ἀφανίζω, 'make disappear, wipe out'. The Greek has one verb for the Hebrew's three."},
+  "14": {"i": [9, 10, 11, 12], "m": 12, "n": "τὸ γένος τῶν Ἰουδαίων, 'the race of the Jews'. The Greek leaves out 'young and old, little ones and women'."},
+  "20": {"i": [13, 14], "m": 14},
+  "21": {"i": [15], "m": 15},
+  "24": {"i": [16], "m": 16},
+  "25": {"i": [17], "m": 17, "n": "δωδέκατος, 'twelfth'. The Greek gives no day of the month: 'on one day of the twelfth month'."},
+  "27": {"i": [18, 19], "m": 18},
+  "29": {"i": [20], "m": 20},
+  "30": {"i": [21, 23, 24, 25], "m": 24, "n": "τὰ ὑπάρχοντα αὐτῶν, 'their possessions'."},
+  "31": {"i": [22], "m": 22, "n": "διαρπάζω, 'plunder, seize as spoil'."}
+ }
+}

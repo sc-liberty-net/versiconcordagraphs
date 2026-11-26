@@ -1,0 +1,115 @@
+{
+ "id": "c26",
+ "en": [
+  {"t": "The flesh of", "w": ["01"]}, " ",
+  {"t": "warriors", "w": ["02"]}, " ",
+  {"t": "you will eat", "w": ["03"]}, ", ",
+  {"t": "and the blood of", "w": ["04"]}, " ",
+  {"t": "the princes of", "w": ["05"]}, " ",
+  {"t": "the earth", "w": ["06"]}, " ",
+  {"t": "you will drink", "w": ["07"]}, ": ",
+  {"t": "rams", "w": ["08"]}, ", ",
+  {"t": "lambs", "w": ["09"]}, ", ",
+  {"t": "and goats", "w": ["10"]}, ", ",
+  {"t": "bulls", "w": ["11"]}, ", ",
+  {"t": "fatlings of", "w": ["12"]}, " ",
+  {"t": "Bashan", "w": ["13"]}, ", ",
+  {"t": "all of them", "w": ["14"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["the flesh of", "the meat of", "the bodies of"],
+   "r": "The bodies of the fallen soldiers, given as food to birds and beasts.",
+   "n": "In the Hebrew the flesh and the blood come first in their clauses, before the verbs, as JPS and YLT keep them.",
+   "t": ["the flesh of", "the flesh of", "the flesh of", "The flesh of", "the flesh of", "Flesh of", "the flesh of"]
+  },
+  "02": {
+   "s": ["warriors", "mighty men", "heroes", "the mighty"],
+   "r": "The fighting men of the defeated army.",
+   "n": "Gesenius gives 'strong, mighty', commonly of an impetuous soldier, a hero. Geneva has 'the valiant'.",
+   "t": ["the mighty", "the valiant", "the mighty", "the mighty", "the mighty", "the mighty", "the mighty"]
+  },
+  "03": {
+   "s": ["you will eat", "you shall eat", "you will devour"],
+   "r": "Addressed to the birds and wild animals summoned to the feast.",
+   "t": ["Ye shall eat", "Ye shall eate", "You shall eat", "shall ye eat", "Ye shall eat", "ye do eat", "You will eat"]
+  },
+  "04": {
+   "s": ["and the blood of", "and the lifeblood of"],
+   "r": "The blood of the slain rulers, to be drunk like a sacrifice's.",
+   "t": ["and ... the blood of", "and ... the blood of", "and ... the blood of", "and the blood of", "and ... the blood of", "And blood of", "and ... the blood of"]
+  },
+  "05": {
+   "s": ["the princes of", "the leaders of", "the chiefs of", "the rulers of"],
+   "r": "The great men of the nations who came against Israel.",
+   "n": "Gesenius explains the word as 'lifted up', a general name for a prince, used both of kings and of the leaders of tribes.",
+   "t": ["the princes of", "the princes of", "the princes of", "the princes of", "the princes of", "princes of", "the princes of"]
+  },
+  "06": {
+   "s": ["the earth", "the land"],
+   "r": "The whole earth, whose rulers have fallen.",
+   "t": ["the earth", "the earth", "the earth", "the earth", "the earth", "the earth", "the earth"]
+  },
+  "07": {
+   "s": ["you will drink", "you shall drink"],
+   "r": "The second half of the feast offered to the birds and beasts.",
+   "t": ["drink", "drink", "you shall drink", "shall ye drink", "drink", "ye drink", "drink"]
+  },
+  "08": {
+   "s": ["rams", "male sheep"],
+   "r": "The fallen are named as the animals of a sacrificial feast.",
+   "n": "From here the slain are called by the names of sacrificial animals, with no word for 'as' or 'like'; the BSB supplies 'as though they were'. A reasonable reading is that the battlefield is pictured as God's sacrifice.",
+   "t": ["of rams", "of the weathers", "of rams", "rams", "of rams", "Of rams", "as though they were rams"]
+  },
+  "09": {
+   "s": ["lambs", "he-lambs", "young rams"],
+   "r": "A second animal of the feast, standing for the fallen.",
+   "n": "Gesenius gives 'a lamb, especially one that is fattened and well fed', and cites this verse.",
+   "t": ["of lambs", "of the lambes", "and of lambs", "lambs", "of lambs", "of lambs", "lambs"]
+  },
+  "10": {
+   "s": ["and goats", "and he-goats"],
+   "r": "A third animal of the feast, standing for the fallen.",
+   "n": "Gesenius gives 'he-goat', and notes the word is used of the leader of a flock and, figuratively, of a leader of the people, which fits the princes here.",
+   "t": ["and of goats", "and of the goates", "and of he goats", "and goats", "and of goats", "and of he-goats", "goats"]
+  },
+  "11": {
+   "s": ["bulls", "bullocks", "young bulls"],
+   "r": "A fourth animal of the feast, standing for the fallen.",
+   "n": "Gesenius gives 'a bull, especially a young bullock'. YLT's 'calves' is a looser rendering.",
+   "t": ["of bullocks", "and of bullockes", "and bullocks", "bullocks", "of bullocks", "Of calves", "and bulls"]
+  },
+  "12": {
+   "s": ["fatlings of", "fattened animals of", "well-fed beasts of"],
+   "r": "The best fattened animals, as for a feast.",
+   "n": "Gesenius gives 'fat, well-fed', and cites this verse.",
+   "t": ["fatlings of", "fat beastes of", "that are well fed and fat", "fatlings of", "fatlings of", "fatlings of", "the fattened animals of"]
+  },
+  "13": {
+   "s": ["Bashan"],
+   "r": "The fertile region east of the Jordan, famed for its cattle.",
+   "n": "The brief's lexicon describes Bashan as a district known for its fertility.",
+   "t": ["Bashan", "Bashan", null, "Bashan", "Bashan", "Bashan", "Bashan"]
+  },
+  "14": {
+   "s": ["all of them", "every one of them"],
+   "r": "Every one of the fallen is part of the feast.",
+   "t": ["all of them", "euen of all", "and of all", "are they all of them", "all of them", "all of them", "all"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0, "n": "κρέας, 'meat, flesh'."},
+  "02": {"i": [1], "m": 1, "n": "γίγας, 'giant': the Greek makes the mighty men giants."},
+  "03": {"i": [2], "m": 2},
+  "04": {"i": [3, 4], "m": 4},
+  "05": {"i": [5], "m": 5, "n": "ἄρχων, 'ruler', the word our register renders 'ruler' where it stands in the New Testament."},
+  "06": {"i": [6, 7], "m": 7},
+  "07": {"i": [8], "m": 8},
+  "08": {"i": [9], "m": 9},
+  "09": {"i": [10, 11], "m": 11, "n": "μόσχος, 'calf': the Greek has calves where the Hebrew has lambs."},
+  "10": {"i": [12, 13], "m": 13, "n": "τράγος, 'he-goat'."},
+  "11": {"i": [14, 15, 16], "m": 16, "n": "μόσχος, 'calf' again, here for the Hebrew 'bulls'."},
+  "12": {"i": [17], "m": 17, "n": "στεατόομαι, 'be fattened': the Greek reads 'the fattened calves', with nothing for Bashan."},
+  "14": {"i": [18], "m": 18}
+ }
+}

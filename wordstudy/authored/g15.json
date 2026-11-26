@@ -1,0 +1,98 @@
+{
+ "id": "g15",
+ "en": [
+  {"t": "How", "w": ["01"]}, " ",
+  {"t": "you have fallen", "w": ["02"]}, " ",
+  {"t": "from heaven", "w": ["03"]}, ", ",
+  {"t": "shining one", "w": ["04"]}, ", ",
+  {"t": "son of", "w": ["05"]}, " ",
+  {"t": "the dawn", "w": ["06"]}, "! ",
+  {"t": "You have been cut down", "w": ["07"]}, " ",
+  {"t": "to the ground", "w": ["08"]}, ", you ",
+  {"t": "who triumphed", "w": ["09"]}, " ",
+  {"t": "over", "w": ["10"]}, " ",
+  {"t": "nations", "w": ["11"]}, "!"
+ ],
+ "words": {
+  "01": {
+   "s": ["how", "how is it that"],
+   "r": "A cry of lament over the fall.",
+   "n": "Gesenius notes the word is often used in lamenting and deploring, without a question.",
+   "t": ["How", "How", "How", "How", "How", "How", "How"]
+  },
+  "02": {
+   "s": ["you have fallen", "you are fallen", "you have been brought down"],
+   "r": "The king has dropped from his height.",
+   "n": "A perfect, the fall spoken of as complete. BDB records the verb used especially of violent death.",
+   "t": ["art thou fallen", "art thou fallen", "art thou fallen", "art thou fallen", "art thou fallen", "hast thou fallen", "you have fallen"]
+  },
+  "03": {
+   "s": ["from heaven", "from the heavens", "from the sky"],
+   "r": "From the heights, where the bright star stood.",
+   "n": "The word is plural in form, 'the heavens', as YLT keeps it; the 'from' is a prefix.",
+   "t": ["from heaven", "from heauen", "from heaven", "from heaven", "from heaven", "from the heavens", "from heaven"]
+  },
+  "04": {
+   "s": ["shining one", "day star", "morning star", "Lucifer"],
+   "r": "The bright star of morning, a title for the fallen king.",
+   "n": "The word occurs only here. Gesenius records the rendering 'bright star', that is Lucifer, the morning star, from a root 'to shine', and calls it not a bad rendering since 'son of the dawn' follows. The brief lexicon applies it figuratively to the king of Babylon and to Satan.",
+   "t": ["O Lucifer", "O Lucifer", "O Lucifer", "O day-star", "O day-star", "O shining one", "O day star"]
+  },
+  "05": {
+   "s": ["son of", "child of"],
+   "r": "Marks the star as belonging to the dawn.",
+   "n": "In Hebrew 'son of' can mark what something belongs to; a reasonable reading is the star that comes with the dawn.",
+   "t": ["son of", "sonne of", null, "son of", "son of", "son of", "son of"]
+  },
+  "06": {
+   "s": ["the dawn", "the morning", "daybreak"],
+   "r": "The dawn, when the morning star shines brightest.",
+   "n": "Gesenius gives 'dawn, morning' and cites this verse for 'son of the morning' as Lucifer. The Hebrew has no article.",
+   "t": ["the morning", "the morning", "who didst rise in the morning", "the morning", "the morning", "the dawn", "the dawn"]
+  },
+  "07": {
+   "s": ["you have been cut down", "you have been hewn down", "you have been felled"],
+   "r": "The king is felled like a tree.",
+   "n": "Gesenius gives 'to cut, to cut down', properly of trees, and also applied to the slaughter of men.",
+   "t": ["art thou cut down", "cutte downe", "art thou fallen", "art thou cut down", "art thou cut down", "Thou hast been cut down", "You have been cut down"]
+  },
+  "08": {
+   "s": ["to the ground", "to the earth"],
+   "r": "Down to the ground, the opposite of heaven.",
+   "t": ["to the ground", "to the grounde", "to the earth", "to the ground", "to the ground", "to earth", "to the ground"]
+  },
+  "09": {
+   "s": ["who triumphed", "who laid low", "who vanquished", "who weakened"],
+   "r": "The one who once brought nations down is now brought down himself.",
+   "n": "Gesenius gives 'to prostrate, to vanquish', cites this verse for it with 'over', and compares the German 'to triumph over'. The form is a participle, 'the one prostrating', which YLT keeps as 'weakener'. The 'you' before it in our English is the participle's subject, carried from the verbs before.",
+   "t": ["which didst weaken", "which didest cast lottes", "that didst wound", "that didst cast lots", "that didst lay low", "O weakener", "O destroyer"]
+  },
+  "10": {
+   "s": ["over", "upon"],
+   "r": "Marks the nations as those he overpowered.",
+   "t": [null, "vpon", null, "over", null, "of", "of"]
+  },
+  "11": {
+   "s": ["nations", "the nations", "peoples"],
+   "r": "The peoples he once conquered.",
+   "n": "The Hebrew has no article, as YLT and the BSB keep it.",
+   "t": ["the nations", "the nations", "the nations", "the nations", "the nations", "nations", "nations"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "17": "πάντα (all): 'all the nations'; nothing in the Hebrew answers to it."
+  },
+  "01": {"i": [0], "m": 0},
+  "02": {"i": [1], "m": 1, "lemma": "ἐκπίπτω", "strong": "G1601", "n": "ἐξέπεσεν, 'he fell out, fell', from ἐκπίπτω; the brief leaves the dictionary form blank. The Greek speaks of the star in the third person."},
+  "03": {"i": [2, 3, 4], "m": 4},
+  "04": {"i": [5, 6], "m": 6, "n": "ἑωσφόρος, 'dawn bringer', the Greek name for the morning star."},
+  "05": {"i": [7, 9], "m": 9, "n": "The Greek has no 'son': ὁ πρωὶ ἀνατέλλων, 'the one rising early', as the Douay-Rheims also reads."},
+  "06": {"i": [8], "m": 8},
+  "07": {"i": [10], "m": 10, "n": "συνετρίβη, 'he was crushed', where the Hebrew has 'cut down'."},
+  "08": {"i": [11, 12, 13], "m": 13},
+  "09": {"i": [14, 15], "m": 15, "n": "ὁ ἀποστέλλων, 'the one sending': a different sense from the Hebrew 'vanquishing'."},
+  "10": {"i": [16], "m": 16},
+  "11": {"i": [18, 19], "m": 19}
+ }
+}

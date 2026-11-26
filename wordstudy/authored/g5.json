@@ -1,0 +1,168 @@
+{
+ "id": "g5",
+ "en": [
+  {"t": "Thus", "w": ["01"]}, " ",
+  {"t": "says", "w": ["02"]}, " ",
+  {"t": "the LORD", "w": ["03"]}, " ",
+  {"t": "to his anointed", "w": ["04"]}, ", ",
+  {"t": "to Cyrus", "w": ["05"]}, ", ",
+  {"t": "whose", "w": ["06"]}, " ",
+  {"t": "right hand", "w": ["08"]}, " ",
+  {"t": "I have grasped", "w": ["07"]}, ", ",
+  {"t": "to subdue", "w": ["09"]}, " ",
+  {"t": "nations", "w": ["11"]}, " ",
+  {"t": "before him", "w": ["10"]}, ", ",
+  {"t": "and the loins of", "w": ["12"]}, " ",
+  {"t": "kings", "w": ["13"]}, " ",
+  {"t": "I will loosen", "w": ["14"]}, ", ",
+  {"t": "to open", "w": ["15"]}, " ",
+  {"t": "double doors", "w": ["17"]}, " ",
+  {"t": "before him", "w": ["16"]}, ", ",
+  {"t": "and gates", "w": ["18"]}, " ",
+  {"t": "will not be shut", "w": ["20", "19"]}, ":"
+ ],
+ "words": {
+  "01": {
+   "s": ["thus", "so", "this is what"],
+   "r": "Introduces the words the LORD speaks.",
+   "n": "Gesenius notes the phrase 'thus says the LORD' is of very frequent occurrence at the beginning of messages from God.",
+   "t": ["Thus", "Thus", "Thus", "Thus", "Thus", "Thus", "This is what"]
+  },
+  "02": {
+   "s": ["says", "has said", "said"],
+   "r": "The LORD speaks.",
+   "n": "The form is a perfect, 'has said'; in this formula translations render it as present, and YLT as past.",
+   "t": ["saith", "sayeth", "saith", "saith", "saith", "said", "says"]
+  },
+  "03": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God, the speaker.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "04": {
+   "s": ["to his anointed", "to his anointed one", "to his chosen king"],
+   "r": "Cyrus, set apart by God for a task, as kings were by anointing.",
+   "n": "The brief lexicon and BDB both list Cyrus among those this word names, BDB as 'commissioned by' the LORD: a foreign king, not an Israelite. Gesenius gives χριστός as its Greek equivalent, the word behind 'Christ'.",
+   "t": ["to his anointed", "his anointed", "to my anointed", "to His anointed", "to his anointed", "To His anointed", "His anointed"]
+  },
+  "05": {
+   "s": ["to Cyrus"],
+   "r": "The king of Persia, named as the one God addresses.",
+   "n": "The brief lexicon describes him as the king of Persia and conqueror of Babylon.",
+   "t": ["to Cyrus", "vnto Cyrus", "Cyrus", "to Cyrus", "to Cyrus", "to Cyrus", "to Cyrus"]
+  },
+  "06": {
+   "s": ["whose", "whom"],
+   "r": "Introduces what God has done for Cyrus.",
+   "n": "Literally 'whom I have grasped by his right hand'; English says 'whose right hand'.",
+   "t": ["whose", "whose", "whose", "whose", "whose", "Whose", "whose"]
+  },
+  "07": {
+   "s": ["I have grasped", "I have taken hold of", "I have held fast", "I have strengthened"],
+   "r": "God has taken hold of Cyrus's hand to support and lead him.",
+   "n": "Gesenius gives the root sense 'to tie fast, to bind', hence 'to hold fast'; in this causative form STEPBible tags the sense 'hold, seize'.",
+   "t": ["I have holden", "I haue holden", "I have taken hold of", "I have holden", "I have holden", "I have laid hold on", "I have grasped"]
+  },
+  "08": {
+   "s": ["right hand", "right"],
+   "r": "Cyrus's right hand, the hand of strength.",
+   "n": "The word is 'right side, right hand', with 'his' attached; the 'his' is carried by our 'whose'.",
+   "t": ["right hand", "right hand", "right hand", "right hand", "right hand", "right hand", "right hand"]
+  },
+  "09": {
+   "s": ["to subdue", "to beat down", "to bring down"],
+   "r": "God's purpose: nations will be laid low before Cyrus.",
+   "n": "Gesenius gives 'to spread, to prostrate on the ground, hence to subdue' peoples, and cites this verse. BDB gives 'beat out'.",
+   "t": ["to subdue", "to subdue", "to subdue", "to subdue", "to subdue", "To subdue", "to subdue"]
+  },
+  "10": {
+   "s": ["before him", "in front of him", "at his advance"],
+   "r": "In Cyrus's path.",
+   "n": "Literally 'to his face'; the Douay-Rheims keeps 'before his face'.",
+   "t": ["before him", "before him", "before his face", "before him", "before him", "before him", "before him"]
+  },
+  "11": {
+   "s": ["nations", "peoples"],
+   "r": "The peoples Cyrus will conquer.",
+   "n": "The brief lexicon records that the word is usually used of non-Hebrew peoples.",
+   "t": ["nations", "nations", "nations", "nations", "nations", "nations", "nations"]
+  },
+  "12": {
+   "s": ["and the loins of", "and the belts of", "and the strength of"],
+   "r": "The waist where a king wears his belt and sword, the seat of his strength.",
+   "n": "BDB describes the loins as the place of wearing the girdle and the seat of strength. The 'and' is a prefix on the word. In the Hebrew 'the loins of kings' comes before its verb, as YLT keeps it.",
+   "t": ["the loins of", "the loynes of", "the backs of", "the loins of", "the loins of", "loins of", null]
+  },
+  "13": {
+   "s": ["kings"],
+   "r": "The kings of the nations Cyrus will face.",
+   "t": ["kings", "Kings", "kings", "kings", "kings", "kings", "kings"]
+  },
+  "14": {
+   "s": ["I will loosen", "I will ungird", "I will disarm", "I will weaken"],
+   "r": "God will undo the kings' belts, leaving them unready to fight.",
+   "n": "This is פָּתַח, 'open', the same verb as 'to open' just after; in this form the brief lexicon gives 'to free, to loosen', and BDB 'open, i.e. ungird'. A reasonable reading is that ungirding the loins means disarming, which is how the BSB renders it.",
+   "t": ["I will loose", "will I weaken", "to turn", "to loose", "I will loose", "I loose", "to disarm"]
+  },
+  "15": {
+   "s": ["to open", "to throw open"],
+   "r": "God's purpose: the way into the cities will stand open.",
+   "t": ["to open", "open", "to open", "to open", "to open", "To open", "to open"]
+  },
+  "16": {
+   "s": ["before him", "in front of him"],
+   "r": "In Cyrus's path, as before.",
+   "n": "The same word as earlier in the verse, 'to his face'.",
+   "t": ["before him", "before him", "before him", "before him", "before him", "before him", "before him"]
+  },
+  "17": {
+   "s": ["double doors", "doors", "two-leaved doors"],
+   "r": "The doors of city gates, which open in two halves.",
+   "n": "The word is dual. Gesenius explains the noun as the leaf of a door, and the dual as used of two-leaved doors; the KJV and YLT keep 'two leaved'.",
+   "t": ["the two leaved gates", "the doores", "the doors", "the doors", "the doors", "two-leaved doors", "the doors"]
+  },
+  "18": {
+   "s": ["and gates", "and city gates"],
+   "r": "The gates of the cities Cyrus approaches.",
+   "n": "A different word from 'doors': Gesenius gives it for the gate of a camp, city, temple or palace.",
+   "t": ["and the gates", "and the gates", "and the gates", "and that the gates", "and the gates", "Yea, gates", "the gates"]
+  },
+  "19": {
+   "s": ["not"],
+   "r": "Denies that the gates will be shut.",
+   "t": ["not", "not", "not", "not", "not", "not", "not"]
+  },
+  "20": {
+   "s": ["will be shut", "will be closed", "will be shut fast"],
+   "r": "No city will close itself against him.",
+   "n": "A passive imperfect, 'they will be shut'. The 'not' in our English is the word before.",
+   "t": ["shall ... be shut", "shall ... be shut", "shall ... be shut", "may ... be shut", "shall ... be shut", "are ... shut", "will ... be shut"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "3": "ὁ (the): with θεὸς, 'God', added by the Greek translators after 'Lord'.",
+   "4": "θεὸς (God): 'the Lord God'; nothing in the Hebrew answers to it."
+  },
+  "01": {"i": [0], "m": 0},
+  "02": {"i": [1], "m": 1},
+  "03": {"i": [2], "m": 2},
+  "04": {"i": [5, 6, 7], "m": 6, "n": "τῷ χριστῷ μου, 'to my anointed': the Greek has 'my' where the Hebrew has 'his', as the Douay-Rheims also reads. χριστός is the word behind 'Christ'."},
+  "05": {"i": [8], "m": 8},
+  "06": {"i": [9], "m": 9},
+  "07": {"i": [10], "m": 10},
+  "08": {"i": [11, 12], "m": 12},
+  "09": {"i": [13], "m": 13, "n": "ἐπακοῦσαι, 'to listen to, obey': the Greek reads 'that nations may obey before him' where the Hebrew has 'to subdue'."},
+  "10": {"i": [14, 15], "m": 14},
+  "11": {"i": [16], "m": 16},
+  "12": {"i": [17, 18], "m": 18, "n": "ἰσχὺν, 'strength', for 'loins'."},
+  "13": {"i": [19], "m": 19},
+  "14": {"i": [20], "m": 20, "n": "διαρρήξω, 'I will break apart': the Greek breaks the kings' strength where the Hebrew loosens their loins."},
+  "15": {"i": [21], "m": 21, "n": "ἀνοίξω, 'I will open': a future, where the Hebrew has 'to open'."},
+  "16": {"i": [22, 23], "m": 22},
+  "17": {"i": [24], "m": 24},
+  "18": {"i": [25, 26], "m": 26, "n": "πόλεις, 'cities', where the Hebrew has 'gates'."},
+  "19": {"i": [27], "m": 27, "n": "οὐ, 'not', printed so in the brief with an accent that looks like the relative οὗ; the brief's dictionary form confirms the negative."},
+  "20": {"i": [28], "m": 28}
+ }
+}

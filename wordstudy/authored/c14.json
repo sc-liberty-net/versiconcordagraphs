@@ -1,0 +1,196 @@
+{
+ "id": "c14",
+ "en": [
+  "And ",
+  {"t": "Saul", "w": ["02"]}, " ",
+  {"t": "and the people", "w": ["03"]}, " ",
+  {"t": "spared", "w": ["01"]}, " ",
+  {"t": "Agag", "w": ["05", "04"]}, ", ",
+  {"t": "and the best of", "w": ["07", "06"]}, " ",
+  {"t": "the flock", "w": ["08"]}, " ",
+  {"t": "and the herd", "w": ["09"]}, ", ",
+  {"t": "and the second ones", "w": ["10"]}, ", ",
+  {"t": "and the lambs", "w": ["12", "11"]}, ", ",
+  {"t": "and all", "w": ["14", "13"]}, " ",
+  {"t": "that was good", "w": ["15"]}, ", ",
+  {"t": "and they were not willing", "w": ["17", "16"]}, " ",
+  {"t": "to devote them to destruction", "w": ["18"]}, "; ",
+  {"t": "but all", "w": ["19"]}, " ",
+  {"t": "the property", "w": ["20"]}, ", ",
+  {"t": "despised", "w": ["21"]}, " ",
+  {"t": "and worthless", "w": ["22"]}, ", ",
+  {"t": "that", "w": ["23"]}, " ",
+  {"t": "they devoted to destruction", "w": ["24"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["spared", "had pity on", "had compassion on"],
+   "r": "Saul and the people let Agag and the best animals live.",
+   "n": "Gesenius gives the root sense 'to be mild, gentle', hence 'to pity' and 'to spare', and cites this chapter for 'spare'. The 'And' at the start of our English is the prefix on this verb; the verb is singular, agreeing with Saul, the first-named subject.",
+   "t": ["spared", "spared", "spared", "spared", "spared", "hath pity", "spared"]
+  },
+  "02": {
+   "s": ["Saul"],
+   "r": "The first king of Israel, who led the war against Amalek.",
+   "n": "Gesenius explains the name as 'asked for'.",
+   "t": ["Saul", "Saul", "Saul", "Saul", "Saul", "Saul", "Saul"]
+  },
+  "03": {
+   "s": ["and the people", "and the army", "and the troops"],
+   "r": "The fighting men of Israel with Saul.",
+   "n": "The word for 'people', here the army. YLT sets it apart, 'also the people', because the verb is singular.",
+   "t": ["and the people", "and the people", "and the people", "and the people", "and the people", "the people", "and his troops"]
+  },
+  "04": {
+   "s": ["on", "upon"],
+   "r": "Marks Agag as the one spared.",
+   "n": "The verb 'spare, pity' takes 'on' before its object; Gesenius records this construction. English needs no word, so it is counted with 'Agag'.",
+   "t": [null, null, null, null, null, "on", null]
+  },
+  "05": {
+   "s": ["Agag"],
+   "r": "The king of Amalek, captured in Saul's war.",
+   "n": "Gesenius gives Agag as the name of the Amalekite kings. The brief lexicon records him as the king of Amalek spared by Saul but slain by Samuel.",
+   "t": ["Agag", "Agag", "Agag", "Agag", "Agag", "Agag", "Agag"]
+  },
+  "06": {
+   "s": ["and", "and on"],
+   "r": "Adds the animals to what was spared.",
+   "n": "Literally 'and on', repeating the preposition after 'spared'.",
+   "t": ["and", "and", "and", "and", "and", "and on", "along with"]
+  },
+  "07": {
+   "s": ["the best of", "the choicest of", "the pick of"],
+   "r": "The finest of the captured animals.",
+   "n": "Gesenius gives 'the good or best part' of anything and cites this verse, 'the best of the flock'.",
+   "t": ["the best", "the better", "the best", "the best", "the best", "the best", "the best"]
+  },
+  "08": {
+   "s": ["the flock", "the sheep", "the sheep and goats"],
+   "r": "The small livestock taken from Amalek.",
+   "n": "Gesenius gives a collective noun, 'flocks, small cattle', that is, sheep and goats, as against the herds of larger cattle.",
+   "t": ["of the sheep", "sheepe", "of the flocks of sheep", "of the sheep", "of the sheep", "of the flock", "of the sheep"]
+  },
+  "09": {
+   "s": ["and the herd", "and the cattle", "and the oxen"],
+   "r": "The large livestock taken from Amalek.",
+   "n": "BDB gives 'cattle, herd, ox', mostly collective.",
+   "t": ["and of the oxen", "and the oxen", "and of the herds", "and of the oxen", "and of the oxen", "and of the herd", "and cattle"]
+  },
+  "10": {
+   "s": ["and the second ones", "and the second-best", "and the fatlings", "and the young of the second birth"],
+   "r": "A further class of choice animals; the exact sense is uncertain.",
+   "n": "The word means 'second' or 'double'; Gesenius gives 'the second rank, the second place'. JPS reads 'the young of the second birth' and YLT 'the seconds'; KJV, ASV and BSB say 'fatlings', which likely follows a different reading of the word.",
+   "t": ["and of the fatlings", "and the fat beasts", "and the garments", "even the young of the second birth", "and of the fatlings", "and of the seconds", "the fat calves"]
+  },
+  "11": {
+   "s": ["and", "and on"],
+   "r": "Adds the lambs.",
+   "n": "Literally 'and on', as before.",
+   "t": ["and", "and", "and", "and", "and", "and on", "and"]
+  },
+  "12": {
+   "s": ["the lambs", "the fattened lambs", "the rams"],
+   "r": "Young sheep of good stock.",
+   "n": "Gesenius gives 'a lamb', especially one that is fattened and well fed, and cites this verse. The Douay-Rheims has 'rams'.",
+   "t": ["the lambs", "the lambes", "the rams", "the lambs", "the lambs", "the lambs", "lambs"]
+  },
+  "13": {
+   "s": ["and", "and on"],
+   "r": "Adds everything else of value.",
+   "n": "Literally 'and on', a third time.",
+   "t": ["and", "and", "and", "and", "and", "and on", "and"]
+  },
+  "14": {
+   "s": ["all", "everything"],
+   "r": "Every good thing, beyond the animals.",
+   "t": ["all", "all", "all", "all", "all", "all", "everything else"]
+  },
+  "15": {
+   "s": ["that was good", "the good", "of value"],
+   "r": "Whatever was worth keeping.",
+   "n": "Literally 'the good', a noun: BDB gives 'a good thing, benefit, welfare'.",
+   "t": ["that was good", "that was good", "that was beautiful", "that was good", "that was good", "that is good", "the best of"]
+  },
+  "16": {
+   "s": ["and not"],
+   "r": "Denies their willingness.",
+   "t": ["and ... not", "and ... not", "and ... not", "and ... not", "and ... not", "and ... not", null]
+  },
+  "17": {
+   "s": ["they were willing", "they consented", "they would"],
+   "r": "They refused to carry out the ban on what they valued.",
+   "n": "Gesenius gives 'to be inclined, willing', and notes it is almost always found with a negative, as here.",
+   "t": ["would", "would", "would", "would", "would", "have ... been willing", "They were unwilling"]
+  },
+  "18": {
+   "s": ["to devote them to destruction", "to destroy them utterly", "to put them under the ban"],
+   "r": "To give everything over to God by destroying it completely.",
+   "n": "The verb means to put under a ban: the brief lexicon gives 'ban, devote, destroy utterly, dedicate for destruction, exterminate', and Gesenius gives 'to prohibit to common use, to consecrate'. BDB adds that it is used most often of devoting the cities of Canaan and their neighbours to destruction. KJV's 'utterly destroy' and YLT's 'devote' each keep half of the sense.",
+   "t": ["utterly destroy them", "destroy them", "destroy them", "utterly destroy them", "utterly destroy them", "to devote them", "to destroy them"]
+  },
+  "19": {
+   "s": ["but all", "and all", "and everything"],
+   "r": "Turns to what they did destroy.",
+   "n": "Literally 'and all'; here the 'and' sets up a contrast.",
+   "t": ["but every thing", "but euery thing", "but every thing", "but every thing", "but everything", "and all", "all"]
+  },
+  "20": {
+   "s": ["the property", "the goods", "the work", "the stock"],
+   "r": "The livestock and goods, as possessions.",
+   "n": "Gesenius gives 'service', and so 'work'; the brief lexicon lists 'property' among its senses, which is STEPBible's tag here. YLT keeps 'the work'.",
+   "t": [null, null, null, null, null, "the work", null]
+  },
+  "21": {
+   "s": ["despised", "vile", "held in contempt", "refuse"],
+   "r": "What they thought worthless.",
+   "n": "Gesenius gives 'refuse, vile' (used of cattle) and records the Greek's word ἠτιμωμένον; he calls the form irregular, likely a blend of two words. STEPBible counts this as its only use.",
+   "t": ["that was vile", "that was vile", "that was vile", "that was of no account", "that was vile", "despised", "that was despised"]
+  },
+  "22": {
+   "s": ["and worthless", "and wasted", "and weak", "and refuse"],
+   "r": "What was sickly or of no value.",
+   "n": "From the verb 'to melt, to waste away'; the brief lexicon gives this participle as 'wasted, worthless'. JPS's 'feeble' and YLT's 'wasted' keep the picture of something melting away.",
+   "t": ["and refuse", "and nought worth", "and good for nothing", "and feeble", "and refuse", "and wasted", "and worthless"]
+  },
+  "23": {
+   "s": ["that", "it"],
+   "r": "Points back to the worthless goods.",
+   "n": "The object marker with 'it' attached, placed before the verb for emphasis: literally 'it they devoted'.",
+   "t": ["that", "that", "that", "that", "that", "it", null]
+  },
+  "24": {
+   "s": ["they devoted to destruction", "they destroyed utterly", "they put under the ban"],
+   "r": "Only what they did not want did they destroy.",
+   "n": "The same verb as 'to devote them to destruction' above. The contrast is likely the point of the verse: the ban was carried out only on what had no value to them.",
+   "t": ["they destroyed utterly", "they destroyed", "they destroyed", "they destroyed utterly", "they destroyed utterly", "they devoted", "they devoted to destruction"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "9": "ζῶντα, 'alive': added by the Greek translators; Saul kept Agag alive."
+  },
+  "01": {"i": [0, 1], "m": 1, "n": "περιποιέω, 'keep safe, preserve for oneself': the Greek says Saul kept Agag rather than pitied him."},
+  "02": {"i": [2], "m": 2},
+  "03": {"i": [3, 4, 5, 6], "m": 6, "n": "πᾶς ὁ λαός, 'all the people': the Greek adds 'all'."},
+  "05": {"i": [7, 8], "m": 8},
+  "06": {"i": [10], "m": 10, "lemma": "καί", "n": "κοὶ: printed so in the brief, a slip for καί, 'and'."},
+  "07": {"i": [11, 12], "m": 12},
+  "08": {"i": [13, 14], "m": 14},
+  "09": {"i": [15, 16, 17], "m": 17, "lemma": "βουκόλιον", "n": "βουκολίων, 'herds of cattle', from βουκόλιον; the brief's dictionary form is misspelt."},
+  "10": {"i": [18, 19, 20], "m": 20, "n": "ἐδέσματα, 'foods, dainties': a reasonable reading is that the translators took the 'second ones' as the choice animals fit to eat."},
+  "11": {"i": [21], "m": 21},
+  "12": {"i": [22, 23], "m": 23, "n": "ἀμπελών, 'vineyard', where the Hebrew has 'lambs': likely the translators read a different but similar Hebrew word."},
+  "13": {"i": [24], "m": 24},
+  "14": {"i": [25], "m": 25},
+  "15": {"i": [26, 27], "m": 27},
+  "16": {"i": [28, 29], "m": 29},
+  "17": {"i": [30], "m": 30},
+  "18": {"i": [31, 32], "m": 32, "n": "ἐξολεθρεύω, 'destroy utterly': the Greek keeps the destroying but not the devoting."},
+  "19": {"i": [33, 34], "m": 34},
+  "20": {"i": [35], "m": 35, "n": "ἔργον, 'work', the word's first sense."},
+  "21": {"i": [36], "m": 36, "lemma": "ἀτιμόω", "n": "ἠτιμωμένον, 'dishonoured, despised', from ἀτιμόω; Gesenius cites this Greek word for the Hebrew one."},
+  "22": {"i": [37, 38], "m": 38, "n": "ἐξουδενόω, 'treat as nothing, despise'."},
+  "24": {"i": [39], "m": 39}
+ }
+}

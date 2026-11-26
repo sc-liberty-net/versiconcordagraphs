@@ -1,0 +1,109 @@
+{
+ "id": "u6",
+ "en": [
+  "And ",
+  {"t": "the midwives", "w": ["02"]}, " ",
+  {"t": "feared", "w": ["01"]}, " ",
+  {"t": "God", "w": ["04", "03"]}, ", ",
+  {"t": "and they did not do", "w": ["06", "05"]}, " ",
+  {"t": "as", "w": ["07"]}, " ",
+  {"t": "the king of", "w": ["10"]}, " ",
+  {"t": "Egypt", "w": ["11"]}, " ",
+  {"t": "had spoken", "w": ["08"]}, " ",
+  {"t": "to them", "w": ["09"]}, ", ",
+  {"t": "and they kept alive", "w": ["12"]}, " ",
+  {"t": "the boys", "w": ["14", "13"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["feared", "revered", "stood in awe of"],
+   "r": "The midwives' reverence for God, which outweighs their fear of the king.",
+   "n": "The 'And' at the start of our English is the prefix on this verb, the form Hebrew uses to carry a story forward. The lexicon line gives 'to fear, reverence, honour, respect'; STEPBible tags this use as fear of God, awe rather than terror.",
+   "t": ["feared", "feared", "feared", "feared", "feared", "fear", "feared"]
+  },
+  "02": {
+   "s": ["the midwives", "the women who delivered the babies"],
+   "r": "The Hebrew women who helped at births, ordered by the king to kill the boys.",
+   "n": "The word is a participle of the verb 'bear, bring forth' in the form that means 'help to bring forth'; the lexicon line gives 'to cause or help to bring forth'. So 'the midwives' is literally 'the ones helping to give birth'.",
+   "t": ["the midwives", "ye midwiues", "the midwives", "the midwives", "the midwives", "the midwives", "The midwives"]
+  },
+  "03": {
+   "s": ["(object marker)"],
+   "r": "Marks God as the one they feared.",
+   "n": "This small word points to the definite object of the verb and has no English equivalent.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "04": {
+   "s": ["God", "the true God"],
+   "r": "Israel's God, whom the midwives revere above Pharaoh.",
+   "n": "The Hebrew has the article, 'the God', which can point to the one true God; English leaves it out.",
+   "t": ["God", "God", "God", "G-d", "God", "God", "God"]
+  },
+  "05": {
+   "s": ["and not", "but not"],
+   "r": "Their refusal of the king's order.",
+   "t": ["and ... not", "and ... not", "and ... not", "and ... not", "and ... not", "and have not", "and ... not"]
+  },
+  "06": {
+   "s": ["they did", "they acted", "they carried out"],
+   "r": "They did not carry out the order.",
+   "t": ["did", "did", "did ... do", "did", "did", "have ... done", "did ... do"]
+  },
+  "07": {
+   "s": ["as", "according to what", "just as"],
+   "r": "Introduces what the king had told them to do.",
+   "t": ["as", "as", "as", "as", "as", "as", "as"]
+  },
+  "08": {
+   "s": ["had spoken", "had told", "had commanded", "had instructed"],
+   "r": "The king's spoken order to kill the newborn boys.",
+   "n": "The verb is the ordinary one for speaking; the lexicon line lists 'command' among its senses, and a king's word to his subjects is a command. Most translations say 'commanded'; YLT keeps 'spoken'.",
+   "t": ["commanded", "commanded", "had commanded", "commanded", "commanded", "hath spoken", "had instructed"]
+  },
+  "09": {
+   "s": ["to them"],
+   "r": "Addressed to the midwives.",
+   "n": "The pronoun is feminine plural, the midwives.",
+   "t": ["them", "them", null, "them", "them", "unto them", null]
+  },
+  "10": {
+   "s": ["the king of", "the ruler of"],
+   "r": "Pharaoh, the ruler whose order they refused.",
+   "t": ["the king of", "the King of", "the king of", "the king of", "the king of", "the king of", "the king of"]
+  },
+  "11": {
+   "s": ["Egypt"],
+   "r": "The land where Israel was enslaved.",
+   "t": ["Egypt", "Egypt", "Egypt", "Egypt", "Egypt", "Egypt", "Egypt"]
+  },
+  "12": {
+   "s": ["and they kept alive", "and they let live", "and they spared", "and they preserved"],
+   "r": "They let the boys live instead of killing them.",
+   "n": "This is the verb 'live' in the form that means 'make live, keep alive'; the lexicon line lists 'to live, remain alive' for the plain form. It is the opposite of what the king ordered.",
+   "t": ["but saved ... alive", "but preserued aliue", "but saved", "but saved ... alive", "but saved ... alive", "and keep ... alive", "they let ... live"]
+  },
+  "13": {
+   "s": ["(object marker)"],
+   "r": "Marks the boys as the ones kept alive.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "14": {
+   "s": ["the boys", "the male children", "the children", "the lads"],
+   "r": "The Hebrew baby boys the king wanted killed.",
+   "n": "The word means 'child, son, boy'; Gesenius gives 'one born, a son'. The plural here is masculine, and in this story it is the male infants, which is why the older translations say 'men children'.",
+   "t": ["the men children", "the men children", "the men children", "the men-children", "the men-children", "the lads", "the boys"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 0, "n": "φοβέω, 'fear'; δέ stands for the Hebrew 'and'."},
+  "02": {"i": [2, 3], "m": 3, "n": "μαῖα, 'midwife'."},
+  "04": {"i": [4, 5], "m": 5},
+  "05": {"i": [6, 7], "m": 7},
+  "08": {"i": [8], "m": 8, "lemma": "συντάσσω", "strong": "G4929", "n": "συνέταξεν, aorist of συντάσσω, 'command, order'; the brief gives no dictionary form. In the Greek as the brief prints it nothing answers to 'they did' or 'as'; likely words missing from the brief's text, since 'and not commanded them' does not make sense alone."},
+  "09": {"i": [9], "m": 9},
+  "10": {"i": [10, 11], "m": 11},
+  "11": {"i": [12], "m": 12},
+  "12": {"i": [13, 14], "m": 14, "n": "ζωογονέω, 'keep alive, preserve alive'."},
+  "14": {"i": [15, 16], "m": 16, "n": "τὰ ἄρσενα, 'the males': the Greek names the sex outright where the Hebrew says 'the children'."}
+ }
+}

@@ -1,0 +1,193 @@
+{
+ "id": "o10",
+ "en": [
+  {"t": "Thus", "w": ["01"]}, " ",
+  {"t": "says", "w": ["02"]}, " ",
+  {"t": "the LORD", "w": ["03"]}, ": ",
+  {"t": "Do", "w": ["04"]}, " ",
+  {"t": "justice", "w": ["05"]}, " ",
+  {"t": "and righteousness", "w": ["06"]}, ", ",
+  {"t": "and deliver", "w": ["07"]}, " ",
+  {"t": "the one robbed", "w": ["08"]}, " ",
+  {"t": "from the hand of", "w": ["09"]}, " ",
+  {"t": "the oppressor", "w": ["10"]}, ". ",
+  {"t": "And the sojourner", "w": ["11"]}, ", ",
+  {"t": "the fatherless", "w": ["12"]}, " ",
+  {"t": "and the widow", "w": ["13"]}, ", ",
+  {"t": "do not", "w": ["14"]}, " ",
+  {"t": "wrong", "w": ["15"]}, ", ",
+  {"t": "do not", "w": ["16"]}, " ",
+  {"t": "treat with violence", "w": ["17"]}, "; ",
+  {"t": "and blood", "w": ["18"]}, " ",
+  {"t": "innocent", "w": ["19"]}, " ",
+  {"t": "do not", "w": ["20"]}, " ",
+  {"t": "shed", "w": ["21"]}, " ",
+  {"t": "in the place", "w": ["22"]}, " ",
+  {"t": "this", "w": ["23"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["thus", "so", "this is what"],
+   "r": "Introduces the words of the LORD that follow.",
+   "n": "Gesenius notes the phrase 'thus says the LORD' is very frequent at the beginning of communications from God.",
+   "t": ["Thus", "Thus", "Thus", "Thus", "Thus", "Thus", "This is what"]
+  },
+  "02": {
+   "s": ["says", "said", "has said"],
+   "r": "The LORD's message to the king and his house.",
+   "n": "The form is perfect, 'has said', but in this formula English uses the present. YLT keeps the past, 'said'.",
+   "t": ["saith", "saith", "saith", "saith", "saith", "said", "says"]
+  },
+  "03": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God, the speaker.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "04": {
+   "s": ["do", "execute", "practise", "carry out"],
+   "r": "A plural command: carry out justice in the land.",
+   "n": "The common verb for doing or making. It is plural, addressed to the king and those with him.",
+   "t": ["Execute ye", "Execute ye", "Execute", "Execute ye", "Execute ye", "Do ye", "Administer"]
+  },
+  "05": {
+   "s": ["justice", "judgment", "what is right"],
+   "r": "Right decisions in disputes, the work of a ruler and judge.",
+   "n": "BDB gives 'judgment, act of deciding a case', and also 'justice, right' as an attribute of the one who judges. The older translations say 'judgment'.",
+   "t": ["judgment", "iudgement", "judgment", "justice", "justice", "judgment", "justice"]
+  },
+  "06": {
+   "s": ["and righteousness", "and right", "and justice"],
+   "r": "Right conduct, here especially in governing.",
+   "n": "The brief lexicon lists 'righteousness (in government)' of a judge, ruler or king as the first sense, which fits a word addressed to the king.",
+   "t": ["and righteousness", "and righteousnes", "and justice", "and righteousness", "and righteousness", "and righteousness", "and righteousness"]
+  },
+  "07": {
+   "s": ["and deliver", "and rescue", "and snatch away"],
+   "r": "Pull the victim out of the oppressor's grip.",
+   "n": "Gesenius gives the root sense 'to draw out, to pull out'; the brief lexicon gives 'snatch away, deliver, rescue, save'.",
+   "t": ["and deliver", "and deliuer", "and deliver", "and deliver", "and deliver", "And deliver", "Rescue"]
+  },
+  "08": {
+   "s": ["the one robbed", "the plundered", "the victim of robbery"],
+   "r": "Someone whose goods have been taken by force.",
+   "n": "A passive participle, 'one robbed'. Gesenius gives the root sense 'to strip off' and then 'to pluck away' by open force; the brief lexicon has 'rob, take away by force'.",
+   "t": ["the spoiled", "the oppressed", "him that is oppressed", "the spoiled", "him that is robbed", "the plundered", "the victim of robbery"]
+  },
+  "09": {
+   "s": ["from the hand of", "out of the power of", "from the grip of"],
+   "r": "From the power of the oppressor.",
+   "n": "The noun is 'hand', which the brief lexicon notes is also used figuratively for strength and power.",
+   "t": ["out of the hand of", "from the hande of", "out of the hand of", "out of the hand of", "out of the hand of", "from the hand of", "from the hand of"]
+  },
+  "10": {
+   "s": ["the oppressor", "an oppressor", "the extortioner"],
+   "r": "One who oppresses and extorts from others.",
+   "n": "Gesenius records this form only here, the same in meaning as the participle 'oppressor' in the previous chapter. BDB gives 'oppressor, extortioner'. There is no 'the' in the Hebrew.",
+   "t": ["the oppressor", "the oppressor", "the oppressor", "the oppressor", "the oppressor", "the oppressor", "his oppressor"]
+  },
+  "11": {
+   "s": ["and the sojourner", "and the stranger", "and the foreigner"],
+   "r": "A foreigner living in Israel without inherited rights.",
+   "n": "BDB gives 'temporary dweller, new-comer (no inherited rights)'. In the Hebrew the three needy groups come first, before the commands that protect them; our English keeps that order, as YLT does.",
+   "t": ["to the stranger", "the stranger", "the stranger", "to the stranger", "to the sojourner", "And sojourner", "to the foreigner"]
+  },
+  "12": {
+   "s": ["the fatherless", "the orphan"],
+   "r": "A child without a father to protect him.",
+   "n": "Gesenius notes the word is used of a child bereaved of his father only.",
+   "t": ["the fatherless", "the fatherlesse", "the fatherless", "the fatherless", "the fatherless", "orphan", "the fatherless"]
+  },
+  "13": {
+   "s": ["and the widow"],
+   "r": "A woman whose husband has died, without his protection.",
+   "t": ["nor the widow", "nor the widowe", "and the widow", "nor the widow", "nor the widow", "and widow", "or the widow"]
+  },
+  "14": {
+   "s": ["do not", "you must not"],
+   "r": "Forbids the wrong that follows.",
+   "n": "This negative goes with a wish or command, 'do not', as the brief lexicon records.",
+   "t": ["no", "not", "not", "no", "no", "not", "no"]
+  },
+  "15": {
+   "s": ["wrong", "maltreat", "oppress", "vex"],
+   "r": "To treat the weak harshly or unjustly.",
+   "n": "Gesenius gives 'to act violently, to oppress'; BDB 'oppress, maltreat'. Geneva has 'vexe', the Douay-Rheims 'afflict'.",
+   "t": ["do ... wrong", "vexe", "afflict", "do ... wrong", "do ... wrong", "ye do ... oppress", "Do ... wrong"]
+  },
+  "16": {
+   "s": ["do not", "nor"],
+   "r": "Repeats the prohibition for the second verb.",
+   "t": ["no", "no", "nor", "no", "no", "nor", "or"]
+  },
+  "17": {
+   "s": ["treat with violence", "do violence to", "wrong", "oppress violently"],
+   "r": "To use force against the defenceless.",
+   "n": "Gesenius gives 'to treat violently, to oppress violently, to injure', and BDB says it is used of physical wrong, ethical wrong, or both.",
+   "t": ["do ... violence", "doe ... violence", "oppress ... unjustly", "do ... violence", "do ... violence", "wrong", "violence"]
+  },
+  "18": {
+   "s": ["and blood", "and the blood"],
+   "r": "Blood shed in killing, standing for a life taken.",
+   "n": "In the Hebrew 'innocent blood' comes before the command, like the needy before theirs; our English keeps that order.",
+   "t": ["blood", "blood", "blood", "blood", "blood", "And ... blood", "blood"]
+  },
+  "19": {
+   "s": ["innocent", "guiltless", "clean"],
+   "r": "Blood of people who have done nothing to deserve death.",
+   "n": "Gesenius gives 'pure', figuratively 'innocent, free from blame', and lists 'innocent blood' as a phrase.",
+   "t": ["innocent", "innocent", "innocent", "innocent", "innocent", "innocent", "innocent"]
+  },
+  "20": {
+   "s": ["do not", "never"],
+   "r": "The third prohibition.",
+   "t": ["neither", "nor", "not", "neither", "neither", "not", "Do not"]
+  },
+  "21": {
+   "s": ["shed", "pour out", "spill"],
+   "r": "To kill, by pouring out a person's blood.",
+   "n": "The verb means to pour out. Gesenius explains 'to pour out blood' as 'to commit slaughter'.",
+   "t": ["shed", "sheade", "shed", "shed", "shed", "ye do ... shed", "shed"]
+  },
+  "22": {
+   "s": ["in the place", "here"],
+   "r": "Jerusalem and the king's house, where the word is spoken.",
+   "n": "A reasonable reading, from the context of a word addressed to the king, is that 'this place' is the city and its palace.",
+   "t": ["in ... place", "in ... place", "in ... place", "in ... place", "in ... place", "in ... place", "in ... place"]
+  },
+  "23": {
+   "s": ["this"],
+   "r": "Points to the place where the king rules.",
+   "t": ["this", "this", "this", "this", "this", "this", "this"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "13": "αὐτόν (him): added by the Greek translators, 'the one wronging him'; nothing in the Hebrew answers to it.",
+   "16": "καὶ (and): added by the Greek translators; the Hebrew has no 'and' before 'fatherless'.",
+   "22": "καὶ (and): added by the Greek translators; the Hebrew has no 'and' before the second 'do not'."
+  },
+  "01": {"i": [0], "m": 0, "lemma": "ὅδε", "strong": "G3592", "n": "τάδε, 'these things', from ὅδε; the brief gives no dictionary form."},
+  "02": {"i": [1], "m": 1},
+  "03": {"i": [2], "m": 2, "n": "The Greek translators wrote κύριος, 'Lord', for the divine name."},
+  "04": {"i": [3], "m": 3},
+  "05": {"i": [4], "m": 4, "n": "κρίσις, 'judgment', the usual Greek for this Hebrew word."},
+  "06": {"i": [5, 6], "m": 6},
+  "07": {"i": [7, 8], "m": 8},
+  "08": {"i": [9], "m": 9, "lemma": "διαρπάζω", "strong": "G1283", "n": "διηρπασμένον, 'one plundered', from διαρπάζω; the brief gives no dictionary form."},
+  "09": {"i": [10, 11], "m": 11},
+  "10": {"i": [12], "m": 12, "n": "ἀδικέω, 'do wrong, injure': 'the one who wrongs him'."},
+  "11": {"i": [14, 15], "m": 15, "n": "προσήλυτος, 'one who has come over', the Greek word behind English 'proselyte'."},
+  "12": {"i": [17], "m": 17},
+  "13": {"i": [18, 19], "m": 19},
+  "14": {"i": [20], "m": 20},
+  "15": {"i": [21], "m": 21, "n": "καταδυναστεύω, 'oppress, rule harshly over', a verb built on δυναστεύω, 'hold power'."},
+  "16": {"i": [23], "m": 23},
+  "17": {"i": [24], "m": 24, "n": "ἀσεβέω, 'act impiously': the Greek makes the wrong an offence against God."},
+  "18": {"i": [25, 26], "m": 26},
+  "19": {"i": [27], "m": 27},
+  "20": {"i": [28], "m": 28},
+  "21": {"i": [29], "m": 29},
+  "22": {"i": [30, 31, 32], "m": 32},
+  "23": {"i": [33], "m": 33, "lemma": "οὗτος", "strong": "G3778", "n": "τούτῳ, 'this', from οὗτος; the brief gives no dictionary form."}
+ }
+}

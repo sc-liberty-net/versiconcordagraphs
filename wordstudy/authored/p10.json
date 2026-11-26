@@ -1,0 +1,61 @@
+{
+ "id": "p10",
+ "en": [
+  {"t": "A time", "w": ["01"]}, " ",
+  {"t": "to love", "w": ["02"]}, " ",
+  {"t": "and a time", "w": ["03"]}, " ",
+  {"t": "to hate", "w": ["04"]}, ", ",
+  {"t": "a time of", "w": ["05"]}, " ",
+  {"t": "war", "w": ["06"]}, " ",
+  {"t": "and a time of", "w": ["07"]}, " ",
+  {"t": "peace", "w": ["08"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["a time", "a season", "an occasion"],
+   "r": "A set moment in human life, as the whole list describes.",
+   "n": "BDB gives 'time', including the time of an event and the usual time for something, and also 'experiences, fortunes'.",
+   "t": ["A time", "A time", "A time", "A time", "a time", "A time", "a time"]
+  },
+  "02": {
+   "s": ["to love", "for loving", "to hold dear"],
+   "r": "The time when love is fitting.",
+   "n": "Gesenius cites the form used here, from this verse, and gives the root sense as 'to desire, to breathe after' anything. The Douay-Rheims turns the verb into a noun, 'of love'.",
+   "t": ["to love", "to loue", "of love", "to love", "to love", "to love", "to love"]
+  },
+  "03": {
+   "s": ["and a time", "and a season"],
+   "r": "The paired opposite moment.",
+   "t": ["and a time", "and a time", "and a time", "and a time", "and a time", "And a time", "and a time"]
+  },
+  "04": {
+   "s": ["to hate", "for hating"],
+   "r": "The time when hatred is fitting, the opposite of love.",
+   "n": "Gesenius gives 'to hate', of persons or of things.",
+   "t": ["to hate", "to hate", "of hatred", "to hate", "to hate", "to hate", "to hate"]
+  },
+  "05": {
+   "s": ["a time of", "a time for", "a season of"],
+   "r": "A set time marked by what follows.",
+   "n": "Here the form changes: the first half of the verse has verbs ('to love', 'to hate'), this half has nouns, 'a time of war'. The Hebrew joins 'time' to the noun after it.",
+   "t": ["a time of", "a time of", "A time of", "a time for", "a time for", "A time of", "a time for"]
+  },
+  "06": {
+   "s": ["war", "battle", "warfare", "fighting"],
+   "r": "Warfare, set in the list as one season among others.",
+   "n": "Gesenius notes the word began as a verbal noun, 'a fighting', and from there 'battle' and 'war'. The order love, hate, war, peace pairs the two halves: war answers to hate, peace to love, a reasonable reading of the arrangement.",
+   "t": ["war", "warre", "war", "war", "war", "war", "war"]
+  },
+  "07": {
+   "s": ["and a time of", "and a time for"],
+   "r": "The last paired moment of the list.",
+   "t": ["and a time of", "and a time of", "and a time of", "and a time for", "and a time for", "And a time of", "and a time for"]
+  },
+  "08": {
+   "s": ["peace", "well-being", "wholeness"],
+   "r": "Peace as the opposite of war.",
+   "n": "Gesenius derives the word from a root meaning to be whole, and BDB gives 'completeness, soundness, welfare, peace'. Set against war, the sense here is the absence of fighting.",
+   "t": ["peace", "peace", "peace", "peace", "peace", "peace", "peace"]
+  }
+ }
+}

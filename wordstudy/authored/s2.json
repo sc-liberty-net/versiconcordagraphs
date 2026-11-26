@@ -1,0 +1,138 @@
+{
+ "id": "s2",
+ "en": [
+  {"t": "And now", "w": ["01"]}, ", ",
+  {"t": "the sword", "w": ["04"]}, " ",
+  {"t": "will not", "w": ["02"]}, " ",
+  {"t": "depart", "w": ["03"]}, " ",
+  {"t": "from your house", "w": ["05"]}, ", ",
+  {"t": "ever", "w": ["07", "06"]}, ", ",
+  {"t": "because", "w": ["08", "09"]}, " ",
+  {"t": "you despised me", "w": ["10"]}, " ",
+  {"t": "and took", "w": ["11"]}, " ",
+  {"t": "the wife of", "w": ["13", "12"]}, " ",
+  {"t": "Uriah", "w": ["14"]}, " ",
+  {"t": "the Hittite", "w": ["15"]}, " ",
+  {"t": "to be", "w": ["16"]}, " ",
+  {"t": "yours", "w": ["17"]}, " ",
+  {"t": "as a wife", "w": ["18"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and now", "now therefore", "so now"],
+   "r": "Turns from the charge to the sentence.",
+   "n": "'Now' with 'and' often introduces a consequence; STEPBible glosses it 'and therefore', as most of the translations have it.",
+   "t": ["Now therefore", "Now therefore", "Therefore", "Now therefore", "Now therefore", "And now", "Now, therefore"]
+  },
+  "02": {
+   "s": ["not", "never"],
+   "r": "With 'ever' later in the verse, an absolute denial.",
+   "t": ["never", "neuer", "never", "never", "never", "not", "never"]
+  },
+  "03": {
+   "s": ["depart", "turn aside", "go away", "be removed"],
+   "r": "The sword will not go away from David's family.",
+   "n": "Gesenius gives 'to turn aside, to go away, to depart'. YLT keeps 'turn aside'.",
+   "t": ["shall ... depart", "shall ... depart", "shall ... depart", "shall ... depart", "shall ... depart", "doth ... turn aside", "will ... depart"]
+  },
+  "04": {
+   "s": ["the sword", "a sword"],
+   "r": "Violent death, which will keep returning to David's line.",
+   "n": "The Hebrew has no 'the': 'sword' stands bare, likely as the general power of the sword rather than one weapon.",
+   "t": ["the sword", "the sworde", "the sword", "the sword", "the sword", "the sword", "the sword"]
+  },
+  "05": {
+   "s": ["from your house", "from your household", "from your family"],
+   "r": "David's family and dynasty, not his building.",
+   "n": "BDB lists house as containing a family, and house including household affairs and persons.",
+   "t": ["from thine house", "from thine house", "from thy house", "from thy house", "from thy house", "from thy house", "from your house"]
+  },
+  "06": {
+   "s": ["until", "unto", "as far as"],
+   "r": "Stretches the sentence forward in time.",
+   "t": [null, null, null, null, null, "unto", null]
+  },
+  "07": {
+   "s": ["ever", "for all time", "perpetuity", "the age"],
+   "r": "Without a set end: the sword will keep coming back.",
+   "n": "Literally 'until perpetuity'. BDB gives 'long duration, antiquity, futurity', and with a preposition 'for ever, always'; with 'not' it means 'never', as most translations have it. Our English says 'not ... ever' because 'not depart forever' would read as 'not permanently'.",
+   "t": [null, null, null, null, null, "the age", null]
+  },
+  "08": {
+   "s": ["because", "as a consequence", "in return for"],
+   "r": "Gives the ground of the sentence: David's own acts.",
+   "n": "This word is a noun meaning 'consequence'; Gesenius gives 'end' and 'reward', and as a conjunction 'because that, because'. Here it joins the next word, 'for', so our English takes the two together.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "09": {
+   "s": ["for", "that", "because"],
+   "r": "Completes 'because'.",
+   "t": ["because", "because", "because", "because", "because", "because", "because"]
+  },
+  "10": {
+   "s": ["you despised me", "you scorned me", "you treated me with contempt"],
+   "r": "David's sin was contempt for the LORD himself.",
+   "n": "The previous verse charged him with despising the LORD's word; here the object is the LORD.",
+   "t": ["thou hast despised me", "thou hast despised me", "thou hast despised me", "thou hast despised Me", "thou hast despised me", "thou hast despised Me", "you have despised Me"]
+  },
+  "11": {
+   "s": ["and took", "and you have taken", "and seized"],
+   "r": "The second wrong: taking Uriah's wife.",
+   "t": ["and hast taken", "and taken", "and hast taken", "and hast taken", "and hast taken", "and dost take", "and have taken"]
+  },
+  "12": {
+   "s": ["(object marker)"],
+   "r": "Marks the wife as what was taken; not translated in English.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "13": {
+   "s": ["the wife of", "the woman of"],
+   "r": "Bathsheba, named here only as Uriah's wife.",
+   "t": ["the wife of", "the wife of", "the wife of", "the wife of", "the wife of", "the wife of", "the wife of"]
+  },
+  "14": {
+   "s": ["Uriah"],
+   "r": "Bathsheba's husband, killed at David's order.",
+   "t": ["Uriah", "Vriah", "Urias", "Uriah", "Uriah", "Uriah", "Uriah"]
+  },
+  "15": {
+   "s": ["the Hittite"],
+   "r": "Uriah's people.",
+   "t": ["the Hittite", "the Hittite", "the Hethite", "the Hittite", "the Hittite", "the Hittite", "the Hittite"]
+  },
+  "16": {
+   "s": ["to be", "to become"],
+   "r": "What David made of her.",
+   "t": ["to be", "to be", "to be", "to be", "to be", "to be", "to be"]
+  },
+  "17": {
+   "s": ["yours", "to you", "your own"],
+   "r": "David's, in place of Uriah's.",
+   "t": ["thy", "thy", "thy", "thy", "thy", "to thee", "your own"]
+  },
+  "18": {
+   "s": ["as a wife", "for a wife"],
+   "r": "Her new status, as David's wife.",
+   "t": ["wife", "wife", "wife", "wife", "wife", "for a wife", null]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 1},
+  "02": {"i": [2], "m": 2},
+  "03": {"i": [3], "m": 3, "lemma": "ἀφίστημι", "strong": "G0868", "n": "ἀποστήσεται, future middle of ἀφίστημι, 'depart'; the brief gives no dictionary form."},
+  "04": {"i": [4], "m": 4, "n": "ῥομφαία, the word our register renders 'long sword' in the New Testament."},
+  "05": {"i": [5, 6, 7, 8], "m": 7},
+  "06": {"i": [9], "m": 9},
+  "07": {"i": [10], "m": 10, "n": "αἰών, 'age': ἕως αἰῶνος, 'until the age'."},
+  "08": {"i": [11, 12], "m": 11, "n": "ἀνθ’ ὧν, 'in return for which', keeps the Hebrew sense of consequence."},
+  "09": {"i": [13], "m": 13},
+  "10": {"i": [14], "m": 14, "n": "ἐξουδενόω, 'treat as nothing, despise'. The Greek has no 'me'."},
+  "11": {"i": [15, 16], "m": 16, "lemma": "λαμβάνω", "strong": "G2983", "n": "ἕλαβες, aorist of λαμβάνω, 'take'; the brief gives no dictionary form."},
+  "13": {"i": [17, 18], "m": 18},
+  "14": {"i": [19, 20], "m": 20},
+  "15": {"i": [21, 22], "m": 22},
+  "16": {"i": [23, 24], "m": 24},
+  "17": {"i": [25], "m": 25},
+  "18": {"i": [26, 27], "m": 27}
+ }
+}

@@ -1,0 +1,254 @@
+{
+ "id": "c2",
+ "en": [
+  {"t": "And it was", "w": ["01"]}, ", ",
+  {"t": "when they brought out", "w": ["02"]}, " ",
+  {"t": "these", "w": ["05"]}, " ",
+  {"t": "kings", "w": ["04", "03"]}, " ",
+  {"t": "to", "w": ["06"]}, " ",
+  {"t": "Joshua", "w": ["07"]}, ", that ",
+  {"t": "Joshua", "w": ["09"]}, " ",
+  {"t": "called", "w": ["08"]}, " ",
+  {"t": "to", "w": ["10"]}, " ",
+  {"t": "every", "w": ["11"]}, " ",
+  {"t": "man of", "w": ["12"]}, " ",
+  {"t": "Israel", "w": ["13"]}, ", ",
+  {"t": "and said", "w": ["14"]}, " ",
+  {"t": "to", "w": ["15"]}, " ",
+  {"t": "the commanders of", "w": ["16"]}, " ",
+  {"t": "the men of", "w": ["17"]}, " ",
+  {"t": "war", "w": ["18"]}, " ",
+  {"t": "who had gone", "w": ["19"]}, " ",
+  {"t": "with him", "w": ["20"]}, ", “",
+  {"t": "Draw near", "w": ["21"]}, ", ",
+  {"t": "put", "w": ["22"]}, " ",
+  {"t": "your feet", "w": ["24", "23"]}, " ",
+  {"t": "on", "w": ["25"]}, " ",
+  {"t": "the necks of", "w": ["26"]}, " ",
+  {"t": "these", "w": ["28"]}, " ",
+  {"t": "kings", "w": ["27"]}, ".” ",
+  {"t": "And they drew near", "w": ["29"]}, ", ",
+  {"t": "and put", "w": ["30"]}, " ",
+  {"t": "their feet", "w": ["32", "31"]}, " ",
+  {"t": "on", "w": ["33"]}, " ",
+  {"t": "their necks", "w": ["34"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and it was", "and it came to pass", "now it happened"],
+   "r": "Opens the next step of the story.",
+   "n": "The verb 'to be' with the prefix Hebrew uses to carry a story forward; the older translations say 'it came to pass'.",
+   "t": ["And it came to pass", "And", "And", "And it came to pass", "And it came to pass", "And it cometh to pass", null]
+  },
+  "02": {
+   "s": ["when they brought out", "when they led out", "as they brought out"],
+   "r": "The captured kings are brought out before Joshua.",
+   "n": "The causative form of the verb 'go out': 'cause to go out', so 'bring out'. 'When' is a prefix on the verb.",
+   "t": ["when they brought out", "when they had brought out", "when they were brought out", "when they brought forth", "when they brought forth", "when they bring out", "When they had brought"]
+  },
+  "03": {
+   "s": ["(object marker)"],
+   "r": "Marks the kings as the ones brought out; not translated in English.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "04": {
+   "s": ["kings"],
+   "r": "The enemy kings defeated in the battle and captured.",
+   "t": ["kings", "Kings", null, "kings", "kings", "kings", "the kings"]
+  },
+  "05": {
+   "s": ["these", "those"],
+   "r": "Points to the kings already spoken of.",
+   "n": "In the Hebrew it follows the noun with its own article, 'the kings the these'. The older translations say 'those'.",
+   "t": ["those", "those", null, "those", "those", "these", null]
+  },
+  "06": {
+   "s": ["to", "unto"],
+   "r": "Joshua is the one they are brought before.",
+   "t": ["unto", "vnto", "to", "unto", "unto", "unto", "to"]
+  },
+  "07": {
+   "s": ["Joshua"],
+   "r": "Israel's leader after Moses, commander of the army.",
+   "n": "Gesenius explains the name as 'whose help [salvation] is Jehovah' and describes the son of Nun as the leader of the Israelites.",
+   "t": ["Joshua", "Ioshua", "him", "Joshua", "Joshua", "Joshua", "Joshua"]
+  },
+  "08": {
+   "s": ["called", "summoned", "called for"],
+   "r": "Joshua summons the army.",
+   "t": ["called for", "called for", "called", "called for", "called for", "calleth unto", "summoned"]
+  },
+  "09": {
+   "s": ["Joshua", "he"],
+   "r": "The name repeated as the subject of the new verb.",
+   "t": ["Joshua", "Ioshua", "he", "Joshua", "Joshua", "Joshua", "he"]
+  },
+  "10": {
+   "s": ["to", "for"],
+   "r": "Marks the men called.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "11": {
+   "s": ["every", "all"],
+   "r": "The whole army, man by man.",
+   "n": "With the singular 'man' the word means 'every'; YLT keeps 'every man', the others make it 'all the men'.",
+   "t": ["all", "all", "all", "all", "all", "every", "all"]
+  },
+  "12": {
+   "s": ["man of", "men of"],
+   "r": "Each fighting man.",
+   "t": ["the men of", "the men of", "the men of", "the men of", "the men of", "man of", "the men of"]
+  },
+  "13": {
+   "s": ["Israel"],
+   "r": "The nation, here gathered as its army.",
+   "t": ["Israel", "Israel", "Israel", "Israel", "Israel", "Israel", "Israel"]
+  },
+  "14": {
+   "s": ["and said", "and told"],
+   "r": "Joshua gives his order.",
+   "t": ["and said", "and sayd", "and said", "and said", "and said", "and saith", "and said"]
+  },
+  "15": {
+   "s": ["to", "unto"],
+   "r": "Marks the commanders as those addressed.",
+   "t": ["unto", "vnto", "to", "unto", "unto", "unto", "to"]
+  },
+  "16": {
+   "s": ["the commanders of", "the chiefs of", "the captains of", "the leaders of"],
+   "r": "The officers who led the army.",
+   "n": "Gesenius gives 'a military leader, commander' and cites this verse; he also records the senses 'judge' and 'prince'.",
+   "t": ["the captains of", "the chiefe of", "the chiefs of", "the chiefs of", "the chiefs of", "the captains of", "the army commanders"]
+  },
+  "17": {
+   "s": ["the men of", "the fighters of"],
+   "r": "The soldiers under those commanders.",
+   "n": "A different word for 'men' from the one used for 'every man of Israel' earlier in the verse.",
+   "t": ["the men of", "the men of", null, "the men of", "the men of", "the men of", null]
+  },
+  "18": {
+   "s": ["war", "battle"],
+   "r": "With 'men of', it makes 'the fighting men'.",
+   "t": ["war", "warre", "the army", "war", "war", "war", null]
+  },
+  "19": {
+   "s": ["who had gone", "who went", "who had marched"],
+   "r": "These commanders went with Joshua on the campaign.",
+   "n": "The article stands in for 'who' before the verb. The verb is spelled with an extra final letter (aleph) that does not change its meaning.",
+   "t": ["which went", "which went", "that were", "that went", "that went", "who have gone", "who had accompanied"]
+  },
+  "20": {
+   "s": ["with him", "alongside him"],
+   "r": "In Joshua's company.",
+   "t": ["with him", "with him", "with him", "with him", "with him", "with him", "him"]
+  },
+  "21": {
+   "s": ["draw near", "come near", "come forward", "approach"],
+   "r": "An order to step up to the kings.",
+   "n": "Gesenius gives 'to approach, to come near' and cites this verse for the verb used of men. The Douay-Rheims has 'Go'.",
+   "t": ["Come near", "Come neere", "Go", "Come near", "Come near", "Draw near", "Come here"]
+  },
+  "22": {
+   "s": ["put", "set", "place"],
+   "r": "An order to place their feet on the kings.",
+   "t": ["put", "set", "and set", "put", "put", "set", "and put"]
+  },
+  "23": {
+   "s": ["(object marker)"],
+   "r": "Marks the feet as what is put; not translated in English.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "24": {
+   "s": ["your feet"],
+   "r": "The commanders' feet.",
+   "n": "The form is dual, a pair of feet; the 'your' is plural.",
+   "t": ["your feet", "your feete", "your feet", "your feet", "your feet", "your feet", "your feet"]
+  },
+  "25": {
+   "s": ["on", "upon"],
+   "r": "The feet are set on top of the necks.",
+   "t": ["upon", "vpon", "on", "upon", "upon", "on", "on"]
+  },
+  "26": {
+   "s": ["the necks of", "the backs of the necks of"],
+   "r": "The kings' necks, as they lie on the ground.",
+   "n": "BDB gives 'neck, back of neck', especially the back of the neck. A reasonable reading is that the act is a public sign of total defeat.",
+   "t": ["the necks of", "the necks of", "the necks of", "the necks of", "the necks of", "the necks of", "the necks of"]
+  },
+  "27": {
+   "s": ["kings"],
+   "r": "The same captured kings.",
+   "t": ["kings", "Kings", "kings", "kings", "kings", "kings", "kings"]
+  },
+  "28": {
+   "s": ["these"],
+   "r": "Points to the kings in front of them.",
+   "t": ["these", "these", "these", "these", "these", "these", "these"]
+  },
+  "29": {
+   "s": ["and they drew near", "and they came near", "and they came forward"],
+   "r": "The commanders obey.",
+   "n": "The same verb as the order 'draw near', now as the narrative of what they did.",
+   "t": ["And they came near", "and they came neere", "And when they had gone", "And they came near", "And they came near", "and they draw near", "So the commanders came forward"]
+  },
+  "30": {
+   "s": ["and put", "and set", "and placed"],
+   "r": "They carry out the second part of the order.",
+   "t": ["and put", "and set", "and put", "and put", "and put", "and set", "and put"]
+  },
+  "31": {
+   "s": ["(object marker)"],
+   "r": "Marks the feet as what is put; not translated in English.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "32": {
+   "s": ["their feet"],
+   "r": "The commanders' feet.",
+   "t": ["their feet", "their feete", "their feet", "their feet", "their feet", "their feet", "their feet"]
+  },
+  "33": {
+   "s": ["on", "upon"],
+   "r": "On top of the kings' necks.",
+   "t": ["upon", "vpon", "upon", "upon", "upon", "on", "on"]
+  },
+  "34": {
+   "s": ["their necks", "the necks of them"],
+   "r": "The kings' necks.",
+   "n": "The 'their' here is the kings, where the 'their' of 'their feet' is the commanders.",
+   "t": ["the necks of them", "their necks", "the necks of them", "the necks of them", "the necks of them", "their necks", "their necks"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "10": "καὶ (and): the Greek joins 'all Israel and the commanders' as those called; nothing in the Hebrew answers to it.",
+   "21": "καὶ (and): added by the Greek translators between the two commands."
+  },
+  "01": {"i": [0], "m": 0},
+  "02": {"i": [1, 2], "m": 2, "n": "The brief prints γαγον, likely the end of a past form of a verb 'lead out, bring'. ἐπεί, 'when'."},
+  "04": {"i": [3], "m": 3, "n": "αὐτούς, 'them': the Greek has 'them' where the Hebrew has 'these kings'."},
+  "06": {"i": [4], "m": 4},
+  "07": {"i": [5], "m": 5, "n": "Ἰησοῦς, the Greek form of Joshua, the same as the name Jesus in the New Testament."},
+  "08": {"i": [6, 7], "m": 7, "n": "συγκαλέω, 'call together'."},
+  "09": {"i": [8], "m": 8},
+  "11": {"i": [9], "m": 9, "n": "The brief prints only πά, likely the start of a form of πᾶς, 'all'; the Greek words for 'man of Israel' are not in the brief."},
+  "15": {"i": [19], "m": 19, "n": "αὐτοῖς, 'to them', placed after the verb of saying."},
+  "16": {"i": [11, 12], "m": 12, "n": "ἐνάρχομαι, 'begin, lead off': 'those leading off the war'."},
+  "18": {"i": [13, 14], "m": 14},
+  "19": {"i": [15, 16], "m": 16, "n": "συμπορεύομαι, 'go along with'."},
+  "20": {"i": [17], "m": 17},
+  "14": {"i": [18], "m": 18, "n": "λέγων, 'saying', a participle where the Hebrew has 'and he said'."},
+  "21": {"i": [20], "m": 20, "n": "προπορεύομαι, 'go before, go forward'."},
+  "22": {"i": [22], "m": 22, "lemma": "ἐπιτίθημι", "strong": "G2007", "n": "ἐπίθετε, 'put on', from ἐπιτίθημι; the brief gives no dictionary form."},
+  "23": {"i": [23], "m": 23},
+  "24": {"i": [24, 25], "m": 24},
+  "25": {"i": [26], "m": 26},
+  "26": {"i": [27, 28], "m": 28, "n": "τράχηλος, 'neck', the word Gesenius gives as the Greek for this Hebrew noun."},
+  "27": {"i": [29], "m": 29, "n": "αὐτῶν, 'their': the Greek has 'their necks' where the Hebrew has 'the necks of these kings'."},
+  "29": {"i": [30, 31], "m": 31, "n": "προσέρχομαι, 'come to, approach'."},
+  "30": {"i": [32], "m": 32, "lemma": "ἐπιτίθημι", "strong": "G2007", "n": "ἐπέθηκαν, 'they put on', from ἐπιτίθημι; the brief gives no dictionary form."},
+  "31": {"i": [33], "m": 33},
+  "32": {"i": [34, 35], "m": 34},
+  "33": {"i": [36], "m": 36},
+  "34": {"i": [37, 38, 39], "m": 38}
+ }
+}

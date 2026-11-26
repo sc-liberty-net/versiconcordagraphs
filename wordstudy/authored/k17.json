@@ -1,0 +1,88 @@
+{
+ "id": "k17",
+ "en": [
+  {"t": "The small one", "w": ["01"]}, " ",
+  {"t": "will become", "w": ["02"]}, " ",
+  {"t": "a thousand", "w": ["03"]}, ", ",
+  {"t": "and the little one", "w": ["04"]}, " ",
+  {"t": "a mighty nation", "w": ["05", "06"]}, ". ",
+  {"t": "I", "w": ["07"]}, ", ",
+  {"t": "the LORD", "w": ["08"]}, ", ",
+  {"t": "in its time", "w": ["09"]}, " ",
+  {"t": "will hasten it", "w": ["10"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["the small one", "the least", "the little one", "the smallest"],
+   "r": "The weakest and fewest of God's people.",
+   "n": "Gesenius gives 'little, small', and specially 'of little authority or importance'; BDB gives 'small, insignificant'.",
+   "t": ["A little one", "A litle one", "The least", "The smallest", "The little one", "The little one", "The least of you"]
+  },
+  "02": {
+   "s": ["will become", "will grow into", "will be made"],
+   "r": "The small one will be turned into something great.",
+   "n": "With the 'into' on the next word, the verb 'to be' means 'to become'.",
+   "t": ["shall become", "shall become", "shall become", "shall become", "shall become", "doth become", "will become"]
+  },
+  "03": {
+   "s": ["a thousand", "a clan", "a company", "a multitude"],
+   "r": "The one becomes a great number.",
+   "n": "STEPBible tags this use 'clan', and its lexicon lists 'a thousand, company' of men under one leader. YLT's 'a chief' likely reads a related Hebrew word for a clan chief.",
+   "t": ["a thousand", "as a thousande", "a thousand", "a thousand", "a thousand", "a chief", "a thousand"]
+  },
+  "04": {
+   "s": ["and the little one", "and the least", "and the youngest", "and the smallest"],
+   "r": "A second word for the small, set beside the first.",
+   "n": "Gesenius gives 'small, little', first 'in number', and cites this verse for that sense. This is a different word from 'small' at the start of the verse; our English keeps them apart.",
+   "t": ["and a small one", "and a small one", "and a little one", "and the least", "and the small one", "And the small one", "and the smallest"]
+  },
+  "05": {
+   "s": ["a nation", "a people"],
+   "r": "The little one becomes a whole nation.",
+   "n": "The Hebrew has 'into a nation', the preposition marking what it turns into.",
+   "t": ["a ... nation", "as a ... nation", "a ... nation", "a ... nation", "a ... nation", "a ... nation", "a ... nation"]
+  },
+  "06": {
+   "s": ["mighty", "strong", "numerous", "powerful"],
+   "r": "Great in strength and in numbers.",
+   "n": "Gesenius gives 'strong, robust, powerful', used of a people, and a second sense 'numerous'. Next to 'a thousand' the numbers sense likely stands with the strength.",
+   "t": ["strong", "strong", "most strong", "mighty", "strong", "mighty", "mighty"]
+  },
+  "07": {
+   "s": ["I"],
+   "r": "God speaks of himself.",
+   "n": "The pronoun is written out, which STEPBible's lexicon notes is usually for emphasis.",
+   "t": ["I", "I", "I", "I", "I", "I", "I"]
+  },
+  "08": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God, the speaker.",
+   "n": "The Hebrew sets 'I' and the name side by side with no verb; the BSB reads 'I am the LORD'.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "09": {
+   "s": ["in its time", "in due time", "at its appointed time"],
+   "r": "When its time comes, and not before.",
+   "n": "The 'its' is feminine in Hebrew and, as with the 'it' of the next word, likely refers to the whole promised change rather than to any one noun. The KJV reads 'in his time'.",
+   "t": ["in his time", "in due time", "in its time", "in its time", "in its time", "in its own time", "in its time"]
+  },
+  "10": {
+   "s": ["will hasten it", "will bring it quickly", "will speed it", "will act quickly"],
+   "r": "When the time comes, God will bring it about swiftly.",
+   "n": "Gesenius gives 'to make haste'; STEPBible's lexicon lists 'act quickly, hasten' for this stem. Set beside 'in its time', a reasonable reading is that God fixes the time and, at it, acts without delay.",
+   "t": ["will hasten it", "wil hasten it", "will suddenly do this thing", "will hasten it", "will hasten it", "do hasten it", "I will accomplish it quickly"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 1, "n": "ὀλιγοστός, 'fewest, least in number'."},
+  "02": {"i": [2], "m": 2},
+  "03": {"i": [3, 4], "m": 4, "n": "The brief prints εἷς, 'one'; likely the preposition εἰς, 'into'. χιλιάδας is plural: 'into thousands'."},
+  "04": {"i": [5, 6, 7], "m": 7, "n": "ἐλάχιστος, 'least, smallest'."},
+  "05": {"i": [8, 9], "m": 9, "n": "Again printed εἷς; likely εἰς, 'into'."},
+  "06": {"i": [10], "m": 10, "n": "μέγας, 'great'."},
+  "07": {"i": [11], "m": 11},
+  "08": {"i": [12], "m": 12, "n": "The Greek translators wrote κύριος, 'Lord', for the divine name."},
+  "09": {"i": [13, 14], "m": 14, "n": "κατὰ καιρόν, 'at the fitting time'."},
+  "10": {"i": [15, 16], "m": 15, "n": "συνάξω αὐτούς, 'I will gather them': a different sense from the Hebrew 'hasten it', likely from a different reading or a free rendering."}
+ }
+}

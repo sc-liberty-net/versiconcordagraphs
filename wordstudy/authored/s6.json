@@ -1,0 +1,179 @@
+{
+ "id": "s6",
+ "en": [
+  "And ",
+  {"t": "Abner", "w": ["02"]}, " ",
+  {"t": "called", "w": ["01"]}, " ",
+  {"t": "to", "w": ["03"]}, " ",
+  {"t": "Joab", "w": ["04"]}, " ",
+  {"t": "and said", "w": ["05"]}, ", “",
+  {"t": "Will the sword devour", "w": ["07", "08"]}, " ",
+  {"t": "forever", "w": ["06"]}, "? ",
+  {"t": "Do you not know", "w": ["10", "09"]}, " ",
+  {"t": "that", "w": ["11"]}, " ",
+  {"t": "it will be", "w": ["13"]}, " ",
+  {"t": "bitter", "w": ["12"]}, " ",
+  {"t": "at the last", "w": ["14"]}, "? ",
+  {"t": "And how long", "w": ["16", "15"]}, " ",
+  {"t": "will you not tell", "w": ["18", "17"]}, " ",
+  {"t": "the people", "w": ["19"]}, " ",
+  {"t": "to turn back", "w": ["20"]}, " ",
+  {"t": "from following", "w": ["21"]}, " ",
+  {"t": "their brothers", "w": ["22"]}, "?”"
+ ],
+ "words": {
+  "01": {
+   "s": ["called", "called out", "cried out", "shouted"],
+   "r": "Abner shouts across to Joab, his pursuer.",
+   "n": "Gesenius gives the first sense as 'to cry out, to call'. The 'And' at the start of our English is the prefix on this verb, the form Hebrew uses to carry a story forward.",
+   "t": ["Then ... called", "Then ... called", "And ... cried out", "Then ... called", "Then ... called", "and ... calleth", "Then ... called out"]
+  },
+  "02": {
+   "s": ["Abner"],
+   "r": "Saul's army commander, now in retreat.",
+   "n": "STEPBible's lexicon describes him as Saul's cousin and army captain, later treacherously slain by Joab.",
+   "t": ["Abner", "Abner", "Abner", "Abner", "Abner", "Abner", "Abner"]
+  },
+  "03": {
+   "s": ["to", "toward"],
+   "r": "Marks Joab as the one called to.",
+   "t": ["to", "to", "to", "to", "to", "unto", "to"]
+  },
+  "04": {
+   "s": ["Joab"],
+   "r": "David's commander, leading the pursuit.",
+   "t": ["Joab", "Ioab", "Joab", "Joab", "Joab", "Joab", "Joab"]
+  },
+  "05": {
+   "s": ["and said", "saying"],
+   "r": "Introduces Abner's plea.",
+   "t": ["and said", "and said", "and said", "and said", "and said", "and saith", null]
+  },
+  "06": {
+   "s": ["forever", "for ever", "without end", "to the end"],
+   "r": "Without end: will the killing never stop?",
+   "n": "The question prefix sits on this word, which comes first in the Hebrew: 'For ever will the sword devour?', as YLT keeps it. It is not the usual word for 'forever'; STEPBible's lexicon gives 'eminence, perpetuity, strength, victory', and BDB says it usually has 'to', as here. The Douay-Rheims has 'unto utter destruction'.",
+   "t": ["for ever", "for euer", "unto utter destruction", "for ever", "for ever", "For ever", "forever"]
+  },
+  "07": {
+   "s": ["will devour", "will eat", "will consume"],
+   "r": "The sword pictured as a beast that eats men.",
+   "n": "The verb is 'to eat'; STEPBible's lexicon lists 'to devour, slay (of sword)'. English puts the subject before the verb, so our English joins it with 'the sword'.",
+   "t": ["Shall ... devour", "Shall ... deuoure", "Shall ... rage", "Shall ... devour", "Shall ... devour", "doth ... consume", "Must ... devour"]
+  },
+  "08": {
+   "s": ["the sword", "a sword"],
+   "r": "Killing in battle, here between Israelites.",
+   "n": "The Hebrew has no 'the'. The Douay-Rheims has 'thy sword'.",
+   "t": ["the sword", "the sworde", "thy sword", "the sword", "the sword", "the sword", "the sword"]
+  },
+  "09": {
+   "s": ["not"],
+   "r": "Makes the question expect a yes.",
+   "t": ["not", "not", "not", "not", "not", "not", "not"]
+  },
+  "10": {
+   "s": ["do you know", "have you known", "do you realise"],
+   "r": "Abner appeals to what Joab must already see.",
+   "n": "The form is perfect, 'have you known', as YLT keeps it; English uses the present for what one knows.",
+   "t": ["knowest thou", "knowest thou", "knowest thou", "knowest thou", "knowest thou", "hast thou ... known", "Do you ... realize"]
+  },
+  "11": {
+   "s": ["that"],
+   "r": "Introduces what Joab should know.",
+   "t": ["that", "that", "that", "that", "that", "that", "that"]
+  },
+  "12": {
+   "s": ["bitter", "bitterness"],
+   "r": "A bitter outcome, grief and lasting enmity.",
+   "n": "An adjective, 'bitter', which STEPBible's lexicon also gives as the noun 'bitterness', as the translations take it. The Douay-Rheims paraphrases the clause.",
+   "t": ["bitterness", "bitternesse", "dangerous", "bitterness", "bitterness", "bitterness", "bitterness"]
+  },
+  "13": {
+   "s": ["it will be", "it will become"],
+   "r": "Looks ahead to the result of the fighting.",
+   "t": ["it will be", "it will be", "it is", "it will be", "it will be", "it is", "this will"]
+  },
+  "14": {
+   "s": ["at the last", "in the end", "afterwards", "in the latter end"],
+   "r": "When the fighting is over.",
+   "n": "Gesenius gives 'hinder, latter', and 'after, later, following'.",
+   "t": ["in the latter end", "in the latter ende", null, "in the end", "in the latter end", "in the latter end", "end"]
+  },
+  "15": {
+   "s": ["and until", "and till"],
+   "r": "Joins the last question.",
+   "n": "Literally 'and until when?'. Gesenius gives 'how long?' for this phrase. YLT keeps 'till when'.",
+   "t": [null, null, null, null, null, "and till", null]
+  },
+  "16": {
+   "s": ["how long", "when"],
+   "r": "Asks how long Joab will let the pursuit go on.",
+   "t": ["how long", "howe long", "how long", "how long", "how long", "when", "How long"]
+  },
+  "17": {
+   "s": ["not"],
+   "r": "Frames the question as a reproach: Joab has not yet called them off.",
+   "n": "Only YLT keeps the 'not'; the others turn the sentence into 'how long before you tell'.",
+   "t": [null, null, null, null, null, "not", null]
+  },
+  "18": {
+   "s": ["will you tell", "will you say", "will you order", "will you bid"],
+   "r": "Joab's order to call off his men.",
+   "n": "The verb is 'to say'; STEPBible's lexicon lists 'to command' among its senses.",
+   "t": ["thou bid", "thou bid", "dost thou defer to bid", "thou bid", "thou bid", "dost thou ... say", "tell"]
+  },
+  "19": {
+   "s": ["the people", "the troops", "the men"],
+   "r": "Joab's soldiers.",
+   "n": "Literally 'to the people'. The BSB has 'the troops'.",
+   "t": ["the people", "the people", "the people", "the people", "the people", "to the people", "the troops"]
+  },
+  "20": {
+   "s": ["to turn back", "to return", "to stop"],
+   "r": "To break off the chase and go back.",
+   "t": ["return", "returne", "cease", "return", "return", "to turn back", "to stop"]
+  },
+  "21": {
+   "s": ["from following", "from pursuing", "from chasing"],
+   "r": "From pursuing the fleeing men.",
+   "n": "Literally 'from after'; Gesenius notes the compound is used of turning back from a person one has followed or pursued.",
+   "t": ["from following", "from following", "from pursuing after", "from following", "from following", "from after", "pursuing"]
+  },
+  "22": {
+   "s": ["their brothers", "their kinsmen", "their own people"],
+   "r": "Fellow Israelites, the men of the other side.",
+   "n": "STEPBible's lexicon gives 'relative, kinship, same tribe' among the senses. A reasonable reading is that Abner's plea turns on this: the enemy is kin.",
+   "t": ["their brethren", "their brethren", "their brethren", "their brethren", "their brethren", "their brethren", "their brothers"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "12": ";: Greek question mark, not a word.",
+   "13": "ἢ (or): added by the Greek translators to join the questions.",
+   "22": ";: Greek question mark, not a word.",
+   "37": ";: Greek question mark, not a word."
+  },
+  "01": {"i": [0, 1], "m": 1},
+  "02": {"i": [2], "m": 2},
+  "04": {"i": [3], "m": 3},
+  "05": {"i": [4, 5], "m": 5, "lemma": "εἶπον", "strong": "G2036", "n": "εἶπεν, aorist of εἶπον, 'say'; the brief gives no dictionary form."},
+  "06": {"i": [6, 7, 8], "m": 8, "n": "εἰς νῖκος, 'to victory': the Greek takes the Hebrew word in its sense 'victory', which STEPBible's lexicon lists."},
+  "07": {"i": [9], "m": 9, "lemma": "κατεσθίω", "strong": "G2719", "n": "καταφάγεται, future of κατεσθίω, 'devour'; the brief gives no dictionary form."},
+  "08": {"i": [10, 11], "m": 11, "n": "ῥομφαία, the word our register renders 'long sword' in the New Testament."},
+  "09": {"i": [14], "m": 14},
+  "10": {"i": [15], "m": 15},
+  "11": {"i": [16], "m": 16},
+  "12": {"i": [17], "m": 17},
+  "13": {"i": [18], "m": 18},
+  "14": {"i": [19, 20, 21], "m": 21},
+  "15": {"i": [23, 24], "m": 24},
+  "16": {"i": [25], "m": 25},
+  "17": {"i": [26, 27], "m": 26, "n": "οὐ μή, an emphatic 'not'."},
+  "18": {"i": [28], "m": 28, "lemma": "εἶπον", "strong": "G2036", "n": "εἴπῃς, aorist subjunctive of εἶπον; the brief gives no dictionary form."},
+  "19": {"i": [29, 30], "m": 30},
+  "20": {"i": [31], "m": 31, "n": "ἀναστρέφω, 'turn back'."},
+  "21": {"i": [32, 33], "m": 33},
+  "22": {"i": [34, 35, 36], "m": 35, "n": "ἡμῶν, 'our': the Greek has 'our brothers', where the Hebrew has 'their'."}
+ }
+}

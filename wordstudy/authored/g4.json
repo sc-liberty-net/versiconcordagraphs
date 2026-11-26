@@ -1,0 +1,146 @@
+{
+ "id": "g4",
+ "en": [
+  {"t": "And now", "w": ["01"]}, " ",
+  {"t": "I", "w": ["02"]}, " ",
+  {"t": "have given", "w": ["03"]}, " ",
+  {"t": "all", "w": ["05", "04"]}, " ",
+  {"t": "these", "w": ["07"]}, " ",
+  {"t": "lands", "w": ["06"]}, " ",
+  {"t": "into the hand of", "w": ["08"]}, " ",
+  {"t": "Nebuchadnezzar", "w": ["09"]}, ", ",
+  {"t": "king of", "w": ["10"]}, " ",
+  {"t": "Babylon", "w": ["11"]}, ", ",
+  {"t": "my servant", "w": ["12"]}, "; ",
+  {"t": "and also", "w": ["13"]}, " ",
+  {"t": "the beasts of", "w": ["15", "14"]}, " ",
+  {"t": "the field", "w": ["16"]}, " ",
+  {"t": "I have given", "w": ["17"]}, " ",
+  {"t": "to him", "w": ["18"]}, " ",
+  {"t": "to serve him", "w": ["19"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and now", "so now", "now therefore"],
+   "r": "Marks the present decision God announces.",
+   "t": ["And now", "But nowe", "And now", "And now", "And now", "And now", "So now"]
+  },
+  "02": {
+   "s": ["I", "I myself", "I, I"],
+   "r": "God himself is the giver, the pronoun stated for emphasis.",
+   "n": "Hebrew does not need this pronoun, since the verb already says 'I'; stating it gives weight, which YLT shows by repeating it, 'I--I'.",
+   "t": ["I", "I", "I", "I", "I", "I--I", "I"]
+  },
+  "03": {
+   "s": ["have given", "give", "have handed over", "have placed"],
+   "r": "God has handed the lands over to Nebuchadnezzar.",
+   "n": "A perfect: the gift is spoken of as already made.",
+   "t": ["have ... given", "haue giuen", "have given", "have ... given", "have ... given", "have given", "have placed"]
+  },
+  "04": {
+   "s": ["(marks the object)"],
+   "r": "Marks 'all these lands' as what is given.",
+   "n": "This small word marks a definite direct object and has no English equivalent; it is counted here with 'all'.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "05": {
+   "s": ["all", "the whole of", "every one of"],
+   "r": "Every one of the lands named in the passage.",
+   "t": ["all", "all", "all", "all", "all", "all", "all"]
+  },
+  "06": {
+   "s": ["lands", "countries", "territories"],
+   "r": "The countries whose kings receive this message.",
+   "n": "BDB records the plural as 'lands, countries'.",
+   "t": ["lands", "landes", "lands", "lands", "lands", "lands", "lands"]
+  },
+  "07": {
+   "s": ["these"],
+   "r": "Points to the lands already in view.",
+   "t": ["these", "these", "these", "these", "these", "these", "these"]
+  },
+  "08": {
+   "s": ["into the hand of", "into the power of", "under the authority of"],
+   "r": "Into Nebuchadnezzar's control.",
+   "n": "Literally 'in the hand of'. The brief lexicon lists 'strength, power' among the figurative senses of the word, and STEPBible tags it so here; the BSB's 'under the authority of' renders that sense.",
+   "t": ["into the hand of", "into the hand of", "into the hand of", "into the hand of", "into the hand of", "into the hand of", "under the authority of"]
+  },
+  "09": {
+   "s": ["Nebuchadnezzar", "Nebuchadrezzar"],
+   "r": "The king of Babylon to whom God gives the lands.",
+   "n": "The brief lexicon gives the alternative spelling Nebuchadrezzar.",
+   "t": ["Nebuchadnezzar", "Nebuchad-nezzar", "Nabuchodonosor", "Nebuchadnezzar", "Nebuchadnezzar", "Nebuchadnezzar", "Nebuchadnezzar"]
+  },
+  "10": {
+   "s": ["king of", "the king of"],
+   "r": "His title.",
+   "t": ["the king of", "the King of", "king of", "the king of", "the king of", "king of", "king of"]
+  },
+  "11": {
+   "s": ["Babylon", "Babel"],
+   "r": "The city and empire he rules.",
+   "t": ["Babylon", "Babel", "Babylon", "Babylon", "Babylon", "Babylon", "Babylon"]
+  },
+  "12": {
+   "s": ["my servant", "my slave", "my agent"],
+   "r": "God calls the foreign king his servant, the one who carries out his purpose.",
+   "n": "Our register renders this word 'slave'; here it is 'servant' because Gesenius records the word used of the servants of a king, his ministers, and the brief lexicon lists servants of God. The Septuagint has nothing for it: its Greek reads 'I gave the earth to Nebuchadnezzar king of Babylon to serve him'.",
+   "t": ["my servant", "my seruant", "my servant", "My servant", "my servant", "My servant", "My servant"]
+  },
+  "13": {
+   "s": ["and also", "and even", "moreover"],
+   "r": "Adds the beasts to the lands as a further gift.",
+   "n": "BDB records the word introducing a climax; a reasonable reading is that even the wild animals are put under him.",
+   "t": ["and ... also", "and ... also", "moreover also", "and ... also", "and ... also", "and also", "even"]
+  },
+  "14": {
+   "s": ["(marks the object)"],
+   "r": "Marks 'the beasts of the field' as what is given.",
+   "n": "The same object marker as before; it is counted here with 'the beasts of'.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "15": {
+   "s": ["the beasts of", "the animals of", "the living things of"],
+   "r": "The wild animals.",
+   "n": "The word is singular, 'the living thing of', used for animals as a group; YLT keeps the singular, 'the beast'.",
+   "t": ["the beasts of", "the beastes of", "the beasts of", "the beasts of", "the beasts of", "the beast of", "the beasts of"]
+  },
+  "16": {
+   "s": ["the field", "the open country", "the countryside"],
+   "r": "Open country, where the wild animals live.",
+   "t": ["the field", "the fielde", "the field", "the field", "the field", "the field", "the field"]
+  },
+  "17": {
+   "s": ["I have given", "I have handed over", "I have made subject"],
+   "r": "The same giving, now of the animals.",
+   "n": "The same verb and form as at the start of the verse. In the Hebrew 'the beasts of the field' comes before it, as YLT keeps it.",
+   "t": ["have I given", "haue I ... giuen", "I have given", "have I given", "have I given", "I have given", "I have ... made"]
+  },
+  "18": {
+   "s": ["to him"],
+   "r": "Nebuchadnezzar, the one receiving them.",
+   "t": ["him", "him", "him", "him", "him", "to him", "to him"]
+  },
+  "19": {
+   "s": ["to serve him", "to work for him", "to be subject to him"],
+   "r": "The animals are to serve him as well.",
+   "n": "This verb shares its root with the noun 'servant' earlier in the verse: the king who is God's servant is himself served.",
+   "t": ["to serve him", "to serue him", "to serve him", "to serve him", "to serve him", "to serve him", "subject"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "7": "δουλεύειν (to serve): nothing in the Hebrew at this point answers to it. The Greek makes the earth serve Nebuchadnezzar, and has no 'my servant'.",
+   "8": "αὐτῷ (him): goes with δουλεύειν, 'to serve him'."
+  },
+  "03": {"i": [0], "m": 0, "n": "The Greek of this verse is shorter: it has nothing for 'And now I', 'all these', 'into the hand of', 'my servant', or the second 'I have given to him'. Those Hebrew words are left unpaired."},
+  "06": {"i": [1, 2], "m": 2, "n": "τὴν γῆν, 'the earth' or 'the land', singular, where the Hebrew has 'all these lands'."},
+  "09": {"i": [3, 4], "m": 4},
+  "10": {"i": [5], "m": 5},
+  "11": {"i": [6], "m": 6},
+  "13": {"i": [9], "m": 9},
+  "15": {"i": [10, 11], "m": 11},
+  "16": {"i": [12, 13], "m": 13},
+  "19": {"i": [14, 15], "m": 14, "n": "ἐργάζεσθαι αὐτῷ, 'to work for him': a different verb from the δουλεύειν, 'to serve', used for the earth."}
+ }
+}

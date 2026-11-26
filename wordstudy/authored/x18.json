@@ -1,0 +1,122 @@
+{
+ "id": "x18",
+ "en": [
+  {"t": "And as for you", "w": ["01"]}, ", ",
+  {"t": "you planned", "w": ["02"]}, " ",
+  {"t": "evil", "w": ["04"]}, " ",
+  {"t": "against me", "w": ["03"]}, "; ",
+  {"t": "God", "w": ["05"]}, " ",
+  {"t": "planned it", "w": ["06"]}, " ",
+  {"t": "for good", "w": ["07"]}, ", ",
+  {"t": "in order", "w": ["08"]}, " ",
+  {"t": "to do", "w": ["09"]}, " ",
+  {"t": "as this day", "w": ["10", "11"]}, ", ",
+  {"t": "to keep alive", "w": ["12"]}, " a ",
+  {"t": "numerous", "w": ["14"]}, " ",
+  {"t": "people", "w": ["13"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and as for you", "but you", "and you"],
+   "r": "Joseph's brothers, set against God in what follows.",
+   "n": "Literally 'and you', the pronoun stated for emphasis: 'you' on one side, 'God' on the other. The KJV makes the 'and' a 'but'.",
+   "t": ["But as for you", "ye", "You", "And as for you", "And as for you", "As for you", "As for you"]
+  },
+  "02": {
+   "s": ["you planned", "you meant", "you devised", "you intended"],
+   "r": "The brothers' scheme to be rid of Joseph.",
+   "n": "Gesenius gives TO THINK, TO MEDITATE, citing this verse, and suggests the primary idea is reckoning, computing. STEPBible tags it here 'plan, devise, mean'.",
+   "t": ["ye thought", "thought", "thought", "ye meant", "ye meant", "ye devised", "you intended"]
+  },
+  "03": {
+   "s": ["against me", "upon me"],
+   "r": "Joseph, the target of the brothers' plan.",
+   "n": "The preposition is 'on, upon'; with a verb of plotting it means 'against'.",
+   "t": ["against me", "against mee", "against me", "against me", "against me", "against me", "against me"]
+  },
+  "04": {
+   "s": ["evil", "harm", "injury", "wrong"],
+   "r": "Harm to Joseph.",
+   "n": "Gesenius records the word both of physical badness and of moral wickedness; STEPBible tags it here 'harm'. In the Hebrew it comes after 'against me'.",
+   "t": ["evil", "euill", "evil", "evil", "evil", "evil", "for evil"]
+  },
+  "05": {
+   "s": ["God"],
+   "r": "God, whose plan stands against the brothers'.",
+   "n": "The Hebrew has no 'but' here; the two clauses stand side by side, and the translations supply 'but'.",
+   "t": ["God", "God", "God", "G-d", "God", "God", "God"]
+  },
+  "06": {
+   "s": ["planned it", "meant it", "devised it", "intended it"],
+   "r": "God's purpose in the same events.",
+   "n": "The same verb as the brothers' 'planned', so the two plans are set against each other. The 'it' is feminine, like the word 'evil'; a reasonable reading is that God planned the very evil they planned, turning it to good.",
+   "t": ["meant it", "disposed it", "turned it", "meant it", "meant it", "devised it", "intended"]
+  },
+  "07": {
+   "s": ["for good", "for welfare", "for benefit"],
+   "r": "Good in place of evil: the brothers' harm becomes a benefit.",
+   "n": "STEPBible tags the word 'welfare, benefit, good things'; it is the feminine noun, matching 'evil' earlier.",
+   "t": ["unto good", "to good", "into good", "for good", "for good", "for good", "for good"]
+  },
+  "08": {
+   "s": ["in order", "so as", "for the purpose of"],
+   "r": "Introduces God's purpose.",
+   "n": "Gesenius explains the word as a noun 'purpose, intent', always becoming a particle with the prefix 'for'.",
+   "t": [null, "that", "that", null, null, "in order", "in order"]
+  },
+  "09": {
+   "s": ["to do", "to bring about", "to accomplish"],
+   "r": "To bring about what has now happened.",
+   "n": "The plain verb 'do, make'. The Douay-Rheims has 'that he might exalt me' in its place, a different reading altogether.",
+   "t": ["to bring to pass", "he might bring to passe", "he might exalt", "to bring to pass", "to bring to pass", "to do", "to accomplish"]
+  },
+  "10": {
+   "s": ["as at", "as on", "like"],
+   "r": "Compares God's purpose with what can be seen today.",
+   "n": "Literally 'as the day this', an idiom for 'as it is today'.",
+   "t": ["as it is ... day", "as it is ... day", "as at present", "as it is ... day", "as it is ... day", "as at ... day", "a day like"]
+  },
+  "11": {
+   "s": ["this"],
+   "r": "The present day, when Joseph speaks.",
+   "t": ["this", "this", null, "this", "this", "this", "this"]
+  },
+  "12": {
+   "s": ["to keep alive", "to preserve alive", "to save the lives of"],
+   "r": "God's purpose: that many should stay alive.",
+   "n": "The verb 'live' in its causative form: to make live, keep alive.",
+   "t": ["to save ... alive", "saue ... aliue", "might save", "to save ... alive", "to save ... alive", "to keep alive", "to preserve the lives of"]
+  },
+  "13": {
+   "s": ["people", "a people", "a nation"],
+   "r": "A great number of people.",
+   "n": "Singular, 'a people'; Gesenius gives the word as 'a people', so called from their being gathered together.",
+   "t": ["people", "people", "people", "people", "people", "people", "people"]
+  },
+  "14": {
+   "s": ["numerous", "many", "great"],
+   "r": "A great many saved.",
+   "t": ["much", "much", "many", "much", "much", "numerous", "many"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "7": "δὲ (but): added by the Greek translators; the Hebrew sets the two clauses side by side.",
+   "10": "περὶ (concerning): added with ἐμοῦ, 'God planned concerning me'; the Hebrew has no 'me' here.",
+   "11": "ἐμοῦ (me): part of the added 'concerning me'."
+  },
+  "01": {"i": [0], "m": 0},
+  "02": {"i": [1], "m": 1, "n": "βουλεύω, 'take counsel, plan'."},
+  "03": {"i": [2, 3], "m": 2},
+  "04": {"i": [4, 5], "m": 5, "n": "εἰς πονηρά, 'for evil things', plural."},
+  "05": {"i": [6, 8], "m": 8},
+  "06": {"i": [9], "m": 9},
+  "07": {"i": [12, 13], "m": 13, "n": "εἰς ἀγαθά, 'for good things', matching 'for evil things' above."},
+  "08": {"i": [14, 15], "m": 14},
+  "09": {"i": [16], "m": 16, "lemma": "γίνομαι", "strong": "G1096", "n": "γενηθῇ, 'it might come about', from γίνομαι; the brief gives no dictionary form. The Greek has 'happen' where the Hebrew has 'do'."},
+  "10": {"i": [17, 18], "m": 18, "n": "ὡς σήμερον, 'as today': σήμερον covers both 'the day' and 'this'."},
+  "12": {"i": [19, 20], "m": 20, "lemma": "τρέφω", "strong": "G5142", "n": "τραφῇ, 'might be fed, nourished', from τρέφω; the brief gives no dictionary form. The Greek speaks of feeding where the Hebrew has 'keep alive'."},
+  "13": {"i": [21], "m": 21},
+  "14": {"i": [22], "m": 22}
+ }
+}

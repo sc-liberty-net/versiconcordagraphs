@@ -1,0 +1,73 @@
+{
+ "id": "k12",
+ "en": [
+  {"t": "There is no", "w": ["01"]}, " ",
+  {"t": "wisdom", "w": ["02"]}, ", ",
+  {"t": "and there is no", "w": ["03"]}, " ",
+  {"t": "understanding", "w": ["04"]}, ", ",
+  {"t": "and there is no", "w": ["05"]}, " ",
+  {"t": "counsel", "w": ["06"]}, " ",
+  {"t": "against", "w": ["07"]}, " ",
+  {"t": "the LORD", "w": ["08"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["there is no", "there is not", "nothing of"],
+   "r": "Denies that any wisdom can stand against God.",
+   "n": "Gesenius gives the word first as a noun, 'nothing, emptiness', and then as 'not', including the verb 'is not'. It is repeated before each of the three nouns.",
+   "t": ["There is no", "There is no", "There is no", "There is no", "There is no", "There is no", "There is no"]
+  },
+  "02": {
+   "s": ["wisdom", "skill", "shrewdness"],
+   "r": "Human wisdom, including the skill of rulers and generals.",
+   "n": "The brief's lexicon lists 'skill (in war)' and 'wisdom (in administration)' among the senses; Gesenius notes it is ascribed to a ruler. A reasonable reading is that the proverb has the wisdom of statecraft in view as well as private wisdom.",
+   "t": ["wisdom", "wisedome", "wisdom", "wisdom", "wisdom", "wisdom", "wisdom"]
+  },
+  "03": {
+   "s": ["and there is no", "nor", "and no"],
+   "r": "The second denial.",
+   "t": ["nor", "neither", "there is no", "nor", "nor", "nor", "no"]
+  },
+  "04": {
+   "s": ["understanding", "insight", "intelligence", "discernment"],
+   "r": "The power to see into a matter and judge it.",
+   "n": "Gesenius gives 'intelligence, understanding, insight', used of both God and men, and cites this verse.",
+   "t": ["understanding", "vnderstanding", "prudence", "understanding", "understanding", "understanding", "understanding"]
+  },
+  "05": {
+   "s": ["and there is no", "nor", "and no"],
+   "r": "The third denial.",
+   "t": ["nor", "nor", "there is no", "nor", "Nor", "Nor", "no"]
+  },
+  "06": {
+   "s": ["counsel", "plan", "advice", "strategy"],
+   "r": "No plan or advice, however well formed, that could succeed against God.",
+   "n": "The same word as the LORD's 'counsel' elsewhere; here it is the counsel of men, which cannot stand against his.",
+   "t": ["counsel", "counsell", "counsel", "counsel", "counsel", "counsel", "counsel"]
+  },
+  "07": {
+   "s": ["against", "over against", "in the face of", "before"],
+   "r": "Set up in opposition to the LORD.",
+   "n": "Literally 'to in front of'. Gesenius gives the noun as 'the front part', and as a preposition 'before, in the presence of'; with the 'to' it marks what stands facing, so here opposing. YLT's 'over-against' keeps the picture.",
+   "t": ["against", "against", "against", "against", "against", "over-against", "that can prevail against"]
+  },
+  "08": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "10": "τὸν (the): with the next word, 'the ungodly'.",
+   "11": "ἀσεβῆ (ungodly): the Greek reads 'there is no counsel for the ungodly' where the Hebrew has 'against the LORD'. Nothing in the Hebrew answers to it."
+  },
+  "01": {"i": [0, 1], "m": 0},
+  "02": {"i": [2], "m": 2},
+  "03": {"i": [3, 4], "m": 3, "n": "The Greek has no 'and' before the second and third denials."},
+  "04": {"i": [5], "m": 5, "n": "ἀνδρεία, 'courage, manliness', where the Hebrew has 'understanding'."},
+  "05": {"i": [6, 7], "m": 6},
+  "06": {"i": [8], "m": 8},
+  "07": {"i": [9], "m": 9, "n": "πρός, 'toward, with regard to'; with what follows it makes 'for the ungodly'."}
+ }
+}

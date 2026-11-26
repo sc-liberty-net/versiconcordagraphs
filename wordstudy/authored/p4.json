@@ -1,0 +1,106 @@
+{
+ "id": "p4",
+ "en": [
+  {"t": "Putting an end to", "w": ["01"]}, " ",
+  {"t": "wars", "w": ["02"]}, " ",
+  {"t": "as far as", "w": ["03"]}, " ",
+  {"t": "the end of", "w": ["04"]}, " ",
+  {"t": "the earth", "w": ["05"]}, ", ",
+  {"t": "the bow", "w": ["06"]}, " ",
+  {"t": "he breaks", "w": ["07"]}, " ",
+  {"t": "and cuts in two", "w": ["08"]}, " ",
+  {"t": "the spear", "w": ["09"]}, "; ",
+  {"t": "wagons", "w": ["10"]}, " ",
+  {"t": "he burns", "w": ["11"]}, " ",
+  {"t": "with fire", "w": ["12"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["putting an end to", "making ... cease", "bringing to an end", "stopping"],
+   "r": "God is the one who brings wars to a stop.",
+   "n": "A participle, describing what God does: 'one making cease'. The brief lexicon gives this form as 'to cause to cease, put an end to'. Gesenius gives the root's first sense as 'to rest'.",
+   "t": ["He maketh ... to cease", "He maketh ... to cease", "Making ... to cease", "He maketh ... to cease", "He maketh ... to cease", "Causing ... to cease", "He makes ... to cease"]
+  },
+  "02": {
+   "s": ["wars", "battles", "fighting"],
+   "r": "Wars of every kind, wherever they are fought.",
+   "n": "Plural: not one war but all of them.",
+   "t": ["wars", "warres", "wars", "wars", "wars", "wars", "wars"]
+  },
+  "03": {
+   "s": ["as far as", "to", "even to", "throughout"],
+   "r": "The reach of God's peace extends to the farthest point.",
+   "t": ["unto", "vnto", "even to", "unto", "unto", "Unto", "throughout"]
+  },
+  "04": {
+   "s": ["the end of", "the ends of", "the edge of"],
+   "r": "The farthest limit of the earth.",
+   "n": "BDB notes the word can also be a condensed term for everything within the limits, 'the whole', which the BSB's 'throughout the earth' reflects.",
+   "t": ["the end of", "the endes of", "the end of", "the end of", "the end of", "the end of", null]
+  },
+  "05": {
+   "s": ["the earth", "the world", "the land"],
+   "r": "The whole earth, not only Israel's land.",
+   "n": "The brief lexicon lists 'whole earth (as opposed to a part)' first.",
+   "t": ["the earth", "the world", "the earth", "the earth", "the earth", "the earth", "the earth"]
+  },
+  "06": {
+   "s": ["the bow", "bows"],
+   "r": "The archer's weapon.",
+   "n": "There is no 'the' in the Hebrew; the singular stands for bows in general. It comes before its verb for emphasis, as YLT keeps it.",
+   "t": ["the bow", "the bowe", "the bow", "the bow", "the bow", "the bow", "the bow"]
+  },
+  "07": {
+   "s": ["he breaks", "he shatters", "he breaks in pieces"],
+   "r": "God snaps the bow so it can never be used.",
+   "n": "This form of the verb is intensive: the brief lexicon gives 'to shatter'. YLT's 'shivereth' means shatters.",
+   "t": ["he breaketh", "he breaketh", "He shall destroy", "He breaketh", "He breaketh", "he shivereth", "He breaks"]
+  },
+  "08": {
+   "s": ["and cuts in two", "and cuts to pieces", "and snaps", "and hews off"],
+   "r": "God cuts the spear apart.",
+   "n": "The brief lexicon gives this form as 'to cut or hew off, cut in two, cut in pieces'; the KJV's 'in sunder' means 'apart'.",
+   "t": ["and cutteth ... in sunder", "and cutteth", "and break", "and cutteth ... in sunder", "and cutteth ... in sunder", "He hath cut asunder", "and shatters"]
+  },
+  "09": {
+   "s": ["the spear", "spears"],
+   "r": "The spearman's weapon.",
+   "n": "As with 'bow', no 'the' in the Hebrew. The brief lexicon notes the word can mean the shaft or the head of the spear.",
+   "t": ["the spear", "the speare", "the weapons", "the spear", "the spear", "the spear", "the spear"]
+  },
+  "10": {
+   "s": ["wagons", "war wagons", "carts", "chariots"],
+   "r": "Wheeled vehicles of war, burned so they cannot be used again.",
+   "n": "The word is the ordinary one for a wagon or cart, not the word our register renders 'chariot'. Gesenius lists 'a military car' for this verse. The Douay-Rheims and BSB say 'shield', as the Greek does.",
+   "t": ["the chariot", "the chariots", "the shield", "the chariots", "the chariots", "Chariots", "the shields"]
+  },
+  "11": {
+   "s": ["he burns", "he burns up", "he sets on fire"],
+   "r": "God destroys the war wagons by fire.",
+   "n": "BDB notes the verb with an object usually means to burn in order to destroy.",
+   "t": ["he burneth", "burneth", "he shall burn", "He burneth", "He burneth", "he doth burn", "He burns"]
+  },
+  "12": {
+   "s": ["with fire", "in the fire", "with the fire"],
+   "r": "The means of destruction.",
+   "t": ["in the fire", "with fire", "in the fire", "in the fire", "in the fire", "with fire", "in the fire"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "12": "καὶ (and): added by the Greek translators; the Hebrew has no 'and' before the third clause."
+  },
+  "01": {"i": [0], "m": 0, "n": "ἀνταναιρέω, 'take away, remove'."},
+  "02": {"i": [1], "m": 1, "n": "πόλεμος, 'war', the word our register renders 'war' in the New Testament."},
+  "03": {"i": [2], "m": 2},
+  "04": {"i": [3, 4], "m": 4, "n": "πέρας, 'end, limit'; plural in the Greek, 'the ends'."},
+  "05": {"i": [5, 6], "m": 6},
+  "06": {"i": [7], "m": 7},
+  "07": {"i": [8], "m": 8, "n": "συντρίβω, 'shatter, crush'."},
+  "08": {"i": [9, 10], "m": 10, "lemma": "συγκλάω", "n": "συνκλάσει, likely from συγκλάω, 'break in pieces'; the brief's dictionary form, συγκλαίω ('weep with'), is a loose match."},
+  "09": {"i": [11], "m": 11, "n": "ὅπλον, 'weapon': the Greek generalises the spear, as the Douay-Rheims' 'weapons' does."},
+  "10": {"i": [13], "m": 13, "n": "θυρεός, 'a long shield', likely the reading behind 'shield' in the Douay-Rheims and BSB."},
+  "11": {"i": [14], "m": 14, "n": "κατακαίω, 'burn up'."},
+  "12": {"i": [15, 16], "m": 16}
+ }
+}

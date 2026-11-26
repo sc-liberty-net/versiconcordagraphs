@@ -1,0 +1,117 @@
+{
+ "id": "p13",
+ "en": [
+  {"t": "And one found", "w": ["01"]}, " ",
+  {"t": "in it", "w": ["02"]}, " a ",
+  {"t": "poor", "w": ["04"]}, " ",
+  {"t": "wise", "w": ["05"]}, " ",
+  {"t": "man", "w": ["03"]}, ", ",
+  {"t": "and he delivered", "w": ["06", "07"]}, " ",
+  {"t": "the city", "w": ["09", "08"]}, " ",
+  {"t": "by his wisdom", "w": ["10"]}, ", ",
+  {"t": "and no one", "w": ["11", "12"]}, " ",
+  {"t": "remembered", "w": ["13"]}, " ",
+  {"t": "that", "w": ["17"]}, " ",
+  {"t": "poor", "w": ["16"]}, " ",
+  {"t": "man", "w": ["15", "14"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and one found", "and there was found", "and someone found"],
+   "r": "A man was discovered in the besieged city.",
+   "n": "The verb is active, 'and he found', with no subject named; STEPBible reads it as 'someone found'. The translations make it passive, 'there was found', which gives the same sense in smoother English.",
+   "t": ["Now there was found", "And there was founde", "Now there was found", "now there was found", "Now there was found", "and there hath been found", "was found"]
+  },
+  "02": {
+   "s": ["in it", "therein", "in the city"],
+   "r": "In the small city of the story just told.",
+   "n": "The 'it' is feminine, matching the feminine word 'city'. The BSB names the city.",
+   "t": ["in it", "therein", "in it", "in it", "in it", "in it", "in the city"]
+  },
+  "03": {
+   "s": ["man", "person"],
+   "r": "A single man of no standing.",
+   "n": "In the Hebrew 'man' comes first, then 'poor', then 'wise', as JPS and the Douay-Rheims keep ('a man poor and wise').",
+   "t": ["man", "man", "a man", "a man", "man", "man", "man"]
+  },
+  "04": {
+   "s": ["poor", "wretched", "needy", "lowly"],
+   "r": "Without wealth or position.",
+   "n": "Gesenius gives 'poor, wretched' and cites this verse. He notes that many modern languages took the word over, among them Italian 'meschino' and French 'mesquin', 'mean, paltry'.",
+   "t": ["a poor", "a poore", "poor", "poor", "a poor", "a poor", "a poor"]
+  },
+  "05": {
+   "s": ["wise", "skilful", "shrewd", "prudent"],
+   "r": "Wise in a practical way, able to find a way out.",
+   "n": "Gesenius gives the word as the Greek σοφός, and its first sense as 'skilful'; BDB lists 'wise in the administration of affairs'.",
+   "t": ["wise", "and wise", "and wise", "and wise", "wise", "wise", "wise"]
+  },
+  "06": {
+   "s": ["and delivered", "and saved", "and rescued"],
+   "r": "He got the city out of its danger.",
+   "n": "Gesenius gives the root sense as 'to slip away, to escape'; in this stem the brief lexicon gives 'to deliver, save (life)': he let the city slip free of the siege.",
+   "t": ["and ... delivered", "and ... deliuered", "and ... delivered", "and ... delivered", "and ... delivered", "and ... hath delivered", "and ... saved"]
+  },
+  "07": {
+   "s": ["he", "he himself"],
+   "r": "The poor wise man, and no one else.",
+   "n": "The pronoun follows the verb, where the verb already says 'he'; the brief lexicon lists this use as resuming the subject with emphasis.",
+   "t": ["he", "he", "he", "he", "he", "he", "he"]
+  },
+  "08": {
+   "s": ["(object marker)"],
+   "r": "Marks 'the city' as what was delivered; it has no English word.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "09": {
+   "s": ["the city", "the town"],
+   "r": "The besieged city that the man saved.",
+   "t": ["the city", "the citie", "the city", "the city", "the city", "the city", "the city"]
+  },
+  "10": {
+   "s": ["by his wisdom", "through his wisdom", "with his skill"],
+   "r": "His wisdom, not weapons, was the means of rescue.",
+   "n": "Gesenius gives 'skill' as the first sense, then 'wisdom'.",
+   "t": ["by his wisdom", "by his wisedome", "by his wisdom", "by his wisdom", "by his wisdom", "by his wisdom", "by his wisdom"]
+  },
+  "11": {
+   "s": ["and anyone", "and a man", "and people"],
+   "r": "Any human being; with 'not', no one at all.",
+   "n": "The word for a human being, here in the sense 'anyone'. Our English joins it with 'not' in 'no one'.",
+   "t": ["yet ... man", "but none", "and ... man", "yet ... man", "yet ... man", "and men", "Yet ... one"]
+  },
+  "12": {
+   "s": ["not", "no"],
+   "r": "Denies that anyone remembered.",
+   "t": ["no", null, "no", "no", "no", "not", "no"]
+  },
+  "13": {
+   "s": ["remembered", "called to mind", "thought of"],
+   "r": "No one kept the man in mind after the danger had passed.",
+   "n": "BDB notes the verb usually means remembering as affecting present feeling, thought or action. A reasonable reading is that the city did not merely forget his name but gave him no honour.",
+   "t": ["remembered", "remembred", "remembered", "remembered", "remembered", "have ... remembered", "remembered"]
+  },
+  "14": {
+   "s": ["(object marker)"],
+   "r": "Marks 'the man' as the one not remembered; it has no English word.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "15": {
+   "s": ["man", "fellow"],
+   "r": "The same man who saved the city.",
+   "t": ["man", "man", "man", "man", "man", "man", "man"]
+  },
+  "16": {
+   "s": ["poor", "wretched"],
+   "r": "Poor, the very thing that left him forgotten.",
+   "n": "The same word as 'poor' earlier in the verse, now with 'the': 'the man, the poor one, that one'.",
+   "t": ["poor", "poore", "poor", "poor", "poor", "poor", "poor"]
+  },
+  "17": {
+   "s": ["that", "that same"],
+   "r": "Points back to the man of the story.",
+   "n": "The pronoun 'he' with 'the', which makes it 'that'. Geneva has 'this'.",
+   "t": ["that same", "this", "that", "that same", "that same", "that", "that"]
+  }
+ }
+}

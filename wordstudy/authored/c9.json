@@ -1,0 +1,135 @@
+{
+ "id": "c9",
+ "en": [
+  {"t": "And you will eat", "w": ["01"]}, " ",
+  {"t": "the fruit of", "w": ["02"]}, " ",
+  {"t": "your womb", "w": ["03"]}, ", ",
+  {"t": "the flesh of", "w": ["04"]}, " ",
+  {"t": "your sons", "w": ["05"]}, " ",
+  {"t": "and your daughters", "w": ["06"]}, ", ",
+  {"t": "whom", "w": ["07"]}, " ",
+  {"t": "the LORD", "w": ["10"]}, " ",
+  {"t": "your God", "w": ["11"]}, " ",
+  {"t": "has given", "w": ["08"]}, " ",
+  {"t": "to you", "w": ["09"]}, ", ",
+  {"t": "in the siege", "w": ["12"]}, " ",
+  {"t": "and in the distress", "w": ["13"]}, " ",
+  {"t": "with which", "w": ["14"]}, " ",
+  {"t": "your enemy", "w": ["17"]}, " ",
+  {"t": "will distress", "w": ["15"]}, " ",
+  {"t": "you", "w": ["16"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and you will eat", "then you will eat", "and you shall eat"],
+   "r": "Part of the covenant curse: what Israel will be driven to do under siege.",
+   "n": "A perfect with 'and', the form that carries a series of future statements forward; YLT renders it literally as a past, 'thou hast eaten'. 'You' is singular, the nation addressed as one person.",
+   "t": ["And thou shalt eat", "And thou shalt eate", "And thou shalt eat", "And thou shalt eat", "And thou shalt eat", "and thou hast eaten", "Then you will eat"]
+  },
+  "02": {
+   "s": ["the fruit of", "the offspring of", "the produce of"],
+   "r": "Children, spoken of as the fruit the body bears.",
+   "n": "Gesenius gives 'fruit' of the earth or a tree, and the brief lexicon lists 'offspring, children' for the fruit of the womb, which is the sense here.",
+   "t": ["the fruit", "the fruite", "the fruit", "the fruit", "the fruit", "the fruit", "the fruit"]
+  },
+  "03": {
+   "s": ["your womb", "your body", "your belly"],
+   "r": "The body that bore the children.",
+   "n": "The word means belly, body or womb; BDB lists 'belly, body, womb'. KJV, JPS and ASV say 'thine own body'; DRC and BSB say 'womb'.",
+   "t": ["of thine own body", "of thy bodie", "of thy womb", "of thine own body", "of thine own body", "of thy body", "of your womb"]
+  },
+  "04": {
+   "s": ["the flesh of", "the bodies of", "the meat of"],
+   "r": "The children's own flesh, eaten as food.",
+   "n": "The word used for flesh as meat and for the living body alike; Gesenius lists both. The phrase restates 'the fruit of your womb' without any softening.",
+   "t": ["the flesh", "the flesh", "the flesh", "the flesh", "the flesh", "flesh", "the flesh"]
+  },
+  "05": {
+   "s": ["your sons", "your children"],
+   "r": "The sons born to the nation's households.",
+   "t": ["of thy sons", "of thy sonnes", "of thy sons", "of thy sons", "of thy sons", "of thy sons", "of the sons"]
+  },
+  "06": {
+   "s": ["and your daughters"],
+   "r": "The daughters, named alongside the sons.",
+   "t": ["and of thy daughters", "and thy daughters", "and of thy daughters", "and of thy daughters", "and of thy daughters", "and thy daughters", "and daughters"]
+  },
+  "07": {
+   "s": ["whom", "which", "that"],
+   "r": "Points back to the sons and daughters.",
+   "t": ["which", "which", "which", "whom", "whom", "whom", "whom"]
+  },
+  "08": {
+   "s": ["has given", "gave", "will have given"],
+   "r": "The children were God's gift.",
+   "n": "A perfect: the giving is already done. The Douay-Rheims reads a future, 'shall give'. In the Hebrew the verb comes before its subject: 'whom has given to you the LORD your God'.",
+   "t": ["hath given", "hath giuen", "shall give", "hath given", "hath given", "hath given", "has given"]
+  },
+  "09": {
+   "s": ["to you", "you"],
+   "r": "The nation that received the children.",
+   "t": ["thee", "thee", "thee", "thee", "thee", "to thee", "you"]
+  },
+  "10": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God, the giver of the children.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "11": {
+   "s": ["your God"],
+   "r": "Israel's own God, the one who gave the children.",
+   "t": ["thy God", "thy God", "thy God", "thy G-d", "thy God", "thy God", "your God"]
+  },
+  "12": {
+   "s": ["in the siege", "during the siege", "in the enclosure"],
+   "r": "The time when the city is shut in by enemies.",
+   "n": "The brief lexicon gives 'siege, siege-enclosure, siege works'. Gesenius lists 'distress' as a first sense and cites this verse for it, but the pairing with the next word favours 'siege' here, as all but the Douay-Rheims read it.",
+   "t": ["in the siege", "during the siege", "in the distress", "in the siege", "in the siege", "in the siege", "in the siege"]
+  },
+  "13": {
+   "s": ["and in the distress", "and in the straitness", "and in the straits"],
+   "r": "The pressure and hunger of being shut in.",
+   "n": "Gesenius takes this noun from the root of the verb that follows, so the Hebrew says 'the distress with which your enemy will distress you'. BDB gives 'straitness, straits, stress', which is why the older translations say 'straitness'.",
+   "t": ["and in the straitness", "and straitnesse", "and extremity", "and in the straitness", "and in the distress", "and in the straitness", "and distress"]
+  },
+  "14": {
+   "s": ["with which", "wherewith", "that"],
+   "r": "Introduces how the enemy brings the distress.",
+   "t": ["wherewith", "wherein", "wherewith", "wherewith", "wherewith", "with which", "that"]
+  },
+  "15": {
+   "s": ["will distress", "will press hard upon", "will straiten", "will bring into straits"],
+   "r": "The enemy presses the city into famine.",
+   "n": "Gesenius gives 'to straiten, to press upon' any one, cites this verse, and adds the special use of straitening a city by siege.",
+   "t": ["shall distress", "shall inclose", "shall oppress", "shall straiten", "shall distress", "do straiten", "will inflict"]
+  },
+  "16": {
+   "s": ["you", "on you"],
+   "r": "The nation under siege.",
+   "t": ["thee", "thee", "thee", "thee", "thee", "thee", "on you"]
+  },
+  "17": {
+   "s": ["your enemy", "your foe"],
+   "r": "The besieging enemy, spoken of as one.",
+   "n": "Singular in the Hebrew, as Geneva, DRC and BSB keep it; KJV, JPS, ASV and YLT say 'enemies'. The form is a participle, 'the one hostile to you'.",
+   "t": ["thine enemies", "thine enemie", "thy enemy", "thine enemies", "thine enemies", "thine enemies", "your enemy"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 1},
+  "02": {"i": [2, 3], "m": 3, "n": "ἔκγονα, 'offspring', where the Hebrew has 'fruit'."},
+  "03": {"i": [4, 5, 6], "m": 5, "n": "κοιλία, 'belly, womb'."},
+  "04": {"i": [7], "m": 7},
+  "05": {"i": [8, 9], "m": 8},
+  "06": {"i": [10, 11, 12], "m": 11},
+  "07": {"i": [13], "m": 13},
+  "08": {"i": [14], "m": 14, "n": "The Greek as printed in the brief has no words for 'the LORD your God'; the verb stands without a named subject."},
+  "09": {"i": [15], "m": 15},
+  "12": {"i": [16, 17, 18, 19], "m": 18, "n": "στενοχωρία, 'narrowness, distress': the Greek takes the first noun in its 'distress' sense and adds 'your'."},
+  "13": {"i": [20, 21, 22, 23, 24], "m": 23, "n": "θλῖψις, 'pressure, affliction', the word the New Testament uses for tribulation."},
+  "14": {"i": [25], "m": 25},
+  "15": {"i": [26], "m": 26, "n": "θλίβω, 'press, afflict': like the Hebrew, the Greek repeats the root of the noun before it."},
+  "16": {"i": [27], "m": 27},
+  "17": {"i": [28, 29, 30], "m": 29}
+ }
+}

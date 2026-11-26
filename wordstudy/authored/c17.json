@@ -1,0 +1,129 @@
+{
+ "id": "c17",
+ "en": [
+  {"t": "A horseman", "w": ["01"]}, " ",
+  {"t": "charging", "w": ["02"]}, ", ",
+  {"t": "and the flame of", "w": ["03"]}, " ",
+  {"t": "a sword", "w": ["04"]}, ", ",
+  {"t": "and the lightning of", "w": ["05"]}, " ",
+  {"t": "a spear", "w": ["06"]}, ", ",
+  {"t": "and a multitude of", "w": ["07"]}, " ",
+  {"t": "slain", "w": ["08"]}, ", ",
+  {"t": "and a mass of", "w": ["09"]}, " ",
+  {"t": "corpses", "w": ["10"]}, ", ",
+  {"t": "and there is no", "w": ["11"]}, " ",
+  {"t": "end", "w": ["12"]}, " ",
+  {"t": "to the bodies", "w": ["13"]}, "; ",
+  {"t": "and they stumble", "w": ["14"]}, " ",
+  {"t": "over their bodies", "w": ["15"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["a horseman", "a rider", "a cavalryman"],
+   "r": "A mounted soldier riding into the attack.",
+   "n": "Gesenius defines the word as a horseman properly so called, one who sits on a horse and not on an ass or a camel, and cites this verse.",
+   "t": ["The horseman", "The horseman", null, "The horseman", "the horseman", null, "horseman"]
+  },
+  "02": {
+   "s": ["charging", "mounting", "advancing", "rearing up"],
+   "r": "The horseman driving his mount forward in the charge.",
+   "n": "The verb is 'go up', here in the causative participle, literally 'making go up'. A reasonable reading is the rider making his horse rise or surge forward; the KJV and Geneva instead take it as lifting up the weapons that follow.",
+   "t": ["lifteth up", "lifteth vp", null, "charging", "mounting", null, "Charging"]
+  },
+  "03": {
+   "s": ["and the flame of", "and the flash of", "and the blade of"],
+   "r": "The bright gleam of the drawn blade.",
+   "n": "Gesenius gives 'flame' and then 'glittering steel', in brightness like a flame, citing this verse. The brief's lexicon lists 'blade of sword'.",
+   "t": ["both the bright", "the bright", "shining", "and the flashing", "and the flashing", "And the flame of", "flashing"]
+  },
+  "04": {
+   "s": ["a sword", "the sword", "a blade"],
+   "r": "The attackers' swords, drawn and flashing.",
+   "t": ["sword", "sword", "sword", "sword", "sword", "a sword", "sword"]
+  },
+  "05": {
+   "s": ["and the lightning of", "and the flash of", "and the glitter of"],
+   "r": "The flash of the spear point, like lightning.",
+   "n": "The word is the ordinary one for lightning. Gesenius notes it is applied to the brightness of a sword, and cites this verse.",
+   "t": ["and the glittering", "and the glittering", "and of the glittering", "and the glittering", "and the glittering", "and the lightning of", "shining"]
+  },
+  "06": {
+   "s": ["a spear", "the spear", "a lance"],
+   "r": "The attackers' spears, flashing in the charge.",
+   "t": ["spear", "speare", "spear", "spear", "spear", "a spear", "spear"]
+  },
+  "07": {
+   "s": ["and a multitude of", "and an abundance of", "and many"],
+   "r": "Introduces the great number of the dead.",
+   "t": ["a multitude of", "a multitude", "a multitude", "and a multitude of", "and a multitude of", "And the abundance of", "heaps of"]
+  },
+  "08": {
+   "s": ["slain", "the slain", "the pierced", "the wounded"],
+   "r": "Those cut down in the battle.",
+   "n": "Gesenius gives 'pierced through', hence mortally wounded, and often 'slain' in battle. YLT's 'wounded' keeps the first sense.",
+   "t": ["slain", "is slaine", "slain", "slain", "slain", "the wounded", "slain"]
+  },
+  "09": {
+   "s": ["and a mass of", "and a heap of", "and a weight of", "and a great number of"],
+   "r": "So many corpses that they lie in heaps.",
+   "n": "The word means heaviness or weight. Gesenius lists 'multitude' as a sense and cites this verse for it; YLT keeps the literal 'weight'.",
+   "t": ["a great number of", "are many", "grievous", "and a heap of", "and a great heap of", "And the weight of", "mounds of"]
+  },
+  "10": {
+   "s": ["corpses", "carcasses", "dead bodies"],
+   "r": "The dead bodies left on the field.",
+   "n": "The noun is singular in form, used for the whole mass of the dead. Gesenius gives 'a carcase, dead body', of man or beast.",
+   "t": ["carcases", "the dead bodyes", "destruction", "carcases", "corpses", "carcases", "corpses"]
+  },
+  "11": {
+   "s": ["and there is no", "and there is not"],
+   "r": "Denies that the dead can be counted to an end.",
+   "t": ["there is none", "there is none", "there is no", "and there is no", "and there is no", "Yea, there is no", "without"]
+  },
+  "12": {
+   "s": ["end", "limit", "counting"],
+   "r": "The dead have no end in number.",
+   "t": ["end", "ende", "end", "end", "end", "end", "end"]
+  },
+  "13": {
+   "s": ["to the bodies", "to the corpses", "to the dead"],
+   "r": "The bodies of the slain, past counting.",
+   "n": "A different word from the 'corpses' before it: it means a body, living or dead, and Gesenius cites this verse for the sense 'a dead body, corpse'.",
+   "t": ["of their corpses", "of their corpses", "of carcasses", "of the corpses", "of the bodies", "to the bodies", "dead bodies"]
+  },
+  "14": {
+   "s": ["and they stumble", "and they will stumble", "and they stagger"],
+   "r": "The living trip over the dead as they go.",
+   "n": "Gesenius says the verb properly means to totter in the ankles. The form is a perfect with 'and', which in a scene like this carries the action on; the Douay-Rheims reads 'they shall fall down'.",
+   "t": ["they stumble", "they stumble", "they shall fall down", "and they stumble", "they stumble", "They stumble", "they stumble"]
+  },
+  "15": {
+   "s": ["over their bodies", "on their corpses", "over their dead"],
+   "r": "The bodies are so many that they lie underfoot.",
+   "t": ["upon their corpses", "vpon their corpses", "on their dead bodies", "upon their corpses", "upon their bodies", "over their bodies", "over their dead"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "0": "καὶ (and): added by the Greek translators at the head of the verse; nothing in the Hebrew answers to it.",
+   "28": "ἀπὸ (from): with the next two words, likely the Greek of the opening of the next Hebrew verse, which the Greek verse division places here.",
+   "29": "πλήθους (multitude): part of the same phrase, likely belonging to the next Hebrew verse.",
+   "30": "πορνείας (of fornication): part of the same phrase, likely belonging to the next Hebrew verse."
+  },
+  "01": {"i": [1], "m": 1},
+  "02": {"i": [2], "m": 2, "n": "ἀναβαίνω, 'go up', the plain verb where the Hebrew has the causative: 'a horseman going up'."},
+  "03": {"i": [3, 4], "m": 4, "n": "στίλβω, 'glisten, gleam': the Greek makes the flame a participle, 'gleaming'."},
+  "04": {"i": [5], "m": 5, "n": "ῥομφαία, the word our register renders 'long sword' where it stands in the New Testament."},
+  "05": {"i": [6, 7], "m": 7, "n": "ἐξαστράπτω, 'flash like lightning', keeping the Hebrew picture."},
+  "06": {"i": [8], "m": 8, "n": "ὅπλον, 'weapon, arms': the Greek generalises the spear."},
+  "07": {"i": [9, 10], "m": 10},
+  "08": {"i": [11], "m": 11, "n": "τραυματίας, 'wounded man', from τραῦμα, 'wound'."},
+  "09": {"i": [12, 13], "m": 13},
+  "10": {"i": [14], "m": 14, "n": "πτῶσις, 'fall': 'a heavy fall' where the Hebrew has 'a mass of corpses'."},
+  "11": {"i": [15, 16, 17], "m": 16},
+  "12": {"i": [18], "m": 18},
+  "13": {"i": [19, 20, 21], "m": 20, "n": "τοῖς ἔθνεσιν αὐτῆς, 'to her nations': a different reading from the Hebrew 'to the bodies', likely from a near-identical Hebrew word for 'nations'."},
+  "14": {"i": [22, 23], "m": 23, "n": "ἀσθενέω, 'be weak, falter'."},
+  "15": {"i": [24, 25, 26, 27], "m": 26}
+ }
+}

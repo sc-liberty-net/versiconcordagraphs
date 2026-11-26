@@ -1,0 +1,172 @@
+{
+ "id": "p5",
+ "en": [
+  {"t": "And I will make", "w": ["01"]}, " ",
+  {"t": "for them", "w": ["02"]}, " ",
+  {"t": "a covenant", "w": ["03"]}, " ",
+  {"t": "in that day", "w": ["04", "05"]}, " ",
+  {"t": "with", "w": ["06"]}, " ",
+  {"t": "the animals of", "w": ["07"]}, " ",
+  {"t": "the field", "w": ["08"]}, ", ",
+  {"t": "and with", "w": ["09"]}, " ",
+  {"t": "the birds of", "w": ["10"]}, " ",
+  {"t": "the heavens", "w": ["11"]}, ", ",
+  {"t": "and the creeping things of", "w": ["12"]}, " ",
+  {"t": "the ground", "w": ["13"]}, "; ",
+  {"t": "and bow", "w": ["14"]}, " ",
+  {"t": "and sword", "w": ["15"]}, " ",
+  {"t": "and war", "w": ["16"]}, " ",
+  {"t": "I will break", "w": ["17"]}, " ",
+  {"t": "from", "w": ["18"]}, " ",
+  {"t": "the land", "w": ["19"]}, ", ",
+  {"t": "and I will make them lie down", "w": ["20"]}, " ",
+  {"t": "in safety", "w": ["21"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and I will make", "and I will cut", "and I will conclude"],
+   "r": "God promises to make a covenant on his people's behalf.",
+   "n": "The verb is literally 'cut'; 'cut a covenant' is the Hebrew idiom for making one. BDB connects it with the cutting up of the victim in the covenant sacrifice. The form is a perfect with 'and', looking forward; YLT renders it as a past.",
+   "t": ["will I make", "wil I make", "I will make", "will I make", "will I make", "And I have made", "I will make"]
+  },
+  "02": {
+   "s": ["for them", "on their behalf", "with them"],
+   "r": "The covenant is made for the benefit of God's people.",
+   "n": "Literally 'to them' or 'for them': the people are not a party to it but the ones it protects. The Douay-Rheims says 'with them'.",
+   "t": ["for them", "for them", "with them", "for them", "for them", "to them", "for them"]
+  },
+  "03": {
+   "s": ["a covenant", "a treaty", "a pact"],
+   "r": "A binding agreement, here one that makes the animals keep peace with Israel.",
+   "n": "The brief lexicon gives 'covenant, alliance, pledge', both between men and between God and man. Gesenius explains the name from the custom of passing between the divided parts of victims.",
+   "t": ["a covenant", "a couenant", "a covenant", "a covenant", "a covenant", "a covenant", "a covenant"]
+  },
+  "04": {
+   "s": ["in that day", "on that day", "at that time"],
+   "r": "The coming day when God restores his people.",
+   "n": "Literally 'in the day, the that': the article on 'that' makes it a pointer. Our English joins the two Hebrew words in one phrase.",
+   "t": ["in ... day", "in ... day", "in ... day", "in ... day", "in ... day", "in ... day", "On ... day"]
+  },
+  "05": {
+   "s": ["that"],
+   "r": "Points to the day just described.",
+   "n": "The word is the pronoun 'he, it', which with the article means 'that', as the brief lexicon records.",
+   "t": ["that", "that", "that", "that", "that", "that", "that"]
+  },
+  "06": {
+   "s": ["with"],
+   "r": "Names the first party to the covenant.",
+   "t": ["with", "with", "with", "with", "with", "with", "with"]
+  },
+  "07": {
+   "s": ["the animals of", "the wild beasts of", "the living creatures of"],
+   "r": "Wild animals, which will no longer threaten the people.",
+   "n": "The word is from the root 'to live', 'a living thing', and is singular here, used for the whole class. Joined with 'field', it means wild animals, which Geneva makes explicit.",
+   "t": ["the beasts of", "the wilde beasts", "the beasts of", "the beasts of", "the beasts of", "the beast of", "the beasts of"]
+  },
+  "08": {
+   "s": ["the field", "the open country", "the wild"],
+   "r": "The open country where wild animals live.",
+   "n": "BDB gives 'open field, country'.",
+   "t": ["the field", null, "the field", "the field", "the field", "the field", "the field"]
+  },
+  "09": {
+   "s": ["and with"],
+   "r": "Names the second party to the covenant.",
+   "t": ["and with", "and with", "and with", "and with", "and with", "And with", "and"]
+  },
+  "10": {
+   "s": ["the birds of", "the fowl of", "the flying creatures of"],
+   "r": "Birds, which could ruin crops and harvests.",
+   "n": "Gesenius explains the word as properly 'a wing', hence collectively 'birds, fowl'.",
+   "t": ["the fowls of", "the foules of", "the fowls of", "the fowls of", "the birds of", "the fowl of", "the birds of"]
+  },
+  "11": {
+   "s": ["the heavens", "the sky", "the air"],
+   "r": "The sky where birds fly.",
+   "n": "The word is plural in form, 'heavens'. The Douay-Rheims and BSB say 'the air'.",
+   "t": ["heaven", "the heauen", "the air", "heaven", "the heavens", "the heavens", "the air"]
+  },
+  "12": {
+   "s": ["and the creeping things of", "and the crawling creatures of", "and the reptiles of"],
+   "r": "Small creatures that move along the ground.",
+   "n": "Gesenius gives 'a reptile', collectively 'reptiles', and notes the phrase 'whatever creeps upon the ground', citing this verse. There is no second 'with' in the Hebrew, though most translations add one.",
+   "t": ["and with the creeping things of", "and with that that creepeth vpon", "and with the creeping things of", "and with the creeping things of", "and with the creeping things of", "And the creeping thing of", "and the creatures that crawl on"]
+  },
+  "13": {
+   "s": ["the ground", "the soil", "the earth"],
+   "r": "The surface of the land.",
+   "n": "Not the word for 'land' later in the verse but the one for the soil and ground, as the brief lexicon gives it.",
+   "t": ["the ground", "the earth", "the earth", "the ground", "the ground", "the ground", "the ground"]
+  },
+  "14": {
+   "s": ["and bow", "and the bow", "and bows"],
+   "r": "The archer's weapon, the first of three to be broken.",
+   "n": "In the Hebrew the three things come first, each with 'and', before the verb, as YLT keeps them; our English follows that order.",
+   "t": ["the bow", "the bowe", "the bow", "the bow", "the bow", "And bow", "bow"]
+  },
+  "15": {
+   "s": ["and sword", "and the sword", "and swords"],
+   "r": "The second weapon to be broken.",
+   "t": ["and the sword", "and the sworde", "and the sword", "and the sword", "and the sword", "and sword", "and sword"]
+  },
+  "16": {
+   "s": ["and war", "and battle", "and warfare"],
+   "r": "War itself, which God will break along with its weapons.",
+   "n": "Not a weapon but war itself, broken like a bow. The BSB smooths it to 'weapons of war'.",
+   "t": ["and the battle", "and the battell", "and war", "and the battle", "and the battle", "and war", "and weapons of war"]
+  },
+  "17": {
+   "s": ["I will break", "I will shatter", "I will abolish"],
+   "r": "God will destroy the means of war.",
+   "n": "The common verb 'to break, break in pieces'. The form is imperfect, here future.",
+   "t": ["I will break", "I will breake", "I will destroy", "I will break", "I will break", "I break", "I will abolish"]
+  },
+  "18": {
+   "s": ["from", "out of", "from off"],
+   "r": "War is removed from the land altogether.",
+   "t": ["out of", "out of", "out of", "out of", "out of", "from off", "in"]
+  },
+  "19": {
+   "s": ["the land", "the earth", "the country"],
+   "r": "Israel's land, now free of war.",
+   "n": "The word can mean 'earth' or 'land'; the brief lexicon lists both. Next to the ground and the field of the animals, a reasonable reading is the people's own land, as most modern translations take it.",
+   "t": ["the earth", "the earth", "the land", "the land", "the land", "the land", "the land"]
+  },
+  "20": {
+   "s": ["and I will make them lie down", "and I will let them rest", "and I will make them sleep"],
+   "r": "God will let his people rest without fear.",
+   "n": "A causative form, 'I will cause them to lie down', with 'them' as a suffix on the verb. Geneva and the Douay-Rheims say 'sleep'.",
+   "t": ["and will make them to lie down", "and will make them to sleepe", "and I will make them sleep", "and will make them to lie down", "and will make them to lie down", "And have caused them to lie down", "and will make them lie down"]
+  },
+  "21": {
+   "s": ["in safety", "securely", "safely", "with confidence"],
+   "r": "With no danger and nothing to fear.",
+   "n": "Gesenius gives the noun as 'confidence' and 'security', and says this phrase means 'without danger and fear, safely'. YLT keeps the confidence sense.",
+   "t": ["safely", "safely", "secure", "safely", "safely", "confidently", "in safety"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 1, "lemma": "διατίθημι", "strong": "G1303", "n": "διαθήσομαι, 'I will arrange, make (a covenant)', from the same root as διαθήκη; the brief gives no dictionary form."},
+  "02": {"i": [2], "m": 2, "lemma": "αὐτός", "strong": "G0846"},
+  "03": {"i": [3], "m": 3, "lemma": "διαθήκη", "strong": "G1242", "n": "διαθήκη, 'covenant', the New Testament word for the covenant."},
+  "04": {"i": [4, 5, 6], "m": 6},
+  "05": {"i": [7], "m": 7, "lemma": "ἐκεῖνος", "strong": "G1565"},
+  "06": {"i": [8], "m": 8, "lemma": "μετά", "strong": "G3326", "n": "μετά, 'with'; the brief's dictionary form is wrong."},
+  "07": {"i": [9, 10], "m": 10, "lemma": "θηρίον", "strong": "G2342", "n": "θηρίον, 'wild animal'; the brief gives no dictionary form."},
+  "08": {"i": [11, 12], "m": 12, "lemma": "ἀγρός", "strong": "G0068", "n": "ἀγρός, 'field'; the brief gives no dictionary form."},
+  "09": {"i": [13, 14], "m": 14, "lemma": "μετά", "strong": "G3326"},
+  "10": {"i": [15, 16], "m": 16, "lemma": "πετεινόν", "strong": "G4071", "n": "πετεινόν, 'bird'; the brief gives no dictionary form."},
+  "11": {"i": [17, 18], "m": 18, "lemma": "οὐρανός", "strong": "G3772"},
+  "12": {"i": [19, 20, 21], "m": 21, "lemma": "ἑρπετόν", "strong": "G2062", "n": "ἑρπετόν, 'creeping thing, reptile'."},
+  "13": {"i": [22, 23], "m": 23, "lemma": "γῆ", "strong": "G1093", "n": "γῆ, 'earth': the Greek uses the same word here and for 'the land' later in the verse, where the Hebrew has two."},
+  "14": {"i": [24, 25], "m": 25, "lemma": "τόξον", "strong": "G5115"},
+  "15": {"i": [26, 27], "m": 27, "lemma": "ῥομφαία", "strong": "G4501", "n": "ῥομφαία, which our register renders 'long sword' where it stands in the New Testament."},
+  "16": {"i": [28, 29], "m": 29, "lemma": "πόλεμος", "strong": "G4171"},
+  "17": {"i": [30], "m": 30, "lemma": "συντρίβω", "strong": "G4937", "n": "συντρίβω, 'shatter, crush'."},
+  "18": {"i": [31], "m": 31, "lemma": "ἀπό", "strong": "G0575"},
+  "19": {"i": [32, 33], "m": 33, "lemma": "γῆ", "strong": "G1093"},
+  "20": {"i": [34, 35, 36], "m": 35, "lemma": "κατοικίζω", "n": "κατοικιῶ σε, 'I will settle you': the Greek turns to the singular 'you', where the Hebrew has 'them'."},
+  "21": {"i": [37, 38, 39], "m": 38, "lemma": "ἐλπίς", "strong": "G1680", "n": "The brief prints the word in two broken pieces, ἐλπ and ίδι; together they make ἐλπίδι, 'in hope'. The Greek reads 'upon hope' for 'in safety'."}
+ }
+}

@@ -1,0 +1,170 @@
+{
+ "id": "o6",
+ "en": [
+  {"t": "The weak", "w": ["02", "01"]}, " ",
+  {"t": "you have not strengthened", "w": ["04", "03"]}, ", ",
+  {"t": "and the sick", "w": ["06", "05"]}, " ",
+  {"t": "you have not healed", "w": ["08", "07"]}, ", ",
+  {"t": "and the broken", "w": ["09"]}, " ",
+  {"t": "you have not bound up", "w": ["11", "10"]}, ", ",
+  {"t": "and the strayed", "w": ["13", "12"]}, " ",
+  {"t": "you have not brought back", "w": ["15", "14"]}, ", ",
+  {"t": "and the lost", "w": ["17", "16"]}, " ",
+  {"t": "you have not sought", "w": ["19", "18"]}, "; ",
+  {"t": "and with force", "w": ["20"]}, " ",
+  {"t": "you have dominated", "w": ["21"]}, " ",
+  {"t": "them", "w": ["22"]}, ", ",
+  {"t": "and with harshness", "w": ["23"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["(object marker)"],
+   "r": "Marks 'the weak' as the object, set first for emphasis. English has no word for it.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "02": {
+   "s": ["the weak", "the feeble", "the diseased", "the infirm"],
+   "r": "The sheep worn down in strength, which needed a shepherd's care.",
+   "n": "Gesenius gives 'to be worn down in strength, to be infirm', and 'to be sick, diseased'. STEPBible tags this form 'weak'; the next object is the same root tagged 'sick', and our English keeps the two apart. The feminine forms in this verse likely agree with the flock, the sheep.",
+   "t": ["The diseased", "The weake", "The weak", "The weak", "The diseased", "The weak", "the weak"]
+  },
+  "03": {
+   "s": ["not"],
+   "r": "The first of five failures.",
+   "t": ["not", "not", "not", "not", "not", "not", "not"]
+  },
+  "04": {
+   "s": ["you have strengthened", "you have made strong", "you have supported"],
+   "r": "The shepherds did nothing to build up the weak.",
+   "n": "BDB gives 'be or grow firm, strong, strengthen'. The same root lies behind 'with force' later in the verse: the shepherds' strength went into force, not into strengthening.",
+   "t": ["have ye ... strengthened", "haue ye ... strengthened", "you have ... strengthened", "have ye ... strengthened", "have ye ... strengthened", "ye have ... strengthened", "You have ... strengthened"]
+  },
+  "05": {
+   "s": ["and", "and (object marker)"],
+   "r": "Joins the next failure and marks its object.",
+   "t": [null, null, "and", null, null, "And", null]
+  },
+  "06": {
+   "s": ["the sick", "the ill", "the ailing"],
+   "r": "The sheep that were ill.",
+   "t": ["that which was sick", "the sicke", "that which was sick", "that which was sick", "that which was sick", "the sick one", "the sick"]
+  },
+  "07": {
+   "s": ["not"],
+   "r": "The second failure.",
+   "t": ["neither", "not", "not", "neither", "neither", "not", null]
+  },
+  "08": {
+   "s": ["you have healed", "you have cured", "you have restored"],
+   "r": "The shepherds did not heal the sick.",
+   "n": "Gesenius gives the proper sense 'to sew together, to mend', from which comes 'to heal'.",
+   "t": ["have ye healed", "haue ye ... healed", "you have ... healed", "have ye healed", "have ye healed", "ye have ... healed", "healed"]
+  },
+  "09": {
+   "s": ["and the broken", "and the injured", "and the crippled"],
+   "r": "The sheep with a broken limb.",
+   "n": "A passive participle, 'the one broken'; STEPBible's lexicon lists 'to be broken, be maimed, be crippled' for this stem. Gesenius notes 'broken' can mean having a member broken.",
+   "t": ["that which was broken", "the broken", "that which was broken", "that which was broken", "that which was broken", "And the broken", "the injured"]
+  },
+  "10": {
+   "s": ["not"],
+   "r": "The third failure.",
+   "t": ["neither", "neither", "not", "neither", "neither", "not", null]
+  },
+  "11": {
+   "s": ["you have bound up", "you have bandaged", "you have tied up"],
+   "r": "The shepherds did not bandage the injured.",
+   "n": "Gesenius gives 'to bind up a wound'; BDB adds that it is usually used in figure, of comforting the distressed.",
+   "t": ["have ye bound up", "haue ye bounde vp", "you have ... bound up", "have ye bound up", "have ye bound up", "ye have ... bound up", "bound up"]
+  },
+  "12": {
+   "s": ["and", "and (object marker)"],
+   "r": "Joins the next failure and marks its object.",
+   "t": [null, null, "and", null, null, "And", null]
+  },
+  "13": {
+   "s": ["the strayed", "the driven away", "the scattered", "the outcast"],
+   "r": "The sheep driven off or wandered from the flock.",
+   "n": "Gesenius gives the proper sense 'to thrust, to impel', and so 'to be thrust forth'; BDB lists 'straying' from the herd. The KJV's 'driven away' keeps the first sense.",
+   "t": ["that which was driven away", "that which was driuen away", "that which was driven away", "that which was driven away", "that which was driven away", "the driven away", "the strays"]
+  },
+  "14": {
+   "s": ["not"],
+   "r": "The fourth failure.",
+   "t": ["neither", "nor", "not", "neither", "neither", "not", null]
+  },
+  "15": {
+   "s": ["you have brought back", "you have returned", "you have brought home"],
+   "r": "The shepherds did not bring the strays back to the flock.",
+   "t": ["have ye brought again", "brought againe", "you have ... brought again", "have ye brought back", "have ye brought back", "have ... brought back", "brought back"]
+  },
+  "16": {
+   "s": ["and", "and (object marker)"],
+   "r": "Joins the last failure and marks its object.",
+   "t": [null, null, null, null, null, "And", null]
+  },
+  "17": {
+   "s": ["the lost", "the perishing", "the wandering"],
+   "r": "The sheep that were lost and in danger of perishing.",
+   "n": "Gesenius gives 'to be lost, to lose oneself, to wander', especially of a lost and wandering sheep, and cites this verse. The root also means 'perish'.",
+   "t": ["that which was lost", "that which was lost", "that which was lost", "that which was lost", "that which was lost", "the lost", "the lost"]
+  },
+  "18": {
+   "s": ["not"],
+   "r": "The fifth failure.",
+   "t": ["neither", "neither", "neither", "neither", "neither", "not", null]
+  },
+  "19": {
+   "s": ["you have sought", "you have searched for", "you have looked for"],
+   "r": "The shepherds did not go looking for the lost.",
+   "t": ["have ye sought", "haue yee sought", "have you sought", "have ye sought", "have ye sought", "ye have ... sought", "searched for"]
+  },
+  "20": {
+   "s": ["and with force", "and with violence", "and by force", "and with might"],
+   "r": "What the shepherds did use: force.",
+   "n": "Gesenius gives 'might, violence', and 'by force, violently', citing this verse; BDB lists its use of oppression. The Hebrew has 'and', which most translations render 'but'.",
+   "t": ["but with force", "but with crueltie", "and with a high hand", "but with force", "but with force", "And with might", "with violence"]
+  },
+  "21": {
+   "s": ["you have dominated", "you have ruled", "you have subdued", "you have had dominion over"],
+   "r": "The shepherds governed the flock by subjugation.",
+   "n": "Gesenius gives first 'to tread' (as a wine-press), then 'to subdue, to rule over', citing this verse. STEPBible's lexicon gives 'have dominion, dominate, tread down'. Our English uses 'dominate' to keep this verb apart from the common Hebrew word for 'rule'.",
+   "t": ["have ye ruled", "haue yee ruled", "you ruled over", "have ye ruled over", "have ye ruled over", "ye have ruled", "you have ruled"]
+  },
+  "22": {
+   "s": ["them"],
+   "r": "The flock, the people in the shepherds' care.",
+   "t": ["them", "them", "them", "them", "them", "them", "them"]
+  },
+  "23": {
+   "s": ["and with harshness", "and with severity", "and with cruelty", "and with tyranny"],
+   "r": "The shepherds' rule was harsh and crushing.",
+   "n": "Gesenius gives 'oppression, tyranny', from the sense of crushing; BDB gives 'harshness, severity'. A reasonable reading is that this word recalls hard service under a master.",
+   "t": ["and with cruelty", "and with rigour", "with rigour", "and with rigour", "and with rigor", "and with rigour", "and cruelty"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0},
+  "02": {"i": [1], "m": 1, "lemma": "ἀσθενέω", "strong": "G0770", "n": "ἠσθενηκός, perfect participle of ἀσθενέω, 'be weak'; the brief gives no dictionary form."},
+  "03": {"i": [2], "m": 2},
+  "04": {"i": [3], "m": 3},
+  "05": {"i": [4, 5], "m": 4},
+  "06": {"i": [6, 7], "m": 7, "n": "κακῶς ἔχον, 'being ill', literally 'having it badly'."},
+  "07": {"i": [8], "m": 8},
+  "08": {"i": [9], "m": 9, "n": "The brief prints ἐσαωματοποιήσατε, likely a slip for ἐσωματοποιήσατε, from σωματοποιέω, 'make whole, restore the body'."},
+  "09": {"i": [10, 11, 12], "m": 12, "n": "συντρίβω, 'crush, break'."},
+  "10": {"i": [13], "m": 13},
+  "11": {"i": [14], "m": 14, "lemma": "καταδέω", "strong": "G2611", "n": "κατεδήσατε, aorist of καταδέω, 'bind up' (a wound); the brief gives no dictionary form."},
+  "12": {"i": [15, 16], "m": 15},
+  "13": {"i": [17], "m": 17, "n": "πλανάω, 'lead astray, wander': the Greek has 'the wandering one'."},
+  "14": {"i": [18], "m": 18},
+  "15": {"i": [19], "m": 19, "lemma": "ἀποστρέφω", "strong": "G0654", "n": "ἀπεστρέψατε, aorist of ἀποστρέφω, 'turn back'; the brief gives no dictionary form."},
+  "16": {"i": [20, 21], "m": 20},
+  "17": {"i": [22], "m": 22, "n": "ἀπόλλυμι, 'lose, perish': τὸ ἀπολωλός, 'the lost'."},
+  "18": {"i": [23], "m": 23},
+  "19": {"i": [24], "m": 24},
+  "20": {"i": [25, 26, 27], "m": 27, "n": "τὸ ἰσχυρόν, 'the strong': the Greek reads the Hebrew 'force' as an object, 'and the strong you have worn down'."},
+  "21": {"i": [28], "m": 28, "n": "κατεργάζομαι, 'work over, wear down', where the Hebrew has 'dominate'."},
+  "23": {"i": [29], "m": 29, "n": "μόχθος, 'toil, hardship'."}
+ }
+}

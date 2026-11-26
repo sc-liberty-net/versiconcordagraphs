@@ -1,0 +1,191 @@
+{
+ "id": "c13",
+ "en": [
+  {"t": "And I saw", "w": ["01"]}, " ",
+  {"t": "among the spoil", "w": ["02"]}, " ",
+  {"t": "one", "w": ["05"]}, " ",
+  {"t": "good", "w": ["06"]}, " ",
+  {"t": "cloak of", "w": ["03"]}, " ",
+  {"t": "Shinar", "w": ["04"]}, ", ",
+  {"t": "and two hundred", "w": ["07"]}, " ",
+  {"t": "shekels of", "w": ["08"]}, " ",
+  {"t": "silver", "w": ["09"]}, ", and ",
+  {"t": "one", "w": ["12"]}, " ",
+  {"t": "wedge of", "w": ["10"]}, " ",
+  {"t": "gold", "w": ["11"]}, ", ",
+  {"t": "its weight", "w": ["15"]}, " ",
+  {"t": "fifty", "w": ["13"]}, " ",
+  {"t": "shekels", "w": ["14"]}, "; ",
+  {"t": "and I coveted them", "w": ["16"]}, " ",
+  {"t": "and took them", "w": ["17"]}, "; ",
+  {"t": "and look, they", "w": ["18"]}, " ",
+  {"t": "are hidden", "w": ["19"]}, " ",
+  {"t": "in the ground", "w": ["20"]}, " ",
+  {"t": "in the midst of", "w": ["21"]}, " ",
+  {"t": "my tent", "w": ["22"]}, ", ",
+  {"t": "and the silver", "w": ["23"]}, " ",
+  {"t": "under it", "w": ["24"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and I saw", "when I saw", "I saw"],
+   "r": "Achan begins his confession with what he saw.",
+   "n": "The form carries the story forward, 'and I saw'; the KJV and others render it 'When I saw', making the seeing the start of the sin.",
+   "t": ["When I saw", "I sawe", "For I saw", "When I saw", "when I saw", "and I see", "When I saw"]
+  },
+  "02": {
+   "s": ["among the spoil", "among the booty", "among the plunder"],
+   "r": "The goods taken from the conquered city.",
+   "n": "Gesenius gives 'spoil', and generally 'prey, booty'; BDB lists 'prey, spoil, plunder, booty'.",
+   "t": ["among the spoils", "among the spoyle", "among the spoils", "among the spoil", "among the spoil", "among the spoil", "among the spoils"]
+  },
+  "03": {
+   "s": ["cloak of", "mantle of", "robe of"],
+   "r": "A fine outer garment.",
+   "n": "Gesenius explains the word as a wide cloak, and takes 'a cloak of Shinar' in this verse as 'a Babylonish cloak', variegated with figures or interwoven with various colours. The brief lexicon notes it can mean 'glory, splendour' as well as a cloak of fine material.",
+   "t": ["garment", "garment", "garment", "mantle", "mantle", "robe", "cloak"]
+  },
+  "04": {
+   "s": ["Shinar", "Babylonia"],
+   "r": "The land of Babylon, where the cloak was made.",
+   "n": "Gesenius gives Shinar as the region around Babylon; KJV, Geneva and ASV translate it 'Babylonish'. The Douay-Rheims has 'scarlet' instead.",
+   "t": ["Babylonish", "Babylonish", null, "Shinar", "Babylonish", "of Shinar", "from Shinar"]
+  },
+  "05": {
+   "s": ["one", "a", "a single"],
+   "r": "A single cloak.",
+   "n": "The number 'one' here works almost as 'a'; the brief lexicon lists 'an (indefinite article)' among its uses.",
+   "t": ["a", "a", "a", "a", "a", "a", "a"]
+  },
+  "06": {
+   "s": ["good", "fine", "beautiful", "goodly"],
+   "r": "Of fine quality, worth having.",
+   "n": "The common word 'good', here in its sense 'good, excellent of its kind', as BDB lists it.",
+   "t": ["goodly", "goodly", "exceeding good", "goodly", "goodly", "goodly", "beautiful"]
+  },
+  "07": {
+   "s": ["and two hundred"],
+   "r": "The amount of silver taken.",
+   "n": "A dual form of 'hundred', meaning two hundred.",
+   "t": ["and two hundred", "and two hundreth", "and two hundred", "and two hundred", "and two hundred", "and two hundred", "two hundred"]
+  },
+  "08": {
+   "s": ["shekels of", "shekels"],
+   "r": "The weight of the silver.",
+   "n": "Gesenius gives the shekel as a weight of gold and silver which the Hebrews used, when weighed, for money; he cites this verse.",
+   "t": ["shekels", "shekels", "sicles", "shekels", "shekels", "shekels", "shekels"]
+  },
+  "09": {
+   "s": ["silver", "silver money"],
+   "r": "Silver from the spoil.",
+   "n": "The same word as 'money'; BDB lists 'as spoil of war' among its uses.",
+   "t": ["of silver", "of siluer", "of silver", "of silver", "of silver", "of silver", "of silver"]
+  },
+  "10": {
+   "s": ["wedge of", "bar of", "tongue of", "ingot of"],
+   "r": "A bar of gold shaped like a tongue.",
+   "n": "The word is 'tongue'; the brief lexicon lists 'wedge' as a tongue-shaped thing. The 'and' before 'one' in our English is the prefix on this word. The Douay-Rheims has 'a golden rule'.",
+   "t": ["and a wedge", "and a wedge", "and a ... rule", "and a wedge", "and a wedge", "and ... wedge", "and a bar"]
+  },
+  "11": {
+   "s": ["gold"],
+   "r": "Gold from the spoil.",
+   "t": ["of gold", "of golde", "golden", "of gold", "of gold", "of gold", "of gold"]
+  },
+  "12": {
+   "s": ["one", "a single"],
+   "r": "A single bar.",
+   "n": "In the Hebrew 'one' comes last: 'a wedge of gold, one'. Only YLT renders it.",
+   "t": [null, null, null, null, null, "one", null]
+  },
+  "13": {
+   "s": ["fifty"],
+   "r": "The weight of the gold bar in shekels.",
+   "t": ["of fifty", "of fiftie", "of fifty", "of fifty", "of fifty", "fifty", "fifty"]
+  },
+  "14": {
+   "s": ["shekels"],
+   "r": "The unit of weight for the gold.",
+   "t": ["shekels", "shekels", "sicles", "shekels", "shekels", "shekels", "shekels"]
+  },
+  "15": {
+   "s": ["its weight", "in weight", "weighing"],
+   "r": "How heavy the gold bar was.",
+   "n": "In the Hebrew this comes last: 'fifty shekels its weight'.",
+   "t": ["weight", "weight", null, "weight", "weight", "whose weight is", "weighing"]
+  },
+  "16": {
+   "s": ["and I coveted them", "and I desired them", "and I wanted them"],
+   "r": "Achan wanted the goods for himself.",
+   "n": "Gesenius gives 'to desire, to covet' and cites Exod. 20:17, the commandment against coveting, for that sense. 'Them' is attached to the verb.",
+   "t": ["then I coveted them", "and I coueted them", "and I coveted them", "then I coveted them", "then I coveted them", "and I desire them", "I coveted them"]
+  },
+  "17": {
+   "s": ["and took them", "and I took them", "and seized them"],
+   "r": "Desire led straight to taking.",
+   "n": "The same story-telling form as 'and I coveted them', so the two verbs follow one on the other: saw, coveted, took.",
+   "t": ["and took them", "and tooke them", "and I took them away", "and took them", "and took them", "and take them", "and took them"]
+  },
+  "18": {
+   "s": ["and look, they", "and there they", "and see, they"],
+   "r": "Points to where the goods can be found.",
+   "n": "The word 'look' with 'they' attached. BDB notes it often makes a narrative vivid after verbs of seeing or discovering.",
+   "t": ["and, behold, they", "and behold, they", null, "and, behold, they", "and, behold, they", "and lo, they", "They"]
+  },
+  "19": {
+   "s": ["are hidden", "are buried", "are concealed"],
+   "r": "The goods lie buried out of sight.",
+   "n": "Gesenius gives 'to hide', specially under the earth, 'to bury', and cites this verse. The form is a passive participle: they are lying hidden.",
+   "t": ["are hid", "lye hid", "hid", "are hid", "are hid", "are hid", "are hidden"]
+  },
+  "20": {
+   "s": ["in the ground", "in the earth"],
+   "r": "Dug into the floor of the tent.",
+   "t": ["in the earth", "in the earth", "in the ground", "in the earth", "in the earth", "in the earth", "in the ground"]
+  },
+  "21": {
+   "s": ["in the midst of", "inside", "in the middle of"],
+   "r": "The centre of the tent.",
+   "t": ["in the midst", "in the mids", "in the midst", "in the midst", "in the midst", "in the midst", "inside"]
+  },
+  "22": {
+   "s": ["my tent"],
+   "r": "Achan's own tent in the camp.",
+   "t": ["of my tent", "of my tent", "of my tent", "of my tent", "of my tent", "of my tent", "my tent"]
+  },
+  "23": {
+   "s": ["and the silver"],
+   "r": "The silver, buried separately.",
+   "t": ["and the silver", "and the siluer", "and the silver", "and the silver", "and the silver", "and the silver", "with the silver"]
+  },
+  "24": {
+   "s": ["under it", "beneath it", "underneath"],
+   "r": "The silver lies beneath the cloak.",
+   "n": "'It' is feminine, most likely the cloak, a feminine noun; that is a reasonable reading, not something the verse states.",
+   "t": ["under it", "vnder it", null, "under it", "under it", "under it", "underneath"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "31": "κέκρυπται, 'is hidden': the Greek repeats the verb for the silver; the Hebrew has none."
+  },
+  "01": {"i": [0], "m": 0},
+  "02": {"i": [1, 2, 3], "m": 3, "n": "προνομή, 'plunder, foraging'."},
+  "03": {"i": [4, 5], "m": 4, "n": "ψιλὴν ποικίλην: ποικίλος means 'many-coloured, embroidered', which matches Gesenius's 'variegated'. The Greek as printed has no place name and no word for 'good'."},
+  "07": {"i": [6, 7], "m": 7},
+  "08": {"i": [8], "m": 8, "n": "δίδραχμον, 'double drachma': the Greek gives the shekel as a double drachma here, the word our register renders so in the New Testament."},
+  "09": {"i": [9], "m": 9},
+  "10": {"i": [10, 11], "m": 11, "n": "γλῶσσα, 'tongue', exactly as the Hebrew."},
+  "11": {"i": [13], "m": 13, "n": "χρύσεος, 'golden'."},
+  "12": {"i": [12], "m": 12},
+  "13": {"i": [14], "m": 14},
+  "14": {"i": [15], "m": 15},
+  "16": {"i": [16, 17, 18], "m": 17, "n": "ἐνθυμηθεὶς αὐτῶν, 'having set my mind on them': a softer word than 'covet'."},
+  "17": {"i": [19], "m": 19},
+  "18": {"i": [20, 21, 22], "m": 21},
+  "19": {"i": [23], "m": 23, "lemma": "ἐγκρύπτω", "strong": "G1470", "n": "ἐνκέκρυπται, perfect passive of ἐγκρύπτω, 'hide in'; the brief's dictionary form is loose."},
+  "22": {"i": [24, 25, 26, 27], "m": 26, "n": "ἐν τῇ σκηνῇ μου, 'in my tent': the Greek has no 'in the ground' and no 'in the midst of'."},
+  "23": {"i": [28, 29, 30], "m": 30},
+  "24": {"i": [32, 33], "m": 32, "n": "ὑποκάτω αὐτῶν, 'under them', plural, where the Hebrew has 'under it'."}
+ }
+}

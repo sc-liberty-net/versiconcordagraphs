@@ -1,0 +1,49 @@
+{
+ "id": "r10",
+ "en": [
+  {"t": "The LORD", "w": ["01"]}, " ",
+  {"t": "will fight", "w": ["02"]}, " ",
+  {"t": "for you", "w": ["03"]}, ", ",
+  {"t": "and you", "w": ["04"]}, " ",
+  {"t": "will keep silent", "w": ["05"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God, who will do the fighting.",
+   "n": "Placed first: it is the LORD, not Israel, who fights.",
+   "t": ["The Lord", "The Lord", "The Lord", "HaShem", "Jehovah", "Jehovah", "The LORD"]
+  },
+  "02": {
+   "s": ["will fight", "will do battle", "will make war"],
+   "r": "God will wage the battle against Egypt on Israel's behalf.",
+   "n": "The verb is in the form STEPBible's lexicon glosses 'to engage in battle, wage war'. Gesenius notes the verb is more used in this form than the simple one. YLT reads it as present, 'doth fight'.",
+   "t": ["shall fight", "shall fight", "will fight", "will fight", "will fight", "doth fight", "will fight"]
+  },
+  "03": {
+   "s": ["for you", "on your behalf"],
+   "r": "Israel is the side God fights for.",
+   "n": "The 'you' is plural: the whole people.",
+   "t": ["for you", "for you", "for you", "for you", "for you", "for you", "for you"]
+  },
+  "04": {
+   "s": ["and you", "but you", "while you"],
+   "r": "Turns to Israel's part, set against God's.",
+   "n": "The pronoun is written out, which Hebrew does not need with a verb; a reasonable reading is that it sets 'you' against 'the LORD' at the head of the verse. Geneva makes the link a consequence, 'therefore'.",
+   "t": ["and ye", "therefore ... you", "and you", "and ye", "and ye", "and ye", "you"]
+  },
+  "05": {
+   "s": ["will keep silent", "will be still", "will hold your peace", "need only be quiet"],
+   "r": "Israel's part is to keep quiet and do nothing.",
+   "n": "STEPBible's lexicon gives 'to be silent, keep quiet' for this form. The verb ends in an extra 'n', a fuller ending that gives weight to it. Grammatically it is a statement, 'you will be silent', which the BSB turns into 'you need only to be still'.",
+   "t": ["shall hold your peace", "hold you your peace", "shall hold your peace", "shall hold your peace", "shall hold your peace", "keep silent", "need only to be still"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0, "n": "κύριος, 'Lord', for the divine name."},
+  "02": {"i": [1], "m": 1, "n": "πολεμέω, 'make war', the verb behind πόλεμος, 'war'."},
+  "03": {"i": [2, 3], "m": 2, "n": "περὶ ὑμῶν, 'for you, on your account'."},
+  "04": {"i": [4, 5], "m": 5},
+  "05": {"i": [6], "m": 6, "n": "σιγάω, 'be silent'."}
+ }
+}

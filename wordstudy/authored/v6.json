@@ -1,0 +1,98 @@
+{
+ "id": "v6",
+ "en": [
+  {"t": "Whoever sheds", "w": ["01"]}, " ",
+  {"t": "the blood of", "w": ["02"]}, " ",
+  {"t": "man", "w": ["03"]}, ", ",
+  {"t": "by man", "w": ["04"]}, " ",
+  {"t": "his blood", "w": ["05"]}, " ",
+  {"t": "will be shed", "w": ["06"]}, "; ",
+  {"t": "for", "w": ["07"]}, " ",
+  {"t": "in the image of", "w": ["08"]}, " ",
+  {"t": "God", "w": ["09"]}, " ",
+  {"t": "he made", "w": ["10"]}, " ",
+  {"t": "man", "w": ["12", "11"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["whoever sheds", "the one who sheds", "whoever pours out"],
+   "r": "Anyone at all who kills a human being.",
+   "n": "A participle, 'one shedding'. The verb means to pour out; Gesenius gives 'to pour out blood' as 'to commit slaughter', citing this verse.",
+   "t": ["Whoso sheddeth", "Who so sheadeth", "Whosoever shall shed", "Whoso sheddeth", "Whoso sheddeth", "whoso sheddeth", "Whoever sheds"]
+  },
+  "02": {
+   "s": ["the blood of", "the life of"],
+   "r": "A human life, taken by violence.",
+   "n": "Gesenius suggests the word 'blood' may come from a root 'to be red', and that 'man' (the next word) may be named from redness too: the two words sound alike, 'dam' and 'adam'.",
+   "t": ["blood", "blood", "blood", "blood", "blood", "blood", "the blood of"]
+  },
+  "03": {
+   "s": ["man", "a human", "humankind"],
+   "r": "Any human being.",
+   "n": "The word has the article, 'the man', in the collective sense Gesenius records: men, the human race.",
+   "t": ["man’s", "mans", "man's", "man's", "man’s", "man's", "man"]
+  },
+  "04": {
+   "s": ["by man", "by a human", "through man"],
+   "r": "Human hands will exact the penalty.",
+   "n": "The prefix 'by' most likely marks the agent; a reasonable reading is that the killer's life is forfeit to human justice. The Douay-Rheims leaves it out, and the Greek reads it differently. In the Hebrew the words run in mirror order: sheds, blood, man; man, blood, shed.",
+   "t": ["by man", "by man", null, "by man", "by man", "by man", "by man"]
+  },
+  "05": {
+   "s": ["his blood", "his life"],
+   "r": "The killer's own life.",
+   "t": ["his blood", "his blood", "his blood", "his blood", "his blood", "his blood", "his blood"]
+  },
+  "06": {
+   "s": ["will be shed", "shall be shed", "will be poured out"],
+   "r": "His life will be taken in return.",
+   "n": "The same verb as 'sheds', now passive: what he did will be done to him.",
+   "t": ["shall ... be shed", "shall ... be shed", "shall be shed", "shall ... be shed", "shall ... be shed", "is ... shed", "will be shed"]
+  },
+  "07": {
+   "s": ["for", "because"],
+   "r": "Gives the reason human life is so guarded.",
+   "t": ["for", "for", "for", "for", "for", "for", "for"]
+  },
+  "08": {
+   "s": ["in the image of", "in the likeness of", "as the image of"],
+   "r": "Humankind bears God's image.",
+   "n": "Gesenius gives the first sense of the word as 'a shadow', and from that 'an image, likeness', so called from its shadowing forth, citing this verse.",
+   "t": ["in the image", "in the image", "to the image", "in the image", "in the image", "in the image", "in His own image"]
+  },
+  "09": {
+   "s": ["God"],
+   "r": "God, whose image man bears.",
+   "t": ["of God", "of God", "of God", "of G-d", "of God", "of God", "God"]
+  },
+  "10": {
+   "s": ["he made", "he has made", "he created"],
+   "r": "God's making of humankind.",
+   "n": "The subject is 'he', God; the Douay-Rheims turns it into a passive, 'man was made'.",
+   "t": ["made he", "hath he made", "was made", "made He", "made he", "hath He made", "has made"]
+  },
+  "11": {
+   "s": ["(marks the object)"],
+   "r": "Marks 'man' as what God made; English has no word for it.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "12": {
+   "s": ["man", "humankind", "mankind"],
+   "r": "The human race, the same word that opened the verse.",
+   "t": ["man", "man", "man", "man", "man", "man", "mankind"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 1, "n": "ἐκχέω, 'pour out'."},
+  "02": {"i": [2], "m": 2},
+  "03": {"i": [3], "m": 3},
+  "04": {"i": [4], "m": 4, "n": "ἀντί, 'in return for', and no word for 'man': the Greek reads 'in return for his blood shall it be shed'. Likely the translators took the prefix as 'for' and left 'man' unrendered."},
+  "05": {"i": [5, 6, 7], "m": 6},
+  "06": {"i": [8], "m": 8},
+  "07": {"i": [9], "m": 9},
+  "08": {"i": [10, 11], "m": 11, "n": "εἰκών, 'image', the word behind English 'icon'."},
+  "09": {"i": [12], "m": 12},
+  "10": {"i": [13], "m": 13, "n": "ἐποίησα, 'I made': the Greek has God speak in the first person, where the Hebrew has 'he made'."},
+  "12": {"i": [14, 15], "m": 15}
+ }
+}

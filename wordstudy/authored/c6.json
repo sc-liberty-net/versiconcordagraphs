@@ -1,0 +1,132 @@
+{
+ "id": "c6",
+ "en": [
+  {"t": "For", "w": ["01"]}, " ",
+  {"t": "he has said", "w": ["02"]}, ", “",
+  {"t": "By the strength of", "w": ["03"]}, " ",
+  {"t": "my hand", "w": ["04"]}, " ",
+  {"t": "I have acted", "w": ["05"]}, ", ",
+  {"t": "and by my wisdom", "w": ["06"]}, ", ",
+  {"t": "for", "w": ["07"]}, " ",
+  {"t": "I have understanding", "w": ["08"]}, "; ",
+  {"t": "and I remove", "w": ["09"]}, " ",
+  {"t": "the boundaries of", "w": ["10"]}, " ",
+  {"t": "peoples", "w": ["11"]}, ", ",
+  {"t": "and their stores", "w": ["12"]}, " ",
+  {"t": "I have plundered", "w": ["13"]}, ", ",
+  {"t": "and I bring down", "w": ["14"]}, " ",
+  {"t": "like a mighty one", "w": ["15"]}, " ",
+  {"t": "the inhabitants", "w": ["16"]}, ".”"
+ ],
+ "words": {
+  "01": {
+   "s": ["for", "because"],
+   "r": "Gives the reason for the judgement on the king of Assyria.",
+   "t": ["For", "Because", "For", "For", "For", "For", "For"]
+  },
+  "02": {
+   "s": ["he has said", "he says", "he said"],
+   "r": "The king of Assyria boasts.",
+   "n": "The form is perfect, 'he has said'; a reasonable reading is that it gives the king's settled view of himself.",
+   "t": ["he saith", "he said", "he hath said", "he hath said", "he hath said", "he hath said", "he says"]
+  },
+  "03": {
+   "s": ["by the strength of", "by the power of", "by the might of"],
+   "r": "The king credits his own force.",
+   "n": "Gesenius gives 'strength, power, might', and records a bad sense, 'violence'.",
+   "t": ["By the strength of", "By ye power of", "By the strength of", "by the strength of", "By the strength of", "By the power of", "By the strength of"]
+  },
+  "04": {
+   "s": ["my hand", "my own hand"],
+   "r": "His own power, pictured as his hand.",
+   "n": "STEPBible tags this use as the figurative sense 'power'.",
+   "t": ["my hand", "mine owne hand", "my own hand", "my hand", "my hand", "my hand", "my hand"]
+  },
+  "05": {
+   "s": ["I have acted", "I have done it", "I have accomplished this"],
+   "r": "He claims his conquests as his own work.",
+   "n": "The Hebrew has no object; the translations supply 'it' or 'this'. YLT has 'I have wrought'.",
+   "t": ["I have done it", "haue I done it", "I have done it", "I have done it", "I have done it", "I have wrought", "I have done this"]
+  },
+  "06": {
+   "s": ["and by my wisdom", "and by my skill", "and by my cleverness"],
+   "r": "He credits his own cunning as well as his force.",
+   "n": "STEPBible's lexicon lists 'skill (in war)' and 'wisdom (in administration)' among the senses; Gesenius gives first the skill of an artificer. A reasonable reading is that here it is the strategist's skill.",
+   "t": ["and by my wisdom", "and by my wisdome", "and by my own wisdom", "and by my wisdom", "and by my wisdom", "And by my wisdom", "and by my wisdom"]
+  },
+  "07": {
+   "s": ["for", "because"],
+   "r": "Gives the ground of his claim.",
+   "t": ["for", "because", null, "for", "for", "for", "for"]
+  },
+  "08": {
+   "s": ["I have understanding", "I am discerning", "I am clever"],
+   "r": "He praises his own intelligence.",
+   "n": "STEPBible's lexicon gives 'to be discerning, intelligent' for this form. Gesenius gives the root sense 'to distinguish, to separate', and so 'to understand'.",
+   "t": ["I am prudent", "I am wise", "I have understood", "I am prudent", "I have understanding", "I have been intelligent", "I am clever"]
+  },
+  "09": {
+   "s": ["and I remove", "and I have removed", "and I take away"],
+   "r": "He wipes out the borders between nations.",
+   "n": "The causative of the verb 'turn aside': 'cause to depart', so 'remove'. The form is an imperfect with a plain 'and', not the usual narrative form, which suggests his ongoing practice; most translations make it past.",
+   "t": ["and I have removed", "therefore I haue remooued", "and I have removed", "in that I have removed", "and I have removed", "And I remove", "I have removed"]
+  },
+  "10": {
+   "s": ["the boundaries of", "the borders of", "the bounds of"],
+   "r": "The frontiers that kept nations apart.",
+   "n": "Gesenius records the plural for boundaries of fields, regions and peoples.",
+   "t": ["the bounds of", "the borders of", "the bounds of", "the bounds of", "the bounds of", "borders of", "the boundaries of"]
+  },
+  "11": {
+   "s": ["peoples", "nations"],
+   "r": "The many peoples Assyria has conquered.",
+   "t": ["the people", "the people", "the people", "the peoples", "the peoples", "the peoples", "nations"]
+  },
+  "12": {
+   "s": ["and their stores", "and their treasures", "and their reserves"],
+   "r": "What the nations had laid up, taken as plunder.",
+   "n": "Literally 'their things made ready'; STEPBible's lexicon gives 'ready, prepared', and Gesenius treats the word as the same as another adjective for 'ready', citing this verse. YLT has 'their chief ones' and the Douay-Rheims 'the princes'.",
+   "t": ["their treasures", "their treasures", "the spoils of the princes", "their treasures", "their treasures", "And their chief ones", "their treasures"]
+  },
+  "13": {
+   "s": ["I have plundered", "I have robbed", "I have looted"],
+   "r": "He has taken the nations' wealth by force.",
+   "n": "Gesenius gives 'to plunder, to spoil' and cites this verse for this form with an object of the thing plundered.",
+   "t": ["and have robbed", "and haue spoyled", "and have taken", "and have robbed", "and have robbed", "I have spoiled", "and plundered"]
+  },
+  "14": {
+   "s": ["and I bring down", "and I put down", "and I lay low"],
+   "r": "He topples the peoples or their rulers.",
+   "n": "The causative of the verb 'go down'. BDB lists 'lay prostrate' among the senses. The same plain 'and' with an imperfect as 'and I remove'.",
+   "t": ["and I have put down", "and haue pulled downe", "hath pulled down", "and have brought down", "I have brought down", "And I put down", "I subdued"]
+  },
+  "15": {
+   "s": ["like a mighty one", "like a valiant man", "like a bull"],
+   "r": "He compares himself to a mighty warrior.",
+   "n": "Gesenius gives 'strong, mighty', used of men as 'a mighty one', and records it used poetically of a bull, and of princes. STEPBible's dictionary heading for it is 'ox'; a reasonable reading is that the picture of a charging bull lies behind 'mighty one'.",
+   "t": ["like a valiant man", "like a valiant man", "and as a mighty man", "as one mighty", "and like a valiant man", "as a mighty one", "like a mighty one"]
+  },
+  "16": {
+   "s": ["the inhabitants", "those who sit enthroned", "their rulers"],
+   "r": "Either the peoples who dwell in the lands, or the kings who sit on thrones.",
+   "n": "A participle of the verb 'sit, dwell', without the article. The KJV takes it as 'the inhabitants'; the ASV, Douay-Rheims and BSB take the 'sitting' as sitting on thrones, so 'rulers'.",
+   "t": ["the inhabitants", "the inhabitants", "them that sat on high", "the inhabitants", "them that sit on thrones", "the inhabitants", "their rulers"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "6": "<: a stray mark printed in the brief's Greek, not a word.",
+   "11": ">: a stray mark printed in the brief's Greek, not a word."
+  },
+  "01": {"i": [1], "m": 1},
+  "02": {"i": [0], "m": 0, "lemma": "εἶπον", "strong": "G2036", "n": "εἶπεν, 'he said'; the brief gives no dictionary form."},
+  "03": {"i": [2, 3], "m": 3, "n": "ἰσχύς, 'strength'. The Greek has nothing for 'my hand'."},
+  "05": {"i": [4], "m": 4, "n": "ποιήσω, 'I will do', future where the Hebrew has 'I have acted'."},
+  "06": {"i": [5, 7, 8], "m": 8, "n": "σοφία, 'wisdom'."},
+  "08": {"i": [9, 10], "m": 10, "n": "τῆς συνέσεως, 'of understanding': the Greek makes it a noun joined to 'wisdom', where the Hebrew has the clause 'for I have understanding'."},
+  "09": {"i": [12], "m": 12, "n": "ἀφαιρέω, 'take away'."},
+  "10": {"i": [13], "m": 13, "n": "ὅριον, 'boundary'."},
+  "11": {"i": [14], "m": 14, "n": "ἔθνος, 'nation'."},
+  "13": {"i": [15, 16, 17], "m": 17, "n": "προνομεύω, 'plunder'. The brief's Greek is shorter than the verse: it lacks 'their strength' after the article τὴν, and the whole last clause, so the last three Hebrew words have no Greek here."}
+ }
+}

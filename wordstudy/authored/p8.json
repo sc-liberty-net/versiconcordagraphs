@@ -1,0 +1,78 @@
+{
+ "id": "p8",
+ "en": [
+  {"t": "There", "w": ["01"]}, " ",
+  {"t": "he shattered", "w": ["02"]}, " ",
+  {"t": "the flames of", "w": ["03"]}, " ",
+  {"t": "the bow", "w": ["04"]}, ", ",
+  {"t": "shield", "w": ["05"]}, " ",
+  {"t": "and sword", "w": ["06"]}, " ",
+  {"t": "and battle", "w": ["07"]}, ". ",
+  {"t": "Selah", "w": ["08"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["there", "in that place"],
+   "r": "The place the psalm has just named as God's dwelling.",
+   "n": "The word carries the ending that marks direction, 'toward there', but Hebrew often uses this form simply for 'there'.",
+   "t": ["There", "There", "There", "There", "There", "There", "There"]
+  },
+  "02": {
+   "s": ["he shattered", "he broke", "he smashed"],
+   "r": "God broke the enemy's weapons to pieces.",
+   "n": "Gesenius gives 'to break, to break to pieces'; this is the intensive stem, which the brief lexicon gives as 'to shatter'. YLT's 'shivered' means broken into splinters.",
+   "t": ["brake he", "brake he", "hath he broken", "He broke", "he brake", "he hath shivered", "He shattered"]
+  },
+  "03": {
+   "s": ["the flames of", "the fire-bolts of", "the lightnings of", "the arrows of"],
+   "r": "The arrows, pictured as flashes of fire from the bow.",
+   "n": "Gesenius gives 'a flame' and 'lightning', and cites this verse for 'lightnings of the bow', that is, arrows. Most translations give the meaning, 'arrows'; JPS 'fiery shafts' and BSB 'flaming arrows' keep some of the picture.",
+   "t": ["the arrows of", "the arrowes of", "the powers of", "the fiery shafts of", "the arrows of", "arrows of", "the flaming arrows"]
+  },
+  "04": {
+   "s": ["the bow", "a bow"],
+   "r": "The archer's weapon whose arrows are broken.",
+   "n": "The Hebrew has no article, 'of a bow', as YLT keeps; English needs 'the' here.",
+   "t": ["the bow", "the bowe", "bows", "the bow", "the bow", "a bow", null]
+  },
+  "05": {
+   "s": ["shield", "buckler"],
+   "r": "The soldier's defence, broken with his weapons.",
+   "n": "Gesenius notes that this word means a smaller shield than the large body shield.",
+   "t": ["the shield", "the shielde", "the shield", "the shield", "the shield", "Shield", "the shield"]
+  },
+  "06": {
+   "s": ["and sword", "and blade"],
+   "r": "The weapon for close fighting, broken too.",
+   "t": ["and the sword", "and the sword", "the sword", "and the sword", "and the sword", "and sword", "and sword"]
+  },
+  "07": {
+   "s": ["and battle", "and war", "and weapons of war"],
+   "r": "Battle itself, broken along with the weapons that wage it.",
+   "n": "Gesenius explains the word as first a verbal noun, 'a fighting', and so 'battle' and 'war'. Our register gives 'battle' for one fight and 'war' otherwise; here either fits, and a reasonable reading is that the fighting itself is ended. The BSB's 'weapons of war' makes the list all weapons.",
+   "t": ["and the battle", "and the battell", "and the battle", "and the battle", "and the battle", "and battle", "and weapons of war"]
+  },
+  "08": {
+   "s": ["Selah", "pause"],
+   "r": "A musical or reading mark in the psalm, not part of the sentence.",
+   "n": "Gesenius takes it as 'rest, silence', likely marking a short pause in the singing; the brief lexicon calls it a technical musical term. The Douay-Rheims leaves it out.",
+   "t": ["Selah", "Selah", null, "Selah", "Selah", "Selah", "Selah"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "11": "ἐκεῖ (there): with the next three words, 'there he will shatter the horns', a clause nothing in this verse's Hebrew answers to. The brief gives no dictionary forms for them, and it does not show where they come from.",
+   "12": "συνκλάσει (will shatter): part of the clause without a Hebrew counterpart.",
+   "13": "τὰ (the): part of the clause without a Hebrew counterpart.",
+   "14": "κέρατα (horns): part of the clause without a Hebrew counterpart."
+  },
+  "01": {"i": [0], "m": 0},
+  "02": {"i": [1], "m": 1, "n": "συντρίβω, 'shatter, crush'."},
+  "03": {"i": [2, 3], "m": 3, "n": "κράτος, 'might, power': the Greek reads 'the powers of the bows', which the Douay-Rheims follows."},
+  "04": {"i": [4, 5], "m": 5, "n": "Plural in the Greek, 'of the bows'."},
+  "05": {"i": [6], "m": 6, "n": "ὅπλον, 'weapon', often a shield: a more general word than the Hebrew."},
+  "06": {"i": [7, 8], "m": 8, "n": "ῥομφαία, the word our register renders 'long sword' where it stands in the New Testament."},
+  "07": {"i": [9, 10], "m": 10, "n": "πόλεμος, 'war'."},
+  "08": {"i": [15], "m": 15, "n": "διάψαλμα, the Greek translators' word for Selah; the brief prints it as διάφαλμα."}
+ }
+}

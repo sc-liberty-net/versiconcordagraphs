@@ -191,6 +191,9 @@ Added 26 Nov 2026, for Kings & The Kingdom. Rule, force and war: keep these apar
 | מִלְחָמָה, πόλεμος | war; battle where it is one fight | |
 | צָבָא | army (host, where the heavens' host is meant) | |
 | חַיִל | army, or strength: choose by context and note it | |
+| גִּבּוֹר | warrior; "mighty" where it describes God (Isaiah 9:6) | mighty man, hero |
+| אֲדֹנָי יְהוִה | the Lord GOD | |
+| ἀρχή (of a power) | rule; plural principalities | |
 | סוּס, ἵππος | horse | |
 | רֶכֶב, ἅρμα | chariot(s) | |
 | נָקָם, נְקָמָה, ἐκδίκησις | vengeance | revenge |

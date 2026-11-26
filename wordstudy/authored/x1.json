@@ -1,0 +1,96 @@
+{
+ "id": "x1",
+ "en": [
+  {"t": "Eye", "w": ["01"]}, " ",
+  {"t": "for", "w": ["02"]}, " ",
+  {"t": "eye", "w": ["03"]}, ", ",
+  {"t": "tooth", "w": ["04"]}, " ",
+  {"t": "for", "w": ["05"]}, " ",
+  {"t": "tooth", "w": ["06"]}, ", ",
+  {"t": "hand", "w": ["07"]}, " ",
+  {"t": "for", "w": ["08"]}, " ",
+  {"t": "hand", "w": ["09"]}, ", ",
+  {"t": "foot", "w": ["10"]}, " ",
+  {"t": "for", "w": ["11"]}, " ",
+  {"t": "foot", "w": ["12"]}, ","
+ ],
+ "words": {
+  "01": {
+   "s": ["eye", "an eye"],
+   "r": "The penalty: an eye, given for the eye that was lost.",
+   "n": "STEPBible tags the noun 'an eye'; the English 'Eye for eye' keeps the Hebrew's bare nouns.",
+   "t": ["Eye", "Eye", "Eye", "eye", "eye", "eye", "eye"]
+  },
+  "02": {
+   "s": ["for", "in place of", "instead of", "in exchange for"],
+   "r": "One loss set against the other, like for like.",
+   "n": "The word properly means 'the under part, what is below' (Gesenius); STEPBible's lexicon gives 'instead of' and 'in place of' for this use. The penalty stands in the place of the injury.",
+   "t": ["for", "for", "for", "for", "for", "for", "for"]
+  },
+  "03": {
+   "s": ["eye", "an eye"],
+   "r": "The eye that was destroyed.",
+   "t": ["eye", "eye", "eye", "eye", "eye", "eye", "eye"]
+  },
+  "04": {
+   "s": ["tooth", "a tooth"],
+   "r": "The penalty for a tooth knocked out.",
+   "n": "STEPBible's lexicon names this use of the word: 'of man, lex talionis', the law of like for like.",
+   "t": ["tooth", "tooth", "tooth", "tooth", "tooth", "tooth", "tooth"]
+  },
+  "05": {
+   "s": ["for", "in place of", "instead of"],
+   "r": "Like for like again.",
+   "t": ["for", "for", "for", "for", "for", "for", "for"]
+  },
+  "06": {
+   "s": ["tooth", "a tooth"],
+   "r": "The tooth that was lost.",
+   "t": ["tooth", "tooth", "tooth", "tooth", "tooth", "tooth", "tooth"]
+  },
+  "07": {
+   "s": ["hand", "a hand"],
+   "r": "The penalty for a hand maimed.",
+   "t": ["hand", "hande", "hand", "hand", "hand", "hand", "hand"]
+  },
+  "08": {
+   "s": ["for", "in place of", "instead of"],
+   "r": "Like for like again.",
+   "t": ["for", "for", "for", "for", "for", "for", "for"]
+  },
+  "09": {
+   "s": ["hand", "a hand"],
+   "r": "The hand that was injured.",
+   "t": ["hand", "hand", "hand", "hand", "hand", "hand", "hand"]
+  },
+  "10": {
+   "s": ["foot", "a foot"],
+   "r": "The penalty for a foot maimed.",
+   "t": ["foot", "foote", "foot", "foot", "foot", "foot", "foot"]
+  },
+  "11": {
+   "s": ["for", "in place of", "instead of"],
+   "r": "Like for like again.",
+   "t": ["for", "for", "for", "for", "for", "for", "for"]
+  },
+  "12": {
+   "s": ["foot", "a foot"],
+   "r": "The foot that was injured.",
+   "t": ["foot", "foote", "foot", "foot", "foot", "foot", "foot"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0, "n": "ὀφθαλμὸν is accusative, likely the object of a verb in the surrounding text; ἀντὶ with the genitive, 'in place of', follows."},
+  "02": {"i": [1], "m": 1, "n": "ἀντί, 'in place of, instead of', which keeps the Hebrew sense of exchange."},
+  "03": {"i": [2], "m": 2},
+  "04": {"i": [3], "m": 3},
+  "05": {"i": [4], "m": 4},
+  "06": {"i": [5], "m": 5},
+  "07": {"i": [6], "m": 6},
+  "08": {"i": [7], "m": 7},
+  "09": {"i": [8], "m": 8},
+  "10": {"i": [9], "m": 9},
+  "11": {"i": [10], "m": 10},
+  "12": {"i": [11], "m": 11}
+ }
+}

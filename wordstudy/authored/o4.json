@@ -1,0 +1,86 @@
+{
+ "id": "o4",
+ "en": [
+  {"t": "Haters of", "w": ["01"]}, " ",
+  {"t": "good", "w": ["02"]}, " ",
+  {"t": "and lovers of", "w": ["03"]}, " ",
+  {"t": "evil", "w": ["04"]}, ", ",
+  {"t": "tearing off", "w": ["05"]}, " ",
+  {"t": "their skin", "w": ["06"]}, " ",
+  {"t": "from off them", "w": ["07"]}, ", ",
+  {"t": "and their flesh", "w": ["08"]}, " ",
+  {"t": "from off", "w": ["09"]}, " ",
+  {"t": "their bones", "w": ["10"]}, ";"
+ ],
+ "words": {
+  "01": {
+   "s": ["haters of", "you who hate", "those who hate"],
+   "r": "The rulers being addressed are people who hate what is good.",
+   "n": "A participle used as a noun, 'haters of'; Gesenius notes the participle is used as a noun, 'a hater, an enemy'. The verse continues an address to rulers, so the translations supply 'who' or 'you'.",
+   "t": ["Who hate", "they hate", "You that hate", "Who hate", "ye who hate", "Ye who are hating", "You hate"]
+  },
+  "02": {
+   "s": ["good", "the good", "what is good"],
+   "r": "What is right and good, which they ought to love.",
+   "n": "Gesenius lists the ethical sense 'good, kind, upright', and the neuter 'goodness, uprightness'.",
+   "t": ["the good", "the good", "good", "the good", "the good", "good", "good"]
+  },
+  "03": {
+   "s": ["and lovers of", "and you who love", "and those who love"],
+   "r": "They are as attached to evil as they ought to be to good.",
+   "n": "A second participle used as a noun, matching 'haters of'.",
+   "t": ["and love", "and loue", "and love", "and love", "and love", "and loving", "and love"]
+  },
+  "04": {
+   "s": ["evil", "the evil", "what is wicked"],
+   "r": "Wickedness, the opposite of the good they hate.",
+   "n": "Gesenius gives 'evil, bad', and in the ethical sense 'wicked, evil', of the manner of thinking and acting.",
+   "t": ["the evil", "the euill", "evil", "the evil", "the evil", "evil", "evil"]
+  },
+  "05": {
+   "s": ["tearing off", "stripping off", "flaying", "robbing"],
+   "r": "The rulers strip God's people as a butcher skins an animal.",
+   "n": "Gesenius gives the proper sense 'to strip off, as skin from flesh, to flay', citing this verse, and then 'to pluck off' by force and 'to rob'. A reasonable reading is that the picture of flaying stands for the robbery of the people by their rulers; JPS's 'rob' takes that sense.",
+   "t": ["who pluck off", "they plucke off", "that violently pluck off", "who rob", "who pluck off", "Taking violently", "You tear"]
+  },
+  "06": {
+   "s": ["their skin", "their hide"],
+   "r": "The skin of the people, torn away.",
+   "t": ["their skin", "their skinnes", "their skins", "their skin", "their skin", "their skin", "the skin"]
+  },
+  "07": {
+   "s": ["from off them", "from them", "from upon them"],
+   "r": "Stripped from the people's bodies.",
+   "n": "Literally 'from on them'. 'Them' is the people; the BSB, likely drawing on the context, says 'my people'.",
+   "t": ["from off them", "from them", "from them", "from off them", "from off them", "from off them", "from my people"]
+  },
+  "08": {
+   "s": ["and their flesh", "and their meat", "and their body"],
+   "r": "The flesh under the skin, taken too.",
+   "n": "Gesenius gives 'flesh', mostly a poetic word, and BDB lists 'flesh as food'. The image moves from skinning to butchering.",
+   "t": ["and their flesh", "and their flesh", "and their flesh", "and their flesh", "and their flesh", "And their flesh", "and strip the flesh"]
+  },
+  "09": {
+   "s": ["from off", "from"],
+   "r": "Stripped from the bones.",
+   "t": ["from off", "from", "from", "from off", "from off", "from off", "from"]
+  },
+  "10": {
+   "s": ["their bones"],
+   "r": "Nothing is left on them but bone.",
+   "t": ["their bones", "their bones", "their bones", "their bones", "their bones", "their bones", "their bones"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0},
+  "02": {"i": [1, 2], "m": 2},
+  "03": {"i": [3, 4], "m": 4, "n": "ζητέω, 'seek': the Greek has 'seeking evil' where the Hebrew has 'lovers of evil'."},
+  "04": {"i": [5, 6], "m": 6},
+  "05": {"i": [7], "m": 7, "n": "ἁρπάζω, 'seize, snatch away', the word for robbery by force."},
+  "06": {"i": [8, 9, 10], "m": 9},
+  "07": {"i": [11, 12], "m": 11},
+  "08": {"i": [13, 14, 15, 16], "m": 15, "n": "σάρξ, 'flesh'. The brief gives no dictionary form for τὰς, the article."},
+  "09": {"i": [17], "m": 17},
+  "10": {"i": [18, 19, 20], "m": 19}
+ }
+}

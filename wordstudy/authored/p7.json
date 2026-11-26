@@ -1,0 +1,193 @@
+{
+ "id": "p7",
+ "en": [
+  {"t": "To the increase of", "w": ["01"]}, " ",
+  {"t": "the dominion", "w": ["02"]}, " ",
+  {"t": "and to peace", "w": ["03"]}, " ",
+  {"t": "there will be no", "w": ["04"]}, " ",
+  {"t": "end", "w": ["05"]}, ", ",
+  {"t": "on", "w": ["06"]}, " ",
+  {"t": "the throne of", "w": ["07"]}, " ",
+  {"t": "David", "w": ["08"]}, " ",
+  {"t": "and over", "w": ["09"]}, " ",
+  {"t": "his kingdom", "w": ["10"]}, ", ",
+  {"t": "to establish", "w": ["11"]}, " ",
+  {"t": "it", "w": ["12"]}, " ",
+  {"t": "and to sustain it", "w": ["13"]}, " ",
+  {"t": "in justice", "w": ["14"]}, " ",
+  {"t": "and in righteousness", "w": ["15"]}, ", ",
+  {"t": "from now", "w": ["16"]}, " ",
+  {"t": "and until", "w": ["17"]}, " ",
+  {"t": "forever", "w": ["18"]}, ". ",
+  {"t": "The zeal of", "w": ["19"]}, " ",
+  {"t": "the LORD", "w": ["20"]}, " ",
+  {"t": "of hosts", "w": ["21"]}, " ",
+  {"t": "will do", "w": ["22"]}, " ",
+  {"t": "this", "w": ["23"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["to the increase of", "of the growth of", "to the abundance of"],
+   "r": "The dominion keeps growing.",
+   "n": "The word is rare (STEPBible counts two verses), and BDB gives 'abundance', with 'increase' marked as uncertain. The 'to' is a prefix on the word; YLT keeps it, while most translations say 'of the increase'.",
+   "t": ["Of the increase of", "The increase of", "shall be multiplied", "may be increased", "Of the increase of", "To the increase of", "Of the increase of"]
+  },
+  "02": {
+   "s": ["the dominion", "the rule", "the government", "the authority"],
+   "r": "The royal rule of the child born in this passage.",
+   "n": "Gesenius gives 'dominion', from a root meaning to rule, and cites the word only from this passage. It is neither the usual verb for ruling nor the word for kingdom, so our English keeps it apart as 'dominion'. The Hebrew has 'the dominion'; the 'his' in most translations is supplied.",
+   "t": ["his government", "his gouernement", "His empire", "the government", "his government", "the princely power", "His government"]
+  },
+  "03": {
+   "s": ["and to peace", "and of peace", "and to welfare"],
+   "r": "Peace grows with the dominion, without limit.",
+   "n": "The same 'to' prefix as on 'increase' stands here, so the Hebrew reads 'to the increase of the dominion, and to peace, there is no end'.",
+   "t": ["and peace", "and peace", "of peace", "and of peace", "and of peace", "And of peace", "and peace"]
+  },
+  "04": {
+   "s": ["there will be no", "there is no", "without"],
+   "r": "Denies that any end exists.",
+   "n": "Gesenius gives the word as properly 'nothing', used as 'is not, was not', the verb 'to be' included. The Hebrew has no tense here; our 'will be', with most translations, takes the prophecy as looking forward, and YLT's 'there is no' is equally possible.",
+   "t": ["there shall be no", "shall haue none", "there shall be no", "there be no", "there shall be no", "there is no", "there will be no"]
+  },
+  "05": {
+   "s": ["end", "limit", "boundary"],
+   "r": "No limit in time to the growth of the dominion and its peace.",
+   "n": "Gesenius gives 'end, extremity', of space or time, and cites this verse for the end of a condition of things.",
+   "t": ["end", "end", "end", "end", "end", "end", "end"]
+  },
+  "06": {
+   "s": ["on", "upon", "over"],
+   "r": "The place from which the dominion is exercised.",
+   "n": "Geneva, the Douay-Rheims and the BSB supply a verb ('he shall sit', 'he will reign'); the Hebrew has only the preposition.",
+   "t": ["upon", "vpon", "upon", "upon", "upon", "On", "on"]
+  },
+  "07": {
+   "s": ["the throne of", "the seat of"],
+   "r": "David's royal seat, the kingship of his line.",
+   "n": "Gesenius describes a lofty seat covered with a canopy, and so a royal throne; the brief lexicon adds the figurative sense 'royal dignity, authority, power'.",
+   "t": ["the throne of", "the throne of", "the throne of", "the throne of", "the throne of", "the throne of", "the throne of"]
+  },
+  "08": {
+   "s": ["David"],
+   "r": "The king of Judah whose throne this ruler takes.",
+   "n": "Gesenius records the name as meaning 'beloved'.",
+   "t": ["David", "Dauid", "David", "David", "David", "David", "David"]
+  },
+  "09": {
+   "s": ["and over", "and upon", "and on"],
+   "r": "The realm over which he rules.",
+   "t": ["and upon", "and vpon", "and upon", "and upon", "and upon", "and on", "and over"]
+  },
+  "10": {
+   "s": ["his kingdom", "his realm", "his reign", "his royal rule"],
+   "r": "David's kingdom, now held by the promised ruler.",
+   "n": "Gesenius records the word for both the royal dignity and the country subject to a king. Here, beside 'throne', a reasonable reading is the realm; the brief lexicon also lists 'reign'.",
+   "t": ["his kingdom", "his kingdome", "his kingdom", "his kingdom", "his kingdom", "his kingdom", "his kingdom"]
+  },
+  "11": {
+   "s": ["to establish", "to set up", "to make firm", "to order"],
+   "r": "To set the kingdom firmly in place.",
+   "n": "Gesenius gives the root sense 'to stand upright', and for this form 'to set up, to erect', as a throne, and so 'to confirm, to establish'. The KJV and Geneva say 'to order', and use 'establish' for the next verb.",
+   "t": ["to order", "to order", "to establish", "to establish", "to establish", "To establish", "to establish"]
+  },
+  "12": {
+   "s": ["it"],
+   "r": "The kingdom, the thing established.",
+   "n": "The object marker with a feminine 'it'. The feminine noun just before is 'kingdom', so that is likely what is meant.",
+   "t": ["it", "it", "it", "it", "it", "it", "it"]
+  },
+  "13": {
+   "s": ["and to sustain it", "and to uphold it", "and to support it", "and to prop it up"],
+   "r": "To hold the kingdom up so that it stands.",
+   "n": "Gesenius gives 'to prop, to uphold, to support', and the brief lexicon lists 'support, uphold (of throne)'.",
+   "t": ["and to establish it", "and to stablish it", "and strengthen it", "and to uphold it", "and to uphold it", "and to support it", "and sustain"]
+  },
+  "14": {
+   "s": ["in justice", "with justice", "by judgment", "with right"],
+   "r": "The kingdom stands on right judgement.",
+   "n": "The word covers both the act of judging and the right it gives; BDB lists 'justice, right, rectitude' as an attribute of the judge. The KJV says 'judgment' here and 'justice' for the next word; the ASV and BSB use 'justice' here.",
+   "t": ["with judgment", "with iudgement", "with judgment", "through justice", "with justice", "In judgment", "with justice"]
+  },
+  "15": {
+   "s": ["and in righteousness", "and with righteousness", "and in rightness"],
+   "r": "The second foundation of the kingdom, its rightness.",
+   "n": "Gesenius gives 'justice, as of a king', citing this verse, and the brief lexicon lists 'righteousness (in government)' of a judge, ruler or king.",
+   "t": ["and with justice", "and with iustice", "and with justice", "and through righteousness", "and with righteousness", "and in righteousness", "and righteousness"]
+  },
+  "16": {
+   "s": ["from now", "from this time", "henceforth"],
+   "r": "The kingdom's start, from the moment of the promise.",
+   "n": "Gesenius cites this verse for the phrase 'from this time and until eternity'.",
+   "t": ["from henceforth", "from hencefoorth", "from henceforth", "from henceforth", "from henceforth", "Henceforth", "from that time"]
+  },
+  "17": {
+   "s": ["and until", "and up to", "and to"],
+   "r": "Carries the time forward without stopping.",
+   "t": ["even", "euen", "and", "even", "even", "even unto", "and"]
+  },
+  "18": {
+   "s": ["forever", "perpetuity", "the age", "eternity"],
+   "r": "Time without a set end.",
+   "n": "Gesenius explains the word as properly hidden time, whose beginning or end is uncertain or not defined, and so eternity, perpetuity. YLT's 'the age' keeps the noun.",
+   "t": ["for ever", "for euer", "for ever", "for ever", "for ever", "the age", "forevermore"]
+  },
+  "19": {
+   "s": ["the zeal of", "the ardour of", "the jealousy of"],
+   "r": "God's burning care for his people, which guarantees the promise.",
+   "n": "The word also means jealousy. Gesenius cites this verse under 'ardent zeal towards any one', and adds that it is the LORD's zeal towards his people.",
+   "t": ["The zeal of", "the zeale of", "the zeal of", "The zeal of", "The zeal of", "The zeal of", "The zeal of"]
+  },
+  "20": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "21": {
+   "s": ["of hosts", "of armies"],
+   "r": "God as commander of the armies.",
+   "n": "Gesenius gives the first sense of the word as 'army, host', and BDB explains it in the divine name as the LORD as God of war. Our register keeps 'hosts' in this title.",
+   "t": ["of hosts", "of hostes", "of hosts", "of hosts", "of hosts", "of Hosts", "of Hosts"]
+  },
+  "22": {
+   "s": ["will do", "will accomplish", "will perform", "will make"],
+   "r": "God's zeal will bring all this about.",
+   "n": "The verb is feminine, agreeing with 'zeal': it is the zeal itself that acts.",
+   "t": ["will perform", "will performe", "will perform", "doth perform", "will perform", "doth", "will accomplish"]
+  },
+  "23": {
+   "s": ["this", "these things"],
+   "r": "Everything promised in the verse.",
+   "t": ["this", "this", "this", "this", "this", "this", "this"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "3": "αὐτοῦ (his): added by the Greek translators; the Hebrew has 'the dominion'.",
+   "7": "αὐτοῦ (his): added by the Greek translators; nothing in the Hebrew answers to it."
+  },
+  "01": {"i": [0], "m": 0, "n": "Μεγάλη, 'great': the Greek says 'great is his rule' where the Hebrew has 'to the increase of the dominion'."},
+  "02": {"i": [1, 2], "m": 2, "n": "ἀρχή, 'rule, rulership', also 'beginning'."},
+  "03": {"i": [4, 5, 6], "m": 6},
+  "04": {"i": [8, 9], "m": 8},
+  "05": {"i": [10], "m": 10, "n": "ὅριον, 'boundary': the Greek says peace has no border."},
+  "06": {"i": [11], "m": 11},
+  "07": {"i": [12, 13], "m": 13},
+  "08": {"i": [14], "m": 14},
+  "09": {"i": [15], "m": 15},
+  "10": {"i": [16, 17, 18], "m": 17, "n": "βασιλεία, the New Testament word for kingdom."},
+  "11": {"i": [19], "m": 19, "n": "κατορθόω, 'set straight, set up'."},
+  "12": {"i": [20], "m": 20},
+  "13": {"i": [21, 22, 23], "m": 22, "n": "ἀντιλαμβάνω, 'take hold of, support'."},
+  "14": {"i": [27, 28], "m": 28, "n": "κρίμα, 'judgment'. The Greek puts the two nouns in the other order: 'in righteousness and in judgment'."},
+  "15": {"i": [24, 25, 26], "m": 25},
+  "16": {"i": [29, 30, 31], "m": 31},
+  "17": {"i": [32, 33], "m": 33},
+  "18": {"i": [34, 35, 36], "m": 35, "n": "εἰς τὸν αἰῶνα χρόνον, 'for all time to come'."},
+  "19": {"i": [37, 38], "m": 38},
+  "20": {"i": [39], "m": 39, "n": "κύριος, 'Lord', for the divine name."},
+  "21": {"i": [40], "m": 40, "n": "σαβαώθ: the Greek keeps the Hebrew word for 'hosts' in letters, untranslated."},
+  "22": {"i": [41], "m": 41},
+  "23": {"i": [42], "m": 42, "lemma": "οὗτος", "strong": "G3778", "n": "ταῦτα, 'these things', plural of οὗτος, 'this'; the brief gives no dictionary form."}
+ }
+}

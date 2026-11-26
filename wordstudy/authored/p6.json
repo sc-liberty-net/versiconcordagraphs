@@ -1,0 +1,183 @@
+{
+ "id": "p6",
+ "en": [
+  {"t": "For", "w": ["01"]}, " ",
+  {"t": "a child", "w": ["02"]}, " ",
+  {"t": "has been born", "w": ["03"]}, " ",
+  {"t": "to us", "w": ["04"]}, ", ",
+  {"t": "a son", "w": ["05"]}, " ",
+  {"t": "has been given", "w": ["06"]}, " ",
+  {"t": "to us", "w": ["07"]}, "; ",
+  {"t": "and the dominion is", "w": ["09", "08"]}, " ",
+  {"t": "upon", "w": ["10"]}, " ",
+  {"t": "his shoulder", "w": ["11"]}, "; ",
+  {"t": "and one has called", "w": ["12"]}, " ",
+  {"t": "his name", "w": ["13"]}, " ",
+  {"t": "Wonderful", "w": ["14"]}, " ",
+  {"t": "Counselor", "w": ["15"]}, ", ",
+  {"t": "Mighty", "w": ["17"]}, " ",
+  {"t": "God", "w": ["16"]}, ", ",
+  {"t": "Father of Eternity", "w": ["18"]}, ", ",
+  {"t": "Prince of", "w": ["19"]}, " ",
+  {"t": "Peace", "w": ["20"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["for", "because"],
+   "r": "Gives the reason for the joy and the end of oppression just announced.",
+   "n": "A reasonable reading, from the word itself, is that this verse explains what comes before it; the brief does not show the preceding verses.",
+   "t": ["For", "For", "For", "For", "For", "For", "For"]
+  },
+  "02": {
+   "s": ["a child", "a boy", "a son"],
+   "r": "A newborn boy, the promised king.",
+   "n": "Gesenius gives 'one born, a son'.",
+   "t": ["a child", "a childe", "a CHILD", "a child", "a child", "a Child", "a child"]
+  },
+  "03": {
+   "s": ["has been born", "is born"],
+   "r": "His birth is spoken of as already happened.",
+   "n": "A passive perfect, 'has been born'. In a prophecy the perfect can present what is promised as already done; YLT keeps the perfect.",
+   "t": ["is born", "is borne", "IS BORN", "is born", "is born", "hath been born", "is born"]
+  },
+  "04": {
+   "s": ["to us", "for us"],
+   "r": "Born for the people's sake.",
+   "t": ["unto us", "vnto vs", "to us", "unto us", "unto us", "to us", "unto us"]
+  },
+  "05": {
+   "s": ["a son"],
+   "r": "The same child, named again as a son.",
+   "t": ["a son", "a Sonne", "a son", "a son", "a son", "A Son", "a son"]
+  },
+  "06": {
+   "s": ["has been given", "is given"],
+   "r": "The son is a gift to the people.",
+   "n": "A passive perfect of the common verb 'give'. The giver is not named.",
+   "t": ["is given", "is giuen", "is given", "is given", "is given", "hath been given", "is given"]
+  },
+  "07": {
+   "s": ["to us", "for us"],
+   "r": "Given for the people's sake.",
+   "t": ["unto us", "vnto vs", "to us", "unto us", "unto us", "to us", "unto us"]
+  },
+  "08": {
+   "s": ["and ... is", "and ... has come to be", "and ... will be"],
+   "r": "The dominion now rests on the child.",
+   "n": "Literally 'and it came to be', the form Hebrew uses to carry a story forward. English needs only 'is'; the KJV and ASV make it future. Our English joins it with 'the dominion' in one phrase.",
+   "t": ["and ... shall be", "and ... is", "and ... is", "and ... is", "and ... shall be", "And ... is", "and ... will be"]
+  },
+  "09": {
+   "s": ["the dominion", "the rule", "the government", "the princely power"],
+   "r": "Royal rule over the people.",
+   "n": "Gesenius gives 'dominion', from the root meaning 'to rule' from which 'prince' at the end of the verse also comes; the brief lexicon adds 'government'. It is a rare word, which STEPBible counts in only two verses. YLT's 'princely power' keeps the link with 'Prince'.",
+   "t": ["the government", "the gouernement", "the government", "the government", "the government", "the princely power", "the government"]
+  },
+  "10": {
+   "s": ["upon", "on"],
+   "r": "Resting on him, as a load or a mark of office.",
+   "t": ["upon", "vpon", "upon", "upon", "upon", "on", "upon"]
+  },
+  "11": {
+   "s": ["his shoulder", "his shoulders", "his back"],
+   "r": "Where a burden or a badge of office is carried.",
+   "n": "Gesenius explains the word as the upper part of the back next below the neck, rather than one shoulder. A reasonable reading is that the dominion is pictured as a load he bears.",
+   "t": ["his shoulder", "his shoulder", "his shoulder", "his shoulder", "his shoulder", "his shoulder", "His shoulders"]
+  },
+  "12": {
+   "s": ["and one has called", "and he has called", "and his name is called"],
+   "r": "The child is given his names.",
+   "n": "Literally 'and he called', with no subject named; STEPBible glosses it 'someone called'. Most translations make it passive, 'his name shall be called'; Geneva and YLT read 'he' as the subject.",
+   "t": ["and ... shall be called", "and he shall call", "and ... shall be called", "and ... is called", "and ... shall be called", "And He doth call", "And He will be called"]
+  },
+  "13": {
+   "s": ["his name"],
+   "r": "His name, here a string of titles that say what he is.",
+   "n": "The brief lexicon notes the word also means reputation, fame, glory.",
+   "t": ["his name", "his name", "his name", "his name", "his name", "his name", null]
+  },
+  "14": {
+   "s": ["Wonderful", "Wonder", "Marvel"],
+   "r": "Something beyond the ordinary, as God's own acts are.",
+   "n": "The noun 'a wonder', which Gesenius says is used of a miracle of God. STEPBible marks it as joined to the next word, so a reasonable literal reading is 'a wonder of a counselor'; our English, like the BSB, makes the pair one title.",
+   "t": ["Wonderful", "Wonderfull", "Wonderful", "Pele", "Wonderful", "Wonderful", "Wonderful"]
+  },
+  "15": {
+   "s": ["Counselor", "Adviser", "one who plans"],
+   "r": "One who gives counsel and makes plans, a role of a king.",
+   "n": "A participle, 'one who counsels'. The brief lexicon gives 'counsellor' for this form and 'purpose, devise, plan' among the verb's senses.",
+   "t": ["Counsellor", "Counseller", "Counsellor", "joez", "Counsellor", "Counsellor", "Counselor"]
+  },
+  "16": {
+   "s": ["God", "Mighty One"],
+   "r": "God, named in the child's title.",
+   "n": "Gesenius gives the word's first sense as 'strong, mighty, a mighty one, a hero', and BDB notes it is applied to men of might and rank as well as to God. In the Hebrew it comes before 'mighty': 'God, mighty'; the Douay-Rheims keeps that order.",
+   "t": ["God", "God", "God", "el", "God", "God", "God"]
+  },
+  "17": {
+   "s": ["Mighty", "Warrior", "Hero", "Strong"],
+   "r": "Strong in battle.",
+   "n": "Gesenius gives 'strong, mighty', and says it is commonly used of an impetuous soldier, a hero; the same word is rendered 'warrior' in other verses. A reasonable reading is 'God, a warrior'.",
+   "t": ["The mighty", "The mightie", "the Mighty", "gibbor", "Mighty", "Mighty", "Mighty"]
+  },
+  "18": {
+   "s": ["Father of Eternity", "Everlasting Father", "Father forever"],
+   "r": "A father to his people for all time.",
+   "n": "Two Hebrew words written as one, 'father of perpetuity', as STEPBible glosses it. The KJV's 'everlasting Father' turns the second word into an adjective; the Douay-Rheims has 'Father of the world to come'.",
+   "t": ["The everlasting Father", "The euerlasting Father", "the Father of the world to come", "Abi-ad", "Everlasting Father", "Father of Eternity", "Everlasting Father"]
+  },
+  "19": {
+   "s": ["Prince of", "Ruler of", "Chief of", "Commander of"],
+   "r": "A ruler whose rule is peace.",
+   "n": "The word for a prince, leader or commander; Gesenius gives first 'leader, commander', especially of soldiers. Coming after 'Mighty', a commander of peace, not of war, is a reasonable reading of the contrast.",
+   "t": ["The Prince of", "The prince of", "the Prince of", "sar", "Prince of", "Prince of", "Prince of"]
+  },
+  "20": {
+   "s": ["Peace", "Wholeness", "Well-being"],
+   "r": "Peace in its full sense: safety, welfare and an end to war.",
+   "n": "BDB gives 'completeness, soundness, welfare, peace'; Gesenius derives it from a root meaning 'whole, entire'.",
+   "t": ["Peace", "peace", "Peace", "shalom", "Peace", "Peace", "Peace"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "5": "καὶ (and): added by the Greek translators; the Hebrew has no 'and' before 'given'.",
+   "8": "A comma printed as its own item in the brief; not a word.",
+   "9": "οὗ (whose): added by the Greek translators, 'whose rule'; the Hebrew says 'on his shoulder' without it.",
+   "22": "Μεγάλης (of great): the start of a second rendering of the name, 'Messenger of great counsel', which this Greek text gives before the closer list that follows.",
+   "23": "βουλῆς (counsel): part of 'Messenger of great counsel'.",
+   "24": "ἅγγελος (messenger): part of 'Messenger of great counsel'; the word behind English 'angel'.",
+   "35": "ἐγὼ (I): the Greek adds a clause with no Hebrew counterpart, 'for I will bring peace upon the rulers, peace and health to him'.",
+   "36": "γὰρ (for): part of the added Greek clause.",
+   "37": "ἄξω (I will bring): part of the added Greek clause.",
+   "38": "εἰρήνην (peace): part of the added Greek clause.",
+   "39": "ἐπὶ (upon): part of the added Greek clause.",
+   "40": "τοὺς (the): part of the added Greek clause.",
+   "41": "ἄρχοντας (rulers): part of the added Greek clause.",
+   "42": "εἰρήνην (peace): part of the added Greek clause.",
+   "43": "καὶ (and): part of the added Greek clause.",
+   "44": "ὑγίαν (health): part of the added Greek clause.",
+   "45": "αὐτῷ (to him): part of the added Greek clause."
+  },
+  "01": {"i": [0], "m": 0, "lemma": "ὅτι", "strong": "G3754"},
+  "02": {"i": [1], "m": 1, "lemma": "παιδίον", "strong": "G3813", "n": "παιδίον, 'little child'; the brief gives no dictionary form."},
+  "03": {"i": [2], "m": 2, "lemma": "γίνομαι", "strong": "G1096", "n": "ἐγενήθη, 'was born, came to be'."},
+  "04": {"i": [3], "m": 3, "lemma": "ἐγώ", "strong": "G1473"},
+  "05": {"i": [4], "m": 4, "lemma": "υἱός", "strong": "G5207", "n": "υἱός, 'son'; the brief's dictionary form is wrong."},
+  "06": {"i": [6], "m": 6, "lemma": "δίδωμι", "strong": "G1325"},
+  "07": {"i": [7], "m": 7, "lemma": "ἐγώ", "strong": "G1473"},
+  "08": {"i": [12], "m": 12, "lemma": "γίνομαι", "strong": "G1096", "n": "ἐγενήθη, 'came to be', the same verb as 'was born' earlier."},
+  "09": {"i": [10, 11], "m": 11, "lemma": "ἀρχή", "strong": "G0746", "n": "ἀρχή, 'rule, dominion', from the same root as ἄρχων, 'ruler'. The brief's dictionary form for the article ἡ is wrong."},
+  "10": {"i": [13], "m": 13},
+  "11": {"i": [14, 15, 16], "m": 15, "lemma": "ὦμος", "strong": "G5606", "n": "ὦμος, 'shoulder'; the brief gives no dictionary form."},
+  "12": {"i": [17, 18], "m": 18, "lemma": "καλέω", "strong": "G2564", "n": "καλέσει, 'he will call', from καλέω; the brief's dictionary form is wrong."},
+  "13": {"i": [19, 20, 21], "m": 20, "lemma": "ὄνομα", "strong": "G3686"},
+  "14": {"i": [25], "m": 25, "lemma": "θαυμαστός", "strong": "G2298", "n": "θαυμαστός, 'wonderful, marvellous'."},
+  "15": {"i": [26], "m": 26, "lemma": "σύμβουλος", "strong": "G4825", "n": "σύμβουλος, 'counsellor'."},
+  "16": {"i": [27], "m": 27, "lemma": "ἰσχυρός", "strong": "G2478", "n": "ἰσχυρός, 'strong': likely the Greek for this word in its sense 'mighty one', which Gesenius gives; the Greek has no word for 'God' here."},
+  "17": {"i": [28], "m": 28, "lemma": "ἐξουσιαστής", "n": "ἐξουσιαστής, 'one with authority', a loose match, from ἐξουσία, the word our register renders 'authority'."},
+  "18": {"i": [31, 32, 33, 34], "m": 31, "lemma": "πατήρ", "strong": "G3962", "n": "πατὴρ τοῦ μέλλοντος αἰῶνος, 'father of the age to come', the reading the Douay-Rheims also has. In this Greek text it comes after 'ruler of peace'."},
+  "19": {"i": [29], "m": 29, "lemma": "ἄρχων", "strong": "G0758", "n": "ἄρχων, 'ruler', the word our register renders 'ruler'."},
+  "20": {"i": [30], "m": 30, "lemma": "εἰρήνη", "strong": "G1515", "n": "εἰρήνη, 'peace'; the brief's dictionary form is wrong."}
+ }
+}

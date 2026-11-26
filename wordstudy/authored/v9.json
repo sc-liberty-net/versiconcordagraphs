@@ -1,0 +1,185 @@
+{
+ "id": "v9",
+ "en": [
+  {"t": "And you shall not pollute", "w": ["02", "01"]}, " ",
+  {"t": "the land", "w": ["04", "03"]}, " ",
+  {"t": "which", "w": ["05"]}, " ",
+  {"t": "you", "w": ["06"]}, " ",
+  {"t": "are in", "w": ["07"]}, ", ",
+  {"t": "for", "w": ["08"]}, " ",
+  {"t": "the blood", "w": ["09"]}, ", ",
+  {"t": "it", "w": ["10"]}, " ",
+  {"t": "pollutes", "w": ["11"]}, " ",
+  {"t": "the land", "w": ["13", "12"]}, "; ",
+  {"t": "and for the land", "w": ["14"]}, " ",
+  {"t": "atonement will not be made", "w": ["16", "15"]}, " ",
+  {"t": "for the blood", "w": ["17"]}, " ",
+  {"t": "that", "w": ["18"]}, " ",
+  {"t": "was shed", "w": ["19"]}, " ",
+  {"t": "in it", "w": ["20"]}, ", ",
+  {"t": "except", "w": ["22", "21"]}, " ",
+  {"t": "by the blood of", "w": ["23"]}, " ",
+  {"t": "the one who shed it", "w": ["24"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and not", "so not"],
+   "r": "Joins the command to what goes before and forbids the act.",
+   "n": "The 'and' is a prefix on the negative; the KJV, JPS and ASV render it 'So'.",
+   "t": ["So ... not", "So ... not", "not", "So ... not", "So ... not", "And ... not", "not"]
+  },
+  "02": {
+   "s": ["pollute", "defile", "profane"],
+   "r": "To make the land unclean before God.",
+   "n": "Gesenius gives the causative stem as 'to profane a land' and cites this verse; the YLT's 'profane' follows that sense. BDB gives 'polluted, profane', and of priest and prophet 'godless'.",
+   "t": ["ye shall ... pollute", "ye shall ... pollute", "Defile", "ye shall ... pollute", "ye shall ... pollute", "ye profane", "Do ... pollute"]
+  },
+  "03": {
+   "s": ["(object marker)"],
+   "r": "Marks the land as what must not be polluted; not translated in English.",
+   "n": "This small word marks a definite direct object and has no English equivalent; it is counted here with 'the land'.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "04": {
+   "s": ["the land", "the country"],
+   "r": "The land Israel is to live in.",
+   "t": ["the land", "the land", "the land", "the land", "the land", "the land", "the land"]
+  },
+  "05": {
+   "s": ["which", "where", "wherein"],
+   "r": "Introduces the clause describing the land.",
+   "t": ["wherein", "wherein", null, "wherein", "wherein", "which", "where"]
+  },
+  "06": {
+   "s": ["you"],
+   "r": "Israel, addressed in the plural.",
+   "t": ["ye", "ye", "your", "ye", "ye", "ye", "you"]
+  },
+  "07": {
+   "s": ["are in", "live in", "dwell in"],
+   "r": "The land they are living in.",
+   "n": "Literally 'which you in it': Hebrew has no verb 'are' here, and 'in it' points back to 'which'. Geneva's 'shall dwell' and the BSB's 'live' supply a verb.",
+   "t": ["are", "shall dwell", "habitation", "are", "are", "are in", "live"]
+  },
+  "08": {
+   "s": ["for", "because"],
+   "r": "Gives the reason the land must not be polluted.",
+   "t": ["for", "for", null, "for", "for", "for", "for"]
+  },
+  "09": {
+   "s": ["the blood", "bloodshed"],
+   "r": "Blood shed in killing.",
+   "n": "BDB records that atonement for blood-guilt is expressed with this word. The BSB's 'bloodshed' makes plain that shed blood is meant.",
+   "t": ["blood", "blood", "the blood", "blood", "blood", "blood", "bloodshed"]
+  },
+  "10": {
+   "s": ["it"],
+   "r": "Resumes 'the blood' with emphasis.",
+   "n": "The pronoun repeats the subject: 'the blood, it pollutes'. The KJV, JPS and ASV keep it.",
+   "t": ["it", null, null, "it", "it", null, null]
+  },
+  "11": {
+   "s": ["pollutes", "defiles", "profanes"],
+   "r": "Shed blood makes the land unclean.",
+   "n": "The same verb as at the start of the verse, now with the blood as its subject.",
+   "t": ["defileth", "defileth", "is stained", "polluteth", "polluteth", "profaneth", "pollutes"]
+  },
+  "12": {
+   "s": ["(object marker)"],
+   "r": "Marks the land as what is polluted; not translated in English.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "13": {
+   "s": ["the land"],
+   "r": "The same land.",
+   "t": ["the land", "the land", null, "the land", "the land", "the land", "the land"]
+  },
+  "14": {
+   "s": ["and for the land", "and as for the land"],
+   "r": "The land as the one for whom atonement would be made.",
+   "n": "The 'for' marks the land as the beneficiary of atonement. BDB lists this verb with 'for whom'.",
+   "t": ["and the land", "and the land", "it", "for the land", "for the land", "as to the land", "for the land"]
+  },
+  "15": {
+   "s": ["not", "no"],
+   "r": "Denies that any atonement is possible by other means.",
+   "t": ["cannot", "cannot", "neither", "no", "no", "not", "no"]
+  },
+  "16": {
+   "s": ["atonement will be made", "it will be atoned", "it will be covered", "expiation will be made"],
+   "r": "The guilt of the blood cannot be covered over and so removed.",
+   "n": "Gesenius gives the root's first sense as 'to cover, to cover over', and 'to cover sins, i.e. to pardon'. The form is passive, literally 'it will not be atoned'; the YLT's 'pardoned' and the KJV's 'cleansed' take different sides of the sense.",
+   "t": ["be cleansed", "be clensed", "can ... be expiated", "expiation can be made", "expiation can be made", "it is ... pardoned", "atonement can be made"]
+  },
+  "17": {
+   "s": ["for the blood", "for the bloodshed"],
+   "r": "The blood that calls for atonement.",
+   "t": ["of the blood", "of the blood", null, "for the blood", "for the blood", "for blood", "the blood"]
+  },
+  "18": {
+   "s": ["that", "which"],
+   "r": "Introduces what happened to the blood.",
+   "t": ["that", "that", null, "that", "that", "which", "on which"]
+  },
+  "19": {
+   "s": ["was shed", "has been shed", "was poured out"],
+   "r": "The blood poured out in a killing.",
+   "n": "Gesenius gives 'to pour, to pour out', and 'to pour out blood, i.e. to commit slaughter'. The form is a passive perfect.",
+   "t": ["is shed", "is shed", null, "is shed", "is shed", "is shed", "is shed"]
+  },
+  "20": {
+   "s": ["in it", "on it", "there"],
+   "r": "In the land.",
+   "t": ["therein", "therein", null, "therein", "therein", "in it", null]
+  },
+  "21": {
+   "s": ["that", "but"],
+   "r": "With the next word, forms 'except'.",
+   "n": "This particle and the next together mean 'except, but only'; they are rendered as one in our English.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "22": {
+   "s": ["except", "but", "only"],
+   "r": "Gives the one way atonement can be made.",
+   "n": "STEPBible's lexicon gives this pair the sense 'except if, but if'.",
+   "t": ["but", "but", "but", "but", "but", "except", "except"]
+  },
+  "23": {
+   "s": ["by the blood of", "through the blood of"],
+   "r": "The killer's own blood, the one means of atonement.",
+   "t": ["by the blood of", "by the blood of", "by his blood", "by the blood of", "by the blood of", "by the blood of", "by the blood of"]
+  },
+  "24": {
+   "s": ["the one who shed it", "him who shed it", "the killer"],
+   "r": "The one who killed.",
+   "n": "A participle with 'it' attached: literally 'the one shedding it', the blood. The Douay-Rheims expands it to the shedding of another's blood.",
+   "t": ["him that shed it", "him that shed it", "that hath shed the blood of another", "him that shed it", "him that shed it", "him who sheddeth it", "the one who shed it"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "9": "κατοικεῖτε (you dwell): the Greek supplies the verb the Hebrew leaves unstated."
+  },
+  "01": {"i": [0, 1, 2], "m": 1},
+  "02": {"i": [3], "m": 3, "n": "φονοκτονέω, likely 'defile with murder' from its parts: the Greek names the pollution as bloodshed, where the Hebrew has the general word 'pollute'."},
+  "04": {"i": [4, 5], "m": 5},
+  "05": {"i": [7], "m": 7},
+  "06": {"i": [8], "m": 8},
+  "07": {"i": [6], "m": 6},
+  "08": {"i": [11], "m": 11},
+  "09": {"i": [10, 12], "m": 12},
+  "10": {"i": [13], "m": 13, "n": "τοῦτο, 'this', for the Hebrew 'it'."},
+  "11": {"i": [14], "m": 14},
+  "13": {"i": [15, 16], "m": 16},
+  "14": {"i": [17, 20, 21], "m": 21, "n": "The Greek makes the land the subject: 'and the land will not be atoned'."},
+  "15": {"i": [18], "m": 18},
+  "16": {"i": [19], "m": 19, "n": "ἐξιλάσκομαι, 'make atonement, propitiate', here passive."},
+  "17": {"i": [22, 23, 24], "m": 24},
+  "18": {"i": [25], "m": 25},
+  "19": {"i": [26], "m": 26},
+  "20": {"i": [27, 28], "m": 27},
+  "22": {"i": [29], "m": 29},
+  "23": {"i": [30, 31, 32], "m": 32},
+  "24": {"i": [33, 34], "m": 34}
+ }
+}

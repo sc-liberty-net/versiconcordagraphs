@@ -1,0 +1,142 @@
+{
+ "id": "v8",
+ "en": [
+  {"t": "And they said", "w": ["01"]}, ", “",
+  {"t": "Come", "w": ["02"]}, ", ",
+  {"t": "let us build", "w": ["03"]}, " ",
+  {"t": "for ourselves", "w": ["04"]}, " ",
+  {"t": "a city", "w": ["05"]}, " ",
+  {"t": "and a tower", "w": ["06"]}, ", ",
+  {"t": "and its top", "w": ["07"]}, " ",
+  {"t": "in the heavens", "w": ["08"]}, ", ",
+  {"t": "and let us make", "w": ["09"]}, " ",
+  {"t": "for ourselves", "w": ["10"]}, " ",
+  {"t": "a name", "w": ["11"]}, ", ",
+  {"t": "lest", "w": ["12"]}, " ",
+  {"t": "we be scattered", "w": ["13"]}, " ",
+  {"t": "over", "w": ["14"]}, " ",
+  {"t": "the face of", "w": ["15"]}, " ",
+  {"t": "all", "w": ["16"]}, " ",
+  {"t": "the earth", "w": ["17"]}, ".”"
+ ],
+ "words": {
+  "01": {
+   "s": ["and they said", "and they spoke"],
+   "r": "The people of the plain speak among themselves.",
+   "n": "The 'and' is the prefix Hebrew uses to carry a story forward.",
+   "t": ["And they said", "Also they said", "And they said", "And they said", "And they said", "And they say", "they said"]
+  },
+  "02": {
+   "s": ["come", "come now", "come on", "give"],
+   "r": "A call to start the work together.",
+   "n": "Literally 'give!', with an ending that adds emphasis. BDB gives the sense 'come now (originally grant, permit)' before a 'let us'; the YLT's 'Give help' keeps the verb.",
+   "t": ["Go to", "Goe to", "Come", "Come", "Come", "Give help", "Come"]
+  },
+  "03": {
+   "s": ["let us build", "let us erect"],
+   "r": "Their plan: to build.",
+   "n": "Gesenius gives 'to build, to erect', as a house, a temple, a city.",
+   "t": ["let us build", "let vs builde", "let us make", "let us build", "let us build", "let us build", "let us build"]
+  },
+  "04": {
+   "s": ["for ourselves", "for us"],
+   "r": "The building is for their own sake.",
+   "t": ["us", "vs", null, "us", "us", "for ourselves", "for ourselves"]
+  },
+  "05": {
+   "s": ["a city", "a town"],
+   "r": "A settled, guarded place to live together.",
+   "n": "BDB lists the word for a fortified place of any size.",
+   "t": ["a city", "a citie", "a city", "a city", "a city", "a city", "a city"]
+  },
+  "06": {
+   "s": ["and a tower", "and a stronghold"],
+   "r": "A tall tower within the city.",
+   "n": "Gesenius says the tower is so called from its height and cites this verse; he records the word used especially of the towers of fortified cities and castles.",
+   "t": ["and a tower", "and a towre", "and a tower", "and a tower", "and a tower", "and tower", "with a tower"]
+  },
+  "07": {
+   "s": ["and its top", "and its head", "with its top"],
+   "r": "The highest point of the tower.",
+   "n": "The word is 'head'; the YLT keeps 'its head'. Hebrew has no verb in this clause: 'and its top in the heavens'.",
+   "t": ["whose top", "whose top", "the top whereof", "with its top", "whose top", "and its head", null]
+  },
+  "08": {
+   "s": ["in the heavens", "in the sky", "to the heavens"],
+   "r": "The tower is to reach into the sky.",
+   "n": "The KJV, Geneva, Douay-Rheims and ASV supply 'may reach'; the Hebrew says only 'in the heavens'. A reasonable reading is that the phrase is the builders' boast of great height.",
+   "t": ["may reach unto heaven", "may reache vnto the heauen", "may reach to heaven", "in heaven", "may reach unto heaven", "in the heavens", "that reaches to the heavens"]
+  },
+  "09": {
+   "s": ["and let us make", "and we will make", "that we may make"],
+   "r": "Their second aim: to make a name.",
+   "t": ["and let us make", "that we may get", "and let us make", "and let us make", "and let us make", "and make", "that we may make"]
+  },
+  "10": {
+   "s": ["for ourselves", "for us"],
+   "r": "The name is to be their own.",
+   "t": ["us", "vs", "our", "us", "us", "for ourselves", "for ourselves"]
+  },
+  "11": {
+   "s": ["a name", "renown", "fame"],
+   "r": "Lasting renown.",
+   "n": "STEPBible's lexicon lists 'reputation, fame, glory' and 'memorial, monument' among the senses. The Douay-Rheims renders it 'our name famous'.",
+   "t": ["a name", "a name", "name famous", "a name", "a name", "a name", "a name"]
+  },
+  "12": {
+   "s": ["lest", "so that not", "for fear that"],
+   "r": "What they fear and hope to prevent.",
+   "n": "Gesenius cites this verse for the word used where an action is taken to prevent something feared.",
+   "t": ["lest", "lest", "before", "lest", "lest", "lest", "and not"]
+  },
+  "13": {
+   "s": ["we be scattered", "we be dispersed"],
+   "r": "Their fear of being spread apart.",
+   "n": "Gesenius gives 'to disperse' and lists this verse for the scattering of a people.",
+   "t": ["we be scattered abroad", "we be scattered", "we be scattered abroad", "we be scattered abroad", "we be scattered abroad", "we be scattered", "be scattered"]
+  },
+  "14": {
+   "s": ["over", "upon", "across"],
+   "r": "Across the whole surface.",
+   "t": ["upon", "vpon", "into", "upon", "upon", "over", "over"]
+  },
+  "15": {
+   "s": ["the face of", "the surface of"],
+   "r": "The surface of the ground.",
+   "t": ["the face of", null, null, "the face of", "the face of", "the face of", "the face of"]
+  },
+  "16": {
+   "s": ["all", "the whole"],
+   "r": "The whole earth.",
+   "t": ["the whole", "the whole", "all", "the whole", "the whole", "all", "all"]
+  },
+  "17": {
+   "s": ["the earth", "the land"],
+   "r": "The whole inhabited world.",
+   "t": ["earth", "earth", "lands", "earth", "earth", "the earth", "the earth"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "3": "μὲν: printed so in the brief, which shows no verb for 'let us build'; likely the broken end of that verb. Left unpaired.",
+   "11": "ἔσται (will be): the Greek supplies the verb the Hebrew leaves unstated.",
+   "25": "L: a stray mark in the brief's text, not a word."
+  },
+  "01": {"i": [0, 1], "m": 1, "lemma": "εἶπον", "strong": "G2036", "n": "εἶπαν, aorist of εἶπον, 'say'; the brief gives no dictionary form."},
+  "02": {"i": [2], "m": 2, "n": "δεῦτε, 'come!'."},
+  "04": {"i": [4], "m": 4},
+  "05": {"i": [5], "m": 5},
+  "06": {"i": [6, 7], "m": 7},
+  "07": {"i": [8, 9, 10], "m": 10},
+  "08": {"i": [12, 13, 14], "m": 14, "n": "ἕως τοῦ οὐρανοῦ, 'as far as heaven', where the Hebrew has 'in the heavens'."},
+  "09": {"i": [15, 16], "m": 16},
+  "10": {"i": [17], "m": 17},
+  "11": {"i": [18], "m": 18},
+  "12": {"i": [19, 20], "m": 19, "n": "πρὸ τοῦ, 'before': the Douay-Rheims follows this sense."},
+  "13": {"i": [21], "m": 21},
+  "14": {"i": [22], "m": 22},
+  "15": {"i": [23], "m": 23},
+  "16": {"i": [24], "m": 24},
+  "17": {"i": [26, 27], "m": 27}
+ }
+}

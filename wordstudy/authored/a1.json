@@ -1,0 +1,115 @@
+{
+ "id": "a1",
+ "en": [
+  "And ",
+  {"t": "Gideon", "w": ["03"]}, " ",
+  {"t": "said", "w": ["01"]}, " ",
+  {"t": "to them", "w": ["02"]}, ", “",
+  {"t": "I", "w": ["06"]}, " ",
+  {"t": "will not", "w": ["04"]}, " ",
+  {"t": "rule", "w": ["05"]}, " ",
+  {"t": "over you", "w": ["07"]}, ", ",
+  {"t": "nor", "w": ["08"]}, " ",
+  {"t": "will my son rule", "w": ["09", "10"]}, " ",
+  {"t": "over you", "w": ["11"]}, "; ",
+  {"t": "the LORD", "w": ["12"]}, " ",
+  {"t": "will rule", "w": ["13"]}, " ",
+  {"t": "over you", "w": ["14"]}, ".”"
+ ],
+ "words": {
+  "01": {
+   "s": ["said", "answered", "replied"],
+   "r": "Gideon answers the men of Israel who have offered him the throne.",
+   "n": "The 'And' at the start of our English is the prefix on this verb, the form Hebrew uses to carry a story forward. English puts the subject first, so the verb follows 'Gideon'.",
+   "t": ["said", "sayde", "said", "said", "said", "saith", "replied"]
+  },
+  "02": {
+   "s": ["to them", "unto them"],
+   "r": "The men of Israel who asked him to rule.",
+   "t": ["unto them", "vnto them", "to them", "unto them", "unto them", "unto them", null]
+  },
+  "03": {
+   "s": ["Gideon"],
+   "r": "The judge who had delivered Israel from Midian.",
+   "n": "Gesenius suggests, with a 'perhaps', that the name means 'cutter down', that is, a brave soldier. The Douay-Rheims has only 'he'.",
+   "t": ["Gideon", "Gideon", null, "Gideon", "Gideon", "Gideon", "Gideon"]
+  },
+  "04": {
+   "s": ["not", "never"],
+   "r": "A flat refusal of the office.",
+   "n": "Gesenius says this negative, like the Greek οὐ, expresses an absolute negation. The 'will' of our English belongs to the verb that follows.",
+   "t": ["not", "not", "not", "not", "not", "not", "not"]
+  },
+  "05": {
+   "s": ["rule", "have dominion", "govern"],
+   "r": "To hold dominion over Israel as its ruler.",
+   "n": "This is מָשַׁל, 'rule', not מָלַךְ, 'reign, be king'. BDB lists this verb, with 'over', for a human ruler and also for God, both of which this verse has. Geneva says 'reigne' throughout.",
+   "t": ["will ... rule", "will ... reigne", "will ... rule", "will ... rule", "will ... rule", "do ... rule", "will ... rule"]
+  },
+  "06": {
+   "s": ["I", "I myself"],
+   "r": "Gideon himself, named for emphasis.",
+   "n": "The verb already says 'I'; the pronoun is added and stands after it, which STEPBible's lexicon says is usually for emphasis.",
+   "t": ["I", "I", "I", "I", "I", "I", "I"]
+  },
+  "07": {
+   "s": ["over you", "you"],
+   "r": "The Israelites who offered him the rule.",
+   "n": "The preposition 'in, over' is the one BDB lists with this verb for the thing ruled.",
+   "t": ["over you", "ouer you", "over you", "over you", "over you", "over you", "over you"]
+  },
+  "08": {
+   "s": ["nor", "and not", "neither"],
+   "r": "Extends the refusal to his son.",
+   "t": ["neither", "neither", "neither", "neither", "neither", "nor", "nor"]
+  },
+  "09": {
+   "s": ["rule", "have dominion"],
+   "r": "No son of Gideon will hold the rule either.",
+   "n": "The same verb as before, now in the third person. A reasonable reading is that Gideon refuses not only his own rule but a ruling house.",
+   "t": ["shall ... rule", "shall ... reigne", "shall ... rule", "shall ... rule", "shall ... rule", "doth ... rule", "will"]
+  },
+  "10": {
+   "s": ["my son", "my child"],
+   "r": "Gideon's son, the heir a dynasty would need.",
+   "t": ["my son", "my childe", "my son", "my son", "my son", "my son", "my son"]
+  },
+  "11": {
+   "s": ["over you"],
+   "r": "Israel, as before.",
+   "t": ["over you", "ouer you", "over you", "over you", "over you", "over you", null]
+  },
+  "12": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "Israel's God, named as the one who rules them.",
+   "n": "Geneva and the Douay-Rheims add 'but' before the name; the Hebrew sets the two clauses side by side without a joining word.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "The LORD"]
+  },
+  "13": {
+   "s": ["will rule", "rules", "shall rule"],
+   "r": "God's rule is the one Israel already has and is to keep.",
+   "n": "The same verb a third time, so that God's rule stands in the place of Gideon's. The form is imperfect: future, as most translations take it, or ongoing, as YLT's 'doth rule'.",
+   "t": ["shall rule", "shall reigne", "shall rule", "shall rule", "shall rule", "doth rule", "shall rule"]
+  },
+  "14": {
+   "s": ["over you"],
+   "r": "Israel, now under God's rule.",
+   "t": ["over you", "ouer you", "over you", "over you", "over you", "over you", "over you"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 1},
+  "02": {"i": [2, 3], "m": 2},
+  "03": {"i": [4], "m": 4},
+  "04": {"i": [5], "m": 5},
+  "05": {"i": [6], "m": 6, "n": "ἄρχω, 'rule', the verb behind ἄρχων, 'ruler'."},
+  "06": {"i": [7], "m": 7},
+  "08": {"i": [8, 9], "m": 9},
+  "09": {"i": [10], "m": 10},
+  "10": {"i": [11, 12, 13], "m": 12},
+  "11": {"i": [14, 15], "m": 15, "n": "The Greek has 'among you' only here; it leaves the first 'over you' untranslated."},
+  "12": {"i": [16], "m": 16, "n": "The Greek translators wrote κύριος, 'Lord', for the divine name."},
+  "13": {"i": [17], "m": 17},
+  "14": {"i": [18], "m": 18}
+ }
+}

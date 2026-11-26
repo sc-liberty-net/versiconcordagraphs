@@ -1,0 +1,69 @@
+{
+ "id": "p12",
+ "en": [
+  {"t": "Better is", "w": ["01"]}, " ",
+  {"t": "wisdom", "w": ["02"]}, " ",
+  {"t": "than weapons of", "w": ["03"]}, " ",
+  {"t": "war", "w": ["04"]}, ", ",
+  {"t": "and one sinner", "w": ["05", "06"]}, " ",
+  {"t": "destroys", "w": ["07"]}, " ",
+  {"t": "much", "w": ["09"]}, " ",
+  {"t": "good", "w": ["08"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["better is", "better", "worth more is"],
+   "r": "Wisdom is worth more than arms.",
+   "n": "The word is 'good', feminine to agree with 'wisdom'; with 'than' (the prefix on 'weapons') it means 'better', as BDB notes. It stands first in the Hebrew, as Geneva and YLT keep it.",
+   "t": ["is better", "Better is", "Better is", "is better", "is better", "Better is", "is better"]
+  },
+  "02": {
+   "s": ["wisdom", "skill", "prudence"],
+   "r": "Practical wisdom, set against force of arms.",
+   "n": "Gesenius gives 'skill' of a craftsman as the first sense, then 'wisdom'; the brief lexicon even lists 'skill (in war)', which sharpens the contrast with weapons.",
+   "t": ["Wisdom", "wisedome", "wisdom", "Wisdom", "Wisdom", "wisdom", "Wisdom"]
+  },
+  "03": {
+   "s": ["than weapons of", "than implements of", "than the gear of"],
+   "r": "The arms and equipment of fighting.",
+   "n": "Gesenius calls the word one of very general import, whatever is made or prepared: a vessel, a tool. BDB lists 'implement of hunting and (especially) war, = weapon', the sense here.",
+   "t": ["than weapons of", "then weapons of", "than weapons of", "than weapons of", "than weapons of", "than weapons of", "than weapons of"]
+  },
+  "04": {
+   "s": ["war", "battle", "conflict", "combat"],
+   "r": "Fighting, for which the weapons are made.",
+   "n": "Not the usual word for war but a rarer one, which Gesenius says is found almost only in poetry and gives as 'battle, war'. Our English keeps 'war', as for this word elsewhere in the corpus; YLT marks the difference with 'conflict'.",
+   "t": ["war", "warre", "war", "war", "war", "conflict", "war"]
+  },
+  "05": {
+   "s": ["and a sinner", "and one who sins", "and one who errs", "and an offender"],
+   "r": "A wrongdoer, set against the wise man.",
+   "n": "A participle, 'one who sins'. Gesenius gives the first sense as 'to miss, to err from the mark', of an archer; beside 'weapons of war' that picture is a reasonable one to hear here. The Douay-Rheims reads the clause differently, 'he that shall offend in one'.",
+   "t": ["but ... sinner", "but ... sinner", "and he that shall offend", "but ... sinner", "but ... sinner", "And ... sinner", "but ... sinner"]
+  },
+  "06": {
+   "s": ["one", "a single"],
+   "r": "A single wrongdoer is enough to undo much.",
+   "n": "In the Hebrew 'one' follows 'sinner', and our English joins the two in 'one sinner'.",
+   "t": ["one", "one", "in one", "one", "one", "one", "one"]
+  },
+  "07": {
+   "s": ["destroys", "ruins", "wastes", "undoes"],
+   "r": "The one sinner brings good to ruin.",
+   "n": "Gesenius gives the root sense 'to be lost, to wander'; this is the intensive stem, which the brief lexicon gives as 'to destroy'. The form is imperfect, used of what generally happens, so English 'destroys'.",
+   "t": ["destroyeth", "destroyeth", "shall lose", "destroyeth", "destroyeth", "destroyeth", "destroys"]
+  },
+  "08": {
+   "s": ["good", "good things", "welfare", "benefit"],
+   "r": "The good that wisdom builds up.",
+   "n": "A noun, 'good, welfare', from the same root as 'better' at the start of the verse: the verse opens and closes on the same word. BDB gives 'welfare, benefit, good things'.",
+   "t": ["good", "good", "good things", "good", "good", "good", "good"]
+  },
+  "09": {
+   "s": ["much", "a great deal of", "many"],
+   "r": "How much good one sinner can destroy.",
+   "n": "A form of the verb 'to be much, many', used as an adverb, 'much'. It comes last in the Hebrew.",
+   "t": ["much", "much", "many", "much", "much", "much", "much"]
+  }
+ }
+}

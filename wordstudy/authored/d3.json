@@ -1,0 +1,148 @@
+{
+ "id": "d3",
+ "en": [
+  "And ",
+  {"t": "Pharaoh", "w": ["02"]}, " ",
+  {"t": "said", "w": ["01"]}, ", “",
+  {"t": "Who", "w": ["03"]}, " ",
+  {"t": "is", "sup": "Supplied in English. The Hebrew has no verb here."}, " ",
+  {"t": "the LORD", "w": ["04"]}, ", ",
+  {"t": "that", "w": ["05"]}, " ",
+  {"t": "I should listen", "w": ["06"]}, " ",
+  {"t": "to his voice", "w": ["07"]}, ", ",
+  {"t": "to send away", "w": ["08"]}, " ",
+  {"t": "Israel", "w": ["10", "09"]}, "? ",
+  {"t": "I do not know", "w": ["12", "11"]}, " ",
+  {"t": "the LORD", "w": ["14", "13"]}, ", ",
+  {"t": "and moreover", "w": ["15"]}, " ",
+  {"t": "Israel", "w": ["17", "16"]}, " ",
+  {"t": "I will not send away", "w": ["19", "18"]}, ".”"
+ ],
+ "words": {
+  "01": {
+   "s": ["said", "answered", "replied"],
+   "r": "Pharaoh answers Moses and Aaron's demand.",
+   "n": "The 'And' at the start of our English is the prefix on this verb, which comes first in the Hebrew. The Douay-Rheims and BSB make it an answer: 'answered', 'replied'.",
+   "t": ["And ... said", "And ... saide", "But he answered", "And ... said", "And ... said", "and ... saith", "But ... replied"]
+  },
+  "02": {
+   "s": ["Pharaoh"],
+   "r": "The king of Egypt, who claims the Israelites as his labourers.",
+   "n": "Gesenius calls it a common title of the ancient kings of Egypt.",
+   "t": ["Pharaoh", "Pharaoh", null, "Pharaoh", "Pharaoh", "Pharaoh", "Pharaoh"]
+  },
+  "03": {
+   "s": ["who", "who then"],
+   "r": "A scornful question: Pharaoh does not recognise the LORD's claim on him.",
+   "t": ["Who is", "Who is", "Who is", "Who is", "Who is", "Who is", "Who is"]
+  },
+  "04": {
+   "s": ["the LORD", "Yahweh", "Jehovah"],
+   "r": "The personal name of Israel's God, which Pharaoh says means nothing to him.",
+   "n": "Pharaoh uses the name itself, as a name he does not know. The Septuagint here has no word for it: 'Who is he whose voice I shall obey'.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "05": {
+   "s": ["that", "so that"],
+   "r": "Introduces what Pharaoh refuses: obedience.",
+   "t": ["that", "that", "that", "that", "that", "that", "that"]
+  },
+  "06": {
+   "s": ["I should listen", "I should obey", "I should heed", "I should hear"],
+   "r": "Pharaoh denies any duty to obey this God.",
+   "n": "The verb means to hear, and with 'to the voice of' it means to heed or obey; STEPBible's tag here is the 'obey' sense, as the KJV and BSB render it.",
+   "t": ["I should obey", "I should heare", "I should hear", "I should hearken", "I should hearken", "I hearken", "I should obey"]
+  },
+  "07": {
+   "s": ["to his voice", "to his word", "to what he says"],
+   "r": "The LORD's command, spoken through Moses.",
+   "t": ["his voice", "his voyce", "his voice", "unto His voice", "unto his voice", "to His voice", "His voice"]
+  },
+  "08": {
+   "s": ["to send away", "to let go", "to release"],
+   "r": "Letting Israel leave Egypt, which is what the LORD demands.",
+   "n": "The verb 'send' in its intensive form, 'send away, let go, set free'. YLT keeps 'send away'; most translations say 'let go'.",
+   "t": ["to let ... go", "and let ... go", "and let ... go", "to let ... go", "to let ... go", "to send ... away", "and let ... go"]
+  },
+  "09": {
+   "s": ["(object marker)"],
+   "r": "Marks Israel as the one sent away; not translated in English.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "10": {
+   "s": ["Israel", "the Israelites"],
+   "r": "The people of Israel, held as labourers in Egypt.",
+   "n": "BDB lists the name both for Jacob and for the Hebrew nation; here it is the nation.",
+   "t": ["Israel", "Israel", "Israel", "Israel", "Israel", "Israel", "Israel"]
+  },
+  "11": {
+   "s": ["not"],
+   "r": "Pharaoh's flat denial.",
+   "t": ["not", "not", "not", "not", "not", "not", "not"]
+  },
+  "12": {
+   "s": ["I know", "I acknowledge", "I recognise"],
+   "r": "Pharaoh says he does not know, and so does not acknowledge, the LORD.",
+   "n": "The form is a perfect, 'I have known', as YLT keeps it. The brief's lexicon lists 'recognise, admit, acknowledge' among the senses; a reasonable reading is that Pharaoh denies the LORD's authority, not only his acquaintance.",
+   "t": ["I know", "I knowe", "I know", "I know", "I know", "I have ... known", "I do ... know"]
+  },
+  "13": {
+   "s": ["(object marker)"],
+   "r": "Marks the LORD as the one Pharaoh does not know; not translated in English.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "14": {
+   "s": ["the LORD", "Yahweh", "Jehovah"],
+   "r": "The divine name again, repeated in Pharaoh's refusal.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "15": {
+   "s": ["and moreover", "and also", "and besides", "neither"],
+   "r": "Adds the second refusal to the first.",
+   "n": "Gesenius explains the word as properly 'addition', so 'also'. With a negative following, the KJV and Geneva render it 'neither'.",
+   "t": ["neither", "neither", "neither", "and moreover", "and moreover", "also", "and"]
+  },
+  "16": {
+   "s": ["(object marker)"],
+   "r": "Marks Israel as the one Pharaoh will not send away; not translated in English.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "17": {
+   "s": ["Israel", "the Israelites"],
+   "r": "The people of Israel, put first for emphasis.",
+   "n": "In the Hebrew Israel comes before the verb, as YLT keeps it: 'and Israel also I do not send away'.",
+   "t": ["Israel", "Israel", "Israel", "Israel", "Israel", "Israel", "Israel"]
+  },
+  "18": {
+   "s": ["not"],
+   "r": "Pharaoh's second denial.",
+   "t": [null, null, null, "not", "not", "not", "not"]
+  },
+  "19": {
+   "s": ["I will send away", "I will let go", "I will release"],
+   "r": "Pharaoh's refusal to let Israel leave.",
+   "n": "The same verb as 'to send away' earlier, so Pharaoh's answer echoes the demand word for word.",
+   "t": ["will I let ... go", "will I let ... goe", "will I let ... go", "I will ... let ... go", "I will ... let ... go", "I do ... send away", "I will ... let ... go"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "4": "ἐστιν (is): the Greek supplies the verb, where the Hebrew has none."
+  },
+  "01": {"i": [0, 1], "m": 1, "lemma": "εἶπον", "strong": "G2036", "n": "εἶπεν, 'he said'; the brief gives no dictionary form."},
+  "02": {"i": [2], "m": 2},
+  "03": {"i": [3], "m": 3},
+  "05": {"i": [5], "m": 5, "n": "οὗ, 'whose': the Greek reads 'Who is he whose voice I shall obey', with no word for the divine name."},
+  "06": {"i": [6], "m": 6, "n": "εἰσακούω, 'listen to, obey'."},
+  "07": {"i": [7, 8, 9], "m": 8},
+  "08": {"i": [10, 11], "m": 11, "n": "ἐξαποστέλλω, 'send away', the same verb as at the end of the verse, as in the Hebrew. The brief prints ὥτε, marked loose, for ὥστε, 'so as to'."},
+  "10": {"i": [12, 13, 14], "m": 14, "n": "The Greek has 'the sons of Israel' here."},
+  "11": {"i": [15], "m": 15},
+  "12": {"i": [16], "m": 16},
+  "14": {"i": [17, 18], "m": 18, "n": "The Greek translators wrote κύριος, 'Lord', for the divine name."},
+  "15": {"i": [19], "m": 19},
+  "17": {"i": [20, 21], "m": 21},
+  "18": {"i": [22], "m": 22},
+  "19": {"i": [23], "m": 23}
+ }
+}

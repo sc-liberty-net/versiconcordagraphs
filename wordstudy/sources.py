@@ -79,6 +79,8 @@ LXX_VERSE = {
     # 50:37's horses and chariots stand at the end of Swete's 27:36.
     ("Jeremiah", 27, 6): (34, 5),    # ἔδωκα τὴν γῆν τῷ Ναβουχοδονοσὸρ
     ("Jeremiah", 50, 37): (27, 37),  # μάχαιραν ... ἐπὶ τὸν σύμμικτον
+    ("1 Samuel", 24, 6): (24, 7),    # Swete follows the Hebrew numbering here (x17)
+    ("Proverbs", 19, 21): (19, 18),  # πολλοὶ λογισμοὶ ἐν καρδίᾳ ἀνδρός (found with lxx_find.py)
 }
 
 

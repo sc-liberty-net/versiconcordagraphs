@@ -1,0 +1,77 @@
+{
+ "id": "r12",
+ "en": [
+  {"t": "Blessed be", "w": ["02"]}, " ",
+  {"t": "the LORD", "w": ["03"]}, ", ",
+  {"t": "my rock", "w": ["04"]}, ", ",
+  {"t": "who trains", "w": ["05"]}, " ",
+  {"t": "my hands", "w": ["06"]}, " ",
+  {"t": "for war", "w": ["07"]}, ", ",
+  {"t": "my fingers", "w": ["08"]}, " ",
+  {"t": "for battle", "w": ["09"]}, "."
+ ],
+ "words": {
+  "02": {
+   "s": ["blessed be", "blessed is", "praised be"],
+   "r": "David praises God.",
+   "n": "A passive participle, 'blessed', with no verb: it can be a wish ('blessed be') or a statement ('blessed is', as YLT). BDB lists men blessing God, 'adore with bended knees', among its uses; Gesenius gives the first sense as to kneel.",
+   "t": ["Blessed be", "Blessed be", "Blessed be", "Blessed be", "Blessed be", "Blessed is", "Blessed be"]
+  },
+  "03": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God, the one praised.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "04": {
+   "s": ["my rock", "my strength", "my refuge"],
+   "r": "God as David's firm protection.",
+   "n": "Gesenius records the word used figuratively of God, 'the refuge and protection of Israel'. The KJV and Geneva render the figure as 'my strength'; the Douay-Rheims has 'my God', as the Septuagint does.",
+   "t": ["my strength", "my strength", "my God", "my Rock", "my rock", "my rock", "my Rock"]
+  },
+  "05": {
+   "s": ["who trains", "who teaches", "who disciplines"],
+   "r": "God is the one who makes David skilled in fighting.",
+   "n": "Gesenius gives the root sense as to chastise, and so to discipline or train, and cites 'trained for war' of recruits. The form is a participle with the article, 'the one training', which marks it as ongoing.",
+   "t": ["which teacheth", "which teacheth", "who teacheth", "who traineth", "Who teacheth", "who is teaching", "who trains"]
+  },
+  "06": {
+   "s": ["my hands"],
+   "r": "David's hands, which wield the weapons.",
+   "n": "The form is dual, the pair of hands.",
+   "t": ["my hands", "mine hands", "my hands", "my hands", "my hands", "My hands", "my hands"]
+  },
+  "07": {
+   "s": ["for war", "for battle", "to fight"],
+   "r": "Combat, the skill God teaches.",
+   "n": "A different word from the 'battle' that ends the verse. Gesenius notes it is found, with one exception, only in poetry. Geneva and the Douay-Rheims render it 'to fight'.",
+   "t": ["to war", "to fight", "to fight", "for war", "to war", "for war", "for war"]
+  },
+  "08": {
+   "s": ["my fingers"],
+   "r": "David's fingers, the fine skill of the hand.",
+   "n": "Gesenius cites this verse for the plural 'fingers' used for the hand.",
+   "t": ["my fingers", "my fingers", "my fingers", "my fingers", "my fingers", "my fingers", "my fingers"]
+  },
+  "09": {
+   "s": ["for battle", "for war", "to fight"],
+   "r": "Warfare, the second half of the pair.",
+   "n": "The common word for battle and war, set beside the poetic word earlier. The translations divide the two words between 'war' and 'battle' differently.",
+   "t": ["to fight", "to battell", "to war", "for battle", "to fight", "for battle", "for battle"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "2": "ὁ (the): with θεός below; added by the Greek translators.",
+   "3": "θεός (God): the Greek has 'the Lord my God' where the Hebrew has 'the LORD my rock'; likely a softening of the figure.",
+   "7": "τὰς (the): article with χεῖράς; nothing separate in the Hebrew."
+  },
+  "02": {"i": [0], "m": 0, "n": "εὐλογητός, 'blessed', the adjective used of God."},
+  "03": {"i": [1], "m": 1, "n": "κύριος, 'Lord', for the divine name."},
+  "04": {"i": [4], "m": 4, "n": "Only the 'my' of 'my rock' survives in the Greek, attached to θεός, 'God'."},
+  "05": {"i": [5, 6], "m": 6, "n": "διδάσκω, 'teach'."},
+  "06": {"i": [8, 9], "m": 8},
+  "07": {"i": [10, 11], "m": 11, "n": "παράταξις, 'a line of battle, battle array'."},
+  "08": {"i": [12, 13, 14], "m": 13},
+  "09": {"i": [15, 16], "m": 16, "n": "πόλεμος, 'war'."}
+ }
+}

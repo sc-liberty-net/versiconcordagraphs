@@ -1,0 +1,232 @@
+{
+ "id": "c12",
+ "en": [
+  {"t": "When", "w": ["01"]}, " ",
+  {"t": "you lay siege to", "w": ["02", "03"]}, " ",
+  {"t": "a city", "w": ["04"]}, " ",
+  {"t": "many", "w": ["06"]}, " ",
+  {"t": "days", "w": ["05"]}, ", ",
+  {"t": "to fight", "w": ["07"]}, " ",
+  {"t": "against it", "w": ["08"]}, " ",
+  {"t": "to capture it", "w": ["09"]}, ", ",
+  {"t": "you will not destroy", "w": ["11", "10"]}, " ",
+  {"t": "its trees", "w": ["13", "12"]}, " ",
+  {"t": "by thrusting", "w": ["14"]}, " ",
+  {"t": "an axe", "w": ["16"]}, " ",
+  {"t": "against them", "w": ["15"]}, "; ",
+  {"t": "for", "w": ["17"]}, " ",
+  {"t": "from them", "w": ["18"]}, " ",
+  {"t": "you will eat", "w": ["19"]}, ", ",
+  {"t": "and them", "w": ["20"]}, " ",
+  {"t": "you will not cut down", "w": ["22", "21"]}, ". ",
+  {"t": "For", "w": ["23"]}, " ",
+  {"t": "is the tree of", "w": ["25"]}, " ",
+  {"t": "the field", "w": ["26"]}, " ",
+  {"t": "a man", "w": ["24"]}, ", ",
+  {"t": "to come", "w": ["27"]}, " ",
+  {"t": "into the siege", "w": ["29"]}, " ",
+  {"t": "from before you", "w": ["28"]}, "?"
+ ],
+ "words": {
+  "01": {
+   "s": ["when", "if"],
+   "r": "Sets the occasion: a siege that drags on.",
+   "t": ["When", "When", "When", "When", "When", "When", "When"]
+  },
+  "02": {
+   "s": ["you lay siege to", "you besiege", "you shut in"],
+   "r": "Israel's army surrounds and shuts in a city.",
+   "n": "Gesenius gives the root sense 'to straiten, to press upon', and 'to besiege' a city, noting it is followed by 'to' in this verse. The little word 'to' after it is counted in our English with this verb.",
+   "t": ["thou shalt besiege", "thou hast besieged", "thou hast besieged", "thou shalt besiege", "thou shalt besiege", "thou layest siege", "you lay siege"]
+  },
+  "03": {
+   "s": ["to", "against"],
+   "r": "Marks the city as the one besieged.",
+   "t": [null, null, null, null, null, "unto", "to"]
+  },
+  "04": {
+   "s": ["a city", "a town"],
+   "r": "Any enemy city under siege.",
+   "t": ["a city", "a citie", "a city", "a city", "a city", "a city", "a city"]
+  },
+  "05": {
+   "s": ["days", "a time"],
+   "r": "The length of the siege, counted in days.",
+   "n": "With 'many', literally 'many days', a long time. Most of the translations render the pair as 'a long time'.",
+   "t": ["a long time", "long time", "a long time", "a long time", "a long time", "days", "for an extended time"]
+  },
+  "06": {
+   "s": ["many", "numerous"],
+   "r": "The siege is a long one.",
+   "n": "In the Hebrew the adjective follows: 'days many'.",
+   "t": [null, null, null, null, null, "many", null]
+  },
+  "07": {
+   "s": ["to fight", "to make war", "fighting"],
+   "r": "The army is at war with the city.",
+   "n": "The brief lexicon gives this stem as 'to engage in battle, wage war'. The Douay-Rheims follows a different text here, 'compassed it with bulwarks'.",
+   "t": ["in making war", "and made warre", null, "in making war", "in making war", "to fight", "while fighting"]
+  },
+  "08": {
+   "s": ["against it", "upon it"],
+   "r": "The city is the target of the fighting.",
+   "t": ["against it", "against it", null, "against it", "against it", "against it", "against it"]
+  },
+  "09": {
+   "s": ["to capture it", "to take it", "to seize it"],
+   "r": "The aim of the siege is to take the city.",
+   "n": "Gesenius gives 'to take hold on', and so 'to take' men in war and towns, and cites this verse for taking a town.",
+   "t": ["to take it", "to take it", "to take it", "to take it", "to take it", "to capture it", "to capture it"]
+  },
+  "10": {
+   "s": ["not"],
+   "r": "Forbids the destruction absolutely.",
+   "n": "Gesenius notes this negative expresses an absolute negation, and is put with futures, as here.",
+   "t": ["not", "not", "not", "not", "not", "not", "not"]
+  },
+  "11": {
+   "s": ["destroy", "ruin", "lay waste"],
+   "r": "Israel must not lay waste the city's trees.",
+   "n": "Gesenius gives 'to destroy, to ruin', either by laying waste a country or field, or by killing. The Douay-Rheims here reads 'cut down'.",
+   "t": ["thou shalt ... destroy", "destroy", "thou shalt ... cut down", "thou shalt ... destroy", "thou shalt ... destroy", "thou dost ... destroy", "you must ... destroy"]
+  },
+  "12": {
+   "s": ["(object marker, no English equivalent)"],
+   "r": "Marks the trees as what is not to be destroyed.",
+   "n": "This small word marks a definite direct object and has no English equivalent; it is counted here with 'its trees'.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "13": {
+   "s": ["its trees", "its timber", "its orchards"],
+   "r": "The trees growing around the besieged city.",
+   "n": "Singular in form, 'its tree', used as a collective; Gesenius notes the word is often collective, 'trees'. The words referring back to it later in the verse are also singular, which our English renders 'them'.",
+   "t": ["the trees thereof", "the trees therof", "the trees", "the trees thereof", "the trees thereof", "its trees", "its trees"]
+  },
+  "14": {
+   "s": ["by thrusting", "by wielding", "by swinging", "by forcing"],
+   "r": "Swinging an axe into the trunks to fell them.",
+   "n": "The verb means to thrust or drive; Gesenius gives 'to thrust against (as an axe against a tree)' and cites this verse, and BDB glosses it here 'wield'.",
+   "t": ["by forcing", "by smiting", null, "by wielding", "by wielding", "to force", "by putting"]
+  },
+  "15": {
+   "s": ["against them", "upon them", "into them"],
+   "r": "Against the trees.",
+   "n": "Literally 'upon it', the singular collective 'tree'.",
+   "t": ["against them", "into them", null, "against them", "against them", "against them", "to them"]
+  },
+  "16": {
+   "s": ["an axe", "a hatchet"],
+   "r": "The woodcutter's tool turned on the orchards.",
+   "n": "Gesenius gives 'an axe', used for cutting wood and also stone, and cites this verse.",
+   "t": ["an axe", "an axe", "with axes", "an axe", "an axe", "an axe", "an axe"]
+  },
+  "17": {
+   "s": ["for", "because"],
+   "r": "Gives the reason: the trees feed you.",
+   "t": ["for", "for", null, "for", "for", "for", "because"]
+  },
+  "18": {
+   "s": ["from them", "of them", "of their fruit"],
+   "r": "The fruit the trees bear.",
+   "n": "Literally 'from it'. Placed before the verb for emphasis: 'from them you will eat'.",
+   "t": ["of them", "of them", null, "of them", "of them", "of them", "their fruit"]
+  },
+  "19": {
+   "s": ["you will eat", "you may eat", "you can eat"],
+   "r": "Israel may eat the fruit even during the siege.",
+   "n": "The form is imperfect, 'you will eat'; most translations take it as permission, 'thou mayest eat'.",
+   "t": ["thou mayest eat", "thou mayest eate", "that may be eaten of", "thou mayest eat", "thou mayest eat", "thou dost eat", "you can eat"]
+  },
+  "20": {
+   "s": ["and them", "but them"],
+   "r": "The trees themselves, as against their fruit.",
+   "n": "The object marker with 'and' and 'it' attached, placed first for emphasis: 'and it you will not cut down'.",
+   "t": ["and ... them", "therfore ... them", null, "but ... them", "and ... them", "and them", "them"]
+  },
+  "21": {
+   "s": ["not"],
+   "r": "Forbids felling the trees.",
+   "t": ["not", "not", null, "not", "not", "not", "not"]
+  },
+  "22": {
+   "s": ["cut down", "fell", "chop down"],
+   "r": "Felling the trees for siege use is forbidden.",
+   "n": "Gesenius gives 'to cut, to cut off', including 'to cut down' trees.",
+   "t": ["thou shalt ... cut ... down", "thou shalt ... cut ... downe", null, "thou shalt ... cut ... down", "thou shalt ... cut ... down", "thou dost ... cut down", "You must ... cut ... down"]
+  },
+  "23": {
+   "s": ["for"],
+   "r": "Introduces the reason, put as a question.",
+   "t": ["for", "for", "for", "for", "for", "for", null]
+  },
+  "24": {
+   "s": ["a man", "human", "a person"],
+   "r": "The question asks whether a tree is a human enemy.",
+   "n": "STEPBible reads the prefix on this word as the question marker: 'is the tree of the field a man?', as JPS, ASV and BSB take it. KJV, Geneva and YLT read the same letters as the article, 'the man', and so 'the tree of the field is man's (life)'. The question form is a reasonable reading that fits what follows.",
+   "t": ["man’s", "mans", "a man", "man", "man", "man's", "human"]
+  },
+  "25": {
+   "s": ["is the tree of", "the tree of", "are the trees of"],
+   "r": "The fruit tree standing in open country.",
+   "n": "The same word as 'its trees' earlier, here bound to 'the field'. The 'is' is supplied for the question; Hebrew needs no verb 'to be' here.",
+   "t": ["the tree", "the tree", "a tree", "the tree", "the tree", "the tree", "the trees"]
+  },
+  "26": {
+   "s": ["the field", "the open country"],
+   "r": "Open land outside the city walls.",
+   "n": "Gesenius gives 'a plain', and 'a field'; the brief lexicon adds 'open field, country'.",
+   "t": ["of the field", "of the field", null, "of the field", "of the field", "of the field", "of the field"]
+  },
+  "27": {
+   "s": ["to come", "to go", "to enter"],
+   "r": "To come under siege as an enemy does.",
+   "n": "STEPBible tags this use 'come under (siege)', and Gesenius records 'to come into the siege' as meaning 'to be besieged' (of a city). So the question likely means: is a tree an enemy, that it should be besieged by you?",
+   "t": ["to employ them", "to further", null, "that it should be besieged", "that it should be besieged", "to go in", "should besiege them"]
+  },
+  "28": {
+   "s": ["from before you", "by you", "before you"],
+   "r": "From Israel's presence, that is, by Israel's doing.",
+   "n": "Literally 'from your face'. YLT's 'at thy presence' keeps the picture.",
+   "t": [null, "thee", null, "of thee", "of thee", "at thy presence", "you"]
+  },
+  "29": {
+   "s": ["into the siege", "in the siege", "under siege"],
+   "r": "The state of being besieged.",
+   "n": "The same noun the brief lexicon gives as 'siege, siege-enclosure, siege works'.",
+   "t": ["in the siege", "in the siege", null, null, null, "in the siege", null]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "1": "δὲ (and, but): added by the Greek translators to link this law to what goes before.",
+   "5": "μίαν, 'one': printed so in the brief; nothing in the Hebrew answers to it."
+  },
+  "01": {"i": [0], "m": 0},
+  "02": {"i": [2], "m": 2, "n": "περικαθίζω, 'sit down around', the besiegers' encampment."},
+  "03": {"i": [3], "m": 3},
+  "04": {"i": [4], "m": 4},
+  "05": {"i": [6], "m": 6},
+  "06": {"i": [7], "m": 7, "n": "πλείους, 'more': 'more days'."},
+  "07": {"i": [8], "m": 8},
+  "08": {"i": [9], "m": 9},
+  "09": {"i": [10, 11, 12], "m": 11, "n": "εἰς κατάλημψιν αὐτῆς, 'for its seizure'."},
+  "10": {"i": [13], "m": 13},
+  "11": {"i": [14], "m": 14, "n": "ἐξολεθρεύω, 'destroy utterly', a stronger word than the Hebrew's."},
+  "13": {"i": [15, 16, 17], "m": 16},
+  "14": {"i": [18], "m": 18, "n": "ἐπιβάλλω, 'throw upon, lay on'."},
+  "15": {"i": [19, 20], "m": 19},
+  "16": {"i": [21], "m": 21, "n": "σίδηρος, 'iron', for the axe."},
+  "17": {"i": [22, 23], "m": 22, "n": "ἀλλ’ ἤ, 'but only': the Greek makes it an exception, where the Hebrew gives a reason."},
+  "18": {"i": [24, 25], "m": 24},
+  "19": {"i": [26], "m": 26},
+  "20": {"i": [27, 28], "m": 27},
+  "21": {"i": [29], "m": 29},
+  "22": {"i": [30], "m": 30},
+  "24": {"i": [31, 32], "m": 32, "n": "μὴ ἄνθρωπος, a question expecting 'no': the Greek reads it as a question, as JPS and ASV do."},
+  "25": {"i": [33, 34], "m": 34, "n": "ξύλον, 'wood, tree'."},
+  "26": {"i": [35, 36, 37, 38], "m": 38, "n": "τὸ ἐν τῷ ἀγρῷ, 'the one in the field'."},
+  "27": {"i": [39], "m": 39, "n": "εἰσέρχομαι, 'go in, enter'."},
+  "28": {"i": [40, 41, 42], "m": 41},
+  "29": {"i": [43, 44, 45], "m": 45, "n": "χάραξ, 'palisade, siege-works'."}
+ }
+}

@@ -1,0 +1,71 @@
+{
+ "id": "k9",
+ "en": [
+  {"t": "The LORD", "w": ["01"]}, " ",
+  {"t": "has annulled", "w": ["02"]}, " ",
+  {"t": "the counsel of", "w": ["03"]}, " ",
+  {"t": "nations", "w": ["04"]}, "; ",
+  {"t": "he has frustrated", "w": ["05"]}, " ",
+  {"t": "the plans of", "w": ["06"]}, " ",
+  {"t": "peoples", "w": ["07"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God, who overrules the nations.",
+   "t": ["The Lord", "The Lord", "The Lord", "HaShem", "Jehovah", "Jehovah", "The LORD"]
+  },
+  "02": {
+   "s": ["has annulled", "has made void", "has broken", "brings to nothing"],
+   "r": "God cancels what the nations have resolved.",
+   "n": "Gesenius gives the root sense TO BREAK and notes that this Hiphil form occurs twice, citing this verse; it is the same as the Hiphil of the more common verb פָּרַר, 'break'. The form is perfect; most translations render it as a present, of what God always does, while YLT keeps a past, 'made void'.",
+   "t": ["bringeth ... to nought", "breaketh", "bringeth to nought", "bringeth ... to nought", "bringeth ... to nought", "made void", "frustrates"]
+  },
+  "03": {
+   "s": ["the counsel of", "the plans of", "the purpose of", "the resolve of"],
+   "r": "What the nations have decided together to do.",
+   "n": "Gesenius distinguishes counsel given to someone from counsel a person forms, a plan; here it is the second.",
+   "t": ["the counsel of", "the counsell of", "the counsels of", "the counsel of", "the counsel of", "the counsel of", "the plans of"]
+  },
+  "04": {
+   "s": ["nations", "the nations", "the peoples"],
+   "r": "The peoples of the world outside Israel.",
+   "n": "The brief's lexicon records that the word is usually used of non-Hebrew peoples, which is why the KJV and Geneva say 'the heathen'.",
+   "t": ["the heathen", "the heathen", "nations", "the nations", "the nations", "nations", "the nations"]
+  },
+  "05": {
+   "s": ["he has frustrated", "he has thwarted", "he has restrained", "he has disallowed"],
+   "r": "God holds the peoples' plans back so that they come to nothing.",
+   "n": "BDB gives 'hinder, restrain, frustrate'; Gesenius explains the Hiphil as 'to deny', refusing. A different verb from 'annulled' in the first line, so our English uses a different word.",
+   "t": ["he maketh ... of none effect", "bringeth to nought", "he rejecteth", "He maketh ... to be of no effect", "He maketh ... to be of no effect", "He disallowed", "He thwarts"]
+  },
+  "06": {
+   "s": ["the plans of", "the devices of", "the thoughts of", "the schemes of"],
+   "r": "What the peoples intend and plot.",
+   "n": "Gesenius gives 'that which any one meditates, purposes, or plots', and notes it is often used of evil counsels. The translations divide between 'devices' and 'thoughts'.",
+   "t": ["the devices of", "the deuices of", "the devices of", "the thoughts of", "the thoughts of", "the thoughts of", "the devices of"]
+  },
+  "07": {
+   "s": ["peoples", "the peoples", "nations"],
+   "r": "The same nations, named with a second word in parallel.",
+   "n": "BDB notes this word sometimes stands parallel to the word for 'nations', as it does here.",
+   "t": ["the people", "the people", "people", "the peoples", "the peoples", "the peoples", "the peoples"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "5": "δὲ (and, but): added by the Greek translators.",
+   "8": "καὶ (and): begins a third line the Greek has and the Hebrew does not: 'and he sets aside the counsels of rulers'. The DRC also has it, 'casteth away the counsels of princes'.",
+   "9": "ἀθετεῖ (sets aside): part of the Greek's added third line.",
+   "10": "βουλὰς (counsels): part of the Greek's added third line.",
+   "11": "ἀρχόντων (of rulers): part of the Greek's added third line. ἄρχων is the word our register renders 'ruler'."
+  },
+  "01": {"i": [0], "m": 0, "n": "The Greek translators wrote κύριος, 'Lord', for the divine name."},
+  "02": {"i": [1], "m": 1, "n": "διασκεδάζω, 'scatter, break up': the plans are scattered like a crowd."},
+  "03": {"i": [2], "m": 2, "n": "βουλή, 'counsel, plan', plural here."},
+  "04": {"i": [3], "m": 3},
+  "05": {"i": [4], "m": 4, "n": "ἀθετέω, 'set aside, reject, nullify'."},
+  "06": {"i": [6], "m": 6, "n": "λογισμός, 'reasoning, calculation'."},
+  "07": {"i": [7], "m": 7}
+ }
+}

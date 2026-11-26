@@ -1,0 +1,64 @@
+{
+ "id": "v4",
+ "en": [
+  {"t": "If", "w": ["01"]}, " ",
+  {"t": "Cain", "w": ["04"]}, " ",
+  {"t": "will be avenged", "w": ["03"]}, " ",
+  {"t": "sevenfold", "w": ["02"]}, ", ",
+  {"t": "then Lamech", "w": ["05"]}, " ",
+  {"t": "seventy", "w": ["06"]}, " ",
+  {"t": "and seven", "w": ["07"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["if", "since", "for"],
+   "r": "Sets up the comparison between Cain and Lamech.",
+   "n": "The word is often 'for' or 'that'; STEPBible's lexicon also lists 'when, if'. Most of the translations read 'if'; YLT keeps 'for'.",
+   "t": ["If", "If", null, "If", "If", "For", "If"]
+  },
+  "02": {
+   "s": ["sevenfold", "seven times"],
+   "r": "Cain's measure of vengeance.",
+   "n": "A dual form of 'seven'; STEPBible's lexicon gives 'sevenfold, seven times as much'. In the Hebrew it comes first, before the verb.",
+   "t": ["sevenfold", "seuen folde", "Sevenfold", "sevenfold", "sevenfold", "sevenfold", "sevenfold"]
+  },
+  "03": {
+   "s": ["will be avenged", "is avenged", "shall be avenged"],
+   "r": "Vengeance taken on Cain's behalf.",
+   "n": "The verb our register renders 'avenge', in a passive form: Cain is the one avenged, not the avenger. Gesenius gives TO REVENGE, TO TAKE VENGEANCE.",
+   "t": ["shall be avenged", "shalbe auenged", "vengeance shall be taken", "shall be avenged", "shall be avenged", "is required", "is avenged"]
+  },
+  "04": {
+   "s": ["Cain"],
+   "r": "Lamech's forebear, the first killer.",
+   "t": ["Cain", "Kain", "for Cain", "Cain", "Cain", "for Cain", "Cain"]
+  },
+  "05": {
+   "s": ["then Lamech", "and Lamech", "truly Lamech"],
+   "r": "Lamech sets himself above Cain.",
+   "n": "Literally 'and Lamech'; after 'if', the 'and' marks the second half, 'then'. The verb is not repeated: 'Lamech will be avenged' is understood.",
+   "t": ["truly Lamech", "truely Lamech", "but for Lamech", "truly Lamech", "Truly Lamech", "And for Lamech", "then Lamech"]
+  },
+  "06": {
+   "s": ["seventy"],
+   "r": "Lamech's number, ten times Cain's and more.",
+   "n": "BDB lists this verse for 'seventy' plus 'seven' with the noun 'times' left unsaid.",
+   "t": ["seventy", "seuentie", "seventy", "seventy", "seventy", "seventy", "seventy"]
+  },
+  "07": {
+   "s": ["and seven", "and sevenfold"],
+   "r": "Seventy-seven: vengeance far beyond Cain's.",
+   "n": "Hebrew 'seventy and seven' is seventy-seven. Geneva and the Douay-Rheims read 'seventy times seven', a larger number; the Greek can be read that way.",
+   "t": ["and sevenfold", "times seuen folde", "times sevenfold", "and sevenfold", "and sevenfold", "and sevenfold", "sevenfold"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0},
+  "02": {"i": [1], "m": 1, "n": "ἑπτάκις, 'seven times'."},
+  "03": {"i": [2], "m": 2, "lemma": "ἐκδικέω", "strong": "G1556", "n": "ἐκδεδίκηται, 'vengeance has been taken', perfect passive of ἐκδικέω, the verb our register renders 'avenge'; the brief gives no dictionary form."},
+  "04": {"i": [3, 4], "m": 4, "n": "ἐκ Κάιν, 'from (or for) Cain'."},
+  "05": {"i": [5, 6, 7], "m": 7},
+  "06": {"i": [8], "m": 8, "n": "ἑβδομηκοντάκις, 'seventy times'."},
+  "07": {"i": [9], "m": 9, "n": "ἑπτά, 'seven'. With the word before it, 'seventy times seven', which can mean seventy-seven times or seventy times seven."}
+ }
+}

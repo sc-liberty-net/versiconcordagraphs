@@ -1,0 +1,136 @@
+{
+ "id": "o2",
+ "en": [
+  {"t": "If", "w": ["01"]}, " ",
+  {"t": "you see", "w": ["07"]}, " ",
+  {"t": "the oppression of", "w": ["02"]}, " ",
+  {"t": "the poor", "w": ["03"]}, " ",
+  {"t": "and the robbery of", "w": ["04"]}, " ",
+  {"t": "justice", "w": ["05"]}, " ",
+  {"t": "and righteousness", "w": ["06"]}, " ",
+  {"t": "in the province", "w": ["08"]}, ", ",
+  {"t": "do not", "w": ["09"]}, " ",
+  {"t": "be astonished", "w": ["10"]}, " ",
+  {"t": "at", "w": ["11"]}, " ",
+  {"t": "the matter", "w": ["12"]}, ", ",
+  {"t": "for", "w": ["13"]}, " ",
+  {"t": "a high one", "w": ["14"]}, " ",
+  {"t": "above", "w": ["15"]}, " ",
+  {"t": "a high one", "w": ["16"]}, " ",
+  {"t": "is watching", "w": ["17"]}, ", ",
+  {"t": "and high ones", "w": ["18"]}, " ",
+  {"t": "are", "sup": "Supplied in English. The Hebrew has no verb in this clause."}, " ",
+  {"t": "over them", "w": ["19"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["if", "when"],
+   "r": "Sets out a case the reader will likely meet.",
+   "t": ["If", "If", "If", "If", "If", "If", "If"]
+  },
+  "02": {
+   "s": ["the oppression of", "the extortion from", "the wronging of"],
+   "r": "The poor being crushed and cheated by those above them.",
+   "n": "Gesenius gives 'violence, injury', especially 'oppression of the poor, as shewn in defrauding, extortion, spoliation', and cites this verse. BDB adds 'national oppression'.",
+   "t": ["the oppression", "the oppression", "the oppressions", "the oppression", "the oppression", "oppression", "the oppression"]
+  },
+  "03": {
+   "s": ["the poor", "the needy", "a poor man"],
+   "r": "Those in want, who cannot defend themselves.",
+   "n": "A participle, 'one who is poor', singular in Hebrew but meaning the poor as a class. Gesenius gives 'poor, needy'.",
+   "t": ["of the poor", "of the poore", "of the poor", "of the poor", "of the poor", "of the poor", "of the poor"]
+  },
+  "04": {
+   "s": ["and the robbery of", "and the seizing of", "and the plundering of", "and the taking away of"],
+   "r": "Justice is not merely bent but taken away by force.",
+   "n": "Gesenius gives 'rapine, robbery'. The word is concrete: justice is spoken of as something stolen. The KJV's 'violent perverting' and the ASV's 'violent taking away' paraphrase it.",
+   "t": ["and violent perverting", "and the defrauding", "and violent judgments", "and the violent perverting", "and the violent taking away", "and violent taking away", "and the denial"]
+  },
+  "05": {
+   "s": ["justice", "judgment", "the right", "due process"],
+   "r": "Just decision in the courts, owed to the poor.",
+   "n": "BDB gives 'judgment', the act of deciding a case, and 'justice, right'. The older translations read 'judgment'.",
+   "t": ["of judgment", "of iudgement", "judgments", "of justice", "of justice", "of judgment", "of justice"]
+  },
+  "06": {
+   "s": ["and righteousness", "and right", "and what is just"],
+   "r": "What is right, taken from the poor along with justice.",
+   "n": "Gesenius gives 'rectitude, right, what is right and just'; STEPBible's lexicon lists 'righteousness (in government)' of judges, rulers and kings.",
+   "t": ["and justice", "and iustice", "and justice perverted", "and righteousness", "and righteousness", "and righteousness", "and righteousness"]
+  },
+  "07": {
+   "s": ["you see", "you observe", "you witness"],
+   "r": "The reader is expected to see this happen.",
+   "n": "In the Hebrew the verb comes after its objects, 'if oppression ... you see in the province', as YLT keeps it. Our English brings it forward.",
+   "t": ["thou seest", "thou seest", "thou shalt see", "thou seest", "thou seest", "thou seest", "you see"]
+  },
+  "08": {
+   "s": ["in the province", "in the district", "in the land"],
+   "r": "In a governed region, under officials.",
+   "n": "Gesenius explains the word as properly 'judgment, jurisdiction', and so 'a province' allotted to the jurisdiction of a prefect or viceroy. The word itself points to a place under rulers.",
+   "t": ["in a province", "in a countrey", "in the province", "in the state", "in a province", "in a province", "in the province"]
+  },
+  "09": {
+   "s": ["do not", "let not"],
+   "r": "Tells the reader not to be surprised.",
+   "n": "This negative, unlike the plain 'not', expresses a wish or warning: 'do not'.",
+   "t": ["not", "be not", "not", "not", "not", "do not", "do not"]
+  },
+  "10": {
+   "s": ["be astonished", "marvel", "be amazed", "be shocked"],
+   "r": "Oppression under rulers should not take anyone by surprise.",
+   "n": "Gesenius gives 'to marvel, to wonder', and lists this verse both for the construction with 'at' and for the stronger sense 'to be smitten with fear and terror'.",
+   "t": ["marvel", "astonied", "wonder", "marvel", "marvel", "marvel", "be astonished"]
+  },
+  "11": {
+   "s": ["at", "over", "because of"],
+   "r": "Marks what causes the astonishment.",
+   "t": ["at", "at", "at", "at", "at", "at", "at"]
+  },
+  "12": {
+   "s": ["the matter", "the thing", "the business", "such things"],
+   "r": "What has just been described: oppression and stolen justice.",
+   "n": "The word usually means 'delight, pleasure'. BDB records the later sense 'business, matter', which is the sense here.",
+   "t": ["the matter", "the matter", "this matter", "the matter", "the matter", "the matter", "the matter"]
+  },
+  "13": {
+   "s": ["for", "because"],
+   "r": "Gives the reason it is no surprise.",
+   "t": ["for", "for", "for", "for", "for", "for", "for"]
+  },
+  "14": {
+   "s": ["a high one", "an official", "one who is high"],
+   "r": "An official set over others.",
+   "n": "BDB gives 'high, exalted', and 'exalted in station'. The Hebrew says 'high' three times in this verse, of each rank of officials.",
+   "t": ["he that is higher", "hee that is higher", "he that is high", "one higher", "one higher", "a higher", "a superior"]
+  },
+  "15": {
+   "s": ["above", "over", "higher than"],
+   "r": "Places one official above another.",
+   "n": "Literally 'from over', the Hebrew way of saying 'above'.",
+   "t": ["than", "then", null, "than", "than", "than", null]
+  },
+  "16": {
+   "s": ["a high one", "an official", "one who is high"],
+   "r": "The lower official, who is himself watched.",
+   "t": ["the highest", "the highest", "another higher", "the high", "the high", "the high", "one official"]
+  },
+  "17": {
+   "s": ["is watching", "keeps watch", "is guarding", "is looking on"],
+   "r": "Each official watches the one beneath him.",
+   "n": "Gesenius gives 'to keep, to watch, to guard'; STEPBible tags this use 'look at, watch'. Whether the watching is to guard the weak or to protect one's own share is not said; a reasonable reading, given the verse's subject, is that each rank looks after its own interest and so the poor find no relief.",
+   "t": ["regardeth", "regardeth", "hath", "watcheth", "regardeth", "is observing", "is watched by"]
+  },
+  "18": {
+   "s": ["and high ones", "and higher ones", "and officials"],
+   "r": "Still more officials, set over the others.",
+   "n": "The same word 'high', now plural.",
+   "t": ["and there be higher", "and there be higher", "and there are others still higher", "and there are higher", "and there are higher", "and high ones", "and others higher still"]
+  },
+  "19": {
+   "s": ["over them", "above them"],
+   "r": "Above the officials already named.",
+   "t": ["than they", "then they", "than these", "than they", "than they", "are over them", "are over them"]
+  }
+ }
+}

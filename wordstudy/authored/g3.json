@@ -1,0 +1,39 @@
+{
+ "id": "g3",
+ "en": [
+  {"t": "Tekel", "w": ["01"]}, ": ",
+  {"t": "you have been weighed", "w": ["02"]}, " ",
+  {"t": "in the scales", "w": ["03"]}, " ",
+  {"t": "and you have been found", "w": ["04"]}, " ",
+  {"t": "lacking", "w": ["05"]}, "."
+ ],
+ "words": {
+  "01": {"s": ["Tekel", "shekel", "weighed"],
+         "r": "A word of the writing on the wall, which Daniel explains here.",
+         "n": "The brief's lexicon gives 'tekel, shekel', a unit of weight; Gesenius takes the same form as a passive participle, 'weighed'. A reasonable reading is that both senses are in play, a weight and a weighing, and the verb that follows builds on the word. The YLT translates it, 'Weighed'.",
+         "t": ["TEKEL", "TEKEL", "THECEL", "TEKEL", "TEKEL", "Weighed", "TEKEL"]},
+  "02": {"s": ["you have been weighed", "you are weighed", "you were weighed"],
+         "r": "Belshazzar has been weighed and his worth judged.",
+         "n": "A passive perfect from the same root as 'Tekel'. Gesenius: weighed, citing this verse for the form.",
+         "t": ["Thou art weighed", "thou art wayed", "thou art weighed", "Thou art weighed", "thou art weighed", "Thou art weighed", "you have been weighed"]},
+  "03": {"s": ["in the scales", "in the balances", "on the scales"],
+         "r": "The scales on which the king is weighed.",
+         "n": "A plural with the article; BDB and the brief's lexicon: scale, balance. A reasonable reading is that the plural names the pair of pans of one balance.",
+         "t": ["in the balances", "in the balance", "in the balance", "in the balances", "in the balances", "in the balances", "on the scales"]},
+  "04": {"s": ["and you have been found", "and you are found", "and you were found"],
+         "r": "The weighing has shown what the king is.",
+         "n": "A passive form of 'to find'. Gesenius gives 'to be found' for the passive.",
+         "t": ["and art found", "and art found", "and art found", "and art found", "and art found", "and hast been found", "and found"]},
+  "05": {"s": ["lacking", "wanting", "deficient", "too light"],
+         "r": "The king falls short of the weight required.",
+         "n": "BDB and the brief's lexicon: lacking, wanting, deficient. The word occurs only here. The Geneva's 'too light' keeps the picture of the scales.",
+         "t": ["wanting", "too light", "wanting", "wanting", "wanting", "lacking", "deficient"]}
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0, "n": "θεκέλ spells the Aramaic word in Greek letters, without translating it."},
+  "02": {"i": [1], "m": 1, "lemma": "ἵστημι", "strong": "G2476", "n": "ἐστάθη, 'was weighed', literally 'was set (in the balance)'; the brief gives no dictionary form. The Greek has the third person, 'he was weighed'."},
+  "03": {"i": [2, 3], "m": 3, "n": "ἐν ζυγῷ, 'in a balance', singular: the word also means a yoke."},
+  "04": {"i": [4, 5], "m": 5, "n": "εὑρέθη, 'he was found', again third person."},
+  "05": {"i": [6], "m": 6, "n": "ὑστεροῦσα, 'falling short', a participle; the same verb is used in the New Testament of lacking or falling short."}
+ }
+}

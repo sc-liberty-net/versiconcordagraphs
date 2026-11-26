@@ -1,0 +1,92 @@
+{
+ "id": "r2",
+ "en": [
+  {"t": "There is no", "w": ["01"]}, " ",
+  {"t": "king", "w": ["02"]}, " ",
+  {"t": "saved", "w": ["03"]}, " ",
+  {"t": "by the greatness of", "w": ["04"]}, " ",
+  {"t": "an army", "w": ["05"]}, "; ",
+  {"t": "a warrior", "w": ["06"]}, " ",
+  {"t": "is not", "w": ["07"]}, " ",
+  {"t": "delivered", "w": ["08"]}, " ",
+  {"t": "by the greatness of", "w": ["09"]}, " ",
+  {"t": "power", "w": ["10"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["there is no", "no", "not"],
+   "r": "Flatly denies that any king is saved this way.",
+   "n": "The word is a noun, 'nothing, nought', used as 'there is not'; Gesenius notes it often includes the verb 'to be'.",
+   "t": ["There is no", "is not", "is not", "is not", "There is no", "is not", "No"]
+  },
+  "02": {
+   "s": ["king", "the king"],
+   "r": "Any king, as the one who commands an army.",
+   "n": "The Hebrew has the article, 'the king', meaning the king as a type, not one particular king.",
+   "t": ["king", "The King", "The king", "A king", "king", "The king", "king"]
+  },
+  "03": {
+   "s": ["saved", "delivered", "victorious", "kept safe"],
+   "r": "Brought safely through battle.",
+   "n": "A passive participle of the verb 'save'. The lexicon line lists 'to be saved (in battle), be victorious' for this form, and Gesenius gives the root sense 'to be spacious', applied to deliverance from distress.",
+   "t": ["saved", "saued", "saved", "saved", "saved", "saved", "is saved"]
+  },
+  "04": {
+   "s": ["by the greatness of", "by the size of", "by the abundance of", "by the multitude of"],
+   "r": "However large the army is.",
+   "n": "Gesenius gives 'multitude, abundance' and 'greatness', citing this verse for greatness of might.",
+   "t": ["by the multitude of", "by the multitude of", "by a great", "by the multitude of", "by the multitude of", "by the multitude of", "by his vast"]
+  },
+  "05": {
+   "s": ["an army", "a host", "forces", "might"],
+   "r": "The king's fighting force.",
+   "n": "The word can mean either 'strength' or 'army'. Here STEPBible tags it 'army', the force a king commands; Gesenius cites this verse under the sense 'strength, power, might (especially warlike)'. Both fit, since the army is the king's strength.",
+   "t": ["an host", "an hoste", "army", "a host", "a host", "a force", "army"]
+  },
+  "06": {
+   "s": ["a warrior", "a mighty man", "a hero", "a strong man"],
+   "r": "A fighting man, strong in his own right.",
+   "n": "Gesenius gives 'strong, mighty', commonly of a soldier or hero, and cites this verse. The Douay-Rheims' 'giant' follows the Greek.",
+   "t": ["a mighty man", "the mightie man", "the giant", "a mighty man", "A mighty man", "A mighty man", "warrior"]
+  },
+  "07": {
+   "s": ["is not", "no"],
+   "r": "Denies that strength rescues the warrior.",
+   "t": ["is not", "neither is", "nor shall", "is not", "is not", "is not", "no"]
+  },
+  "08": {
+   "s": ["delivered", "rescued", "snatched away"],
+   "r": "Rescued, pulled out of danger.",
+   "n": "Gesenius gives the root sense as 'to draw out, to pull out'; in this form, to be delivered. It is a different verb from 'saved' earlier in the verse.",
+   "t": ["delivered", "deliuered", "be saved", "delivered", "delivered", "delivered", "is delivered"]
+  },
+  "09": {
+   "s": ["by the greatness of", "by the abundance of", "by much"],
+   "r": "However much power he has.",
+   "n": "The same word as before 'army', repeated so that the two halves of the verse match.",
+   "t": ["by much", "by great", "by his own great", "by great", "by great", "By abundance of", "by his great"]
+  },
+  "10": {
+   "s": ["power", "strength", "might"],
+   "r": "The warrior's own physical strength.",
+   "n": "Gesenius gives 'strength, power, might', first of men. Our English uses 'power' for this word and keeps 'strength' for the word rendered 'army' here, where it means strength, so that the two stay apart.",
+   "t": ["strength", "strength", "strength", "strength", "strength", "power", "strength"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "6": "καὶ (and): added by the Greek translators; the Hebrew has no 'and' between the two halves.",
+   "13": "αὐτοῦ (his): added by the Greek translators; the Hebrew has no 'his'."
+  },
+  "01": {"i": [0], "m": 0},
+  "02": {"i": [2], "m": 2},
+  "03": {"i": [1], "m": 1, "n": "σῴζεται, 'is saved': σῴζω, the usual New Testament verb for saving."},
+  "04": {"i": [3, 4], "m": 4, "n": "διὰ πολλὴν, 'through much'."},
+  "05": {"i": [5], "m": 5, "n": "δύναμις, 'power', which our register renders 'power' in the New Testament; here the force of an army."},
+  "06": {"i": [7], "m": 7, "n": "γίγας, 'giant': the Greek's word, which the Douay-Rheims follows."},
+  "07": {"i": [8], "m": 8},
+  "08": {"i": [9], "m": 9, "lemma": "σῴζω", "strong": "G4982", "n": "σωθήσεται, future passive of σῴζω, 'will be saved': the Greek repeats the verb used for the king where the Hebrew has a second verb."},
+  "09": {"i": [10, 11], "m": 11, "n": "ἐν πλήθει, 'in the multitude'."},
+  "10": {"i": [12], "m": 12, "n": "ἰσχύς, 'strength'."}
+ }
+}

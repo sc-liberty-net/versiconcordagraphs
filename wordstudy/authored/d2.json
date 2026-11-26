@@ -1,0 +1,113 @@
+{
+ "id": "d2",
+ "en": [
+  "And ",
+  {"t": "Pharaoh", "w": ["02"]}, " ",
+  {"t": "commanded", "w": ["01"]}, " ",
+  {"t": "all", "w": ["03"]}, " ",
+  {"t": "his people", "w": ["04"]}, ", ",
+  {"t": "saying", "w": ["05"]}, ", “",
+  {"t": "Every", "w": ["06"]}, " ",
+  {"t": "son", "w": ["07"]}, " ",
+  {"t": "that is born", "w": ["08"]}, ", ",
+  {"t": "into the Nile", "w": ["09"]}, " ",
+  {"t": "you shall throw him", "w": ["10"]}, "; ",
+  {"t": "and every", "w": ["11"]}, " ",
+  {"t": "daughter", "w": ["12"]}, " ",
+  {"t": "you shall let live", "w": ["13"]}, ".”"
+ ],
+ "words": {
+  "01": {
+   "s": ["commanded", "charged", "gave orders to"],
+   "r": "Pharaoh issues a decree to his whole people.",
+   "n": "The 'And' at the start of our English is the prefix on this verb, which comes first in the Hebrew. The brief's lexicon gives 'command, charge, give orders'.",
+   "t": ["And ... charged", "Then ... charged", "therefore charged", "And ... charged", "And ... charged", "and ... layeth a charge", "Then ... commanded"]
+  },
+  "02": {
+   "s": ["Pharaoh"],
+   "r": "The king of Egypt, whose earlier orders to the midwives have failed.",
+   "n": "Gesenius calls it a common title of the ancient kings of Egypt, usually used alone like a proper name; the brief's lexicon explains it as 'great house'.",
+   "t": ["Pharaoh", "Pharaoh", "Pharao", "Pharaoh", "Pharaoh", "Pharaoh", "Pharaoh"]
+  },
+  "03": {
+   "s": ["all", "the whole of"],
+   "r": "The order now goes to every Egyptian, not only the midwives.",
+   "n": "The word carries the prefix 'to', which the verb 'command' takes before the people commanded; English needs no word for it.",
+   "t": ["all", "all", "all", "all", "all", "on all", "all"]
+  },
+  "04": {
+   "s": ["his people", "his nation"],
+   "r": "The Egyptians, Pharaoh's own people.",
+   "t": ["his people", "his people", "his people", "his people", "his people", "his people", "his people"]
+  },
+  "05": {
+   "s": ["saying", "as follows"],
+   "r": "Introduces the words of the decree.",
+   "n": "Literally 'to say', the usual Hebrew way of opening a quotation.",
+   "t": ["saying", "saying", "saying", "saying", "saying", "saying", null]
+  },
+  "06": {
+   "s": ["every", "each", "any"],
+   "r": "No boy is to be spared.",
+   "t": ["Every", "Euery", "Whatsoever", "Every", "Every", "Every", "Every"]
+  },
+  "07": {
+   "s": ["son", "boy", "male child"],
+   "r": "A newborn boy, whom the decree condemns.",
+   "t": ["son", "man childe", "of the male sex", "son", "son", "son", "son"]
+  },
+  "08": {
+   "s": ["that is born", "newborn", "who is born"],
+   "r": "Every boy born from now on.",
+   "n": "Gesenius gives 'born', a verbal adjective, and cites this verse. The BSB adds 'to the Hebrews', words the Hebrew does not have here but the Septuagint does.",
+   "t": ["that is born", "that is borne", "shall be born", "that is born", "that is born", "who is born", "born to the Hebrews"]
+  },
+  "09": {
+   "s": ["into the Nile", "into the river", "into the River"],
+   "r": "The river of Egypt, where the boys are to be drowned.",
+   "n": "Gesenius explains the word as an Egyptian word for 'a river', used almost exclusively of the Nile, and cites this verse. It carries an ending meaning 'toward'. In the Hebrew it comes before the verb.",
+   "t": ["into the river", "into the riuer", "into the river", "into the river", "into the river", "into the River", "into the Nile"]
+  },
+  "10": {
+   "s": ["you shall throw him", "you must cast him", "you shall fling him"],
+   "r": "The command to drown every newborn boy.",
+   "n": "The 'him' is attached to the verb, taking up 'every son' at the head of the sentence, as YLT keeps it.",
+   "t": ["ye shall cast", "cast yee", "ye shall cast", "ye shall cast", "ye shall cast", "ye do cast him", "you must throw"]
+  },
+  "11": {
+   "s": ["and every", "but every"],
+   "r": "Turns to the girls.",
+   "t": ["and every", "but ... euery", "whatsoever", "and every", "and every", "and every", "but every"]
+  },
+  "12": {
+   "s": ["daughter", "girl", "female child"],
+   "r": "A newborn girl, whom the decree spares.",
+   "t": ["daughter", "maide childe", "of the female", "daughter", "daughter", "daughter", "daughter"]
+  },
+  "13": {
+   "s": ["you shall let live", "you shall keep alive", "you shall save alive"],
+   "r": "The girls are to be kept alive.",
+   "n": "The verb 'live' in its intensive form, 'make live, keep alive'. It ends in an extra 'n', a fuller ending that gives weight to the verb.",
+   "t": ["ye shall save alive", "reserue ... aliue", "ye shall save alive", "ye shall save alive", "ye shall save alive", "ye do keep alive", "you may allow to live"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "13": "τοῖς (the): part of 'to the Hebrews', added in the Greek.",
+   "14": "Ἑβραίοις (to the Hebrews): added by the Greek translators; the Hebrew has nothing here, though the BSB has the same words."
+  },
+  "01": {"i": [0, 1], "m": 0, "lemma": "συντάσσω", "strong": "G4929", "n": "συνέταξεν, 'ordered, directed'; the brief gives no dictionary form."},
+  "02": {"i": [2], "m": 2},
+  "03": {"i": [3], "m": 3},
+  "04": {"i": [4, 5, 6], "m": 5},
+  "05": {"i": [7], "m": 7},
+  "06": {"i": [8], "m": 8},
+  "07": {"i": [9], "m": 9, "n": "ἄρσην, 'male', not 'son'."},
+  "08": {"i": [10, 11, 12], "m": 12, "lemma": "τίκτω", "strong": "G5088", "n": "ὃ ἐὰν τεχθῇ, 'whatever is born'; the brief gives no dictionary form."},
+  "09": {"i": [15, 16, 17], "m": 17, "n": "ποταμός, 'river'."},
+  "10": {"i": [18], "m": 18, "lemma": "ῥίπτω", "strong": "G4496", "n": "ῥίψατε, 'throw'; the brief gives no dictionary form."},
+  "11": {"i": [19, 20], "m": 20},
+  "12": {"i": [21], "m": 21, "n": "θῆλυς, 'female', not 'daughter'."},
+  "13": {"i": [22, 23], "m": 22, "n": "ζωογονέω, 'preserve alive'."}
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "id": "g6",
+ "en": [
+  {"t": "By me", "w": ["01"]}, " ",
+  {"t": "kings", "w": ["02"]}, " ",
+  {"t": "reign", "w": ["03"]}, ", ",
+  {"t": "and princes", "w": ["04"]}, " ",
+  {"t": "decree", "w": ["05"]}, " ",
+  {"t": "righteousness", "w": ["06"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["by me", "through me", "with me"],
+   "r": "Wisdom, the speaker, is the means by which kings rule.",
+   "n": "The preposition with 'me' attached. Wisdom is the speaker in this chapter, as the verse's summary has it.",
+   "t": ["By me", "By me", "By me", "By me", "By me", "By me", "By me"]
+  },
+  "02": {
+   "s": ["kings"],
+   "r": "Kings in general, any who hold a throne.",
+   "t": ["kings", "Kings", "kings", "kings", "kings", "kings", "kings"]
+  },
+  "03": {
+   "s": ["reign", "are kings", "rule as kings"],
+   "r": "They hold royal power.",
+   "n": "This is מָלַךְ, 'to reign, to be king', the verb from the same root as 'king'. The form is imperfect, describing what kings regularly do.",
+   "t": ["reign", "reigne", "reign", "reign", "reign", "reign", "reign"]
+  },
+  "04": {
+   "s": ["and princes", "and rulers", "and dignitaries", "and potentates"],
+   "r": "High rulers who stand beside kings.",
+   "n": "Gesenius explains the word as properly 'weighty' (august), used in poetry for a prince or king, and cites this verse. It is a participle of a verb the brief lexicon gives as 'be weighty, be judicious, be commanding'. Our English says 'princes' to keep it apart from the verb 'rule' and the Greek ἄρχων, 'ruler'.",
+   "t": ["and princes", "and princes", "and lawgivers", "and princes", "And princes", "and princes", "and rulers"]
+  },
+  "05": {
+   "s": ["decree", "enact", "inscribe", "lay down"],
+   "r": "They lay down what is right as law.",
+   "n": "Gesenius gives the root sense 'to cut, to cut into'; BDB gives 'cut in, inscribe, decree', used of engraving a law and figuratively for enacting it.",
+   "t": ["decree", "decree", "decree", "decree", "decree", "decree", "enact"]
+  },
+  "06": {
+   "s": ["righteousness", "what is right", "justice", "just laws"],
+   "r": "What is right and just, the content of their decrees.",
+   "n": "Gesenius gives the physical sense 'straightness' and the ethical sense 'what is right and just'; the brief lexicon lists 'righteousness in government' of judges, rulers and kings. Most translations here say 'justice'; YLT keeps 'righteousness'.",
+   "t": ["justice", "iustice", "just things", "justice", "justice", "righteousness", "just laws"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 1},
+  "02": {"i": [2], "m": 2},
+  "03": {"i": [3], "m": 3, "n": "βασιλεύουσιν, 'they reign', from βασιλεύω, the New Testament verb for reigning."},
+  "04": {"i": [4, 5, 6], "m": 6, "n": "οἱ δυνάσται, 'the potentates, the mighty', from δυνάστης, a word related to δύναμις, 'power'."},
+  "05": {"i": [7], "m": 7, "n": "γράφουσιν, 'they write': the Greek keeps the Hebrew verb's picture of inscribing."},
+  "06": {"i": [8], "m": 8, "n": "δικαιοσύνη, 'righteousness', the word the New Testament uses for righteousness."}
+ }
+}

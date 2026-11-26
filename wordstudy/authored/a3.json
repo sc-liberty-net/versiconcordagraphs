@@ -1,0 +1,187 @@
+{
+ "id": "a3",
+ "en": [
+  "And ",
+  {"t": "the bramble", "w": ["02"]}, " ",
+  {"t": "said", "w": ["01"]}, " ",
+  {"t": "to", "w": ["03"]}, " ",
+  {"t": "the trees", "w": ["04"]}, ", ‘",
+  {"t": "If", "w": ["05"]}, " ",
+  {"t": "in truth", "w": ["06"]}, " ",
+  {"t": "you", "w": ["07"]}, " ",
+  {"t": "are anointing", "w": ["08"]}, " ",
+  {"t": "me", "w": ["09"]}, " ",
+  {"t": "as king", "w": ["10"]}, " ",
+  {"t": "over you", "w": ["11"]}, ", ",
+  {"t": "come", "w": ["12"]}, ", ",
+  {"t": "take refuge", "w": ["13"]}, " ",
+  {"t": "in my shade", "w": ["14"]}, "; ",
+  {"t": "and if", "w": ["15"]}, " ",
+  {"t": "not", "w": ["16"]}, ", ",
+  {"t": "let fire come out", "w": ["17", "18"]}, " ",
+  {"t": "from", "w": ["19"]}, " ",
+  {"t": "the bramble", "w": ["20"]}, " ",
+  {"t": "and let it devour", "w": ["21"]}, " ",
+  {"t": "the cedars of", "w": ["23", "22"]}, " ",
+  {"t": "Lebanon", "w": ["24"]}, ".’"
+ ],
+ "words": {
+  "01": {
+   "s": ["said", "answered", "replied"],
+   "r": "The bramble answers the trees' offer of the crown.",
+   "n": "The 'And' at the start of our English is the prefix on this verb, the form Hebrew uses to carry a story forward.",
+   "t": ["said", "said", "answered", "said", "said", "saith", "replied"]
+  },
+  "02": {
+   "s": ["the bramble", "the thornbush", "the buckthorn"],
+   "r": "The thorny shrub the trees are anointing as their king.",
+   "n": "Gesenius identifies it as the buckthorn and cites this passage; BDB gives 'bramble, buck-thorn'. A reasonable reading is that a low thorn bush offering shade is the fable's irony.",
+   "t": ["the bramble", "the bramble", "it", "the bramble", "the bramble", "the bramble", "the thornbush"]
+  },
+  "03": {
+   "s": ["to", "unto"],
+   "r": "Marks the trees as those addressed.",
+   "t": ["unto", "vnto", null, "unto", "unto", "unto", null]
+  },
+  "04": {
+   "s": ["the trees"],
+   "r": "The trees looking for a king.",
+   "t": ["the trees", "the trees", "them", "the trees", "the trees", "the trees", null]
+  },
+  "05": {
+   "s": ["if"],
+   "r": "Opens the first of two conditions.",
+   "t": ["If", "If", "If", "If", "If", "If", "If"]
+  },
+  "06": {
+   "s": ["in truth", "truly", "in good faith", "really"],
+   "r": "Whether the trees mean their offer honestly.",
+   "n": "The noun means firmness, faithfulness and truth; with 'in' it asks whether the anointing is done in good faith. Gesenius puts 'faithfulness, fidelity' among its senses, which likely colours the bramble's question.",
+   "t": ["in truth", "in deede", "indeed", "in truth", "in truth", "in truth", "really"]
+  },
+  "07": {
+   "s": ["you"],
+   "r": "The trees, named for emphasis.",
+   "t": ["ye", "ye", "you", "ye", "ye", "ye", "you"]
+  },
+  "08": {
+   "s": ["are anointing", "anoint", "are about to anoint"],
+   "r": "The anointing the trees have set in motion.",
+   "n": "A participle, 'anointing': the act is under way. YLT and the BSB keep the continuous form.",
+   "t": ["anoint", "will ... anoynt", "mean to make", "anoint", "anoint", "are anointing", "are anointing"]
+  },
+  "09": {
+   "s": ["me"],
+   "r": "The bramble itself.",
+   "t": ["me", "me", "me", "me", "me", "me", "me"]
+  },
+  "10": {
+   "s": ["as king", "for king", "to be king"],
+   "r": "The office the bramble is offered.",
+   "n": "Literally 'to king', the preposition marking what the bramble is made into. YLT keeps it as 'for king'.",
+   "t": ["king", "King", "king", "king", "king", "for king", "as king"]
+  },
+  "11": {
+   "s": ["over you"],
+   "r": "The trees, as the bramble's subjects.",
+   "t": ["over you", "ouer you", null, "over you", "over you", "over you", "over you"]
+  },
+  "12": {
+   "s": ["come", "come in"],
+   "r": "An invitation to come under the new king.",
+   "t": ["come", "come", "come ye", "come", "come", "come", "come"]
+  },
+  "13": {
+   "s": ["take refuge", "shelter", "seek protection", "put your trust"],
+   "r": "To shelter under the king's protection.",
+   "n": "Gesenius gives the sense 'to take refuge', followed by 'in' with 'under the shadow (protection) of some one', citing this verse, and from there 'to trust in'. The KJV and Geneva take the second sense, 'put your trust'.",
+   "t": ["put your trust", "put your trust", "rest", "take refuge", "take refuge", "take refuge", "find refuge"]
+  },
+  "14": {
+   "s": ["in my shade", "in my shadow", "under my shadow"],
+   "r": "The shelter a king gives, offered by a shrub that has little shade to give.",
+   "n": "STEPBible's lexicon lists 'shade (as protection)' among the senses. The irony of the offer is our reading.",
+   "t": ["in my shadow", "vnder my shadowe", "under my shadow", "in my shadow", "in my shade", "in my shadow", "in my shade"]
+  },
+  "15": {
+   "s": ["and if", "but if"],
+   "r": "Opens the second condition, the threat.",
+   "t": ["and if", "and if", "but if", "and if", "and if", "and if", "But if"]
+  },
+  "16": {
+   "s": ["not", "otherwise"],
+   "r": "If the anointing is not in good faith.",
+   "n": "The word is properly a noun, 'nothing', used as 'not'; Gesenius records both. The Douay-Rheims fills it out as 'you mean it not'.",
+   "t": ["not", "not", "you mean it not", "not", "not", "not", "not"]
+  },
+  "17": {
+   "s": ["let ... come out", "may ... go out", "will ... come out"],
+   "r": "The bramble wishes, or threatens, fire.",
+   "n": "STEPBible reads the form as a wish, 'let it go out', as most translations do; Geneva and YLT take it as a plain statement of what will happen. The verb comes first and 'fire' after it, so our English joins them in one phrase.",
+   "t": ["let ... come out", "shall come out", "let ... come out", "let ... come out", "let ... come out", "cometh out", "may ... come out"]
+  },
+  "18": {
+   "s": ["fire", "flame"],
+   "r": "Fire, the danger a thorn bush can start.",
+   "t": ["fire", "the fire", "fire", "fire", "fire", "fire", "fire"]
+  },
+  "19": {
+   "s": ["from", "out of"],
+   "r": "The fire's source.",
+   "t": ["of", "of", "from", "of", "of", "from", "of"]
+  },
+  "20": {
+   "s": ["the bramble", "the thornbush"],
+   "r": "The bramble speaks of itself by name.",
+   "t": ["the bramble", "the bramble", "the bramble", "the bramble", "the bramble", "the bramble", "the thornbush"]
+  },
+  "21": {
+   "s": ["and let it devour", "and let it consume", "and may it burn up"],
+   "r": "The fire burning up even the greatest trees.",
+   "n": "The verb is the ordinary one for eating; STEPBible's lexicon lists 'devour, consume (of fire)'.",
+   "t": ["and devour", "and consume", "and devour", "and devour", "and devour", "and devoureth", "and consume"]
+  },
+  "22": {
+   "s": ["(marks the object)"],
+   "r": "Marks 'the cedars' as what the fire devours; English has no word for it.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "23": {
+   "s": ["the cedars of"],
+   "r": "The tallest and noblest trees, set against the lowly bramble.",
+   "n": "Gesenius describes the cedar as uncommonly tall and wide-spreading, and formerly very abundant in Lebanon.",
+   "t": ["the cedars of", "the Cedars of", "the cedars of", "the cedars of", "the cedars of", "the cedars of", "the cedars of"]
+  },
+  "24": {
+   "s": ["Lebanon"],
+   "r": "The mountain range famed for its cedars.",
+   "n": "In prose, Gesenius notes, the name always takes the article, as here. The Douay-Rheims uses the Latin form 'Libanus'.",
+   "t": ["Lebanon", "Lebanon", "Libanus", "Lebanon", "Lebanon", "Lebanon", "Lebanon"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 1},
+  "02": {"i": [2, 3], "m": 3, "n": "ῥάμνος, 'buckthorn, bramble'."},
+  "03": {"i": [4], "m": 4},
+  "04": {"i": [5, 6], "m": 6},
+  "05": {"i": [7], "m": 7},
+  "06": {"i": [8, 9], "m": 9},
+  "07": {"i": [12], "m": 12},
+  "08": {"i": [10], "m": 10, "n": "χρίετε, present of χρίω, 'anoint', the verb behind χριστός."},
+  "09": {"i": [11], "m": 11},
+  "10": {"i": [13, 14], "m": 14, "n": "τοῦ βασιλεύειν, 'to reign': the Greek has the verb where the Hebrew has 'as king'."},
+  "11": {"i": [15, 16], "m": 15, "lemma": "ἐπί", "strong": "G1909"},
+  "12": {"i": [17], "m": 17},
+  "13": {"i": [18], "m": 18, "n": "ὑπόστητε, likely 'stand under, shelter beneath'; the brief gives no dictionary form."},
+  "14": {"i": [19, 20, 21, 22], "m": 21},
+  "15": {"i": [23, 24], "m": 24},
+  "16": {"i": [25], "m": 25},
+  "17": {"i": [26], "m": 26},
+  "18": {"i": [27], "m": 27},
+  "19": {"i": [28], "m": 28},
+  "20": {"i": [29], "m": 29, "n": "ἀπ’ ἐμοῦ, 'from me': the Greek has the bramble say 'me' where the Hebrew repeats 'the bramble'."},
+  "21": {"i": [30, 31], "m": 31},
+  "23": {"i": [32, 33], "m": 33},
+  "24": {"i": [34, 35], "m": 35}
+ }
+}

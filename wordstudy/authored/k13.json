@@ -1,0 +1,88 @@
+{
+ "id": "k13",
+ "en": [
+  {"t": "For", "w": ["01"]}, " ",
+  {"t": "the LORD", "w": ["02"]}, " ",
+  {"t": "of hosts", "w": ["03"]}, " ",
+  {"t": "has purposed", "w": ["04"]}, ", ",
+  {"t": "and who", "w": ["05"]}, " ",
+  {"t": "will annul", "w": ["06"]}, " ",
+  {"t": "it", "sup": "Supplied in English. The Hebrew verb has no object; what would be annulled is the LORD's purpose."}, "? ",
+  {"t": "And his hand", "w": ["07"]}, " ",
+  {"t": "is the one stretched out", "w": ["08"]}, ", ",
+  {"t": "and who", "w": ["09"]}, " ",
+  {"t": "will turn it back", "w": ["10"]}, "?"
+ ],
+ "words": {
+  "01": {
+   "s": ["for", "because", "surely"],
+   "r": "Gives the ground for the judgement just announced.",
+   "t": ["For", "Because", "For", "For", "For", "For", null]
+  },
+  "02": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God, the one who has decided.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "The LORD"]
+  },
+  "03": {
+   "s": ["of hosts", "of armies", "of the heavenly hosts"],
+   "r": "Part of the divine title: the LORD who commands armies.",
+   "n": "Gesenius gives the first sense of the word as 'army, host', from going out to war, and BDB notes its use in the divine name of the LORD as God of war. Our register renders the word 'army', but keeps 'hosts' in the title, as every translation does.",
+   "t": ["of hosts", "of hostes", "of hosts", "of hosts", "of hosts", "of Hosts", "of Hosts"]
+  },
+  "04": {
+   "s": ["has purposed", "has planned", "has resolved", "has decided"],
+   "r": "The LORD has formed his plan and it is settled.",
+   "n": "The verb is 'counsel, advise'; it is the verb from which comes the noun 'counsel'. Gesenius suggests in brackets that it may first have meant 'to command'. Geneva's 'determined' and the DRC's 'decreed' give it the force of a decision.",
+   "t": ["hath purposed", "hath determined it", "hath decreed", "hath purposed", "hath purposed", "hath purposed", "has purposed"]
+  },
+  "05": {
+   "s": ["and who", "so who", "then who"],
+   "r": "A question that expects the answer 'no one'.",
+   "t": ["and who", "and who", "and who", "and who", "and who", "And who", "and who"]
+  },
+  "06": {
+   "s": ["will annul", "will make void", "will frustrate", "will break"],
+   "r": "No one can cancel what God has decided.",
+   "n": "Gesenius gives TO BREAK, and in this form 'to make void, as counsel'. The KJV's 'disannul' is an older word for annul.",
+   "t": ["shall disannul it", "shall disanull it", "can disannul it", "shall disannul it", "shall annul it", "doth make void", "can thwart Him"]
+  },
+  "07": {
+   "s": ["and his hand", "and his power", "and his arm"],
+   "r": "The LORD's hand, the figure of his power in action.",
+   "n": "The brief's lexicon lists 'strength, power' among the figurative senses of the word.",
+   "t": ["and his hand", "and his hande", "and his hand", "And His hand", "and his hand", "And His hand", "His hand"]
+  },
+  "08": {
+   "s": ["is the one stretched out", "is stretched out", "is outstretched", "is raised"],
+   "r": "His hand is already extended to strike.",
+   "n": "A passive participle with the article: 'his hand is the stretched-out one'. Gesenius notes that stretching out the hand is often used of the hand of God in threatening.",
+   "t": ["is stretched out", "is stretched out", "is stretched out", "is stretched out", "is stretched out", "that is stretched out", "is outstretched"]
+  },
+  "09": {
+   "s": ["and who", "so who", "then who"],
+   "r": "The second question, also expecting 'no one'.",
+   "t": ["and who", "and who", "and who", "and who", "and who", "Who", "so who"]
+  },
+  "10": {
+   "s": ["will turn it back", "will turn it away", "will make it return", "will push it back"],
+   "r": "No one can force God's hand back once he has stretched it out.",
+   "n": "The verb means 'turn back, return', in a causative form: to make something go back. The 'it' is a suffix on the verb, referring to the hand.",
+   "t": ["shall turn it back", "shall turne it away", "shall turn it away", "shall turn it back", "shall turn it back", "doth turn it back", "can turn it back"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "0": "ἃ (what, the things which): added by the Greek translators, who make God's plan the object: 'what God has planned, who will scatter?'"
+  },
+  "01": {"i": [1], "m": 1},
+  "02": {"i": [2, 3, 4, 5], "m": 3, "n": "ὁ θεὸς ὁ ἅγιος, 'the holy God', where the Hebrew has 'the LORD of hosts': the Greek leaves out 'hosts'."},
+  "04": {"i": [6], "m": 6, "lemma": "βουλεύω", "strong": "G1011", "n": "βεβούλευται, perfect of βουλεύω, 'plan, resolve'; the brief marks the dictionary form as loose."},
+  "05": {"i": [7], "m": 7, "n": "The Greek has no 'and' before the question."},
+  "06": {"i": [8], "m": 8, "n": "διασκεδάζω, 'scatter, break up'."},
+  "07": {"i": [9, 10, 11], "m": 11},
+  "08": {"i": [12, 13], "m": 13, "n": "ὑψηλός, 'high, lifted up': the Greek has 'the high hand' for 'stretched out'."},
+  "09": {"i": [14], "m": 14},
+  "10": {"i": [15], "m": 15, "n": "ἀποστρέφω, 'turn back, turn away'."}
+ }
+}

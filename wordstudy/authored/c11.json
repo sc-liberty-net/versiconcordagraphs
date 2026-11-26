@@ -1,0 +1,82 @@
+{
+ "id": "c11",
+ "en": [
+  {"t": "When", "w": ["01"]}, " ",
+  {"t": "you draw near", "w": ["02"]}, " ",
+  {"t": "to", "w": ["03"]}, " ",
+  {"t": "a city", "w": ["04"]}, " ",
+  {"t": "to fight", "w": ["05"]}, " ",
+  {"t": "against it", "w": ["06"]}, ", ",
+  {"t": "then you will call", "w": ["07"]}, " ",
+  {"t": "to it", "w": ["08"]}, " ",
+  {"t": "for peace", "w": ["09"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["when", "if"],
+   "r": "Sets the occasion for the law: whenever Israel attacks a city.",
+   "n": "The brief lexicon lists 'when' (of time) and 'if' for this particle. The Douay-Rheims reads 'If at any time'.",
+   "t": ["When", "When", "If", "When", "When", "When", "When"]
+  },
+  "02": {
+   "s": ["you draw near", "you approach", "you come near"],
+   "r": "Israel's army advances on a city.",
+   "n": "Gesenius gives 'to approach, to come near', followed by 'to' of the person or thing approached, as here. 'You' is singular, the nation addressed as one.",
+   "t": ["thou comest nigh", "thou commest neere", "thou come", "thou drawest nigh", "thou drawest nigh", "thou drawest near", "you approach"]
+  },
+  "03": {
+   "s": ["to", "toward"],
+   "r": "Marks the city as the place approached.",
+   "t": ["unto", "vnto", null, "unto", "unto", "unto", null]
+  },
+  "04": {
+   "s": ["a city", "a town"],
+   "r": "Any city Israel goes to war against.",
+   "n": "BDB takes the word as, apparently, a fortified place of any size.",
+   "t": ["a city", "a citie", "a city", "a city", "a city", "a city", "a city"]
+  },
+  "05": {
+   "s": ["to fight", "to make war", "to do battle"],
+   "r": "The purpose of the approach: battle.",
+   "n": "The brief lexicon gives this stem as 'to engage in battle, wage war'.",
+   "t": ["to fight", "to fight", "to fight", "to fight", "to fight", "to fight", "to fight"]
+  },
+  "06": {
+   "s": ["against it", "upon it"],
+   "r": "The city is the target of the attack.",
+   "n": "Literally 'upon it'; the brief lexicon lists 'against' among the senses of the preposition.",
+   "t": ["against it", "against it", "against", "against it", "against it", "against it", "against it"]
+  },
+  "07": {
+   "s": ["then you will call", "then you will proclaim", "then you are to call"],
+   "r": "Before fighting, Israel must first call out to the city.",
+   "n": "A perfect with 'and', which after a 'when' clause states what must then be done; YLT renders it literally as a past, 'thou hast called'. The verb's first sense in Gesenius is 'to cry out, to call'.",
+   "t": ["then proclaim", "thou shalt offer", "thou shalt first offer", "then proclaim", "then proclaim", "then thou hast called", "you are to make an offer"]
+  },
+  "08": {
+   "s": ["to it", "to its people"],
+   "r": "The city addressed, meaning its inhabitants.",
+   "t": ["unto it", "it", "it", "unto it", "unto it", "unto it", null]
+  },
+  "09": {
+   "s": ["for peace", "to peace", "with terms of peace"],
+   "r": "Israel offers the city peace before any attack.",
+   "n": "Literally 'to peace'. A reasonable reading is that Israel calls the city to make peace, an offer it may accept or refuse; the verse itself does not set out the terms. The word's root sense, as the brief lexicon gives it, is 'completeness, soundness, welfare'.",
+   "t": ["peace", "peace", "peace", "peace", "peace", "for Peace", "of peace"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "1": "δὲ (and, but): added by the Greek translators to link this law to what goes before."
+  },
+  "01": {"i": [0], "m": 0},
+  "02": {"i": [2], "m": 2, "n": "προσέρχομαι, 'come to, approach'."},
+  "03": {"i": [3], "m": 3},
+  "04": {"i": [4], "m": 4},
+  "05": {"i": [5], "m": 5, "n": "ἐκπολεμέω, 'fight it out, make war on'."},
+  "06": {"i": [6], "m": 6, "n": "αὐτούς, 'them': the Greek thinks of the city's people, where the Hebrew has 'it'."},
+  "07": {"i": [7, 8], "m": 8, "n": "ἐκκαλέω, 'call out': the Greek pictures calling the people out of the city."},
+  "08": {"i": [9], "m": 9},
+  "09": {"i": [10, 11], "m": 11, "n": "μετ’ εἰρήνης, 'with peace'."}
+ }
+}

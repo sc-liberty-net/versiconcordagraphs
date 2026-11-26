@@ -1,0 +1,118 @@
+{
+ "id": "a8",
+ "en": [
+  {"t": "They", "w": ["01"]}, " ",
+  {"t": "have made kings", "w": ["02"]}, ", ",
+  {"t": "and not", "w": ["03"]}, " ",
+  {"t": "from me", "w": ["04"]}, "; ",
+  {"t": "they have made princes", "w": ["05"]}, ", ",
+  {"t": "and I did not know", "w": ["07", "06"]}, ". ",
+  {"t": "Their silver", "w": ["08"]}, " ",
+  {"t": "and their gold", "w": ["09"]}, " ",
+  {"t": "they have made", "w": ["10"]}, " ",
+  {"t": "for themselves", "w": ["11"]}, " ",
+  {"t": "into idols", "w": ["12"]}, ", ",
+  {"t": "so that", "w": ["13"]}, " ",
+  {"t": "it may be cut off", "w": ["14"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["they", "they themselves"],
+   "r": "Israel, named for emphasis: they did this, not God.",
+   "n": "The verb already says 'they'; the pronoun is added and stands first, which likely sets their act against God's.",
+   "t": ["They", "They", "They", "They", "They", "They", "They"]
+  },
+  "02": {
+   "s": ["have made kings", "have set up kings", "have crowned kings"],
+   "r": "Israel has put kings on the throne by its own choice.",
+   "n": "The causative form of מָלַךְ, 'reign': 'make to reign, make king', as STEPBible's lexicon gives it. The Douay-Rheims has the simple 'have reigned', as the Greek does.",
+   "t": ["have set up kings", "haue set vp a King", "have reigned", "have set up kings", "have set up kings", "have made kings", "set up kings"]
+  },
+  "03": {
+   "s": ["and not", "but not"],
+   "r": "Denies that the kings came from God.",
+   "t": ["but not", "but not", "but not", "but not", "but not", "and not", "but not"]
+  },
+  "04": {
+   "s": ["from me", "by me", "with my authority"],
+   "r": "God did not give or authorise these kings.",
+   "n": "Literally 'from me', as JPS has it: the kings did not have their source in God.",
+   "t": ["by me", "by me", "by me", "from Me", "by me", "by Me", "by Me"]
+  },
+  "05": {
+   "s": ["they have made princes", "they have set up rulers", "they have installed leaders"],
+   "r": "They have appointed rulers of their own.",
+   "n": "A rare verb, used in three verses. Gesenius gives its causative form as 'to constitute princes' and cites this verse; STEPBible's lexicon adds 'make rulers'. The Douay-Rheims reads 'they have been princes'.",
+   "t": ["they have made princes", "they haue made princes", "they have been princes", "they have made princes", "they have made princes", "They have made princes", "They make princes"]
+  },
+  "06": {
+   "s": ["and not", "without"],
+   "r": "Denies that God knew of it.",
+   "t": ["not", "not", "not", "not", "not", "not", "without"]
+  },
+  "07": {
+   "s": ["I knew", "I acknowledged", "I approved"],
+   "r": "God disowns these rulers: they were not his choice.",
+   "n": "The verb is 'know'. STEPBible's lexicon lists 'recognise, admit, acknowledge' among its senses, and a reasonable reading is that God means he did not acknowledge them, the sense the BSB gives with 'without My approval'.",
+   "t": ["I knew it", "I knew it", "I knew", "I knew it", "I knew it", "I have ... known", "My approval"]
+  },
+  "08": {
+   "s": ["their silver"],
+   "r": "Their silver, worked into idols.",
+   "n": "Gesenius says silver is so called from its pale colour. Our register renders the word 'silver', not 'money'.",
+   "t": ["of their silver", "of their siluer", "of their silver", "of their silver", "of their silver", "Their silver", "With their silver"]
+  },
+  "09": {
+   "s": ["and their gold"],
+   "r": "Their gold, worked into idols with the silver.",
+   "t": ["and their gold", "and their gold", "and their gold", "and their gold", "and their gold", "and their gold", "and gold"]
+  },
+  "10": {
+   "s": ["they have made", "they have fashioned"],
+   "r": "They have worked the metal into images.",
+   "n": "In the Hebrew the silver and gold come first, before the verb: 'their silver and their gold they have made'.",
+   "t": ["have they made", "haue they made", "they have made", "have they made", "have they made", "they have made", "they make"]
+  },
+  "11": {
+   "s": ["for themselves", "to themselves"],
+   "r": "The idols are their own making, for their own use.",
+   "t": ["them", "them", "to themselves", "them", "them", "to them", "themselves"]
+  },
+  "12": {
+   "s": ["into idols", "idols", "images"],
+   "r": "Images of false gods.",
+   "n": "Gesenius gives 'images of idols'; the word occurs only in the plural. The 'into' is English for what the metal is made into.",
+   "t": ["idols", "idoles", "idols", "idols", "idols", "idols", "idols"]
+  },
+  "13": {
+   "s": ["so that", "with the result that", "to"],
+   "r": "Names where their making leads.",
+   "n": "Properly 'for the purpose of'. A reasonable reading is that here it marks the result, not their intent: they did not aim at their own ruin. Geneva says 'therefore'.",
+   "t": ["that", "therefore", "that", "that", "that", "So that", "to"]
+  },
+  "14": {
+   "s": ["it may be cut off", "it will be destroyed", "they may be cut off"],
+   "r": "Destruction will follow.",
+   "n": "The verb is singular, 'it may be cut off'. What 'it' is the verse does not say; likely the silver and gold, or Israel taken as one. Every translation has 'they'.",
+   "t": ["they may be cut off", "shall they be destroyed", "they might perish", "they may be cut off", "they may be cut off", "they are cut off", "their own destruction"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "0": "ἑαυτοῖς (for themselves): the Greek reads 'they reigned for themselves'; likely the translators' way of giving the emphatic 'they', but it is not a rendering of it."
+  },
+  "02": {"i": [1], "m": 1, "n": "ἐβασίλευσαν, 'they reigned': the Greek has the simple verb, not 'made kings', and the Douay-Rheims follows that reading."},
+  "03": {"i": [2, 3], "m": 3},
+  "04": {"i": [4, 5], "m": 4, "n": "δι’ ἐμοῦ, 'through me'."},
+  "05": {"i": [6], "m": 6, "lemma": "ἄρχω", "strong": "G0757", "n": "ἦρξαν, aorist of ἄρχω, 'they ruled'; the brief gives no dictionary form."},
+  "06": {"i": [7, 8], "m": 8},
+  "07": {"i": [9, 10], "m": 9, "n": "ἐγνώρισάν μοι, 'they did not make it known to me': the Greek makes the people the subject."},
+  "08": {"i": [11, 12, 13], "m": 12, "n": "ἀργύριον, 'silver'."},
+  "09": {"i": [14, 15, 16, 17], "m": 16},
+  "10": {"i": [18], "m": 18},
+  "11": {"i": [19], "m": 19},
+  "12": {"i": [20], "m": 20, "n": "εἴδωλον, from which English 'idol' comes."},
+  "13": {"i": [21], "m": 21},
+  "14": {"i": [22], "m": 22, "n": "ἐξολοθρευθῶσιν, 'that they may be utterly destroyed', plural."}
+ }
+}

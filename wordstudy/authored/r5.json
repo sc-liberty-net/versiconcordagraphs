@@ -1,0 +1,115 @@
+{
+ "id": "r5",
+ "en": [
+  {"t": "But", "w": ["01"]}, " ",
+  {"t": "on the house of", "w": ["02"]}, " ",
+  {"t": "Judah", "w": ["03"]}, " ",
+  {"t": "I will have compassion", "w": ["04"]}, ", ",
+  {"t": "and I will save them", "w": ["05"]}, " ",
+  {"t": "by the LORD", "w": ["06"]}, " ",
+  {"t": "their God", "w": ["07"]}, "; ",
+  {"t": "and I will not save them", "w": ["09", "08"]}, " ",
+  {"t": "by bow", "w": ["10"]}, ", ",
+  {"t": "and by sword", "w": ["11"]}, ", ",
+  {"t": "and by war", "w": ["12"]}, ", ",
+  {"t": "by horses", "w": ["13"]}, ", ",
+  {"t": "and by horsemen", "w": ["14"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["but", "and", "yet"],
+   "r": "Turns from what goes before to mercy on Judah.",
+   "n": "The word is 'and' joined to the object marker, which points to 'the house of Judah' as what God will pity. Set against the verse before, the 'and' carries the force of 'but'.",
+   "t": ["But", "Yet", "And", "But", "But", "and", "Yet"]
+  },
+  "02": {
+   "s": ["on the house of", "on the household of", "on the people of"],
+   "r": "Judah as a family and a nation, the southern kingdom.",
+   "n": "In the Hebrew the object stands first for emphasis: 'and the house of Judah I will pity'. Our English keeps that order, as YLT does.",
+   "t": ["the house of", "the house of", "the house of", "the house of", "the house of", "the house of", "the house of"]
+  },
+  "03": {
+   "s": ["Judah"],
+   "r": "The southern kingdom, ruled by the line of David.",
+   "n": "BDB lists the name as that of the nation of the southern kingdom under the dynasty of David, as distinguished from the northern kingdom.",
+   "t": ["Judah", "Iudah", "Juda", "Judah", "Judah", "Judah", "Judah"]
+  },
+  "04": {
+   "s": ["I will have compassion", "I will have mercy", "I will pity", "I will love"],
+   "r": "God's tender pity, shown to Judah.",
+   "n": "Gesenius gives the root as 'to love', and for this form 'to behold with tenderest affection, to compassionate', used of the love of parents. 'Compassion' keeps that tenderness better than 'mercy'.",
+   "t": ["I will have mercy upon", "I will haue mercie vpon", "I will have mercy on", "I will have compassion upon", "I will have mercy upon", "I pity", "I will have compassion on"]
+  },
+  "05": {
+   "s": ["and I will save them", "and I will deliver them", "and I will rescue them"],
+   "r": "God will rescue Judah himself.",
+   "n": "A perfect with 'and', which in a promise like this looks forward; YLT renders it as a past, 'have saved'. The lexicon line gives 'to save, deliver' and 'to give victory to' for this form.",
+   "t": ["and will save them", "and wil saue them", "and I will save them", "and will save them", "and will save them", "and have saved them", "and I will save them"]
+  },
+  "06": {
+   "s": ["by the LORD", "through the LORD"],
+   "r": "The means of their rescue: the LORD himself.",
+   "n": "The speaker is the LORD, who says he will save them 'by the LORD their God': he names himself as the means, in place of the weapons that follow.",
+   "t": ["by the Lord", "by the Lord", "by the Lord", "by HaShem", "by Jehovah", "by Jehovah", "by the LORD"]
+  },
+  "07": {
+   "s": ["their God"],
+   "r": "The God who belongs to Judah.",
+   "t": ["their God", "their God", "their God", "their G-d", "their God", "their God", "their God"]
+  },
+  "08": {
+   "s": ["and not", "but not"],
+   "r": "Rules out every human means of rescue.",
+   "t": ["and ... not", "and ... not", "and ... not", "and ... not", "and ... not", "and do not", "not"]
+  },
+  "09": {
+   "s": ["I will save them", "I will deliver them"],
+   "r": "The same rescue, now denied to the means of war.",
+   "n": "The same verb as before, now in the imperfect form.",
+   "t": ["will ... save them", "wil ... saue them", "I will ... save them", "will ... save them", "will ... save them", "save them", null]
+  },
+  "10": {
+   "s": ["by bow", "by archery", "by the bow"],
+   "r": "The archer's weapon.",
+   "t": ["by bow", "by bow", "by bow", "by bow", "by bow", "by bow", "by bow"]
+  },
+  "11": {
+   "s": ["and by sword", "nor by sword"],
+   "r": "The weapon of close combat.",
+   "t": ["nor by sword", "nor by sword", "nor by sword", "nor by sword", "nor by sword", "and by sword", "or sword"]
+  },
+  "12": {
+   "s": ["and by war", "and by battle", "and by fighting"],
+   "r": "Warfare itself, as a means of rescue.",
+   "n": "Gesenius notes the word began as a verbal noun, 'a fighting', and from there 'battle' and 'war'. Here it is warfare in general, not one fight, so our register's 'war'; the older translations say 'battle'.",
+   "t": ["nor by battle", "nor by battell", "nor by battle", "nor by battle", "nor by battle", "and by battle", "or war"]
+  },
+  "13": {
+   "s": ["by horses", "by warhorses"],
+   "r": "Horses of war.",
+   "n": "This is the one item in the list without 'and', which the KJV, Geneva, ASV and YLT keep.",
+   "t": ["by horses", "by horses", "nor by horses", "nor by horses", "by horses", "by horses", "not by horses"]
+  },
+  "14": {
+   "s": ["and by horsemen", "and by cavalry", "and by riders"],
+   "r": "Mounted soldiers.",
+   "n": "Gesenius gives 'a horseman', one who rides a horse, not an ass or a camel.",
+   "t": ["nor by horsemen", "nor by horsemen", "nor by horsemen", "nor by horsemen", "nor by horsemen", "and by horsemen", "and cavalry"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [1], "m": 1},
+  "02": {"i": [0, 2], "m": 2, "n": "τοὺς ... υἱοὺς, 'the sons': the Greek has 'sons' where the Hebrew has 'house'. The Greek as the brief prints it has no word for 'Judah'; likely a word missing from the brief's text."},
+  "04": {"i": [3], "m": 3, "n": "ἐλεέω, 'have mercy', the source of the 'mercy' in the KJV family."},
+  "05": {"i": [4, 5, 6], "m": 5, "n": "σῴζω, 'save'."},
+  "06": {"i": [7, 8], "m": 8, "n": "The Greek translators wrote κύριος, 'Lord', for the divine name."},
+  "07": {"i": [9, 10], "m": 9},
+  "08": {"i": [11, 12], "m": 12},
+  "09": {"i": [13, 14], "m": 13},
+  "10": {"i": [15, 16], "m": 16, "n": "τόξον, 'bow'."},
+  "11": {"i": [17, 18, 19], "m": 19, "n": "ῥομφαία, which our register renders 'long sword' where it stands in the New Testament."},
+  "12": {"i": [20, 21, 22], "m": 22, "n": "πόλεμος, 'war'."},
+  "13": {"i": [23, 24, 25], "m": 25, "n": "The Greek has 'nor' here too, where the Hebrew has no 'and'."},
+  "14": {"i": [26, 27, 28], "m": 28, "n": "ἱππεύς, 'horseman'."}
+ }
+}

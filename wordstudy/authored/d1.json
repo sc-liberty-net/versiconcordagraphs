@@ -1,0 +1,129 @@
+{
+ "id": "d1",
+ "en": [
+  {"t": "And he said", "w": ["01"]}, ", “",
+  {"t": "When you deliver", "w": ["02"]}, " ",
+  {"t": "the Hebrew women", "w": ["04", "03"]}, " ",
+  {"t": "and look", "w": ["05"]}, " ",
+  {"t": "on", "w": ["06"]}, " ",
+  {"t": "the birthstool", "w": ["07"]}, ", ",
+  {"t": "if", "w": ["08"]}, " ",
+  {"t": "it", "w": ["10"]}, " ",
+  {"t": "is", "sup": "Supplied in English. The Hebrew has no verb here."}, " ",
+  {"t": "a son", "w": ["09"]}, ", ",
+  {"t": "then you shall kill", "w": ["11"]}, " ",
+  {"t": "him", "w": ["12"]}, "; ",
+  {"t": "and if", "w": ["13"]}, " ",
+  {"t": "it", "w": ["15"]}, " ",
+  {"t": "is", "sup": "Supplied in English. The Hebrew has no verb here."}, " ",
+  {"t": "a daughter", "w": ["14"]}, ", ",
+  {"t": "then she shall live", "w": ["16"]}, ".”"
+ ],
+ "words": {
+  "01": {
+   "s": ["and he said", "and he commanded"],
+   "r": "Pharaoh gives his order to the Hebrew midwives.",
+   "n": "The verb 'say' can also mean 'command', a sense the brief's lexicon lists; the Douay-Rheims has 'Commanding them'.",
+   "t": ["And he said", "And sayde", "Commanding them", "and he said", "and he said", "and saith", null]
+  },
+  "02": {
+   "s": ["when you deliver", "when you act as midwives to", "when you help give birth"],
+   "r": "Whenever the midwives attend a Hebrew woman in labour.",
+   "n": "The verb 'bear, bring forth' in its intensive form, 'cause or help to bring forth', which the brief's lexicon gives as 'assist as midwife'. The 'you' is feminine plural, the midwives. YLT keeps the causative: 'cause ... to bear'.",
+   "t": ["When ye do the office of a midwife to", "When ye doe the office of a midwife to", "When you shall do the office of midwives to", "When ye do the office of a midwife to", "When ye do the office of a midwife to", "When ye cause ... to bear", "When you help ... give birth"]
+  },
+  "03": {
+   "s": ["(object marker)"],
+   "r": "Marks 'the Hebrew women' as the object of the verb; English has no word for it.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "04": {
+   "s": ["the Hebrew women", "the women of the Hebrews"],
+   "r": "The Israelite women in Egypt, whose sons Pharaoh wants dead.",
+   "n": "Gesenius records that the Old Testament derives the name 'Hebrew' from Eber, and gives his own view that it was originally a term for one from the land beyond the Euphrates.",
+   "t": ["the Hebrew women", "the women of the Ebrewes", "the Hebrew women", "the Hebrew women", "the Hebrew women", "the Hebrew women", "the Hebrew women"]
+  },
+  "05": {
+   "s": ["and look", "and see", "and watch"],
+   "r": "The midwives are to watch at the moment of birth.",
+   "n": "A perfect with 'and', carrying on the command. JPS reads it as a command of its own, 'ye shall look'.",
+   "t": ["and see them", "and see them", "and the time of delivery is come", "ye shall look", "and see them", "and have looked", "observe them"]
+  },
+  "06": {
+   "s": ["on", "upon", "at"],
+   "r": "Where the midwives are to look.",
+   "t": ["upon", "on", null, "upon", "upon", "on", "on"]
+  },
+  "07": {
+   "s": ["the birthstool", "the delivery stool", "the two stones"],
+   "r": "The seat a woman sat on to give birth, where the child would be seen.",
+   "n": "The word is a dual, 'a pair of stones'. Gesenius explains it so, and gives the potter's wheel as one use; the brief's lexicon lists 'bearing-stool, midwife's stool'. YLT reads it as 'the children'.",
+   "t": ["the stools", "their stooles", null, "the birthstool", "the birth-stool", "the children", "the birthstools"]
+  },
+  "08": {
+   "s": ["if"],
+   "r": "Introduces the first case.",
+   "t": ["if", "if", "if", "if", "if", "if", "If"]
+  },
+  "09": {
+   "s": ["a son", "a boy", "a male"],
+   "r": "A male child, whom Pharaoh orders killed.",
+   "t": ["a son", "a sonne", "a man child", "a son", "a son", "a son", "a son"]
+  },
+  "10": {
+   "s": ["it", "he"],
+   "r": "The newborn child.",
+   "n": "The pronoun is masculine, 'he', agreeing with 'son'; English says 'it' of a child not yet known.",
+   "t": ["it be", "it be", "it be", "it be", "it be", "it is", "the child is"]
+  },
+  "11": {
+   "s": ["then you shall kill", "you shall put to death", "kill"],
+   "r": "Pharaoh's order: the boys are to be killed at birth.",
+   "n": "The verb 'die' in its causative form, 'cause to die', so 'kill, put to death' (YLT). It is a perfect with 'and', which after the 'if' marks the result: 'then'.",
+   "t": ["then ye shall kill", "then yee shall kill", "kill", "then ye shall kill", "then ye shall kill", "then ye have put ... to death", "kill"]
+  },
+  "12": {
+   "s": ["him"],
+   "r": "The newborn boy.",
+   "t": ["him", "him", "it", "him", "him", "him", "him"]
+  },
+  "13": {
+   "s": ["and if", "but if"],
+   "r": "Introduces the second case.",
+   "t": ["but if", "but if", "if", "but if", "but if", "and if", "but if"]
+  },
+  "14": {
+   "s": ["a daughter", "a girl", "a female"],
+   "r": "A female child, who is to be spared.",
+   "t": ["a daughter", "a daughter", "a woman", "a daughter", "a daughter", "a daughter", "a daughter"]
+  },
+  "15": {
+   "s": ["it", "she"],
+   "r": "The newborn child.",
+   "t": ["it be", "it be", null, "it be", "it be", "it is", "it is"]
+  },
+  "16": {
+   "s": ["then she shall live", "let her live", "she may live"],
+   "r": "The girls are to be let live.",
+   "n": "A perfect with 'and' in the result clause, like 'kill' before it. Geneva and the BSB make it a permission, 'let her live'; YLT keeps the form, 'she hath lived'.",
+   "t": ["then she shall live", "then let her liue", "keep it alive", "then she shall live", "then she shall live", "then she hath lived", "let her live"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "20": "αὐτό (it): the brief prints no verb before it, likely a word dropped from the brief's text; it would be the object of the verb answering to 'she shall live'."
+  },
+  "01": {"i": [0, 1], "m": 1, "lemma": "εἶπον", "strong": "G2036", "n": "εἶπεν, 'he said'; the brief gives no dictionary form."},
+  "02": {"i": [2, 3], "m": 3, "n": "μαιόομαι, 'act as midwife'."},
+  "04": {"i": [4, 5], "m": 5},
+  "05": {"i": [6, 7], "m": 7, "n": "καὶ ὦσιν, 'and they are': the Greek says the women are at the point of giving birth, where the Hebrew has the midwives looking."},
+  "07": {"i": [8, 9, 10], "m": 10, "n": "πρὸς τῷ τίκτειν, 'at the giving birth', printed truncated in the brief: the Greek has no word for the birthstool."},
+  "08": {"i": [11, 12], "m": 11},
+  "09": {"i": [13], "m": 13, "n": "ἄρσην, 'male', not 'son'."},
+  "10": {"i": [14], "m": 14},
+  "11": {"i": [15], "m": 15, "n": "ἀποκτείνω, 'kill', a command."},
+  "12": {"i": [16], "m": 16},
+  "13": {"i": [17, 18], "m": 17},
+  "14": {"i": [19], "m": 19, "n": "θῆλυς, 'female', not 'daughter'."}
+ }
+}

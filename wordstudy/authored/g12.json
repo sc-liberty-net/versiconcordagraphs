@@ -1,0 +1,57 @@
+{
+ "id": "g12",
+ "en": [
+  {"t": "You will break them", "w": ["01"]}, " ",
+  {"t": "with a rod of", "w": ["02"]}, " ",
+  {"t": "iron", "w": ["03"]}, "; ",
+  {"t": "like a vessel of", "w": ["04"]}, " ",
+  {"t": "a potter", "w": ["05"]}, " ",
+  {"t": "you will dash them to pieces", "w": ["06"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["you will break them", "you will shatter them", "you will crush them"],
+   "r": "The anointed king will break the rebel nations.",
+   "n": "The 'them' is a suffix on the verb. Gesenius gives the special sense 'breaking, crushing' for this root. The Douay-Rheims and YLT say 'rule', as the Septuagint does.",
+   "t": ["Thou shalt break them", "Thou shalt krush them", "Thou shalt rule them", "Thou shalt break them", "Thou shalt break them", "Thou dost rule them", "You will break them"]
+  },
+  "02": {
+   "s": ["with a rod of", "with a sceptre of", "with a staff of", "with a club of"],
+   "r": "The king's rod, both a weapon and the sign of his rule.",
+   "n": "The word covers a rod for beating, a club and a sceptre, as the brief lexicon records; Gesenius gives the rod used for beating or chastening. Geneva, YLT and the BSB choose 'sceptre'.",
+   "t": ["with a rod of", "with a scepter of", "with a rod of", "with a rod of", "with a rod of", "with a sceptre of", "with an ... scepter"]
+  },
+  "03": {
+   "s": ["iron"],
+   "r": "Iron, for a rule that cannot be resisted.",
+   "n": "Gesenius records that iron is often used to denote hardness, and cites this verse's 'rod of iron' as a hard rule.",
+   "t": ["iron", "yron", "iron", "iron", "iron", "iron", "iron"]
+  },
+  "04": {
+   "s": ["like a vessel of", "like a pot of", "as a jar of"],
+   "r": "Clay pottery, which breaks beyond repair.",
+   "n": "The word is general, 'article, vessel, implement'; with 'potter' it means a clay pot. The 'like' is a prefix on the word.",
+   "t": ["like a ... vessel", "like a ... vessell", "like a ... vessel", "like a ... vessel", "like a ... vessel", "As a vessel of", "like"]
+  },
+  "05": {
+   "s": ["a potter", "a craftsman in clay"],
+   "r": "The one who shapes clay.",
+   "n": "A participle of the verb 'to form, fashion', used as a noun, 'the one who forms'.",
+   "t": ["potter’s", "potters", "potter's", "potter's", "potter’s", "a potter", "pottery"]
+  },
+  "06": {
+   "s": ["you will dash them to pieces", "you will shatter them", "you will smash them"],
+   "r": "The nations will be broken as completely as a dropped pot.",
+   "n": "Gesenius gives 'to break, to dash in pieces', used of an earthen vessel, and also 'to scatter' a people. It is a different verb from 'break' at the start of the verse.",
+   "t": ["thou shalt dash them in pieces", "breake them in pieces", "shalt break them in pieces", "thou shalt dash them in pieces", "Thou shalt dash them in pieces", "Thou dost crush them", "You will shatter them"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 0, "n": "ποιμανεῖς αὐτοὺς, 'you will shepherd them': the Greek reads 'shepherd' where the Hebrew has 'break'. A reasonable reading is that the translators read the same Hebrew letters as the verb 'to shepherd', which differs only in its vowels."},
+  "02": {"i": [2, 3], "m": 3, "n": "ῥάβδος, 'rod, staff'."},
+  "03": {"i": [4], "m": 4},
+  "04": {"i": [5, 6], "m": 6},
+  "05": {"i": [7], "m": 7},
+  "06": {"i": [8, 9], "m": 8, "n": "συντρίψεις, 'you will crush'."}
+ }
+}

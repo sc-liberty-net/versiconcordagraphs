@@ -1,0 +1,175 @@
+{
+ "id": "d7",
+ "en": [
+  {"t": "And you", "w": ["01"]}, ", ",
+  {"t": "write", "w": ["02"]}, " ",
+  {"t": "concerning", "w": ["03"]}, " ",
+  {"t": "the Jews", "w": ["04"]}, " ",
+  {"t": "as is good", "w": ["05"]}, " ",
+  {"t": "in your eyes", "w": ["06"]}, ", ",
+  {"t": "in the name of", "w": ["07"]}, " ",
+  {"t": "the king", "w": ["08"]}, ", ",
+  {"t": "and seal it", "w": ["09"]}, " ",
+  {"t": "with the signet ring of", "w": ["10"]}, " ",
+  {"t": "the king", "w": ["11"]}, "; ",
+  {"t": "for", "w": ["12"]}, " ",
+  {"t": "a writing", "w": ["13"]}, " ",
+  {"t": "which", "w": ["14"]}, " ",
+  {"t": "is written", "w": ["15"]}, " ",
+  {"t": "in the name of", "w": ["16"]}, " ",
+  {"t": "the king", "w": ["17"]}, " ",
+  {"t": "and sealed", "w": ["18"]}, " ",
+  {"t": "with the signet ring of", "w": ["19"]}, " ",
+  {"t": "the king", "w": ["20"]}, ", ",
+  {"t": "there is no", "w": ["21"]}, " ",
+  {"t": "revoking", "w": ["22"]}, ".”"
+ ],
+ "words": {
+  "01": {
+   "s": ["and you", "you also", "you yourselves", "now you"],
+   "r": "Esther and Mordecai, now given the king's authority to write.",
+   "n": "The pronoun is written out and placed first: 'and you', likely in contrast to the one who wrote the earlier letter. The KJV's 'also' renders the 'and'.",
+   "t": ["ye also", "yee also", "ye therefore", "ye also", "ye also", "and ye", "Now you"]
+  },
+  "02": {
+   "s": ["write", "draw up", "issue in writing"],
+   "r": "A command to compose a new royal letter.",
+   "n": "The brief's lexicon records 'to decree' among the senses of this verb: to write in the king's name is to make law.",
+   "t": ["Write", "Write", "Write", "Write", "Write", "write ye", "may write"]
+  },
+  "03": {
+   "s": ["concerning", "for", "about", "on behalf of"],
+   "r": "The letter is about the Jews and for their protection.",
+   "n": "The preposition is 'upon', which the brief's lexicon also gives as 'concerning, on behalf of'. JPS says 'concerning'; most say 'for' or 'to'.",
+   "t": ["for", "for", "to", "concerning", "to", "for", "regarding"]
+  },
+  "04": {
+   "s": ["the Jews"],
+   "r": "Esther's people, under sentence of death by the earlier decree.",
+   "t": ["the Jews", "the Iewes", "the Jews", "the Jews", "the Jews", "the Jews", "the Jews"]
+  },
+  "05": {
+   "s": ["as is good", "as seems good", "as you please", "as you like"],
+   "r": "They may write whatever they judge best.",
+   "n": "Literally 'according to the good', with the next word: 'as is good in your eyes'. YLT keeps it; the older translations say 'as it liketh you'.",
+   "t": ["as it liketh", "as it liketh", "as it pleaseth", "as it liketh", "as it pleaseth", "as it is good", "as ... please"]
+  },
+  "06": {
+   "s": ["in your eyes", "to you", "in your judgement"],
+   "r": "By their own judgement.",
+   "n": "The brief's lexicon lists the eye as showing mental faculties, figuratively; 'in your eyes' means 'in your view'.",
+   "t": ["you", "you", "you", "you", "you", "in your eyes", "you"]
+  },
+  "07": {
+   "s": ["in the name of", "with the authority of", "by order of"],
+   "r": "The letter is to carry the king's authority.",
+   "t": ["in the ... name", "in the ... name", "in the ... name", "in the ... name", "in the ... name", "in the name of", "in the ... name"]
+  },
+  "08": {
+   "s": ["the king", "the royal"],
+   "r": "Ahasuerus, the Persian king, whose name gives the letter force.",
+   "t": ["king’s", "Kinges", "king's", "king's", "king’s", "the king", "king’s"]
+  },
+  "09": {
+   "s": ["and seal it", "and set the seal on it", "and stamp it"],
+   "r": "They are to stamp the letter with the king's seal.",
+   "n": "Gesenius gives TO SEAL, TO SET A SEAL UPON, construed with the preposition 'with' of the signet ring, citing this verse. The 'it' is not written in the Hebrew; YLT has only 'seal'.",
+   "t": ["and seal it", "and seale it", "and seal the letters", "and seal it", "and seal it", "and seal", "and seal it"]
+  },
+  "10": {
+   "s": ["with the signet ring of", "with the seal of", "with the ring of"],
+   "r": "The ring that bears the king's seal, the sign of his authority.",
+   "n": "Gesenius gives 'a seal, a seal-ring', and the brief's lexicon 'signet ring (as symbol of authority)'.",
+   "t": ["with the ... ring", "with the ... ring", "with ... ring", "with the ... ring", "with the ... ring", "with the signet of", "with the ... signet ring"]
+  },
+  "11": {
+   "s": ["the king", "the royal"],
+   "r": "The ring is the king's own.",
+   "n": "The DRC makes the king speak in the first person, 'my ring'.",
+   "t": ["king’s", "Kings", "my", "king's", "king’s", "the king", "royal"]
+  },
+  "12": {
+   "s": ["for", "because"],
+   "r": "Gives the reason: a sealed royal writing cannot be undone.",
+   "t": ["for", "for", "For", "for", "for", "for", "For"]
+  },
+  "13": {
+   "s": ["a writing", "a document", "an edict", "a decree"],
+   "r": "Any written royal order, the earlier one likely included.",
+   "n": "Gesenius notes this is a word of the later Hebrew, used in place of the older word for a document, and cites this verse for 'something written, a writing'. The brief's lexicon includes 'a written edict' of royal enactment; the BSB says 'a decree'.",
+   "t": ["the writing", "the writings", "the letters", "the writing", "the writing", "the writing", "a decree"]
+  },
+  "14": {
+   "s": ["which", "that"],
+   "r": "Introduces the description of the writing.",
+   "t": ["which", null, "which", "which", "which", "that", "that"]
+  },
+  "15": {
+   "s": ["is written", "has been written", "has been issued"],
+   "r": "Once put in writing in the king's name.",
+   "t": ["is written", "written", "were sent", "is written", "is written", "is written", "is written"]
+  },
+  "16": {
+   "s": ["in the name of", "with the authority of"],
+   "r": "Carrying the king's authority.",
+   "t": ["in the ... name", "in the ... name", "in the ... name", "in the ... name", "in the ... name", "in the name of", "in the name of"]
+  },
+  "17": {
+   "s": ["the king"],
+   "r": "The king whose name the writing bears.",
+   "t": ["king’s", "Kings", "king's", "king's", "king’s", "the king", "the king"]
+  },
+  "18": {
+   "s": ["and sealed", "and stamped with the seal"],
+   "r": "Once stamped with the royal seal.",
+   "n": "An infinitive absolute of the passive, 'and being sealed', continuing 'is written'.",
+   "t": ["and sealed", "and sealed", "and were sealed", "and sealed", "and sealed", "and sealed", "and sealed"]
+  },
+  "19": {
+   "s": ["with the signet ring of", "with the seal of"],
+   "r": "The same royal signet ring.",
+   "t": ["with the ... ring", "with the ... ring", "with ... ring", "with the ... ring", "with the ... ring", "with the signet of", "with the ... signet ring"]
+  },
+  "20": {
+   "s": ["the king", "the royal"],
+   "r": "The ring is the king's.",
+   "t": ["king’s", "Kings", "his", "king's", "king’s", "the king", "royal"]
+  },
+  "21": {
+   "s": ["there is no", "no one can", "it is not possible"],
+   "r": "Denies that anyone can undo such a writing.",
+   "n": "Gesenius gives the word first as a noun, 'nothing', and then 'not', including the verb 'is not'. The KJV supplies 'no man'.",
+   "t": ["no man", "no man", "no man durst", "no man", "no man", "there is none", "cannot"]
+  },
+  "22": {
+   "s": ["revoking", "turning back", "reversing", "annulling"],
+   "r": "Once sealed, a royal writing cannot be called back.",
+   "n": "Literally 'to turn back', the causative of the verb 'return'; STEPBible glosses it 'to revoke' here. A reasonable reading is that this is why a second letter is needed: the first cannot be withdrawn, only answered.",
+   "t": ["may ... reverse", "may ... reuoke", "gainsay", "may ... reverse", "may ... reverse", "to turn back", "be revoked"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "20": "ἐπιτάξαντος (having commanded): the Greek has 'what is written when the king has commanded' where the Hebrew has 'in the name of the king'.",
+   "28": "αὐτοῖς (to them): added by the Greek translators: 'it is not possible for them to gainsay'."
+  },
+  "01": {"i": [1, 2], "m": 2},
+  "02": {"i": [0], "m": 0},
+  "05": {"i": [7, 8], "m": 8, "n": "ὡς δοκεῖ, 'as it seems good'."},
+  "06": {"i": [9], "m": 9},
+  "07": {"i": [3, 4, 5], "m": 5, "n": "ἐκ τοῦ ὀνόματος, 'from the name'. The Greek leaves out 'concerning the Jews'."},
+  "08": {"i": [6], "m": 6, "n": "μου, 'my': in the Greek the king speaks of 'my name' and 'my ring'."},
+  "09": {"i": [10, 11], "m": 11, "n": "σφραγίζω, 'seal', the New Testament verb for sealing."},
+  "10": {"i": [12, 13], "m": 13, "n": "δακτύλιος, 'ring'."},
+  "11": {"i": [14], "m": 14},
+  "12": {"i": [16], "m": 16},
+  "13": {"i": [15], "m": 15, "n": "ὅσα, 'whatever things': the Greek has 'whatever is written' for 'a writing which is written'."},
+  "15": {"i": [17], "m": 17},
+  "17": {"i": [18, 19], "m": 19},
+  "18": {"i": [21, 22], "m": 22},
+  "19": {"i": [23, 24], "m": 24},
+  "20": {"i": [25], "m": 25},
+  "21": {"i": [26, 27], "m": 26},
+  "22": {"i": [29], "m": 29, "n": "ἀντειπεῖν, 'to speak against, gainsay'; the DRC's 'gainsay' matches the Greek."}
+ }
+}

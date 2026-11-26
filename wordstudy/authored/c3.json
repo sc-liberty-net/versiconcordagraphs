@@ -1,0 +1,187 @@
+{
+ "id": "c3",
+ "en": [
+  "And ",
+  {"t": "Adoni-", "w": ["02"]},
+  {"t": "bezek", "w": ["03"]}, " ",
+  {"t": "said", "w": ["01"]}, ", “",
+  {"t": "Seventy", "w": ["04"]}, " ",
+  {"t": "kings", "w": ["05"]}, ", ",
+  {"t": "the thumbs of", "w": ["06"]}, " ",
+  {"t": "their hands", "w": ["07"]}, " ",
+  {"t": "and their feet", "w": ["08"]}, " ",
+  {"t": "cut off", "w": ["09"]}, ", ",
+  {"t": "were", "w": ["10"]}, " ",
+  {"t": "gathering", "w": ["11"]}, " ",
+  {"t": "under", "w": ["12"]}, " ",
+  {"t": "my table", "w": ["13"]}, ". ",
+  {"t": "As", "w": ["14"]}, " ",
+  {"t": "I have done", "w": ["15"]}, ", ",
+  {"t": "so", "w": ["16"]}, " ",
+  {"t": "God", "w": ["19"]}, " ",
+  {"t": "has repaid", "w": ["17"]}, " ",
+  {"t": "me", "w": ["18"]}, ".” ",
+  {"t": "And they brought him", "w": ["20"]}, " to ",
+  {"t": "Jerusalem", "w": ["21"]}, ", ",
+  {"t": "and he died", "w": ["22"]}, " ",
+  {"t": "there", "w": ["23"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["said", "spoke"],
+   "r": "The captured king speaks about his own fate.",
+   "n": "The 'And' at the start of our English is the prefix on this verb, the form Hebrew uses to carry a story forward.",
+   "t": ["said", "said", "said", "said", "said", "saith", "said"]
+  },
+  "02": {
+   "s": ["Adoni-", "lord of"],
+   "r": "The first part of the king's name or title.",
+   "n": "Gesenius explains Adoni-bezek as 'lord of Bezek', the name or title of the king of the Canaanite city Bezek, and cites this passage. STEPBible's lexicon gives 'my lord is Besek'.",
+   "t": ["Adoni", "Adoni", "Adonibezec", "Adoni", "Adoni", "Adoni", "Adoni"]
+  },
+  "03": {
+   "s": ["bezek"],
+   "r": "The city he ruled, the second part of his name.",
+   "t": ["bezek", "bezek", null, "bezek", "bezek", "Bezek", "bezek"]
+  },
+  "04": {
+   "s": ["seventy", "threescore and ten"],
+   "r": "The number of kings he had maimed.",
+   "t": ["Threescore and ten", "Seuentie", "Seventy", "Threescore and ten", "Threescore and ten", "Seventy", "Seventy"]
+  },
+  "05": {
+   "s": ["kings"],
+   "r": "Rulers he had conquered and kept as captives.",
+   "t": ["kings", "Kings", "kings", "kings", "kings", "kings", "kings"]
+  },
+  "06": {
+   "s": ["the thumbs of", "the big toes of"],
+   "r": "The thumbs and big toes, cut off to disable the captives.",
+   "n": "Gesenius gives 'the thumb' and also 'the great toe', according to whether 'hand' or 'foot' follows, and cites this verse; here one word does duty for both. STEPBible's lexicon notes it is always used of both together. A reasonable reading is that the maiming left the kings unable to grip a weapon or run.",
+   "t": ["having their thumbs", "the thumbes of", "their fingers", "their thumbs", "their thumbs", "their thumbs", "their thumbs"]
+  },
+  "07": {
+   "s": ["their hands"],
+   "r": "Says which digits: those of the hands.",
+   "n": "Only Geneva renders it; the others fold it into 'thumbs'.",
+   "t": [null, "their hands", null, null, null, null, null]
+  },
+  "08": {
+   "s": ["and their feet", "and their big toes"],
+   "r": "Says which digits: those of the feet, the big toes.",
+   "t": ["and their great toes", "and of their feete", "and toes", "and their great toes", "and their great toes", "and their great toes", "and big toes"]
+  },
+  "09": {
+   "s": ["cut off", "hacked off", "amputated"],
+   "r": "Their thumbs and toes had been cut away.",
+   "n": "A passive participle, 'having been cut off'. Gesenius gives 'to cut off, to amputate' and cites this passage for thumbs.",
+   "t": ["cut off", "hauing ... cut off", "having ... cut off", "having ... cut off", "having ... cut off", "cut off", "cut off"]
+  },
+  "10": {
+   "s": ["were", "used to be"],
+   "r": "With the next word, a past habit.",
+   "n": "'They were gathering': 'to be' with a participle, which describes what used to go on, day after day.",
+   "t": [null, null, null, null, null, "have been", "have"]
+  },
+  "11": {
+   "s": ["gathering", "picking up", "gleaning"],
+   "r": "Picking up what fell from the king's table.",
+   "n": "Gesenius gives 'to gather' things lying on the ground, such as ears of corn or manna. The Hebrew names no object; the translations supply 'meat', 'bread', 'food' or 'scraps'.",
+   "t": ["gathered their meat", "gathered bread", "gathered up the leavings of the meat", "gathered food", "gathered their food", "gathering", "gathered the scraps"]
+  },
+  "12": {
+   "s": ["under", "beneath"],
+   "r": "Below the table, where scraps fall.",
+   "t": ["under", "vnder", "under", "under", "under", "under", "under"]
+  },
+  "13": {
+   "s": ["my table"],
+   "r": "Adoni-bezek's own royal table.",
+   "n": "STEPBible's lexicon lists the king's table among the word's uses.",
+   "t": ["my table", "my table", "my table", "my table", "my table", "my table", "my table"]
+  },
+  "14": {
+   "s": ["as", "just as"],
+   "r": "Introduces the comparison: what he did, he received.",
+   "t": ["as", "as", "as", "as", "as", "as", "As"]
+  },
+  "15": {
+   "s": ["I have done", "I did"],
+   "r": "His own cruelty to the seventy kings.",
+   "n": "The BSB adds 'to them'.",
+   "t": ["I have done", "I haue done", "I have done", "I have done", "I have done", "I have done", "I have done to them"]
+  },
+  "16": {
+   "s": ["so", "thus", "likewise"],
+   "r": "Answers 'as': the repayment matches the deed.",
+   "n": "BDB notes the word is often used to stress the agreement in answer to 'as'.",
+   "t": ["so", "so", "so", "so", "so", "so", "so"]
+  },
+  "17": {
+   "s": ["has repaid", "has requited", "has paid back"],
+   "r": "God has given him back what he gave others.",
+   "n": "The verb's root sense is 'to be whole, complete'; in this form STEPBible's lexicon gives 'to make good, pay' and 'to requite'. It is the same root as the word for peace.",
+   "t": ["hath requited", "hath rewarded", "hath ... requited", "hath requited", "hath requited", "hath ... repaid", "has repaid"]
+  },
+  "18": {
+   "s": ["me", "to me"],
+   "r": "Adoni-bezek himself, now maimed in turn.",
+   "n": "Literally 'to me', as YLT keeps it.",
+   "t": ["me", "me", "me", "me", "me", "to me", "me"]
+  },
+  "19": {
+   "s": ["God"],
+   "r": "Israel's God, whom the Canaanite king sees behind his punishment.",
+   "n": "He uses the general word for God, not the personal name, the LORD.",
+   "t": ["God", "God", "God", "G-d", "God", "God", "God"]
+  },
+  "20": {
+   "s": ["and they brought him", "and they took him", "and they led him"],
+   "r": "Israel's men take the captive king away.",
+   "n": "The causative form of the verb 'come': 'cause to come', so 'bring'.",
+   "t": ["And they brought him", "so they brought him", "And they brought him", "And they brought him", "And they brought him", "and they bring him in", "And they brought him"]
+  },
+  "21": {
+   "s": ["Jerusalem"],
+   "r": "The city where he was taken.",
+   "n": "The Hebrew has no 'to'; the direction is carried by the verb, and English supplies it.",
+   "t": ["to Jerusalem", "to Ierusalem", "to Jerusalem", "to Jerusalem", "to Jerusalem", "to Jerusalem", "to Jerusalem"]
+  },
+  "22": {
+   "s": ["and he died"],
+   "r": "His life ends in captivity.",
+   "t": ["and ... he died", "and ... he died", "and he died", "and he died", "and he died", "and he dieth", "where he died"]
+  },
+  "23": {
+   "s": ["there"],
+   "r": "In Jerusalem.",
+   "t": ["there", "there", "there", "there", "there", "there", null]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "25": "οὖν (therefore, then): added by the Greek translators."
+  },
+  "01": {"i": [0, 1], "m": 1, "lemma": "εἶπον", "strong": "G2036", "n": "εἶπεν, 'said'; the brief gives no dictionary form."},
+  "02": {"i": [2], "m": 2, "n": "The Greek writes the name as one word, Ἀδωνιβέζεκ, covering both Hebrew words."},
+  "04": {"i": [3], "m": 3},
+  "05": {"i": [4], "m": 4},
+  "06": {"i": [5, 6], "m": 6, "n": "ἄκρον, 'tip, extremity': the Greek has 'the tips of their hands and the tips of their feet', not thumbs and toes."},
+  "07": {"i": [7, 8, 9], "m": 8},
+  "08": {"i": [10, 11, 12, 13, 14, 15], "m": 14, "n": "The Greek repeats τὰ ἄκρα, 'the tips', for the feet."},
+  "09": {"i": [16], "m": 16, "n": "ἀποκόπτω, 'cut off'."},
+  "10": {"i": [17], "m": 17},
+  "11": {"i": [18], "m": 18, "n": "συλλέγω, 'collect, gather up'."},
+  "12": {"i": [19, 20], "m": 20, "n": "τὰ ὑποκάτω, 'the things beneath': the Greek gives the gathering an object."},
+  "13": {"i": [21, 22, 23], "m": 22},
+  "14": {"i": [24], "m": 24},
+  "15": {"i": [26], "m": 26},
+  "17": {"i": [27], "m": 27, "n": "ἀνταποδίδωμι, 'give back in return': a compound of ἀποδίδωμι, 'give back', which our register uses in the New Testament."},
+  "18": {"i": [28], "m": 28},
+  "19": {"i": [29, 30], "m": 30},
+  "20": {"i": [31, 32, 33], "m": 32},
+  "21": {"i": [34], "m": 34, "n": "Only εἰς, 'into', stands here in the brief's Greek; the name Jerusalem is not printed after it."},
+  "22": {"i": [35, 36], "m": 36},
+  "23": {"i": [37], "m": 37}
+ }
+}

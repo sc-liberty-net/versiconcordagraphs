@@ -1,0 +1,181 @@
+{
+ "id": "c20",
+ "en": [
+  {"t": "And he said", "w": ["01"]}, " ",
+  {"t": "to me", "w": ["02"]}, ", “",
+  {"t": "Prophesy", "w": ["03"]}, " ",
+  {"t": "to", "w": ["04"]}, " ",
+  {"t": "the breath", "w": ["05"]}, "; ",
+  {"t": "prophesy", "w": ["06"]}, ", ",
+  {"t": "son of", "w": ["07"]}, " ",
+  {"t": "man", "w": ["08"]}, ", ",
+  {"t": "and say", "w": ["09"]}, " ",
+  {"t": "to", "w": ["10"]}, " ",
+  {"t": "the breath", "w": ["11"]}, ", ‘",
+  {"t": "Thus", "w": ["12"]}, " ",
+  {"t": "says", "w": ["13"]}, " ",
+  {"t": "the Lord", "w": ["14"]}, " ",
+  {"t": "GOD", "w": ["15"]}, ": ",
+  {"t": "From the four", "w": ["16"]}, " ",
+  {"t": "winds", "w": ["17"]}, " ",
+  {"t": "come", "w": ["18"]}, ", ",
+  {"t": "O breath", "w": ["19"]}, ", ",
+  {"t": "and breathe", "w": ["20"]}, " ",
+  {"t": "on these slain", "w": ["21", "22"]}, ", ",
+  {"t": "that they may live", "w": ["23"]}, ".’”"
+ ],
+ "words": {
+  "01": {
+   "s": ["and he said", "then he said"],
+   "r": "God speaks to Ezekiel in the valley of bones.",
+   "t": ["Then said he", "Then sayd he", "And he said", "Then said He", "Then said he", "And He saith", "Then He said"]
+  },
+  "02": {
+   "s": ["to me", "unto me"],
+   "r": "Ezekiel, the one addressed.",
+   "t": ["unto me", "vnto me", "to me", "unto me", "unto me", "unto me", "to me"]
+  },
+  "03": {
+   "s": ["prophesy", "speak as a prophet", "declare"],
+   "r": "Ezekiel is to speak God's word, here to the breath itself.",
+   "n": "Gesenius explains the root as pouring forth words abundantly, as those do who speak with divine emotion, and as used of a prophet who declares the words of God to men.",
+   "t": ["Prophesy", "Prophecie", "Prophesy", "Prophesy", "Prophesy", "Prophesy", "Prophesy"]
+  },
+  "04": {
+   "s": ["to", "toward", "unto"],
+   "r": "Marks the breath as the one spoken to.",
+   "t": ["unto", "vnto", "to", "unto", "unto", "unto", "to"]
+  },
+  "05": {
+   "s": ["the breath", "the wind", "the spirit"],
+   "r": "The breath of life, which Ezekiel calls into the bodies.",
+   "n": "One Hebrew word covers breath, wind and spirit, and this verse uses it in all three ways at once; Gesenius gives 'spirit, breath' first, and the 'vital spirit'. So the translations divide: 'wind' (KJV, Geneva, ASV), 'spirit' (Douay-Rheims, YLT), 'breath' (JPS, BSB). Our English keeps 'breath' for the singular and 'winds' for the plural, as the BSB does.",
+   "t": ["the wind", "the winde", "the spirit", "the breath", "the wind", "the Spirit", "the breath"]
+  },
+  "06": {
+   "s": ["prophesy", "speak as a prophet"],
+   "r": "The command repeated, for emphasis.",
+   "t": ["prophesy", "prophecie", "prophesy", "prophesy", "prophesy", "prophesy", "prophesy"]
+  },
+  "07": {
+   "s": ["son of", "O son of"],
+   "r": "Part of God's usual address to Ezekiel.",
+   "t": ["son of", "sonne of", "O son of", "son of", "son of", "son of", "son of"]
+  },
+  "08": {
+   "s": ["man", "humankind", "mortal"],
+   "r": "Ezekiel addressed as a mere human being.",
+   "n": "The word for man or mankind. 'Son of man' here likely stresses Ezekiel's humanity, a mortal speaking to the breath of life.",
+   "t": ["man", "man", "man", "man", "man", "man", "man"]
+  },
+  "09": {
+   "s": ["and say", "and tell", "and you will say"],
+   "r": "What Ezekiel is to say follows.",
+   "n": "A perfect with 'and' after the commands, carrying them on; YLT keeps the form as 'thou hast said'.",
+   "t": ["and say", "and say", "and say", "and say", "and say", "and thou hast said", "and tell"]
+  },
+  "10": {
+   "s": ["to", "unto"],
+   "r": "Marks the breath as the one spoken to.",
+   "t": ["to", "to", "to", "to", "to", "unto", null]
+  },
+  "11": {
+   "s": ["the breath", "the wind", "the spirit"],
+   "r": "The breath of life, addressed directly.",
+   "t": ["the wind", "the winde", "the spirit", "the breath", "the wind", "the Spirit", "the breath"]
+  },
+  "12": {
+   "s": ["thus", "so", "this is what"],
+   "r": "Points to the message that follows.",
+   "n": "Gesenius notes that 'thus says' is very frequent at the beginning of messages from God.",
+   "t": ["Thus", "Thus", "Thus", "Thus", "Thus", "Thus", "this is what"]
+  },
+  "13": {
+   "s": ["says", "has said", "said"],
+   "r": "Introduces God's own words.",
+   "n": "The form is a perfect, 'has said'; YLT keeps it as a past.",
+   "t": ["saith", "sayth", "saith", "saith", "saith", "said", "says"]
+  },
+  "14": {
+   "s": ["the Lord", "the Master"],
+   "r": "A title of God, joined to the divine name.",
+   "n": "The brief's lexicon calls it a title, spoken in place of the divine name as a mark of reverence.",
+   "t": ["the Lord", "the Lord", "the Lord", "the L-rd", "the Lord", "the Lord", "the Lord"]
+  },
+  "15": {
+   "s": ["GOD", "the LORD", "Yahweh", "Jehovah"],
+   "r": "The personal name of Israel's God.",
+   "n": "This is the divine name, which our English writes 'the LORD'. After 'the Lord' it is written with the vowels of the word for God, as the brief's lexicon notes, so it is read 'God'; our English prints 'GOD', as the JPS and BSB do, rather than 'the Lord the LORD'.",
+   "t": ["God", "God", "God", "GOD", "Jehovah", "Jehovah", "GOD"]
+  },
+  "16": {
+   "s": ["from the four", "out of the four"],
+   "r": "From every direction at once.",
+   "n": "The preposition 'from' is a prefix on 'four'.",
+   "t": ["from the four", "from the foure", "from the four", "from the four", "from the four", "From the four", "from the four"]
+  },
+  "17": {
+   "s": ["winds", "quarters", "directions"],
+   "r": "The four winds, that is, the four quarters of the earth.",
+   "n": "The same word as 'breath', in the plural. The brief's lexicon lists 'quarter (of wind), side' as a sense, which fits 'the four winds'.",
+   "t": ["winds", "windes", "winds", "winds", "winds", "winds", "winds"]
+  },
+  "18": {
+   "s": ["come", "come in", "enter"],
+   "r": "The breath is summoned to come into the dead.",
+   "n": "The verb also means 'come in, enter'; YLT has 'come in'. The command is feminine, agreeing with the feminine noun 'breath'.",
+   "t": ["Come", "Come", "Come", "Come", "Come", "come in", "Come"]
+  },
+  "19": {
+   "s": ["O breath", "O wind", "O spirit"],
+   "r": "The breath, called on by name.",
+   "n": "The Hebrew has the article, 'the breath', used here as a call. The Greek has nothing for it.",
+   "t": ["O breath", "O breath", "spirit", "O breath", "O breath", "O Spirit", "O breath"]
+  },
+  "20": {
+   "s": ["and breathe", "and blow"],
+   "r": "Breathe life into the bodies.",
+   "n": "Gesenius gives 'to blow, to breathe', and for 'blow upon' anyone cites this verse. The Douay-Rheims has 'blow'.",
+   "t": ["and breathe", "and breathe", "and blow", "and breathe", "and breathe", "and breathe", "and breathe"]
+  },
+  "21": {
+   "s": ["on the slain", "upon the slain", "into the slain", "on the killed"],
+   "r": "The dead of the valley, who were killed, not dead of old age.",
+   "n": "A passive participle of the verb 'kill', 'the killed ones', with 'on' as a prefix. Gesenius notes the verb is used of the slaughter of enemies in war, so these bones are the bones of the slain.",
+   "t": ["upon ... slain", "vpon ... slayne", "upon ... slain", "upon ... slain", "upon ... slain", "on ... slain", "into ... slain"]
+  },
+  "22": {
+   "s": ["these"],
+   "r": "Points to the bodies lying before Ezekiel.",
+   "t": ["these", "these", "these", "these", "these", "these", "these"]
+  },
+  "23": {
+   "s": ["that they may live", "and they will live", "so they may live"],
+   "r": "The purpose of the breath: that the dead live again.",
+   "n": "Literally 'and they will live'. Gesenius says the original idea of the verb is that of breathing, which ties it to the breath summoned in this verse.",
+   "t": ["that they may live", "that they may liue", "and let them live again", "that they may live", "that they may live", "and they do live", "so that they may live"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 1, "lemma": "εἶπον", "strong": "G2036", "n": "εἶπεν, 'he said'; the brief gives no dictionary form."},
+  "02": {"i": [2, 3], "m": 2},
+  "03": {"i": [4], "m": 4, "n": "προφητεύω, 'prophesy', the source of the English word."},
+  "04": {"i": [5], "m": 5},
+  "05": {"i": [6, 7], "m": 7, "n": "πνεῦμα, which like the Hebrew means breath, wind and spirit."},
+  "06": {"i": [8], "m": 8, "lemma": "προφητεύω", "strong": "G4395", "n": "The same verb as before; the brief gives no dictionary form."},
+  "07": {"i": [9], "m": 9, "lemma": "υἱός", "strong": "G5207", "n": "υἱέ, 'son', in the form of address; the brief gives no dictionary form."},
+  "08": {"i": [10], "m": 10, "lemma": "ἄνθρωπος", "strong": "G0444", "n": "ἀνθρώπου, 'of man'; the brief gives no dictionary form."},
+  "09": {"i": [11, 12], "m": 12, "lemma": "εἶπον", "strong": "G2036", "n": "εἰπόν, the command 'say'; the brief gives no dictionary form."},
+  "11": {"i": [13, 14], "m": 14, "n": "The Greek dative τῷ πνεύματι, 'to the breath', covers both 'to' and 'the breath'."},
+  "12": {"i": [15], "m": 15, "lemma": "ὅδε", "strong": "G3592", "n": "τάδε, 'these things'; the brief gives no dictionary form."},
+  "13": {"i": [16], "m": 16},
+  "15": {"i": [17], "m": 17, "n": "One word, κύριος, 'Lord', stands for both 'the Lord' and the divine name."},
+  "16": {"i": [18, 19, 20], "m": 20},
+  "17": {"i": [21], "m": 21},
+  "18": {"i": [22], "m": 22},
+  "20": {"i": [23, 24], "m": 24, "n": "ἐμφυσάω, 'breathe into'."},
+  "21": {"i": [25, 26, 27], "m": 27, "n": "νεκρός, 'dead (one)': the Greek says 'the dead', not 'the killed'."},
+  "22": {"i": [28], "m": 28},
+  "23": {"i": [29, 30], "m": 30, "lemma": "ζάω", "strong": "G2198", "n": "ζησάτωσαν, 'let them live'; the brief gives no dictionary form."}
+ }
+}

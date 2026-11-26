@@ -1,0 +1,72 @@
+{
+ "id": "o9",
+ "en": [
+  {"t": "In the increase of", "w": ["01"]}, " ",
+  {"t": "the righteous", "w": ["02"]}, " ",
+  {"t": "the people", "w": ["04"]}, " ",
+  {"t": "rejoice", "w": ["03"]}, ", ",
+  {"t": "but in the ruling of", "w": ["05"]}, " ",
+  {"t": "a wicked man", "w": ["06"]}, " ",
+  {"t": "people", "w": ["08"]}, " ",
+  {"t": "groan", "w": ["07"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["in the increase of", "when ... increase", "when ... are many", "when ... flourish"],
+   "r": "When the righteous grow many, and so carry weight in the land.",
+   "n": "Literally 'in the becoming many of': a preposition with an infinitive, the Hebrew way of saying 'when'. The verb means to become many or great; the KJV and Geneva read it as being in authority, a reasonable reading given the contrast with 'ruling' in the second half.",
+   "t": ["When ... are in authority", "When ... are in authoritie", "When ... increase", "When ... are increased", "When ... are increased", "In the multiplying of", "When ... flourish"]
+  },
+  "02": {
+   "s": ["the righteous", "the just", "righteous people"],
+   "r": "People who do what is right, here set against the wicked ruler.",
+   "n": "Gesenius gives first 'just, righteous', used of a judge or king who maintains the right and dispenses justice. The word is plural here; its opposite in the second half is singular.",
+   "t": ["the righteous", "the righteous", "just men", "the righteous", "the righteous", "the righteous", "the righteous"]
+  },
+  "03": {
+   "s": ["rejoice", "are glad", "are joyful"],
+   "r": "The people are glad under the righteous.",
+   "n": "The verb is singular, agreeing with 'the people' taken as one body. Gesenius takes the primary idea to be a joyful and cheerful face.",
+   "t": ["rejoice", "reioyce", "shall rejoice", "rejoice", "rejoice", "rejoice", "rejoice"]
+  },
+  "04": {
+   "s": ["the people", "the nation"],
+   "r": "The community as a whole, who feel the effect of who rules.",
+   "t": ["the people", "the people", "the people", "the people", "the people", "the people", "the people"]
+  },
+  "05": {
+   "s": ["but in the ruling of", "but when ... rules", "but when ... has dominion"],
+   "r": "When a wicked man holds power over them.",
+   "n": "The same construction as at the start of the verse, 'in the ruling of', with the 'and' that here marks the contrast. This is the verb our register renders 'rule'; BDB lists 'rule, have dominion over' with a human subject.",
+   "t": ["but when ... beareth rule", "but when ... beareth rule", "when ... shall bear rule", "but when ... beareth rule", "But when ... beareth rule", "And in the ruling of", "but when ... rule"]
+  },
+  "06": {
+   "s": ["a wicked man", "the wicked", "an unrighteous man"],
+   "r": "One who is guilty and does wrong, now in power.",
+   "n": "Gesenius gives 'wicked, unrighteous', opposed to the righteous. It is singular, against the plural 'righteous': many righteous bring joy, one wicked ruler brings groaning. The ASV keeps the singular.",
+   "t": ["the wicked", "the wicked", "the wicked", "the wicked", "a wicked man", "the wicked", "the wicked"]
+  },
+  "07": {
+   "s": ["groan", "sigh", "moan", "mourn"],
+   "r": "The people groan under a wicked ruler.",
+   "n": "The brief lexicon gives 'sigh, groan (in pain or grief)', and BDB adds 'in physical distress'. The KJV and Douay-Rheims soften it to 'mourn'.",
+   "t": ["mourn", "sigh", "shall mourn", "sigh", "sigh", "sigh", "groan"]
+  },
+  "08": {
+   "s": ["people", "the people", "a people"],
+   "r": "The same community, now under a wicked man.",
+   "n": "The word stands here without 'the', unlike the first half. The translations all add it; our English leaves it out to show the difference.",
+   "t": ["the people", "the people", "the people", "the people", "the people", "the people", "the people"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0, "lemma": "ἐγκωμιάζω", "n": "ἐγκωμιαζομένων, 'being praised': the Greek reads 'when the righteous are praised', not 'when they increase'. The brief gives no dictionary form."},
+  "02": {"i": [1], "m": 1, "lemma": "δίκαιος", "strong": "G1342", "n": "δίκαιος, 'righteous, just', the New Testament word for the righteous; the brief gives no dictionary form."},
+  "03": {"i": [2], "m": 2, "lemma": "εὐφραίνω", "strong": "G2165", "n": "εὐφραίνω, 'make glad', here 'they will be glad'; the brief gives no dictionary form."},
+  "04": {"i": [3], "m": 3, "lemma": "λαός", "strong": "G2992", "n": "λαοί, 'peoples': the Greek makes the singular plural."},
+  "05": {"i": [4, 5], "m": 4, "n": "ἀρχόντων δὲ ἀσεβῶν, likely 'but when the ungodly rule', from ἄρχω, 'rule', the root of ἄρχων, 'ruler'."},
+  "06": {"i": [6], "m": 6, "lemma": "ἀσεβής", "strong": "G0765", "n": "ἀσεβής, 'ungodly', plural in the Greek where the Hebrew has one wicked man."},
+  "07": {"i": [7], "m": 7, "lemma": "στένω", "n": "στένουσιν, 'they groan'; the brief gives no dictionary form."},
+  "08": {"i": [8], "m": 8, "lemma": "ἀνήρ", "strong": "G0435", "n": "ἄνδρες, 'men', where the Hebrew repeats 'people'."}
+ }
+}

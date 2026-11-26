@@ -1,0 +1,79 @@
+{
+ "id": "o8",
+ "en": [
+  "A ",
+  {"t": "growling", "w": ["02"]}, " ",
+  {"t": "lion", "w": ["01"]}, " ",
+  {"t": "and a ranging bear", "w": ["03", "04"]}, " ",
+  {"t": "is", "sup": "Supplied in English. The Hebrew sets the beasts and the ruler side by side with no verb."}, " ",
+  {"t": "a wicked ruler", "w": ["05", "06"]}, " ",
+  {"t": "over", "w": ["07"]}, " ",
+  {"t": "a poor people", "w": ["08", "09"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["lion"],
+   "r": "The first picture of the wicked ruler: a beast of prey.",
+   "n": "Gesenius says the lion furnishes an image both of strength and of fierceness and cruelty, citing this verse for the second.",
+   "t": ["lion", "lyon", "lion", "lion", "lion", "lion", "lion"]
+  },
+  "02": {
+   "s": ["growling", "roaring", "snarling"],
+   "r": "The lion's threatening sound, before it attacks.",
+   "n": "Gesenius gives 'to growl', the sound of the young lion, to be distinguished from roaring, though he notes this verse applies it to a full-grown lion. YLT alone keeps 'growling'; the others say 'roaring'.",
+   "t": ["As a roaring", "As a roaring", "As a roaring", "As a roaring", "As a roaring", "A growling", "Like a roaring"]
+  },
+  "03": {
+   "s": ["and a bear", "or a bear"],
+   "r": "The second picture: another dangerous beast.",
+   "t": ["and a ... bear", "and an ... beare", "and a ... bear", "and a ... bear", "and a ... bear", "and a ... bear", "or a ... bear"]
+  },
+  "04": {
+   "s": ["ranging", "rushing", "charging", "greedy", "ravenous"],
+   "r": "The bear roams about eager for prey.",
+   "n": "Gesenius gives 'to run up and down, to run about', and hence 'to be eager, greedy, thirsty', used of a bear in this verse. The translations split between the running sense ('ranging', 'charging') and the greedy sense ('hungry', 'ravenous').",
+   "t": ["ranging", "hungry", "hungry", "ravenous", "ranging", "ranging", "charging"]
+  },
+  "05": {
+   "s": ["ruler", "one who rules", "governor", "prince"],
+   "r": "One who holds rule over a people.",
+   "n": "A participle, 'one ruling', from the verb our register renders 'rule'. Gesenius gives 'to rule, to have dominion'.",
+   "t": ["ruler", "ruler", "prince", "ruler", "ruler", "ruler", "ruler"]
+  },
+  "06": {
+   "s": ["wicked", "unrighteous", "evil", "criminal"],
+   "r": "The ruler is guilty, an enemy of right.",
+   "n": "Gesenius gives 'wicked, unrighteous', opposed to 'righteous'; BDB adds 'one guilty of crime'. In the Hebrew it follows the noun: 'a ruler, wicked'.",
+   "t": ["a wicked", "a wicked", "a wicked", "a wicked", "a wicked", "the wicked", "a wicked"]
+  },
+  "07": {
+   "s": ["over", "upon"],
+   "r": "Marks the people as the ones ruled.",
+   "t": ["over", "ouer", "over", "over", "over", "over", "over"]
+  },
+  "08": {
+   "s": ["a people", "a nation"],
+   "r": "The people under this ruler.",
+   "t": ["people", "people", "people", "a ... people", "a ... people", "a ... people", "a ... people"]
+  },
+  "09": {
+   "s": ["poor", "weak", "helpless", "powerless"],
+   "r": "Too weak to resist him.",
+   "n": "Gesenius gives 'feeble, weak, powerless'; BDB gives 'low, weak, poor'. The BSB's 'helpless' takes the weakness sense.",
+   "t": ["the poor", "the poore", "the poor", "poor", "poor", "poor", "helpless"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "7": "πτωχὸς: 'poor', with the next word, 'being poor'. The Greek makes the tyrant himself poor where the Hebrew calls him wicked; the brief gives no dictionary form.",
+   "8": "ὢν: 'being', with the word before it; the brief gives no dictionary form."
+  },
+  "01": {"i": [0], "m": 0, "lemma": "λέων", "strong": "G3023", "n": "λέων, 'lion'; the brief gives no dictionary forms for this verse."},
+  "02": {"i": [1], "m": 1, "lemma": "πεινάω", "strong": "G3983", "n": "πεινῶν, 'hungry': the Greek has a hungry lion where the Hebrew has a growling one."},
+  "03": {"i": [2, 3], "m": 3, "lemma": "λύκος", "strong": "G3074", "n": "λύκος, 'wolf': the Greek has a wolf where the Hebrew has a bear."},
+  "04": {"i": [4], "m": 4, "lemma": "διψάω", "strong": "G1372", "n": "διψῶν, 'thirsty': the Greek takes the 'thirsty, greedy' sense of the Hebrew verb."},
+  "05": {"i": [5, 6], "m": 6, "lemma": "τυραννέω", "n": "ὃς τυραννεῖ, 'who rules as a tyrant', from the word that gives English 'tyrant'."},
+  "08": {"i": [9], "m": 9, "lemma": "ἔθνος", "strong": "G1484", "n": "ἔθνος, 'nation'."},
+  "09": {"i": [10], "m": 10, "lemma": "πενιχρός", "strong": "G3998", "n": "πενιχρός, 'needy, poor'."}
+ }
+}

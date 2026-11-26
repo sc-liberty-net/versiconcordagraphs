@@ -1,0 +1,142 @@
+{
+ "id": "x16",
+ "en": [
+  {"t": "And he prepared", "w": ["01"]}, " ",
+  {"t": "for them", "w": ["02"]}, " a ",
+  {"t": "great", "w": ["04"]}, " ",
+  {"t": "feast", "w": ["03"]}, ", ",
+  {"t": "and they ate", "w": ["05"]}, " ",
+  {"t": "and drank", "w": ["06"]}, ", ",
+  {"t": "and he sent them away", "w": ["07"]}, ", ",
+  {"t": "and they went", "w": ["08"]}, " ",
+  {"t": "to", "w": ["09"]}, " ",
+  {"t": "their master", "w": ["10"]}, ". ",
+  {"t": "And no more", "w": ["11", "13"]}, " ",
+  {"t": "did", "w": ["12"]}, " ",
+  {"t": "the raiding bands of", "w": ["14"]}, " ",
+  {"t": "Aram", "w": ["15"]}, " ",
+  {"t": "come", "w": ["16"]}, " ",
+  {"t": "into the land of", "w": ["17"]}, " ",
+  {"t": "Israel", "w": ["18"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and he prepared", "and he gave a feast", "and he held a banquet", "and he feasted"],
+   "r": "The king of Israel, on Elisha's word, lays on a banquet for the captives.",
+   "n": "Literally 'and he feasted for them a great feast': the verb and the noun come from one root, and STEPBible counts this as the only verse for each. Gesenius lists 'to make a feast' as the second sense of the root, beside 'to buy', and tentatively connects the two through costly banquets. The subject is not named; the BSB supplies 'the king'.",
+   "t": ["And he prepared", "And he made", "was set", "And he prepared", "And he prepared", "And he prepareth", "the king prepared"]
+  },
+  "02": {
+   "s": ["for them"],
+   "r": "The captured Aramean soldiers.",
+   "t": ["for them", "for them", "before them", "for them", "for them", "for them", "for them"]
+  },
+  "03": {
+   "s": ["feast", "banquet", "provision"],
+   "r": "A full meal, more than the bread and water Elisha told him to set out.",
+   "n": "Gesenius gives 'feasts, banquets' and cites this verse; BDB gives 'a feast'. A reasonable reading is that the king does more than he was told.",
+   "t": ["provision", "preparation", "provision of meats", "provision", "provision", "provision", "feast"]
+  },
+  "04": {
+   "s": ["great", "large", "lavish"],
+   "r": "The feast was a large one.",
+   "n": "Gesenius gives 'great', of size and of number; STEPBible's short definition here belongs to a different word and does not fit.",
+   "t": ["great", "great", "great", "great", "great", "great", "great"]
+  },
+  "05": {
+   "s": ["and they ate"],
+   "r": "The captives eat the feast.",
+   "t": ["they had eaten", "they had eaten", "and they ate", "they had eaten", "they had eaten", "and they eat", "eating"]
+  },
+  "06": {
+   "s": ["and drank", "and they drank"],
+   "r": "And drink with it.",
+   "t": ["drunk", "drunken", "and drank", "drunk", "drunk", "and drink", "drinking"]
+  },
+  "07": {
+   "s": ["and he sent them away", "and he let them go", "and he dismissed them"],
+   "r": "The king releases the prisoners.",
+   "n": "The verb 'send' in the form STEPBible tags 'let go': to send off or dismiss. The Douay-Rheims has 'let them go'.",
+   "t": ["he sent them away", "he sent them away", "and he let them go", "he sent them away", "he sent them away", "and he sendeth them away", "he sent them away"]
+  },
+  "08": {
+   "s": ["and they went", "and they returned", "and they went back"],
+   "r": "The soldiers go home.",
+   "t": ["and they went", "and they went", "and they went away", "and they went", "and they went", "and they go", "and they returned"]
+  },
+  "09": {
+   "s": ["to", "back to"],
+   "r": "Marks where they went.",
+   "t": ["to", "to", "to", "to", "to", "unto", "to"]
+  },
+  "10": {
+   "s": ["their master", "their lord", "their king"],
+   "r": "The king of Aram, who had sent them.",
+   "n": "Plural in form, 'their masters', the plural of rank that BDB lists for this word.",
+   "t": ["their master", "their master", "their master", "their master", "their master", "their lord", "their master"]
+  },
+  "11": {
+   "s": ["and not", "and no"],
+   "r": "Denies that the raids went on.",
+   "t": ["So ... no", "So ... no", "and ... no", "And ... no", "And ... no", "and ... have not", "And ... did not"]
+  },
+  "12": {
+   "s": ["did again", "added", "continued"],
+   "r": "The raiders did not do it again.",
+   "n": "The verb means 'to add'; with another verb it means to do it again. Literally 'they did not add again to come'. Only YLT keeps the verb, 'have not added'.",
+   "t": [null, null, null, null, null, "added", null]
+  },
+  "13": {
+   "s": ["any more", "again", "still"],
+   "r": "The raids stopped for good.",
+   "n": "Gesenius gives 'again, yet again', and 'again and again, repeatedly', of an action begun anew.",
+   "t": ["more", "more", "more", "more", "more", "any more", "again"]
+  },
+  "14": {
+   "s": ["the raiding bands of", "the bands of", "the troops of", "the raiders of"],
+   "r": "Aram's raiding parties, which had kept crossing into Israel.",
+   "n": "BDB defines the word as a band or troop making incursions or inroads; STEPBible's lexicon gives 'marauding band, raiding band'. The Douay-Rheims has 'robbers'.",
+   "t": ["the bands", "bands", "the robbers", "the bands", "the bands", "troops", "raiders"]
+  },
+  "15": {
+   "s": ["Aram", "Syria", "the Arameans"],
+   "r": "The kingdom to Israel's north, at war with it.",
+   "n": "Gesenius gives Aram as the native name of Syria, 'height, high region'. KJV, Douay-Rheims and ASV say 'Syria'.",
+   "t": ["of Syria", "of Aram", "of Syria", "of Aram", "of Syria", "of Aram", "Aramean"]
+  },
+  "16": {
+   "s": ["come", "to come", "come in"],
+   "r": "To come raiding into the land.",
+   "t": ["came", "came", "came", "came", "came", "to come in", "come"]
+  },
+  "17": {
+   "s": ["into the land of", "in the land of", "to the land of"],
+   "r": "Israel's territory.",
+   "t": ["into the land", "into the land", "into the land", "into the land", "into the land", "to the land", "into the land"]
+  },
+  "18": {
+   "s": ["Israel"],
+   "r": "The northern kingdom.",
+   "t": ["Israel", "Israel", "Israel", "Israel", "Israel", "Israel", "Israel"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 1, "lemma": "παρατίθημι", "strong": "G3908", "n": "παρέθηκεν, 'he set before', from παρατίθημι; the brief gives no dictionary form. The Greek does not keep the Hebrew's 'feast' verb."},
+  "02": {"i": [2], "m": 2},
+  "03": {"i": [3], "m": 3, "n": "παράθεσις, 'a setting before', a meal served: from the same root as the verb, as in the Hebrew."},
+  "04": {"i": [4], "m": 4},
+  "05": {"i": [5, 6], "m": 6},
+  "06": {"i": [7, 8], "m": 8},
+  "07": {"i": [9, 10, 11], "m": 10, "n": "ἀποστέλλω, 'send away'. The Greek then goes straight on to 'to their lord': it has no word for 'and they went'."},
+  "09": {"i": [12], "m": 12},
+  "10": {"i": [13, 14, 15], "m": 14},
+  "11": {"i": [16, 17], "m": 17},
+  "12": {"i": [18], "m": 18, "n": "προστίθημι, 'add', keeping the Hebrew idiom 'add to come'."},
+  "13": {"i": [19], "m": 19},
+  "14": {"i": [20], "m": 20, "n": "μονόζωνοι, literally 'girt with a single belt': likely lightly armed men, raiders."},
+  "15": {"i": [21], "m": 21},
+  "16": {"i": [22, 23], "m": 23},
+  "17": {"i": [24, 25], "m": 25},
+  "18": {"i": [26], "m": 26}
+ }
+}

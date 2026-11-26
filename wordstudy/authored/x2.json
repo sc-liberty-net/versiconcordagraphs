@@ -1,0 +1,102 @@
+{
+ "id": "x2",
+ "en": [
+  {"t": "You will not take vengeance", "w": ["02", "01"]}, ", ",
+  {"t": "and you will not keep", "w": ["04", "03"]}, " ",
+  {"t": "a grudge", "sup": "Supplied in English. The Hebrew says only 'keep'; Gesenius explains that with this verb the object, anger, is understood."}, " ",
+  {"t": "against the sons of", "w": ["06", "05"]}, " ",
+  {"t": "your people", "w": ["07"]}, ", ",
+  {"t": "and you will love", "w": ["08"]}, " ",
+  {"t": "your neighbour", "w": ["09"]}, " ",
+  {"t": "as yourself", "w": ["10"]}, ": ",
+  {"t": "I", "w": ["11"]}, " am ",
+  {"t": "the LORD", "w": ["12"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["not", "do not"],
+   "r": "Forbids vengeance outright.",
+   "n": "This negative with the imperfect expresses a lasting prohibition; STEPBible's lexicon lists 'not (with verb, absolute prohibition)'.",
+   "t": ["not", "not", "not", "not", "not", "not", "not"]
+  },
+  "02": {
+   "s": ["take vengeance", "avenge yourself", "avenge", "seek revenge"],
+   "r": "Paying back a wrong done to you by a fellow Israelite.",
+   "n": "Gesenius gives 'to revenge, to take vengeance', and notes the verb stands without an object here, citing Levit. 19:18. Our register keeps 'avenge, take vengeance' for this verb and 'vengeance' for its noun.",
+   "t": ["Thou shalt ... avenge", "Thou shalt ... auenge", "Seek ... revenge", "Thou shalt ... take vengeance", "Thou shalt ... take vengeance", "Thou dost ... take vengeance", "Do ... seek revenge"]
+  },
+  "03": {
+   "s": ["and not", "nor"],
+   "r": "Adds a second prohibition.",
+   "t": ["nor", "nor", "nor", "nor", "nor", "nor", "or"]
+  },
+  "04": {
+   "s": ["keep", "keep a grudge", "bear a grudge", "hold on to anger"],
+   "r": "Nursing anger against someone over time.",
+   "n": "The verb is 'to guard, to keep'; Gesenius explains a special sense 'to keep (anger)', with the anger understood. YLT renders it literally, 'watch'.",
+   "t": ["bear any grudge", "be mindful of wrong", "be mindful of the injury", "bear any grudge", "bear any grudge", "watch", "bear a grudge"]
+  },
+  "05": {
+   "s": ["(object marker)"],
+   "r": "Marks the sons of your people as the ones the anger is kept against; not translated in English.",
+   "n": "Literally 'keep the sons of your people'; our English supplies 'a grudge against' to make the sense plain.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "06": {
+   "s": ["the sons of", "the children of", "any of"],
+   "r": "The members of one's own nation.",
+   "n": "Literally 'the sons of your people', that is, your fellow countrymen.",
+   "t": ["the children of", "childre of", null, "the children of", "the children of", "the sons of", "any of"]
+  },
+  "07": {
+   "s": ["your people", "your nation", "your countrymen"],
+   "r": "Israel, the hearer's own people.",
+   "n": "STEPBible's lexicon includes 'members of one's people, compatriots, country-men'. The Douay-Rheims has 'thy citizens'.",
+   "t": ["thy people", "thy people", "thy citizens", "thy people", "thy people", "thy people", "your people"]
+  },
+  "08": {
+   "s": ["and you will love", "but you shall love", "but love"],
+   "r": "The positive command that replaces revenge and grudge.",
+   "n": "A perfect with 'and', which carries on the commands before it; YLT renders it as a past, 'thou hast had love'. Most translations make the 'and' a 'but'.",
+   "t": ["but thou shalt love", "but shalt loue", "Thou shalt love", "but thou shalt love", "but thou shalt love", "and thou hast had love", "but love"]
+  },
+  "09": {
+   "s": ["your neighbour", "your fellow", "your companion", "your friend"],
+   "r": "The fellow Israelite one lives among.",
+   "n": "Literally 'to your neighbour'. STEPBible's lexicon gives 'friend, companion, fellow, another person'; the Douay-Rheims has 'thy friend'.",
+   "t": ["thy neighbour", "thy neighbour", "thy friend", "thy neighbour", "thy neighbor", "to thy neighbour", "your neighbor"]
+  },
+  "10": {
+   "s": ["as yourself", "like yourself"],
+   "r": "The measure of the love: as one loves oneself.",
+   "t": ["as thyself", "as thy selfe", "as thyself", "as thyself", "as thyself", "as thyself", "as yourself"]
+  },
+  "11": {
+   "s": ["I"],
+   "r": "God, speaking in his own person.",
+   "n": "No verb is written; 'am' belongs to the English, as in all the translations.",
+   "t": ["I am", "I am", "I am", "I am", "I am", "I am", "I am"]
+  },
+  "12": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God, the authority behind the command.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "0": "καὶ (and): added by the Greek translators; the Hebrew has no 'and' at the start."
+  },
+  "01": {"i": [1], "m": 1},
+  "02": {"i": [2, 3, 4, 5], "m": 2, "n": "οὐκ ἐκδικᾶταί σου ἡ χείρ, 'your hand will not avenge': the Greek gives the verb a subject, 'your hand'."},
+  "03": {"i": [6, 7], "m": 7},
+  "04": {"i": [8], "m": 8, "n": "μηνίω, 'be wrathful, cherish anger', which supplies the anger the Hebrew leaves understood."},
+  "06": {"i": [9, 10], "m": 10},
+  "07": {"i": [11, 12, 13], "m": 12},
+  "08": {"i": [14, 15], "m": 15, "n": "ἀγαπάω, 'love'."},
+  "09": {"i": [16, 17, 18], "m": 17, "n": "ὁ πλησίον, 'the one near', the Greek word for 'neighbour'."},
+  "10": {"i": [19, 20], "m": 20},
+  "11": {"i": [21, 22], "m": 21, "n": "The Greek writes out εἰμι, 'am'."},
+  "12": {"i": [23], "m": 23, "n": "κύριος, 'Lord', for the divine name."}
+ }
+}

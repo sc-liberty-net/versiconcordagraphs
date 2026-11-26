@@ -1,0 +1,77 @@
+{
+ "id": "r1",
+ "en": [
+  {"t": "Some", "w": ["01"]}, " ",
+  {"t": "in chariots", "w": ["02"]}, ", ",
+  {"t": "and some", "w": ["03"]}, " ",
+  {"t": "in horses", "w": ["04"]}, ", ",
+  {"t": "but we", "w": ["05"]}, " ",
+  {"t": "will make mention", "w": ["09"]}, " ",
+  {"t": "of the name of", "w": ["06"]}, " ",
+  {"t": "the LORD", "w": ["07"]}, " ",
+  {"t": "our God", "w": ["08"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["some", "these", "these ones"],
+   "r": "One group, set against the psalmist's people.",
+   "n": "Literally 'these'. The Hebrew has no verb in this half of the verse: 'these in chariots, and these in horses'. The translations supply 'trust'; 'boast' is another reasonable reading of the gap.",
+   "t": ["Some", "Some", "Some", "Some", "Some", "Some", "Some"]
+  },
+  "02": {
+   "s": ["in chariots", "in chariotry", "in the chariot force"],
+   "r": "War chariots, the heavy arm of an ancient army.",
+   "n": "The word is singular, a collective for chariotry; Gesenius notes it is commonly collective and especially of military chariots. The Hebrew has the article, 'in the chariotry'.",
+   "t": ["in chariots", "in chariots", "in chariots", "in chariots", "in chariots", "of chariots", "in chariots"]
+  },
+  "03": {
+   "s": ["and some", "and others", "and these"],
+   "r": "A second group, with the same reliance on military strength.",
+   "t": ["and some", "and some", "and some", "and some", "and some", "and some", "and others"]
+  },
+  "04": {
+   "s": ["in horses", "in warhorses"],
+   "r": "Horses of war, for chariots and cavalry.",
+   "t": ["in horses", "in horses", "in horses", "in horses", "in horses", "of horses", "in horses"]
+  },
+  "05": {
+   "s": ["but we", "and we", "as for us"],
+   "r": "The psalmist's people, set apart from the others.",
+   "n": "The pronoun 'we' is written out, which the lexicon line notes is usually for emphasis. The joining word is 'and'; set against the first half it means 'but'.",
+   "t": ["but we", "but we", "but we", "but we", "But we", "And we", "but we"]
+  },
+  "06": {
+   "s": ["of the name of", "on the name of", "in the name of"],
+   "r": "God's name, what the psalmist's people rely on and call upon.",
+   "n": "The Hebrew has the same 'in' as before 'chariots' and 'horses': literally 'but we, in the name of the LORD our God, make mention'. That keeps the three supports side by side; with this verb English needs 'of'.",
+   "t": ["the name of", "the Name of", "the name of", "the name of", "the name of", "of the name of", "in the name of"]
+  },
+  "07": {
+   "s": ["the LORD", "Yahweh"],
+   "r": "The personal name of Israel's God.",
+   "t": ["the Lord", "ye Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "08": {
+   "s": ["our God"],
+   "r": "The God who belongs to this people.",
+   "t": ["our God", "our God", "our God", "our G-d", "our God", "our God", "our God"]
+  },
+  "09": {
+   "s": ["will make mention", "will call on", "will invoke", "will remember", "will boast"],
+   "r": "They call on God's name, holding it up as their strength.",
+   "n": "The verb is 'remember' in the form that means 'cause to be remembered', so 'mention, call to mind'; the lexicon line gives 'to cause to remember' and 'to cause to be remembered'. It stands last in the Hebrew. A reasonable reading is that naming God's name here is a public act of reliance, as the BSB's 'trust' takes it.",
+   "t": ["will remember", "will remember", "will call upon", "will make mention", "will make mention", "Make mention", "trust"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0},
+  "02": {"i": [1, 2], "m": 2, "n": "ἅρμα, 'chariot'."},
+  "03": {"i": [3, 4], "m": 4},
+  "04": {"i": [5, 6], "m": 6},
+  "05": {"i": [7, 8], "m": 7},
+  "06": {"i": [9, 10], "m": 10},
+  "07": {"i": [11], "m": 11, "n": "The Greek translators wrote κύριος, 'Lord', for the divine name."},
+  "08": {"i": [12, 13], "m": 12},
+  "09": {"i": [14], "m": 14, "n": "μεγαλυνθησόμεθα, 'we will be made great': the Greek has the psalmist's people magnified in God's name, not making mention of it. Likely the translators read or understood the verb differently."}
+ }
+}

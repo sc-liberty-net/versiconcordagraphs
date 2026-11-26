@@ -91,8 +91,28 @@ From a review of the live page (O1–O8):
   ce48f79, checked at 1400 px and 375 px (216 passages, no sideways scroll, no page
   errors, 16 chips on John 18:36, phone names hidden at the fitted view).
 
+## Added 26 Nov (Ethan): The Word Study
+
+All 216 passages in this project's literal English, with the KJV beneath, word hovers, and
+full Hebrew, Aramaic or Greek studies, as on the Taxes page. Pilot of 8 first (Ethan saw it),
+then the other 208 drafted by helpers in 21 batches. **Not reviewed by Ethan; marked as drafts
+on the page. Not published.**
+
+- `wordstudy/` is a copy of `..\Biblography\wordstudy` (7c6146e). It reads this folder's corpus
+  and the sources, read-only, from Biblography. Run order and rules: `wordstudy/GUIDE.md`
+  (with a Kings section in the register) and `wordstudy/BRIEF.md` (the helpers' brief).
+- Numbering fixes, each read against the text: 27 Geneva/Douay-Rheims/JPS verses
+  (`extract.py` TRANS_VERSE, found by `align_check.py`); Septuagint for Daniel 4, three psalm
+  headings, Jeremiah 27:6 and 50:37, Proverbs 19:21, 1 Samuel 24:6 (`sources.py` LXX_VERSE,
+  found with `lxx_find.py`). STEPBible's bracket keys were dropped by the extractor: fixed here
+  (Philippians 2:8 regained five words); the same bug in Taxes is Room task 192.
+- `wordstudy/DRAFT-NOTES.md`: every helper's word choices and open questions for Ethan.
+- `check_page.py`'s smoke test does not click into the Word Study (the Taxes one does). It
+  was checked by hand at desktop and phone width on 26 Nov.
+
 ## Not Done
 
+- **Word Study:** Ethan's review of the readings; the smoke test's Word Study pass; publishing.
 - **No `lex` links.** `lemma.py` has not been run over this corpus. Some `con` links
   may share Hebrew or Greek wording, for example the "kings of the earth" passages.
 - No motifs, no Word Study, no `findings.pdf`.

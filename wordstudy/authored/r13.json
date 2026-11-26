@@ -1,0 +1,131 @@
+{
+ "id": "r13",
+ "en": [
+  {"t": "A sword", "w": ["01"]}, " ",
+  {"t": "against", "w": ["02"]}, " ",
+  {"t": "his horses", "w": ["03"]}, ", ",
+  {"t": "and against", "w": ["04"]}, " ",
+  {"t": "his chariots", "w": ["05"]}, ", ",
+  {"t": "and against", "w": ["06"]}, " ",
+  {"t": "all", "w": ["07"]}, " ",
+  {"t": "the mixed people", "w": ["08"]}, " ",
+  {"t": "who are", "w": ["09"]}, " ",
+  {"t": "in her midst", "w": ["10"]}, ", ",
+  {"t": "and they will become", "w": ["11"]}, " ",
+  {"t": "women", "w": ["12"]}, "; ",
+  {"t": "a sword", "w": ["13"]}, " ",
+  {"t": "against", "w": ["14"]}, " ",
+  {"t": "her treasuries", "w": ["15"]}, ", ",
+  {"t": "and they will be plundered", "w": ["16"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["a sword", "the sword"],
+   "r": "God's judgement on Babylon, pictured as a sword.",
+   "n": "Hebrew has no verb here: 'a sword against...'. Most translations supply 'is'; the Douay-Rheims keeps the bare phrase.",
+   "t": ["A sword", "A sworde", "A sword", "A sword", "A sword", "A sword", "A sword"]
+  },
+  "02": {
+   "s": ["against", "upon", "on"],
+   "r": "The sword is turned on the horses.",
+   "n": "The preposition usually means 'to, toward'; STEPBible's lexicon lists 'against' for motion of a hostile character, the sense here. The older translations say 'upon'.",
+   "t": ["upon", "vpon", "upon", "upon", "upon", "on", "against"]
+  },
+  "03": {
+   "s": ["his horses", "its horses", "their horses"],
+   "r": "Babylon's war horses.",
+   "n": "The 'his' is masculine singular, likely Babylon's people or its king taken as one; YLT keeps 'his', others say 'their' or 'her'.",
+   "t": ["their horses", "their horses", "their horses", "their horses", "their horses", "his horses", "her horses"]
+  },
+  "04": {
+   "s": ["and against", "and upon"],
+   "r": "Adds the chariots as a second target.",
+   "t": ["and upon", "and vpon", "and upon", "and upon", "and upon", "and on", "and"]
+  },
+  "05": {
+   "s": ["his chariots", "his chariotry", "his chariot force"],
+   "r": "Babylon's chariot force.",
+   "n": "The noun is singular but, as Gesenius notes, commonly collective, especially of military chariots. YLT keeps the singular, 'chariot'.",
+   "t": ["their chariots", "their charets", "their chariots", "their chariots", "their chariots", "his chariot", "chariots"]
+  },
+  "06": {
+   "s": ["and against", "and upon"],
+   "r": "Adds the people within the city as a third target.",
+   "t": ["and upon", "and vpon", "and upon", "and upon", "and upon", "And on", "and against"]
+  },
+  "07": {
+   "s": ["all", "every", "the whole of"],
+   "r": "None of these people are spared.",
+   "t": ["all", "all", "all", "all", "all", "all", "all"]
+  },
+  "08": {
+   "s": ["the mixed people", "the foreigners", "the mingled people", "the rabble"],
+   "r": "The foreign peoples gathered in Babylon, likely including hired troops.",
+   "n": "Gesenius gives the collective sense 'strangers, aliens'; BDB gives 'mixture, mixed company'. The KJV's 'mingled people' follows the second, the BSB's 'foreigners' the first. The Septuagint's σύμμικτος, 'mixed', takes the same view as BDB.",
+   "t": ["the mingled people", "the multitude", "the people", "the mingled people", "the mingled people", "the rabble", "the foreigners"]
+  },
+  "09": {
+   "s": ["who are", "that are", "who"],
+   "r": "Introduces where these people are.",
+   "t": ["that are", "that are", "that are", "that are", "that are", "who are", null]
+  },
+  "10": {
+   "s": ["in her midst", "in the midst of her", "among her"],
+   "r": "Inside Babylon, the 'her' of the verse.",
+   "n": "The 'her' is feminine: the city of Babylon, where the earlier 'his' is masculine.",
+   "t": ["in the midst of her", "in the middes of her", "in the midst of her", "in the midst of her", "in the midst of her", "in her midst", "in her midst"]
+  },
+  "11": {
+   "s": ["and they will become", "and they will be"],
+   "r": "Their strength will fail.",
+   "n": "A perfect with 'and', which in a prophecy looks forward; YLT renders it as a past, 'have become'.",
+   "t": ["and they shall become", "and they shall be", "and they shall become", "and they shall become", "and they shall become", "And they have become", "and they will become"]
+  },
+  "12": {
+   "s": ["women", "like women", "as women"],
+   "r": "Babylon's fighting men will lose their strength for war.",
+   "n": "Literally 'into women', the preposition marking what they become. Most translations add 'as' or 'like'; YLT does not.",
+   "t": ["as women", "like women", "as women", "as women", "as women", "women", "like women"]
+  },
+  "13": {
+   "s": ["a sword", "the sword"],
+   "r": "The same sword, now turned on Babylon's wealth.",
+   "t": ["a sword", "a sworde", "a sword", "a sword", "a sword", "A sword", "A sword"]
+  },
+  "14": {
+   "s": ["against", "upon", "on"],
+   "r": "The sword is turned on the treasuries.",
+   "t": ["upon", "vpon", "upon", "upon", "upon", "on", "against"]
+  },
+  "15": {
+   "s": ["her treasuries", "her treasures", "her storehouses"],
+   "r": "Babylon's stored wealth.",
+   "n": "Gesenius gives both 'treasure, store' and 'a storehouse', and records the word for the treasuries of the temple and of the king. YLT and the BSB take the place, 'treasuries'; the others the contents.",
+   "t": ["her treasures", "her treasures", "her treasures", "her treasures", "her treasures", "her treasuries", "her treasuries"]
+  },
+  "16": {
+   "s": ["and they will be plundered", "and they will be robbed", "and they will be taken as spoil"],
+   "r": "Babylon's wealth will be seized by its enemies.",
+   "n": "STEPBible's lexicon gives 'to be taken as spoil' for this passive form. Gesenius gives the root sense 'to snatch away, to prey'. A perfect with 'and', looking forward.",
+   "t": ["and they shall be robbed", "and they shall be spoyled", "and they shall be made a spoil", "and they shall be robbed", "and they shall be robbed", "And they have been spoiled", "and they will be plundered"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "9": "τὸν (the): a second article, with the phrase 'in her midst'; nothing separate in the Hebrew.",
+   "15": "ὡσεὶ (as, like): the Greek adds 'like', as most English translations do."
+  },
+  "01": {"i": [0], "m": 0, "n": "μάχαιρα, 'sword', the word our register renders 'sword' in the New Testament."},
+  "02": {"i": [1], "m": 1},
+  "03": {"i": [2, 3, 4], "m": 3, "n": "μαχητής, 'fighter, warrior': the Greek has 'their fighters' where the Hebrew has 'his horses'."},
+  "06": {"i": [5, 6], "m": 6, "n": "The Greek has nothing for 'and against his chariots'; this 'and upon' leads straight to the mixed people."},
+  "08": {"i": [7, 8], "m": 8, "n": "σύμμικτος, 'mixed, mingled'."},
+  "10": {"i": [10, 11, 12], "m": 11},
+  "11": {"i": [13, 14], "m": 14},
+  "12": {"i": [16], "m": 16},
+  "13": {"i": [17], "m": 17},
+  "14": {"i": [18], "m": 18},
+  "15": {"i": [19, 20, 21], "m": 20, "n": "θησαυρός, 'treasure', the word our register renders 'treasure' in the New Testament."},
+  "16": {"i": [22, 23], "m": 23, "n": "διασκορπίζω, 'scatter': the Greek has 'they will be scattered' where the Hebrew has 'plundered'."}
+ }
+}

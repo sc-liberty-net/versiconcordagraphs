@@ -1,0 +1,89 @@
+{
+ "id": "g10",
+ "en": [
+  {"t": "The kings of", "w": ["02"]}, " ",
+  {"t": "the earth", "w": ["03"]}, " ",
+  {"t": "take their stand", "w": ["01"]}, ", ",
+  {"t": "and princes", "w": ["04"]}, " ",
+  {"t": "sit in council", "w": ["05"]}, " ",
+  {"t": "together", "w": ["06"]}, ", ",
+  {"t": "against", "w": ["07"]}, " ",
+  {"t": "the LORD", "w": ["08"]}, " ",
+  {"t": "and against", "w": ["09"]}, " ",
+  {"t": "his anointed", "w": ["10"]}, ":"
+ ],
+ "words": {
+  "01": {
+   "s": ["take their stand", "station themselves", "set themselves", "stand up"],
+   "r": "The kings plant themselves in position, ready to oppose.",
+   "n": "Gesenius gives 'to set oneself, to take a stand', including taking a stand for a fight. In the Hebrew the verb comes first, as YLT keeps it: 'Station themselves do kings of the earth'.",
+   "t": ["set themselves", "band themselues", "stood up", "stand up", "set themselves", "Station themselves", "take their stand"]
+  },
+  "02": {
+   "s": ["the kings of", "kings of"],
+   "r": "Rulers of the nations, all together.",
+   "t": ["The kings of", "The Kings of", "The kings of", "The kings of", "The kings of", "kings of", "The kings of"]
+  },
+  "03": {
+   "s": ["the earth", "the land"],
+   "r": "The whole earth, so every king everywhere.",
+   "n": "The Hebrew has no article, 'kings of earth'; English needs 'the'.",
+   "t": ["the earth", "the earth", "the earth", "the earth", "the earth", "the earth", "the earth"]
+  },
+  "04": {
+   "s": ["and princes", "and rulers", "and dignitaries", "and potentates"],
+   "r": "High rulers who join the kings.",
+   "n": "Gesenius explains the word as properly 'weighty' (august), used in poetry for a prince or king, and cites this verse. Our English says 'princes', as in Proverbs 8:15, to keep it apart from the verb 'rule' and the Greek ἄρχων, 'ruler', which the Septuagint uses here.",
+   "t": ["and the rulers", "and the princes", "and the princes", "and the rulers", "And the rulers", "And princes", "and the rulers"]
+  },
+  "05": {
+   "s": ["sit in council", "take counsel", "gather close", "meet together"],
+   "r": "They sit down together to plan.",
+   "n": "The verb usually means 'to found, establish'; in this form BDB gives 'fix or seat themselves close together, sit in conclave'. Gesenius connects the root with sitting. The form is perfect, which YLT keeps as 'have been united'.",
+   "t": ["take counsel", "are assembled", "met", "take counsel", "take counsel", "have been united", "gather"]
+  },
+  "06": {
+   "s": ["together", "as one", "all at once"],
+   "r": "As one body, united.",
+   "n": "Gesenius gives the noun 'union', used as an adverb 'together, in one place'.",
+   "t": ["together", "together", "together", "together", "together", "together", "together"]
+  },
+  "07": {
+   "s": ["against", "upon", "over"],
+   "r": "The LORD is the one they set themselves against.",
+   "n": "The preposition is 'upon, over'; the brief lexicon lists 'against' among its senses.",
+   "t": ["against", "against", "against", "against", "Against", "Against", "against"]
+  },
+  "08": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "09": {
+   "s": ["and against", "and upon"],
+   "r": "Adds the second one they oppose.",
+   "t": ["and against", "and against", "and against", "and against", "and against", "and against", "and against"]
+  },
+  "10": {
+   "s": ["his anointed", "his anointed one", "his anointed king"],
+   "r": "The king the LORD has anointed, opposed together with the LORD himself.",
+   "n": "BDB lists the king of Israel anointed by divine command and the Messianic prince among those this word names. Gesenius gives χριστός as its Greek equivalent, and Geneva and Douay-Rheims say 'his Christ'; YLT says 'His Messiah'.",
+   "t": ["his anointed", "his Christ", "his Christ", "His anointed", "his anointed", "His Messiah", "His Anointed One"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "20": "διάψαλμα: a marker the Greek places at the end of this verse, likely a musical or liturgical one; nothing in the Hebrew verse answers to it."
+  },
+  "01": {"i": [0], "m": 0, "n": "παρέστησαν, 'they stood by, presented themselves'."},
+  "02": {"i": [1, 2], "m": 2},
+  "03": {"i": [3, 4], "m": 4},
+  "04": {"i": [5, 6, 7], "m": 7, "n": "ἄρχοντες, 'rulers', from ἄρχων, the New Testament word for a ruler."},
+  "05": {"i": [8], "m": 8, "lemma": "συνάγω", "strong": "G4863", "n": "συνήχθησαν, 'they were gathered together', from συνάγω; the brief leaves the dictionary form blank."},
+  "06": {"i": [9, 10, 11], "m": 11, "n": "ἐπὶ τὸ αὐτό, 'to the same place, together'."},
+  "07": {"i": [12], "m": 12, "n": "κατά, 'against'."},
+  "08": {"i": [13, 14], "m": 14},
+  "09": {"i": [15, 16], "m": 16},
+  "10": {"i": [17, 18, 19], "m": 18, "n": "τοῦ χριστοῦ αὐτοῦ, 'his anointed': χριστός is the word behind 'Christ'."}
+ }
+}

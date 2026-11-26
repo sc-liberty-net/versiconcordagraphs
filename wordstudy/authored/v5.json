@@ -1,0 +1,65 @@
+{
+ "id": "v5",
+ "en": [
+  "And ",
+  {"t": "the earth", "w": ["02"]}, " ",
+  {"t": "was corrupt", "w": ["01"]}, " ",
+  {"t": "before", "w": ["03"]}, " ",
+  {"t": "God", "w": ["04"]}, ", and ",
+  {"t": "the earth", "w": ["06"]}, " ",
+  {"t": "was filled", "w": ["05"]}, " ",
+  {"t": "with violence", "w": ["07"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["was corrupt", "was ruined", "was spoiled", "was corrupted"],
+   "r": "The earth has gone to ruin, morally as well as in fact.",
+   "n": "The 'And' at the start of our English is the prefix on this verb. Gesenius gives the active form as 'to destroy, to ruin', by laying waste or by killing; this passive form, STEPBible's lexicon says, is 'to be marred, spoiled, corrupted, ruined'. BDB lists a moral sense.",
+   "t": ["was corrupt", "was corrupt", "was corrupted", "was corrupt", "was corrupt", "is corrupt", "was corrupt"]
+  },
+  "02": {
+   "s": ["the earth", "the land"],
+   "r": "The whole earth and those living on it.",
+   "n": "Gesenius notes the word can stand for a land's inhabitants; a reasonable reading is that it does here.",
+   "t": ["The earth", "The earth", "the earth", "the earth", "the earth", "the earth", "the earth"]
+  },
+  "03": {
+   "s": ["before", "in the sight of", "in the presence of"],
+   "r": "As God sees it.",
+   "n": "Literally 'to the face of'. The BSB says 'in the sight of'.",
+   "t": ["before", "before", "before", "before", "before", "before", "in the sight of"]
+  },
+  "04": {
+   "s": ["God", "the God"],
+   "r": "God, who sees the earth's ruin.",
+   "n": "The Hebrew has the article, 'the God', as it sometimes does with this word; English cannot keep it.",
+   "t": ["God", "God", "God", "G-d", "God", "God", "God"]
+  },
+  "05": {
+   "s": ["was filled", "became full", "was full"],
+   "r": "Violence fills the earth.",
+   "n": "Again the story-carrying 'and' as a prefix, here put in our English as 'and' before 'the earth'.",
+   "t": ["was filled", "was filled", "was filled", "was filled", "was filled", "is filled", "full"]
+  },
+  "06": {
+   "s": ["the earth", "the land"],
+   "r": "The same earth, named again.",
+   "n": "The Hebrew repeats 'the earth'; the Douay-Rheims and BSB do not.",
+   "t": ["the earth", "the earth", null, "the earth", "the earth", "the earth", null]
+  },
+  "07": {
+   "s": ["with violence", "with wrong", "with cruelty", "with oppression"],
+   "r": "The wrong done by force, filling the earth.",
+   "n": "Gesenius gives 'violence, wrong, oppression' and cites this verse. Geneva has 'crueltie', the Douay-Rheims 'iniquity'.",
+   "t": ["with violence", "with crueltie", "with iniquity", "with violence", "with violence", "with violence", "of violence"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 0, "lemma": "φθείρω", "strong": "G5351", "n": "ἐφθάρη, 'was corrupted, ruined', from φθείρω; the brief gives no dictionary form."},
+  "02": {"i": [2, 3], "m": 3},
+  "04": {"i": [4, 5], "m": 5, "n": "The brief's Greek has no word for 'before': it reads 'the earth of God', likely with a preposition missing from its text, so 'before' is left unpaired."},
+  "05": {"i": [6, 7], "m": 7, "n": "ἐπλήσθη, 'was filled'."},
+  "06": {"i": [8, 9], "m": 9},
+  "07": {"i": [10], "m": 10, "n": "ἀδικία, 'injustice, wrongdoing': the Greek names the wrong rather than the force."}
+ }
+}

@@ -8,3 +8,6 @@ word-study.html
 *.log
 __pycache__/
 align_check.out
+lxx_find.out
+short_lines.out
+audit_renderings.out

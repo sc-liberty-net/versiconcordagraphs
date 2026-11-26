@@ -1,0 +1,40 @@
+{
+ "id": "g9",
+ "en": [
+  {"t": "He brought down", "w": ["01"]}, " ",
+  {"t": "potentates", "w": ["02"]}, " ",
+  {"t": "from", "w": ["03"]}, " ",
+  {"t": "thrones", "w": ["04"]}, ", ",
+  {"t": "and", "w": ["05"]}, " ",
+  {"t": "lifted up", "w": ["06"]}, " ",
+  {"t": "the lowly", "w": ["07"]}, ","
+ ],
+ "words": {
+  "01": {"s": ["brought down", "pulled down", "took down", "put down"],
+         "r": "Aorist: God has brought the powerful down from their high seats.",
+         "n": "Abbott-Smith gives first \"to take down\". The subject \"he\" is God, the one Mary praises.",
+         "t": ["He hath put down", "Hee hath put downe", "He hath put down", "He hath put down", "He brought down", "He has brought down"]},
+  "02": {"s": ["potentates", "rulers", "the mighty", "princes"],
+         "r": "Men who hold power and sit on thrones.",
+         "n": "Abbott-Smith gives \"a prince, ruler, potentate\", listing this verse. The word comes from the verb \"to be able\". This study renders it \"potentates\" to keep it apart from the word it renders \"ruler\".",
+         "t": ["the mighty", "the mighty", "the mighty", "princes", "the mighty", "rulers"]},
+  "03": {"s": ["from", "off"],
+         "r": "Down off the thrones.",
+         "t": ["from", "from", "from", "from", "from", "from"]},
+  "04": {"s": ["thrones", "seats", "seats of authority"],
+         "r": "Seats of royal authority.",
+         "n": "Abbott-Smith gives \"a throne, chair of state, seat of authority\". The Greek has no article or \"their\": literally \"from thrones\", as the YLT has it.",
+         "t": ["their seats", "their seates", "their seat", "their thrones", "thrones", "their thrones"]},
+  "05": {"s": ["and"],
+         "r": "Joins the raising to the bringing down.",
+         "t": ["and", "and", "and", "And", "And", "but"]},
+  "06": {"s": ["lifted up", "raised up", "exalted"],
+         "r": "Aorist: God has raised the low to a high place.",
+         "n": "Abbott-Smith gives \"to lift or raise up\".",
+         "t": ["exalted", "exalted", "hath exalted", "hath exalted", "He exalted", "has exalted"]},
+  "07": {"s": ["the lowly", "the humble", "those of low degree"],
+         "r": "People of low standing, set against the potentates.",
+         "n": "Abbott-Smith gives \"lowly, of low degree, brought low\", and files this verse as the lowly set opposite the potentates. The Septuagint uses it for עָנִי, among other words.",
+         "t": ["them of low degree", "them of lowe degree", "the humble", "them of low degree", "the lowly", "the humble"]}
+ }
+}

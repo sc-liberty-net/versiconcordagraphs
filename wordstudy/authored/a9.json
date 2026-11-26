@@ -1,0 +1,177 @@
+{
+ "id": "a9",
+ "en": [
+  {"t": "Only", "w": ["01"]}, " ",
+  {"t": "he shall not multiply", "w": ["03", "02"]}, " ",
+  {"t": "horses", "w": ["05"]}, " ",
+  {"t": "for himself", "w": ["04"]}, ", ",
+  {"t": "and he shall not bring back", "w": ["07", "06"]}, " ",
+  {"t": "the people", "w": ["09", "08"]}, " ",
+  {"t": "to Egypt", "w": ["10"]}, " ",
+  {"t": "so as", "w": ["11"]}, " ",
+  {"t": "to multiply", "w": ["12"]}, " ",
+  {"t": "horses", "w": ["13"]}, "; ",
+  {"t": "and the LORD", "w": ["14"]}, " ",
+  {"t": "has said", "w": ["15"]}, " ",
+  {"t": "to you", "w": ["16"]}, ", ‘",
+  {"t": "You shall not again", "w": ["18", "17"]}, " ",
+  {"t": "return", "w": ["19"]}, " ",
+  {"t": "on this way", "w": ["20", "21"]}, " ",
+  {"t": "any more", "w": ["22"]}, ".’"
+ ],
+ "words": {
+  "01": {
+   "s": ["only", "but", "however"],
+   "r": "Introduces the limits set on the king.",
+   "n": "STEPBible's lexicon lists 'only' used in limitation, which is its use here: the people may have a king, but only on these terms. That reading of the connection is ours.",
+   "t": ["But", "In any wise", null, "Only", "Only", "Only", "But"]
+  },
+  "02": {
+   "s": ["not"],
+   "r": "Forbids the king to build up horses.",
+   "n": "This negative with the imperfect is the form of a standing prohibition, the form of 'you shall not' in the law.",
+   "t": ["not", "not", "not", "not", "not", "not", "not"]
+  },
+  "03": {
+   "s": ["multiply", "acquire many", "increase"],
+   "r": "To amass horses in great numbers.",
+   "n": "The causative form of the verb 'be many': 'make many, multiply', as the KJV, DRC, JPS and ASV render it.",
+   "t": ["shall ... multiply", "shall ... prepare ... many", "shall ... multiply", "shall ... multiply", "shall ... multiply", "doth ... multiply", "must ... acquire many"]
+  },
+  "04": {
+   "s": ["for himself", "to himself"],
+   "r": "The horses would serve the king's own power.",
+   "t": ["to himself", "him", "to himself", "to himself", "to himself", "to himself", "for himself"]
+  },
+  "05": {
+   "s": ["horses", "warhorses"],
+   "r": "Horses, the strength of a chariot army.",
+   "n": "STEPBible's lexicon lists 'chariot horses' as a sense, and BDB lists the horse as non-Israelite and as chariot-horses. A reasonable reading is that horses stand for military power.",
+   "t": ["horses", "horses", "horses", "horses", "horses", "horses", "horses"]
+  },
+  "06": {
+   "s": ["and not", "nor"],
+   "r": "Adds a second prohibition.",
+   "t": ["nor", "nor", "nor", "nor", "nor", "nor", "or"]
+  },
+  "07": {
+   "s": ["bring back", "cause to return", "send back", "lead back"],
+   "r": "The king must not send the people back to Egypt.",
+   "n": "The causative form of 'return': 'make return'. Our English joins it with 'not' in one phrase.",
+   "t": ["cause ... to return", "bring ... againe", "lead back", "cause ... to return", "cause ... to return", "cause ... to turn back", "send ... back"]
+  },
+  "08": {
+   "s": ["(marks the object)"],
+   "r": "Marks 'the people' as the ones the king must not send back; English has no word for it.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "09": {
+   "s": ["the people", "the nation"],
+   "r": "Israel, the people of God.",
+   "n": "Gesenius notes the word is very often used of Israel as the people of God.",
+   "t": ["the people", "the people", "the people", "the people", "the people", "the people", "the people"]
+  },
+  "10": {
+   "s": ["to Egypt", "toward Egypt", "into Egypt"],
+   "r": "The land Israel came out of.",
+   "n": "The name carries an ending that marks direction, 'toward Egypt'.",
+   "t": ["to Egypt", "to Egypt", "into Egypt", "to Egypt", "to Egypt", "to Egypt", "to Egypt"]
+  },
+  "11": {
+   "s": ["so as", "in order", "for the purpose of"],
+   "r": "Gives the purpose the king might have in sending them.",
+   "n": "Gesenius explains the word as a noun, 'purpose, intent', that became a particle.",
+   "t": ["to the end that", "for", null, "to the end that", "to the end that", "so as", null]
+  },
+  "12": {
+   "s": ["to multiply", "to acquire more", "to increase"],
+   "r": "To add to the number of his horses.",
+   "t": ["he should multiply", "to encrease the number of", "the number of", "he should multiply", "he may multiply", "to multiply", "to acquire more"]
+  },
+  "13": {
+   "s": ["horses", "horse"],
+   "r": "Horses again, here in the singular as a collective.",
+   "n": "The Hebrew has the singular, 'horse', for horses as a class. The Douay-Rheims has 'his horsemen'.",
+   "t": ["horses", "horses", "his horsemen", "horses", "horses", "horses", "horses"]
+  },
+  "14": {
+   "s": ["and the LORD", "for the LORD", "since the LORD"],
+   "r": "The LORD, whose word gives the reason for the rule.",
+   "n": "Literally 'and the LORD'. The translations read the clause as a reason: 'forasmuch as', 'seeing', 'for'.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "15": {
+   "s": ["has said", "said", "has commanded"],
+   "r": "A word God has already spoken.",
+   "t": ["hath said", "hath sayd", "hath commanded", "hath said", "hath said", "hath said", "has said"]
+  },
+  "16": {
+   "s": ["to you"],
+   "r": "Israel, addressed together.",
+   "t": ["unto you", "vnto you", "you", "unto you", "unto you", "to you", null]
+  },
+  "17": {
+   "s": ["not", "never"],
+   "r": "Forbids any return to Egypt.",
+   "t": ["no", "no", "no", "no", "no", "not", "never"]
+  },
+  "18": {
+   "s": ["again", "do again", "henceforth"],
+   "r": "They are never to repeat the journey.",
+   "n": "The verb means 'add, do again'; with 'not' and the next verb it is the Hebrew idiom 'you shall not add to return', that is, never again, as YLT keeps it. The form has an extra 'n' ending (STEPBible: paragogic nun), likely for weight.",
+   "t": ["Ye shall henceforth", "Ye shall henceforth", null, "Ye shall henceforth", "Ye shall henceforth", "Ye do ... add", null]
+  },
+  "19": {
+   "s": ["return", "go back", "turn back"],
+   "r": "Going back to Egypt.",
+   "n": "The same verb as 'bring back' earlier in the verse, now in its simple form: the king must not cause what God has forbidden.",
+   "t": ["return", "goe ... againe", "to return", "return", "return", "to turn back", "to go back"]
+  },
+  "20": {
+   "s": ["on the way", "by the road"],
+   "r": "The road back to Egypt.",
+   "n": "Literally 'on the way this'; English puts 'this' first, so our English joins the two words in one phrase.",
+   "t": ["way", "way", "way", "way", "way", "in ... way", "way"]
+  },
+  "21": {
+   "s": ["this", "that"],
+   "r": "Points to the road to Egypt just named.",
+   "t": ["that", "that", "the same", "that", "that", "this", "that"]
+  },
+  "22": {
+   "s": ["any more", "again", "ever"],
+   "r": "Never again.",
+   "t": ["more", "more", "more", "more", "more", "any more", "again"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "0": "οὐκ: with the next three words, 'he is not your brother', the end of the previous verse as the brief's Greek runs; nothing in this verse answers to them.",
+   "1": "ἀδελφός: part of the previous verse's closing words.",
+   "2": "σού: part of the previous verse's closing words.",
+   "3": "ἐστιν: part of the previous verse's closing words.",
+   "17": "μὴ (not): ὅπως μὴ makes 'so that he may not multiply horses', a negative the Hebrew does not have.",
+   "19": "αὐτῷ (for himself): added by the Greek translators in the second mention of horses."
+  },
+  "01": {"i": [4], "m": 4, "n": "διότι, 'because', where the Hebrew has 'only'."},
+  "02": {"i": [5], "m": 5},
+  "03": {"i": [6], "m": 6, "n": "πληθύνω, 'multiply'."},
+  "04": {"i": [7], "m": 7},
+  "05": {"i": [8], "m": 8, "n": "The Greek has the singular, ἵππον, 'horse', for horses as a class."},
+  "06": {"i": [9, 10], "m": 9},
+  "07": {"i": [11], "m": 11},
+  "09": {"i": [12, 13], "m": 13},
+  "10": {"i": [14, 15], "m": 15},
+  "11": {"i": [16], "m": 16},
+  "12": {"i": [18], "m": 18},
+  "13": {"i": [20], "m": 20},
+  "14": {"i": [21, 22, 23], "m": 23, "n": "The Greek translators wrote κύριος, 'Lord', for the divine name, and joined the clause with δὲ, 'but'."},
+  "15": {"i": [24], "m": 24},
+  "17": {"i": [25], "m": 25},
+  "18": {"i": [26], "m": 26, "n": "προστίθημι, 'add': the Greek keeps the Hebrew idiom, 'you shall not add to turn back'."},
+  "19": {"i": [27], "m": 27},
+  "20": {"i": [28, 29], "m": 29},
+  "21": {"i": [30], "m": 30},
+  "22": {"i": [31], "m": 31}
+ }
+}

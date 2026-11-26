@@ -1,0 +1,142 @@
+{
+ "id": "v3",
+ "en": [
+  "And ",
+  {"t": "Lamech", "w": ["02"]}, " ",
+  {"t": "said", "w": ["01"]}, " ",
+  {"t": "to his wives", "w": ["03"]}, ", “",
+  {"t": "Adah", "w": ["04"]}, " ",
+  {"t": "and Zillah", "w": ["05"]}, ", ",
+  {"t": "hear", "w": ["06"]}, " ",
+  {"t": "my voice", "w": ["07"]}, "; ",
+  {"t": "wives of", "w": ["08"]}, " ",
+  {"t": "Lamech", "w": ["09"]}, ", ",
+  {"t": "give ear to", "w": ["10"]}, " ",
+  {"t": "my speech", "w": ["11"]}, ": ",
+  {"t": "for", "w": ["12"]}, " ",
+  {"t": "a man", "w": ["13"]}, " ",
+  {"t": "I have killed", "w": ["14"]}, " ",
+  {"t": "for my wound", "w": ["15"]}, ", ",
+  {"t": "and a young man", "w": ["16"]}, " ",
+  {"t": "for my bruise", "w": ["17"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["said", "spoke"],
+   "r": "Lamech speaks to his two wives.",
+   "n": "The 'And' at the start of our English is the prefix on this verb, the form Hebrew uses to carry a story forward.",
+   "t": ["And ... said", "Then ... saide", "And ... said", "And ... said", "And ... said", "And ... saith", "Then ... said"]
+  },
+  "02": {
+   "s": ["Lamech"],
+   "r": "Lamech of Cain's line.",
+   "n": "Gesenius distinguishes this Lamech, the son of Methusael, of the race of Cain, from a second Lamech in Seth's line, and describes him as known for having misused the arms his sons invented.",
+   "t": ["Lamech", "Lamech", "Lamech", "Lamech", "Lamech", "Lamech", "Lamech"]
+  },
+  "03": {
+   "s": ["to his wives", "to his women"],
+   "r": "His two wives, named next.",
+   "t": ["unto his wives", "vnto his wiues", "to his wives", "unto his wives", "unto his wives", "to his wives", "to his wives"]
+  },
+  "04": {
+   "s": ["Adah", "O Adah"],
+   "r": "Lamech's first wife, addressed by name.",
+   "n": "Gesenius gives the name as 'ornament, beauty'. The Douay-Rheims spells it 'Ada'.",
+   "t": ["Adah", "Adah", "Ada", "Adah", "Adah", "Adah", "Adah"]
+  },
+  "05": {
+   "s": ["and Zillah", "and O Zillah"],
+   "r": "Lamech's second wife.",
+   "n": "Gesenius gives the name as 'shadow'. The Douay-Rheims spells it 'Sella', as the Greek does.",
+   "t": ["and Zillah", "and Zillah", "and Sella", "and Zillah", "and Zillah", "and Zillah", "and Zillah"]
+  },
+  "06": {
+   "s": ["hear", "listen to"],
+   "r": "A call to the wives to listen.",
+   "n": "An imperative, feminine plural: spoken to both women.",
+   "t": ["Hear", "Heare", "Hear", "hear", "hear", "hear", "hear"]
+  },
+  "07": {
+   "s": ["my voice"],
+   "r": "What Lamech is about to say.",
+   "t": ["my voice", "my voyce", "my voice", "my voice", "my voice", "my voice", "my voice"]
+  },
+  "08": {
+   "s": ["wives of", "O wives of", "women of"],
+   "r": "The same two women, addressed again.",
+   "n": "The second line repeats the first in other words, the parallel form of Hebrew poetry: 'Adah and Zillah' becomes 'wives of Lamech', 'hear' becomes 'give ear'.",
+   "t": ["ye wives of", "ye wiues of", "ye wives of", "ye wives of", "Ye wives of", "Wives of", "wives of"]
+  },
+  "09": {
+   "s": ["Lamech"],
+   "r": "Lamech names himself.",
+   "t": ["Lamech", "Lamech", "Lamech", "Lamech", "Lamech", "Lamech", "Lamech"]
+  },
+  "10": {
+   "s": ["give ear to", "listen to", "hearken to"],
+   "r": "The parallel to 'hear'.",
+   "n": "Gesenius connects the verb with the word for 'ear' and explains it as 'to make ears', to prick up the ears.",
+   "t": ["hearken unto", "hearken vnto", "hearken to", "hearken unto", "hearken unto", "give ear to", "listen to"]
+  },
+  "11": {
+   "s": ["my speech", "my word", "my saying"],
+   "r": "Lamech's words, the parallel to 'my voice'.",
+   "n": "Gesenius calls the word poetic and lists this verse under 'a hymn, a poem'.",
+   "t": ["my speech", "my speach", "my speech", "my speech", "my speech", "my saying", "my speech"]
+  },
+  "12": {
+   "s": ["for", "that"],
+   "r": "Introduces what Lamech wants them to hear.",
+   "t": ["for", "for", "for", "for", "For", "For", "For"]
+  },
+  "13": {
+   "s": ["a man"],
+   "r": "The one Lamech killed.",
+   "n": "In the Hebrew 'a man' comes before the verb, as YLT keeps it: the victim is put first.",
+   "t": ["a man", "a man", "a man", "a man", "a man", "a man", "a man"]
+  },
+  "14": {
+   "s": ["I have killed", "I have slain", "I killed"],
+   "r": "Lamech's boast of a killing.",
+   "n": "The perfect, a deed done. Geneva's 'I would slay' reads it as a threat. BDB says the verb implies ruthless violence, especially private violence.",
+   "t": ["I have slain", "I would slay", "I have slain", "I have slain", "I have slain", "I have slain", "I have slain"]
+  },
+  "15": {
+   "s": ["for my wound", "for wounding me", "in return for my wound"],
+   "r": "His reason: the man had wounded him.",
+   "n": "Gesenius gives 'a wound' and cites this verse; BDB gives 'bruise, wound'. Literally 'for my wound'; a reasonable reading is 'in return for', as JPS, ASV and BSB take it.",
+   "t": ["to my wounding", "in my wound", "to the wounding of myself", "for wounding me", "for wounding me", "for my wound", "for wounding me"]
+  },
+  "16": {
+   "s": ["and a young man", "and a youth", "and a boy", "and a child"],
+   "r": "The same victim named again, or a second one.",
+   "n": "Gesenius gives 'one born, a son', and in the plural 'children'. A reasonable reading is that this is the same man as the line before, named again in the parallel line; the Douay-Rheims has 'stripling'.",
+   "t": ["and a young man", "and a yong man", "and a stripling", "and a young man", "And a young man", "Even a young man", "a young man"]
+  },
+  "17": {
+   "s": ["for my bruise", "for my stripe", "for striking me", "for bruising me"],
+   "r": "The blow he took, the parallel to 'my wound'.",
+   "n": "Gesenius gives 'a stripe or bruise, the mark of strokes on the skin', citing this verse. A reasonable reading is that the boast lies in the disproportion: a death for a bruise.",
+   "t": ["to my hurt", "in mine hurt", "to my own bruising", "for bruising me", "for bruising me", "for my hurt", "for striking me"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 0},
+  "02": {"i": [2], "m": 2},
+  "03": {"i": [3, 4], "m": 4, "n": "The brief's Greek reads ταῖς ἑαυτοῦ, 'to his own', with no noun: the word for 'wives' is likely missing from the brief's text, so only these two words are paired."},
+  "04": {"i": [5], "m": 5},
+  "05": {"i": [6, 7], "m": 7, "n": "Σελλα, the Greek form of Zillah, which the Douay-Rheims follows."},
+  "06": {"i": [8], "m": 8},
+  "07": {"i": [9, 10, 11], "m": 11},
+  "08": {"i": [12], "m": 12},
+  "09": {"i": [13], "m": 13},
+  "10": {"i": [14], "m": 14, "n": "ἐνωτίζομαι, 'give ear', built, like the Hebrew verb, on the word for 'ear'."},
+  "11": {"i": [15, 16, 17], "m": 17, "n": "τοὺς λόγους, 'words', plural."},
+  "12": {"i": [18], "m": 18},
+  "13": {"i": [19], "m": 19},
+  "14": {"i": [20], "m": 20, "n": "ἀποκτείνω, 'kill'."},
+  "15": {"i": [21, 22, 23], "m": 22, "n": "εἰς τραῦμα ἐμοί, 'to a wound for me'; τραῦμα, 'wound', is the word behind English 'trauma'."},
+  "16": {"i": [24, 25], "m": 25, "n": "νεανίσκος, 'young man'."},
+  "17": {"i": [26, 27, 28], "m": 27, "n": "μώλωψ, 'welt, bruise', the mark of a blow."}
+ }
+}

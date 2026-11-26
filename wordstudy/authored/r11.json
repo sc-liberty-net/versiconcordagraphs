@@ -1,0 +1,48 @@
+{
+ "id": "r11",
+ "en": [
+  {"t": "The LORD", "w": ["01"]}, " ",
+  {"t": "is a man of", "w": ["02"]}, " ",
+  {"t": "war", "w": ["03"]}, "; ",
+  {"t": "the LORD", "w": ["04"]}, " ",
+  {"t": "is his name", "w": ["05"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God, the subject of the song.",
+   "t": ["The Lord", "The Lord", "The Lord", "HaShem", "Jehovah", "Jehovah", "The LORD"]
+  },
+  "02": {
+   "s": ["a man of", "a fighter of", "a champion of"],
+   "r": "God is described as one whose business is war.",
+   "n": "Hebrew has no verb 'is' here; English supplies it. STEPBible's lexicon lists 'champion' among the senses of the word. With 'war' it makes the phrase the BSB renders 'a warrior'; the Douay-Rheims softens it to 'as a man of war'.",
+   "t": ["is a man of", "is a man of", "is as a man of", "is a man of", "is a man of", "is a man of", "is a warrior"]
+  },
+  "03": {
+   "s": ["war", "battle", "fighting"],
+   "r": "Warfare, here the battle just won at the sea.",
+   "n": "Gesenius notes the word began as a verbal noun, 'a fighting', and from there 'battle' and 'war'. YLT has 'battle'.",
+   "t": ["war", "warre", "war", "war", "war", "battle", null]
+  },
+  "04": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The name repeated as the second line's answer to the first.",
+   "n": "The Douay-Rheims has 'Almighty' here, and Geneva puts the name at the end in the form 'Iehouah'.",
+   "t": ["the Lord", "Iehouah", "Almighty", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "05": {
+   "s": ["is his name", "his name is"],
+   "r": "The warrior is known by this name and no other.",
+   "n": "The Hebrew word order is 'the LORD his name', with no verb. A reasonable reading is that the line names the one who won the battle, not a nameless force.",
+   "t": ["is his name", "his Name is", "is his name", "is His name", "is his name", "is His name", "is His name"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0, "n": "κύριος, 'Lord', for the divine name."},
+  "02": {"i": [1], "m": 1, "n": "συντρίβων, 'crushing', the participle of συντρίβω: where the Hebrew has 'a man of war', the Greek has 'the Lord crushing wars'."},
+  "03": {"i": [2], "m": 2, "n": "πόλεμος, 'war', plural here: 'wars'."},
+  "04": {"i": [3], "m": 3},
+  "05": {"i": [4, 5], "m": 4, "lemma": "ὄνομα", "strong": "G3686", "n": "The brief prints ἄνομα, likely a slip for ὄνομα, 'name'."}
+ }
+}

@@ -1,0 +1,79 @@
+{
+ "id": "p3",
+ "en": [
+  {"t": "Beat", "w": ["01"]}, " ",
+  {"t": "your plowshares", "w": ["02"]}, " ",
+  {"t": "into swords", "w": ["03"]}, ", ",
+  {"t": "and your pruning knives", "w": ["04"]}, " ",
+  {"t": "into lances", "w": ["05"]}, "; ",
+  {"t": "let the weak man say", "w": ["07", "06"]}, ", ‘",
+  {"t": "I", "w": ["09"]}, " am ",
+  {"t": "a warrior", "w": ["08"]}, ".’"
+ ],
+ "words": {
+  "01": {
+   "s": ["beat", "hammer", "forge"],
+   "r": "A command to the nations: hammer farm tools into weapons.",
+   "n": "The brief lexicon gives 'to beat, crush by beating', and 'to beat, hammer'. It is the same verb used where swords are beaten into plowshares, here turned the other way. Geneva says 'Breake', the Douay-Rheims 'Cut'.",
+   "t": ["Beat", "Breake", "Cut", "Beat", "Beat", "Beat", "Beat"]
+  },
+  "02": {
+   "s": ["your plowshares", "your ploughs", "your mattocks"],
+   "r": "The farmer's edged iron tools, to be made into swords.",
+   "n": "Gesenius describes an iron farming tool with an edge, sometimes needing to be sharpened, and cites this verse.",
+   "t": ["your plowshares", "your plowshares", "your ploughshares", "your plowshares", "your plowshares", "your ploughshares", "your plowshares"]
+  },
+  "03": {
+   "s": ["into swords", "into blades"],
+   "r": "Weapons for the coming battle.",
+   "t": ["into swords", "into swords", "into swords", "into swords", "into swords", "to swords", "into swords"]
+  },
+  "04": {
+   "s": ["and your pruning knives", "and your pruning hooks", "and your vine knives"],
+   "r": "Tools for tending vines, to be made into weapons.",
+   "n": "Gesenius derives the word from the root 'to prune a vine' and gives 'a pruning hook', citing this verse. Geneva has 'sithes', scythes; the Douay-Rheims 'spades'.",
+   "t": ["and your pruninghooks", "and your sithes", "and your spades", "and your pruning-hooks", "and your pruning-hooks", "And your pruning-hooks", "and your pruning hooks"]
+  },
+  "05": {
+   "s": ["into lances", "into spears", "into javelins"],
+   "r": "Heavy spears for battle.",
+   "n": "Gesenius gives 'a lance, a spear (of heavy armed troops)'. This is not the word rendered 'spears' where spears become pruning knives; our English says 'lances' to keep the two apart. YLT has 'javelins'.",
+   "t": ["into spears", "into speares", "into spears", "into spears", "into spears", "to javelins", "into spears"]
+  },
+  "06": {
+   "s": ["the weak man", "the weak", "the feeble"],
+   "r": "Even the one with no strength is to claim to be a fighter.",
+   "n": "Gesenius records this word only here, 'weak'.",
+   "t": ["the weak", "the weake", "the weak", "the weak", "the weak", "the weak", "the weak"]
+  },
+  "07": {
+   "s": ["let him say", "he is to say", "he must say"],
+   "r": "The weak man is called to declare himself a warrior.",
+   "n": "The form is imperfect; in a call to arms like this a reasonable reading is a command, 'let him say', as every translation takes it. Our English joins it with 'the weak man' in one phrase because English needs 'let' first.",
+   "t": ["let ... say", "let ... say", "Let ... say", "let ... say", "let ... say", "Let ... say", "Let ... say"]
+  },
+  "08": {
+   "s": ["a warrior", "mighty", "strong", "a hero"],
+   "r": "A strong fighting man.",
+   "n": "Gesenius gives 'strong, mighty', and says it is commonly used of an impetuous soldier, a hero. The translations make it an adjective, 'strong'; STEPBible's gloss is 'a warrior'.",
+   "t": ["strong", "strong", "strong", "strong", "strong", "mighty", "strong"]
+  },
+  "09": {
+   "s": ["I", "I myself"],
+   "r": "The weak man speaking of himself.",
+   "n": "Hebrew needs no verb here: literally 'a warrior I'. The 'am' is supplied in English. The pronoun comes last, which gives it weight.",
+   "t": ["I am", "I am", "I am", "I am", "I am", "I am", "I am"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0, "lemma": "συγκόπτω", "n": "συγκόψατε, 'cut up, break in pieces'; the brief gives no dictionary form."},
+  "02": {"i": [1, 2, 3], "m": 2, "lemma": "ἄροτρον", "n": "ἄροτρον, 'plough'; the brief gives no dictionary form."},
+  "03": {"i": [4, 5], "m": 5, "lemma": "ῥομφαία", "strong": "G4501", "n": "The brief prints όομφαίας, likely a slip for ῥομφαίας. The Greek word is ῥομφαία, which our register renders 'long sword' where it stands in the New Testament."},
+  "04": {"i": [6, 7, 8, 9], "m": 8, "lemma": "δρέπανον", "strong": "G1407", "n": "δρέπανον, 'sickle, pruning hook'; the brief gives no dictionary form."},
+  "05": {"i": [10, 11], "m": 11, "lemma": "σειρομάστης", "n": "σειρομάστας, likely 'lances, barbed spears'; the brief gives no dictionary form."},
+  "06": {"i": [12, 13], "m": 13, "lemma": "ἀδύνατος", "strong": "G0102", "n": "ἀδύνατος, 'powerless, without strength'."},
+  "07": {"i": [14, 15], "m": 14, "lemma": "λέγω", "strong": "G3004", "n": "λεγέτω ὅτι, 'let him say'; ὅτι here only introduces the words spoken."},
+  "08": {"i": [16], "m": 16, "lemma": "ἰσχύω", "strong": "G2480", "n": "Ἰσχύω, 'I am strong', a verb where the Hebrew has the noun 'warrior'."},
+  "09": {"i": [17], "m": 17, "lemma": "ἐγώ", "strong": "G1473"}
+ }
+}

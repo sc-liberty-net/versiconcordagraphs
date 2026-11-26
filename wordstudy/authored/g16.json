@@ -1,0 +1,125 @@
+{
+ "id": "g16",
+ "en": [
+  {"t": "And you", "w": ["01"]}, " ",
+  {"t": "said", "w": ["02"]}, " ",
+  {"t": "in your heart", "w": ["03"]}, ", “",
+  {"t": "To the heavens", "w": ["04"]}, " ",
+  {"t": "I will ascend", "w": ["05"]}, "; ",
+  {"t": "above", "w": ["06"]}, " ",
+  {"t": "the stars of", "w": ["07"]}, " ",
+  {"t": "God", "w": ["08"]}, " ",
+  {"t": "I will raise", "w": ["09"]}, " ",
+  {"t": "my throne", "w": ["10"]}, "; ",
+  {"t": "and I will sit", "w": ["11"]}, " ",
+  {"t": "on the mount of", "w": ["12"]}, " ",
+  {"t": "meeting", "w": ["13"]}, ", ",
+  {"t": "in the remotest parts of", "w": ["14"]}, " ",
+  {"t": "the north", "w": ["15"]}, ".”"
+ ],
+ "words": {
+  "01": {
+   "s": ["and you", "but you", "you yourself"],
+   "r": "The king addressed in the taunt, singled out as the speaker of the boast.",
+   "n": "The pronoun is written out, though the verb already carries 'you'; a reasonable reading is that it stresses the speaker. The KJV and Geneva take the 'and' as 'for' and 'yet'.",
+   "t": ["For thou", "Yet thou", "And thou", "And thou", "And thou", "And thou", "You"]
+  },
+  "02": {
+   "s": ["said", "thought", "told yourself"],
+   "r": "What the king said to himself, his private intention.",
+   "n": "With 'in your heart' the verb means to think or intend; STEPBible's lexicon lists 'to say in one's heart, to think'.",
+   "t": ["hast said", "saidest", "saidst", "saidst", "saidst", "saidst", "said"]
+  },
+  "03": {
+   "s": ["in your heart", "in your mind", "to yourself"],
+   "r": "The inner self, where the boast was made.",
+   "n": "BDB gives 'inner man, mind, will, heart', with a specific reference to the mind as characteristic of this fuller form of the word.",
+   "t": ["in thine heart", "in thine heart", "in thy heart", "in thy heart", "in thy heart", "in thy heart", "in your heart"]
+  },
+  "04": {
+   "s": ["to the heavens", "to heaven", "the heavens", "the sky"],
+   "r": "The sky and, above it, the dwelling of God, the goal of the climb.",
+   "n": "The Hebrew has no 'to': the heavens are the direct goal of the verb, as YLT keeps it, 'the heavens I go up'. The word comes first for emphasis. Gesenius describes the heavens as the firmament spread like a vault, above which God dwells.",
+   "t": ["into heaven", "into heauen", "into heaven", "into heaven", "into heaven", "the heavens", "to the heavens"]
+  },
+  "05": {
+   "s": ["I will ascend", "I will go up", "I will climb"],
+   "r": "The first of the king's boasts: to rise into heaven.",
+   "t": ["I will ascend", "I will ascende", "I will ascend", "I will ascend", "I will ascend", "I go up", "I will ascend"]
+  },
+  "06": {
+   "s": ["above", "over", "higher than"],
+   "r": "Higher than the stars, the place he means to set his throne.",
+   "n": "Literally 'from above, to', a compound Gesenius explains as 'above, upon'.",
+   "t": ["above", "aboue beside", "above", "above", "above", "Above", "above"]
+  },
+  "07": {
+   "s": ["the stars of", "the stars belonging to"],
+   "r": "The stars, pictured as God's own.",
+   "t": ["the stars of", "the starres of", "the stars of", "the stars of", "the stars of", "stars of", "the stars of"]
+  },
+  "08": {
+   "s": ["God", "El", "the Mighty One"],
+   "r": "God, whose stars the king means to rise above.",
+   "n": "Not the usual word for God but the short form El, which Gesenius explains as 'strong, mighty, a mighty one'. BDB notes it is also applied to men of might and to the gods of the nations.",
+   "t": ["God", "God", "God", "G-d", "God", "God", "God"]
+  },
+  "09": {
+   "s": ["I will raise", "I will exalt", "I will lift up", "I will set high"],
+   "r": "To set his throne up high, above all rivals.",
+   "n": "The causative form of the verb 'to be high', so 'to make high'. Gesenius notes that the plain form is used of a lifted, proud heart.",
+   "t": ["I will exalt", "and exalt", "I will exalt", "will I exalt", "I will exalt", "I raise", "I will raise"]
+  },
+  "10": {
+   "s": ["my throne", "my royal seat"],
+   "r": "The king's seat of rule, the sign of his authority.",
+   "n": "Gesenius describes a lofty seat covered with a canopy, and so a royal throne; STEPBible's lexicon adds the figurative sense 'royal dignity, authority, power'.",
+   "t": ["my throne", "my throne", "my throne", "my throne", "my throne", "my throne", "my throne"]
+  },
+  "11": {
+   "s": ["and I will sit", "and I will be enthroned", "and I will dwell"],
+   "r": "To take his seat as ruler on the mountain.",
+   "t": ["I will sit also", "I will sitte also", "I will sit", "and I will sit", "and I will sit", "And I sit", "I will sit"]
+  },
+  "12": {
+   "s": ["on the mount of", "on the mountain of"],
+   "r": "The mountain where he imagines his throne.",
+   "t": ["upon the mount of", "vpon the mount of", "in the mountain of", "upon the mount of", "upon the mount of", "in the mount of", "on the mount of"]
+  },
+  "13": {
+   "s": ["meeting", "assembly", "congregation", "appointed meeting"],
+   "r": "The appointed gathering held on that mountain.",
+   "n": "The word means an appointed time, place or meeting; STEPBible tags this use 'appointed meeting', and BDB lists the sacred tent of the Exodus. The Douay-Rheims has 'covenant'.",
+   "t": ["the congregation", "the Congregation", "the covenant", "meeting", "congregation", "meeting", "assembly"]
+  },
+  "14": {
+   "s": ["in the remotest parts of", "in the far reaches of", "in the recesses of", "on the heights of"],
+   "r": "The farthest edge of the north, where the mountain stands.",
+   "n": "The word is a flank or side; in the dual, as here, BDB gives 'recess, extreme parts'. The older versions keep 'sides'.",
+   "t": ["in the sides of", "in the sides of", "in the sides of", "in the uttermost parts of", "in the uttermost parts of", "in the sides of", "in the far reaches of"]
+  },
+  "15": {
+   "s": ["the north", "Zaphon"],
+   "r": "The north, the region of the mountain.",
+   "n": "Gesenius gives 'the north', and explains the name as 'hidden, obscure', since the ancients regarded the north as dark. STEPBible tags the word here as the place name Zaphon, meaning north; every translation in the brief has 'the north'.",
+   "t": ["the north", "the North", "the north", "the north", "the north", "the north", "the north"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 0},
+  "02": {"i": [2], "m": 2, "lemma": "εἶπον", "strong": "G2036", "n": "εἶπας, aorist of εἶπον, 'say'; the brief gives no dictionary form."},
+  "03": {"i": [3, 4, 5, 6], "m": 5, "n": "διάνοια, 'mind, understanding', where the Hebrew has 'heart'."},
+  "04": {"i": [7, 8, 9], "m": 9, "n": "The Greek has 'into heaven', singular, with a preposition."},
+  "05": {"i": [10], "m": 10},
+  "06": {"i": [11], "m": 11},
+  "07": {"i": [12, 13], "m": 13},
+  "08": {"i": [14, 15], "m": 15, "n": "τοῦ οὐρανοῦ, 'of heaven': the Greek reads 'the stars of heaven' where the Hebrew has 'the stars of God'."},
+  "09": {"i": [16], "m": 16, "n": "τίθημι, 'I will set', a plainer verb than the Hebrew 'raise high'."},
+  "10": {"i": [17, 18, 19], "m": 18},
+  "11": {"i": [20], "m": 20},
+  "12": {"i": [21, 22], "m": 22},
+  "13": {"i": [23], "m": 23, "n": "ὑψηλός, 'high': the Greek has 'on a high mountain' where the Hebrew has 'the mount of meeting'."},
+  "14": {"i": [24, 25, 26, 27, 28], "m": 26, "n": "The Greek has 'upon the high mountains' where the Hebrew has 'in the remotest parts of'. τὸ is printed so in the brief, likely a slip for τὰ."},
+  "15": {"i": [29, 30, 31], "m": 31, "n": "τὰ πρὸς βορρᾶν, 'those toward the north'."}
+ }
+}

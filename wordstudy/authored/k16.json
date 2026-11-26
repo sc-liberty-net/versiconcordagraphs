@@ -1,0 +1,140 @@
+{
+ "id": "k16",
+ "en": [
+  {"t": "For", "w": ["01"]}, " ",
+  {"t": "still", "w": ["02"]}, " ",
+  {"t": "the vision", "w": ["03"]}, " ",
+  {"t": "is for the appointed time", "w": ["04"]}, ", ",
+  {"t": "and it pants", "w": ["05"]}, " ",
+  {"t": "toward the end", "w": ["06"]}, ", ",
+  {"t": "and it will not lie", "w": ["08", "07"]}, ". ",
+  {"t": "If", "w": ["09"]}, " ",
+  {"t": "it lingers", "w": ["10"]}, ", ",
+  {"t": "wait", "w": ["11"]}, " ",
+  {"t": "for it", "w": ["12"]}, ", ",
+  {"t": "for", "w": ["13"]}, " ",
+  {"t": "it will surely come", "w": ["15", "14"]}, "; ",
+  {"t": "it will not be late", "w": ["17", "16"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["for", "because"],
+   "r": "Gives the reason the vision is to be written plainly: it is for a time still to come.",
+   "t": ["For", "For", "For", "For", "For", "For", "For"]
+  },
+  "02": {
+   "s": ["still", "yet", "again"],
+   "r": "The vision is not yet fulfilled; its time is still ahead.",
+   "n": "Gesenius explains the word as properly an infinitive of a verb meaning 'going over again, repeating', always used as an adverb. BDB gives 'a going round, continuance'.",
+   "t": ["yet", "yet", "as yet", "yet", "yet", "yet", null]
+  },
+  "03": {
+   "s": ["the vision", "the revelation", "the oracle"],
+   "r": "The prophetic message the LORD has just told Habakkuk to write down.",
+   "n": "Gesenius gives 'a divine vision', specially 'a vision from God respecting future events', and also 'revelation' and 'oracle'. The Hebrew has no article; English needs one.",
+   "t": ["the vision", "the vision", "the vision", "the vision", "the vision", "the vision", "the vision"]
+  },
+  "04": {
+   "s": ["is for the appointed time", "belongs to the set time", "waits for its season"],
+   "r": "The vision is tied to a time God has fixed, and will not come before it.",
+   "n": "Gesenius gives 'a set time' and cites this very clause as 'the vision belongs to a time'. The Hebrew has no verb; our 'is' is the English the sentence needs. The Douay-Rheims reads 'is far off'.",
+   "t": ["for an appointed time", "for an appointed time", "is far off", "for the appointed time", "for the appointed time", "is for a season", "awaits an appointed time"]
+  },
+  "05": {
+   "s": ["and it pants", "and it hastens", "and it breathes", "and it speaks out"],
+   "r": "The vision is pictured as eager, pressing on toward its fulfilment.",
+   "n": "The verb means 'to breathe, blow' (Gesenius, BDB), and STEPBible's lexicon lists 'to puff, pant for it' and 'to breathe out, utter'. The translations split between those: the KJV, Geneva, JPS and BSB take the uttering sense ('speak', 'declare', 'testify'), the ASV the eager sense ('hasteth'), and YLT keeps 'breatheth'. 'Pants' is a reasonable reading that keeps the picture of breath.",
+   "t": ["but ... it shall speak", "but ... it shall speake", "and it shall appear", "and it declareth", "and it hasteth", "And it breatheth", "it testifies"]
+  },
+  "06": {
+   "s": ["toward the end", "for the end", "of the end"],
+   "r": "The end the vision looks to: the time of its fulfilment.",
+   "n": "Gesenius gives 'end, extremity', of space or of time. With the verb before it, the 'to' marks the end as what the vision presses toward.",
+   "t": ["at the end", "at the last", "at the end", "of the end", "toward the end", "for the end", "of the end"]
+  },
+  "07": {
+   "s": ["and not", "and never"],
+   "r": "Denies that the vision will prove false.",
+   "t": ["and not", "and not", "and ... not", "and ... not", "and ... not", "and ... not", "and ... not"]
+  },
+  "08": {
+   "s": ["it will lie", "it will deceive", "it will fail", "it will disappoint"],
+   "r": "The vision will not prove false or let down those who wait for it.",
+   "n": "Gesenius gives 'to lie', and notes the verb is applied to water that dries up and disappoints the traveller; STEPBible's lexicon lists 'to disappoint, fail' for this stem. Both senses likely stand here.",
+   "t": ["lie", "lie", "shall ... lie", "doth ... lie", "shall ... lie", "doth ... lie", "does ... lie"]
+  },
+  "09": {
+   "s": ["if", "though", "even if"],
+   "r": "Grants that the vision may seem slow.",
+   "t": ["though", "though", "if", "though", "though", "If", "Though"]
+  },
+  "10": {
+   "s": ["it lingers", "it tarries", "it seems slow", "it delays"],
+   "r": "If the fulfilment seems to hang back.",
+   "n": "BDB gives 'linger, tarry'. This is a different verb from the one at the end of the verse; our English keeps them apart with 'lingers' and 'be late'.",
+   "t": ["it tarry", "it tarie", "it make any delay", "it tarry", "it tarry", "it tarry", "it lingers"]
+  },
+  "11": {
+   "s": ["wait", "await", "wait patiently"],
+   "r": "A command to the reader: keep waiting for the vision.",
+   "n": "Gesenius gives 'to wait' and notes its frequent use for waiting for the LORD, for help from him.",
+   "t": ["wait", "waite", "wait", "wait", "wait", "wait", "wait"]
+  },
+  "12": {
+   "s": ["for it"],
+   "r": "The vision is what is waited for.",
+   "n": "The Hebrew 'it' is masculine and could also be read 'for him'. A reasonable reading takes it as the vision, as every translation here does.",
+   "t": ["for it", null, "for it", "for it", "for it", "for it", "for it"]
+  },
+  "13": {
+   "s": ["for", "because", "since"],
+   "r": "Gives the reason to wait: the coming is certain.",
+   "t": ["because", "for", "for", "because", "because", "For", "since"]
+  },
+  "14": {
+   "s": ["surely", "certainly", "without fail"],
+   "r": "Strengthens the verb that follows: the coming is certain.",
+   "n": "The Hebrew repeats the verb, an infinitive before the finite form, 'coming it will come'. English renders that emphasis with 'surely'.",
+   "t": ["surely", "surely", "surely", "surely", "surely", "surely", "surely"]
+  },
+  "15": {
+   "s": ["it will come", "it will arrive", "it will come to pass"],
+   "r": "The vision will arrive at its time.",
+   "n": "STEPBible tags this use of the verb as 'fulfill', the sense 'to come to pass' that its lexicon lists.",
+   "t": ["it will ... come", "it shall ... come", "it shall ... come", "it will ... come", "it will ... come", "it cometh", "it will ... come"]
+  },
+  "16": {
+   "s": ["not"],
+   "r": "Denies any delay past the appointed time.",
+   "t": ["not", "not", "not", "not", "not", "not", "not"]
+  },
+  "17": {
+   "s": ["it will be late", "it will delay", "it will tarry", "it will stay behind"],
+   "r": "The vision will not come later than its set time.",
+   "n": "Gesenius gives the root sense 'to be after, behind, to stay behind', and so 'to tarry, delay'. YLT's 'is not late' keeps that root sense.",
+   "t": ["it will ... tarry", "shall ... stay", "it shall ... be slack", "it will ... delay", "it will ... delay", "it is ... late", "will ... delay"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "20": "καὶ (and): added by the Greek translators; nothing in the Hebrew answers to it."
+  },
+  "01": {"i": [0], "m": 0},
+  "02": {"i": [1], "m": 1},
+  "03": {"i": [2], "m": 2},
+  "04": {"i": [3, 4], "m": 4, "n": "εἰς καιρόν, 'for a season': καιρός, the Greek word for a fitting or appointed time."},
+  "05": {"i": [5, 6], "m": 6, "n": "ἀνατέλλω, 'rise, spring up', as the sun rises: the Greek takes a different picture from the Hebrew 'breathe'."},
+  "06": {"i": [7, 8], "m": 8},
+  "07": {"i": [9, 10], "m": 10},
+  "08": {"i": [11, 12], "m": 12, "n": "εἰς κενόν, 'to no purpose, in vain': the Greek takes the 'disappoint' sense of the Hebrew verb."},
+  "09": {"i": [13], "m": 13},
+  "10": {"i": [14], "m": 14, "n": "ὑστερέω, 'come late, fall behind'."},
+  "11": {"i": [15], "m": 15, "n": "ὑπομένω, 'remain, endure, wait for'."},
+  "12": {"i": [16], "m": 16, "n": "αὐτόν is masculine, 'him' as well as 'it', where the Greek 'vision' is feminine. A reasonable reading is that the Greek understands a person who is coming."},
+  "13": {"i": [17], "m": 17},
+  "14": {"i": [18], "m": 18, "n": "ἐρχόμενος, 'coming', a participle that answers the Hebrew's repeated verb."},
+  "15": {"i": [19], "m": 19, "lemma": "ἥκω", "strong": "G2240", "n": "ἥξει, future of ἥκω, 'have come, arrive'; the brief gives no dictionary form."},
+  "16": {"i": [21, 22], "m": 21, "n": "οὐ μή, the emphatic Greek negative: 'will by no means'."},
+  "17": {"i": [23], "m": 23, "n": "χρονίζω, 'linger, delay'."}
+ }
+}

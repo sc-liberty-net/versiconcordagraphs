@@ -1,0 +1,132 @@
+{
+ "id": "o3",
+ "en": [
+  {"t": "All", "w": ["02", "01"]}, " ",
+  {"t": "this", "w": ["03"]}, " ",
+  {"t": "I have seen", "w": ["04"]}, ", ",
+  {"t": "and I have given", "w": ["05"]}, " ",
+  {"t": "my heart", "w": ["07", "06"]}, " ",
+  {"t": "to every", "w": ["08"]}, " ",
+  {"t": "deed", "w": ["09"]}, " ",
+  {"t": "that", "w": ["10"]}, " ",
+  {"t": "is done", "w": ["11"]}, " ",
+  {"t": "under", "w": ["12"]}, " ",
+  {"t": "the sun", "w": ["13"]}, ": ",
+  {"t": "a time", "w": ["14"]}, " ",
+  {"t": "when", "w": ["15"]}, " ",
+  {"t": "man", "w": ["17"]}, " ",
+  {"t": "has domineered", "w": ["16"]}, " ",
+  {"t": "over man", "w": ["18"]}, " ",
+  {"t": "to his harm", "w": ["19", "20"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["(object marker)"],
+   "r": "Marks 'all this' as the object of 'I have seen'. English has no word for it.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "02": {
+   "s": ["all", "the whole of"],
+   "r": "Everything the Teacher has been describing.",
+   "t": ["All", "All", "All", "All", "All", "All", "All"]
+  },
+  "03": {
+   "s": ["this", "these things"],
+   "r": "Points back to what he has been describing.",
+   "t": ["this", "this", "these things", "this", "this", "this", "this"]
+  },
+  "04": {
+   "s": ["I have seen", "I have observed", "I have considered"],
+   "r": "The Teacher speaks from what he has watched himself.",
+   "t": ["have I seen", "haue I seene", "I have considered", "have I seen", "have I seen", "I have seen", "I have seen"]
+  },
+  "05": {
+   "s": ["and I have given", "and I applied", "and I set", "applying"],
+   "r": "He has set his mind to study what people do.",
+   "n": "The form is an infinitive, 'and giving', which Hebrew can use to carry on the verb before it. Most translations render it 'applied'.",
+   "t": ["and applied", "and haue giuen", "and applied", "even applied", "and applied", "so as to give", "applying"]
+  },
+  "06": {
+   "s": ["(object marker)"],
+   "r": "Marks 'my heart' as the object. English has no word for it.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "07": {
+   "s": ["my heart", "my mind", "my attention"],
+   "r": "His whole attention and understanding.",
+   "n": "BDB gives 'inner man, mind, will, heart', with specific reference to the mind. 'Give the heart to' means to set one's mind on; the BSB says 'my mind'.",
+   "t": ["my heart", "mine heart", "my heart", "my heart", "my heart", "my heart", "my mind"]
+  },
+  "08": {
+   "s": ["to every", "to all"],
+   "r": "Nothing done in the world is left out of his study.",
+   "t": ["unto every", "to euery", "to all", "whatever", "unto every", "to every", "to every"]
+  },
+  "09": {
+   "s": ["deed", "work", "act", "thing done"],
+   "r": "What people do, their actions in the world.",
+   "n": "STEPBible tags this use 'deed', 'thing done, act'. The word is formed from the verb 'do' that follows it: 'every deed that is done'.",
+   "t": ["work", "worke", "the works", "the work", "work", "work", "deed"]
+  },
+  "10": {
+   "s": ["that", "which"],
+   "r": "Introduces where the deeds are done.",
+   "t": ["that", "which", "that", "that", "that", "that", "that"]
+  },
+  "11": {
+   "s": ["is done", "has been done", "is carried out"],
+   "r": "The deeds that happen in the world.",
+   "t": ["is done", "is wrought", "are done", "is done", "is done", "hath been done", "is done"]
+  },
+  "12": {
+   "s": ["under", "beneath"],
+   "r": "In this world, beneath the sun.",
+   "t": ["under", "vnder", "under", "under", "under", "under", "under"]
+  },
+  "13": {
+   "s": ["the sun"],
+   "r": "'Under the sun' is the Teacher's phrase for life in this world.",
+   "t": ["the sun", "the sunne", "the sun", "the sun", "the sun", "the sun", "the sun"]
+  },
+  "14": {
+   "s": ["a time", "a season", "an occasion"],
+   "r": "A situation he has observed, a time of one man's rule over another.",
+   "n": "The Hebrew has no verb, 'a time when'. The KJV, ASV and BSB supply 'there is'.",
+   "t": ["there is a time", "a time", "Sometimes", "what time", "there is a time", "a time", "there is a time"]
+  },
+  "15": {
+   "s": ["when", "in which"],
+   "r": "Introduces what happens in that time.",
+   "t": ["wherein", "that", null, null, "wherein", "that", "when"]
+  },
+  "16": {
+   "s": ["has domineered", "has had power", "has lorded it", "has ruled"],
+   "r": "One person holds power over another and wields it.",
+   "n": "Gesenius gives 'to rule over any one', calls it a word of the later Hebrew, and cites this verse; he notes the root sense 'to be hard, vehement', from which the Arabic 'Sultan' comes. STEPBible's lexicon gives 'domineer, exercise power over, lord it over'. Our English uses 'domineer' to keep this verb apart from the common Hebrew word for 'rule'.",
+   "t": ["ruleth", "ruleth", "ruleth", "had power", "hath power", "hath ruled", "lords it"]
+  },
+  "17": {
+   "s": ["man", "one man", "a person"],
+   "r": "Any human being who holds power.",
+   "n": "The Hebrew has 'the man', meaning mankind or anyone, and then 'over man'. Gesenius notes the word is very often used collectively for men, the human race.",
+   "t": ["one man", "man", "one man", "one man", "one man", "man", "one man"]
+  },
+  "18": {
+   "s": ["over man", "over another", "over a person"],
+   "r": "The one under that power.",
+   "t": ["over another", "ouer man", "over another", "over another", "over another", "over man", "over another"]
+  },
+  "19": {
+   "s": ["to harm", "for hurt", "for evil", "to the injury"],
+   "r": "The rule brings harm.",
+   "n": "BDB gives 'evil, distress, misery, injury, calamity' as well as the ethical sense. Here it is the harm suffered.",
+   "t": ["to ... hurt", "to ... hurt", "to ... hurt", "to ... hurt", "to ... hurt", "to ... evil", "to ... detriment"]
+  },
+  "20": {
+   "s": ["his", "of him", "to him"],
+   "r": "The one harmed: either the ruled or the ruler himself.",
+   "n": "Literally 'to him'. The Hebrew does not say whether the harm falls on the one ruled or on the ruler; the KJV's 'his own hurt' takes it as the ruler. Both are reasonable readings.",
+   "t": ["his own", "his owne", "his own", "his", "his", "his own", "his own"]
+  }
+ }
+}

@@ -1,0 +1,77 @@
+{
+ "id": "v7",
+ "en": [
+  {"t": "And Cush", "w": ["01"]}, " ",
+  {"t": "fathered", "w": ["02"]}, " ",
+  {"t": "Nimrod", "w": ["04", "03"]}, "; ",
+  {"t": "he", "w": ["05"]}, " ",
+  {"t": "began", "w": ["06"]}, " ",
+  {"t": "to be", "w": ["07"]}, " ",
+  {"t": "a warrior", "w": ["08"]}, " ",
+  {"t": "on the earth", "w": ["09"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and Cush", "now Cush"],
+   "r": "Cush, son of Ham, named as Nimrod's father.",
+   "n": "Gesenius gives the name as Ethiopia and the Ethiopians, a people descended from Ham, citing this verse. BDB's entry, as the brief shows it, also has the remark that the name is an error for כַּשׁ, without showing which passage that refers to.",
+   "t": ["And Cush", "And Cush", "Now Chus", "And Cush", "And Cush", "And Cush", "Cush"]
+  },
+  "02": {
+   "s": ["fathered", "begot", "was the father of"],
+   "r": "Cush is the father of Nimrod.",
+   "n": "BDB gives 'bear, bring forth, beget', and 'beget' of the father. The BSB's 'was the father of' says the same in plain English.",
+   "t": ["begat", "begate", "begot", "begot", "begat", "hath begotten", "was the father of"]
+  },
+  "03": {
+   "s": ["(object marker)"],
+   "r": "Marks Nimrod as the one fathered; not translated in English.",
+   "n": "This small word marks a definite direct object and has no English equivalent; it is counted here with 'Nimrod'.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "04": {
+   "s": ["Nimrod"],
+   "r": "Cush's son, the first man the text calls mighty.",
+   "n": "Gesenius explains the name as 'rebel' and calls Nimrod the founder of the kingdom of Babylon, citing this verse and the next. BDB records a view that the name stands for a god, such as Marduk, or a Babylonian king or prince.",
+   "t": ["Nimrod", "Nimrod", "Nemrod", "Nimrod", "Nimrod", "Nimrod", "Nimrod"]
+  },
+  "05": {
+   "s": ["he", "who"],
+   "r": "Resumes Nimrod as the subject of the new clause.",
+   "n": "The YLT line in the brief stops after 'Nimrod', so it has no rendering for the rest of the verse.",
+   "t": ["he", "who", "he", "he", "he", null, "who"]
+  },
+  "06": {
+   "s": ["began", "was the first"],
+   "r": "Nimrod was the first to be this kind of man.",
+   "n": "The verb's other stems mean 'profane, defile'; STEPBible tags this use separately as 'begin'. A reasonable reading is that 'began' marks Nimrod as the first of his kind, not that he grew into it slowly.",
+   "t": ["began", "began", "began", "began", "began", null, "began"]
+  },
+  "07": {
+   "s": ["to be", "to become"],
+   "r": "What he began to be.",
+   "t": ["to be", "to be", "to be", "to be", "to be", null, "to be"]
+  },
+  "08": {
+   "s": ["a warrior", "a mighty one", "a mighty man", "a hero"],
+   "r": "A man of strength and force, a fighting man.",
+   "n": "Gesenius gives 'strong, mighty, impetuous', used of a hunter in the next verse, Gen. 10:9, and commonly of a soldier or hero. The Greek has 'giant'.",
+   "t": ["a mighty one", "mightie", "mighty", "a mighty one", "a mighty one", null, "a mighty one"]
+  },
+  "09": {
+   "s": ["on the earth", "in the land", "in the earth"],
+   "r": "Among the people of the earth.",
+   "t": ["in the earth", "in the earth", "on the earth", "in the earth", "in the earth", null, "on the earth"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0, 1], "m": 0},
+  "02": {"i": [2], "m": 2},
+  "04": {"i": [3, 4], "m": 4},
+  "05": {"i": [5], "m": 5},
+  "06": {"i": [6], "m": 6, "lemma": "ἄρχω", "strong": "G0756", "n": "ἤρξατο, aorist middle of ἄρχω, 'begin'; the brief gives no dictionary form."},
+  "07": {"i": [7], "m": 7},
+  "08": {"i": [8], "m": 8, "n": "γίγας, 'giant': the Greek translators made the mighty man a giant."},
+  "09": {"i": [9, 10, 11], "m": 11}
+ }
+}

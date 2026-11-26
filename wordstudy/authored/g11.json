@@ -1,0 +1,61 @@
+{
+ "id": "g11",
+ "en": [
+  {"t": "The one who sits", "w": ["01"]}, " ",
+  {"t": "in the heavens", "w": ["02"]}, " ",
+  {"t": "laughs", "w": ["03"]}, "; ",
+  {"t": "the Lord", "w": ["04"]}, " ",
+  {"t": "mocks", "w": ["05"]}, " ",
+  {"t": "at them", "w": ["06"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["the one who sits", "the one enthroned", "the one who dwells", "he who is seated"],
+   "r": "God, seated as king above the kings who plot against him.",
+   "n": "A participle of the verb 'to sit, dwell'; Gesenius gives 'to sit, to sit down' and 'to be seated'. A reasonable reading, set against the kings of the earth in this psalm, is that he sits enthroned, as the BSB renders it.",
+   "t": ["He that sitteth", "he that dwelleth", "He that dwelleth", "He that sitteth", "He that sitteth", "He who is sitting", "The One enthroned"]
+  },
+  "02": {
+   "s": ["in the heavens", "in heaven", "in the sky"],
+   "r": "Heaven as the place where God dwells.",
+   "n": "The word is plural in form; the brief lexicon lists 'Heaven (as the abode of God)' among its senses.",
+   "t": ["in the heavens", "in the heauen", "in heaven", "in heaven", "in the heavens", "in the heavens", "in heaven"]
+  },
+  "03": {
+   "s": ["laughs", "will laugh", "laughs in scorn"],
+   "r": "God laughs at the kings' plotting.",
+   "n": "Gesenius records the verb used specially of laughing in contempt at someone who threatens much and can do nothing. The form is imperfect, which the KJV makes future, 'shall laugh'.",
+   "t": ["shall laugh", "shall laugh", "shall laugh", "laugheth", "will laugh", "doth laugh", "laughs"]
+  },
+  "04": {
+   "s": ["the Lord", "the Master"],
+   "r": "God, named by his title as master.",
+   "n": "This is not the divine name but the title אֲדֹנָי; the brief's lexicon calls it a title spoken in place of the name as a mark of reverence.",
+   "t": ["the Lord", "the Lord", "the Lord", "the L-rd", "The Lord", "The Lord", "the Lord"]
+  },
+  "05": {
+   "s": ["mocks", "derides", "scoffs", "holds in derision"],
+   "r": "God treats their rebellion with scorn.",
+   "n": "Gesenius gives the root sense 'to stammer', hence 'to mock at, to deride', properly by imitating a stammering voice. It is a stronger word than 'laughs' before it.",
+   "t": ["shall have ... in derision", "shall haue ... in derision", "shall deride", "hath ... in derision", "will have ... in derision", "doth mock", "taunts"]
+  },
+  "06": {
+   "s": ["at them", "them"],
+   "r": "The kings and princes who stand against him.",
+   "n": "The preposition 'to, at' with 'them' attached, in an older poetic form.",
+   "t": ["them", "them", "them", "them", "them", "at them", "them"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "5": "αὐτούς (them): the Greek has 'will laugh at them'; the Hebrew 'laughs' has no object.",
+   "6": "καὶ (and): added by the Greek translators; nothing in the Hebrew answers to it."
+  },
+  "01": {"i": [0, 1], "m": 1, "n": "ὁ κατοικῶν, 'the one dwelling', from κατοικέω, 'to dwell', as Geneva and the Douay-Rheims read."},
+  "02": {"i": [2, 3], "m": 3},
+  "03": {"i": [4], "m": 4, "n": "ἐκγελάσεται, 'will laugh out, laugh to scorn'."},
+  "04": {"i": [7, 8], "m": 8},
+  "05": {"i": [9], "m": 9, "n": "ἐκμυκτηριεῖ, 'will sneer at', a verb built on the word for nose: to turn up the nose."},
+  "06": {"i": [10], "m": 10}
+ }
+}

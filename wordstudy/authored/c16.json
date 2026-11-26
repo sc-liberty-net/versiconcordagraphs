@@ -1,0 +1,87 @@
+{
+ "id": "c16",
+ "en": [
+  {"t": "Woe to", "w": ["01"]}, " ",
+  {"t": "the city of", "w": ["02"]}, " ",
+  {"t": "blood", "w": ["03"]}, "! ",
+  {"t": "All of it", "w": ["04"]}, " ",
+  {"t": "is full", "w": ["07"]}, " of ",
+  {"t": "deceit", "w": ["05"]}, " and ",
+  {"t": "plunder", "w": ["06"]}, "; ",
+  {"t": "prey", "w": ["10"]}, " ",
+  {"t": "does not", "w": ["08"]}, " ",
+  {"t": "depart", "w": ["09"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["woe to", "alas for", "ah"],
+   "r": "A cry of threat over Nineveh.",
+   "n": "Gesenius gives the word first as an interjection of threatening, 'ho! woe!', and also of lament, 'alas!'. Here it is the threat.",
+   "t": ["Woe to", "O", "Woe to thee", "Woe to", "Woe to", "Woe to", "Woe to"]
+  },
+  "02": {
+   "s": ["the city of", "the town of"],
+   "r": "Nineveh, the city under judgement.",
+   "t": ["city", "citie", "O city", "city", "city", "the city", "the city"]
+  },
+  "03": {
+   "s": ["blood", "bloodshed", "bloodguilt"],
+   "r": "A city marked by the killing it has done.",
+   "n": "The noun is plural, 'bloods'. BDB records uses for blood-guilt; a reasonable reading is that the plural means blood shed many times over. KJV's 'bloody city' turns it into an adjective.",
+   "t": ["bloody", "bloody", "of blood", "bloody", "bloody", "of blood", "of blood"]
+  },
+  "04": {
+   "s": ["all of it", "the whole of it", "it is all"],
+   "r": "The whole city, without exception.",
+   "n": "'It' is feminine, referring to the city.",
+   "t": ["it is all", "it is all", "all", "It is all", "it is all", "She is all", null]
+  },
+  "05": {
+   "s": ["deceit", "lies", "falsehood", "lying"],
+   "r": "The city's treachery and false dealing.",
+   "n": "Gesenius gives 'falsehood, fraud, deception' and cites this verse; the word is singular. Our English uses 'deceit' for the singular where the translations say 'lies'.",
+   "t": ["of lies", "of lyes", "of lies", "of lies", "of lies", "with lies", "of lies"]
+  },
+  "06": {
+   "s": ["plunder", "robbery", "violence", "rapine"],
+   "r": "Goods seized by violence from others.",
+   "n": "Gesenius gives 'violence, rapine', so called from the idea of breaking in upon, and cites this verse. The Hebrew has no 'and' between this word and the last; YLT shows that with its dashes.",
+   "t": ["and robbery", "and robberie", "and violence", "and rapine", "and rapine", "burglary", "of plunder"]
+  },
+  "07": {
+   "s": ["is full", "full", "is filled"],
+   "r": "The city is filled with these things.",
+   "n": "In the Hebrew 'full' comes last: 'all of it, deceit, plunder, full'.",
+   "t": ["full", "full", "full", "full", "full", "full", "full"]
+  },
+  "08": {
+   "s": ["not", "never"],
+   "r": "Denies that the plunder ever stops.",
+   "t": ["not", "not", "not", "not", "not", "not", "never"]
+  },
+  "09": {
+   "s": ["depart", "cease", "be removed"],
+   "r": "The plundering never leaves off.",
+   "n": "The brief lexicon gives 'to depart, remove'. The Gesenius entry the brief prints is for a different verb of the same spelling, 'to feel, to touch'; that is not this word, though the Greek translators read it so.",
+   "t": ["departeth", "departeth", "shall ... depart", "departeth", "departeth", "doth ... depart", "without"]
+  },
+  "10": {
+   "s": ["prey", "plunder", "spoil"],
+   "r": "What the city tears from others, as a beast its prey.",
+   "n": "Gesenius gives 'an animal torn in pieces, the prey of a wild beast', from the idea of tearing.",
+   "t": ["the prey", "the pray", "rapine", "the prey", "the prey", "Prey", "prey"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0, "n": "ὦ, 'O!': the Greek uses a plain address where the Hebrew threatens."},
+  "02": {"i": [1], "m": 1},
+  "03": {"i": [2], "m": 2, "n": "αἱμάτων, 'of bloods', plural like the Hebrew."},
+  "04": {"i": [3], "m": 3},
+  "05": {"i": [4], "m": 4, "n": "ψευδής, 'false', an adjective: 'all false'."},
+  "06": {"i": [5], "m": 5, "n": "ἀδικία, 'injustice, wrongdoing'."},
+  "07": {"i": [6], "m": 6},
+  "08": {"i": [7], "m": 7},
+  "09": {"i": [8], "m": 8, "n": "ψηλαφάω, 'feel, touch': the Greek reads the verb as 'feel' and so says 'the prey will not be touched'. That is the sense of the other verb printed in the brief's Gesenius entry."},
+  "10": {"i": [9], "m": 9, "n": "θήρα, 'hunting, prey'."}
+ }
+}

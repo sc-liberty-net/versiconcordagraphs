@@ -1,0 +1,205 @@
+{
+ "id": "r4",
+ "en": [
+  {"t": "Woe", "w": ["01"]}, " ",
+  {"t": "to those who go down", "w": ["02"]}, " ",
+  {"t": "to Egypt", "w": ["03"]}, " ",
+  {"t": "for help", "w": ["04"]}, ", ",
+  {"t": "who lean", "w": ["07"]}, " ",
+  {"t": "on", "w": ["05"]}, " ",
+  {"t": "horses", "w": ["06"]}, ", ",
+  {"t": "and trust", "w": ["08"]}, " ",
+  {"t": "in", "w": ["09"]}, " ",
+  {"t": "chariots", "w": ["10"]}, " ",
+  {"t": "because", "w": ["11"]}, " ",
+  {"t": "they are many", "w": ["12"]}, ", ",
+  {"t": "and in", "w": ["13"]}, " ",
+  {"t": "horsemen", "w": ["14"]}, " ",
+  {"t": "because", "w": ["15"]}, " ",
+  {"t": "they are very strong", "w": ["16", "17"]}, "; ",
+  {"t": "and they have not looked", "w": ["19", "18"]}, " ",
+  {"t": "to", "w": ["20"]}, " ",
+  {"t": "the Holy One of", "w": ["21"]}, " ",
+  {"t": "Israel", "w": ["22"]}, ", ",
+  {"t": "and", "w": ["23"]}, " ",
+  {"t": "the LORD", "w": ["24"]}, " ",
+  {"t": "they have not sought", "w": ["26", "25"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["woe", "alas", "ah"],
+   "r": "A cry of threatened judgement on those who run to Egypt.",
+   "n": "Gesenius lists this verse among the uses 'of threatening, ho! woe!'.",
+   "t": ["Woe", "Woe", "Woe", "Woe", "Woe", "Woe", "Woe"]
+  },
+  "02": {
+   "s": ["to those who go down", "to those going down", "to those who descend"],
+   "r": "Those who travel to Egypt to seek its military aid.",
+   "n": "A participle with the article, 'the ones going down'. Going down to Egypt is the usual Hebrew way of speaking of the journey there.",
+   "t": ["to them that go down", "vnto them that goe downe", "to them that go down", "to them that go down", "to them that go down", "to those going down", "to those who go down"]
+  },
+  "03": {
+   "s": ["to Egypt"],
+   "r": "The great power to the south, looked to for military aid.",
+   "n": "The Hebrew has no 'to'; the bare name marks the destination, as Hebrew often does after a verb of motion.",
+   "t": ["to Egypt", "into Egypt", "to Egypt", "to Egypt", "to Egypt", "to Egypt", "to Egypt"]
+  },
+  "04": {
+   "s": ["for help", "for aid", "for support"],
+   "r": "Military aid against the threat Judah faces.",
+   "n": "BDB gives 'help, succour, assistance', and also concrete help, one who helps.",
+   "t": ["for help", "for helpe", "for help", "for help", "for help", "for help", "for help"]
+  },
+  "05": {
+   "s": ["on", "upon"],
+   "r": "Marks what they lean on.",
+   "t": ["on", "vpon", "in", "on", "on", "on", "on"]
+  },
+  "06": {
+   "s": ["horses", "warhorses"],
+   "r": "Egypt's horses, the core of its military strength.",
+   "t": ["horses", "horses", "horses", "horses", "horses", "horses", "horses"]
+  },
+  "07": {
+   "s": ["who lean", "who rely", "who depend", "who rest their weight"],
+   "r": "They put their whole weight on Egypt's horses.",
+   "n": "Gesenius gives 'to lean upon, to rest upon', as on a spear, and metaphorically 'to repose confidence' in, citing this verse. The Hebrew puts 'on horses' first: 'on horses they lean'.",
+   "t": ["and stay", "and stay", "trusting", "and rely", "and rely", "lean", "who rely"]
+  },
+  "08": {
+   "s": ["and trust", "and rely", "and put their confidence"],
+   "r": "Their confidence is in chariots, not in God.",
+   "n": "Gesenius gives 'to confide in any one, to set one's hope and confidence upon', and notes it is followed by 'on' as here.",
+   "t": ["and trust", "and trust", "and putting their confidence", "and trust", "and trust", "And trust", "who trust"]
+  },
+  "09": {
+   "s": ["in", "on"],
+   "r": "Marks what they trust in.",
+   "n": "Literally 'on', the same word as before 'horses'.",
+   "t": ["in", "in", "in", "in", "in", "on", "in"]
+  },
+  "10": {
+   "s": ["chariots", "chariotry", "the chariot force"],
+   "r": "War chariots, Egypt's heavy arm.",
+   "n": "The word is singular, a collective for chariotry; Gesenius notes it is commonly collective and especially of military chariots.",
+   "t": ["chariots", "charets", "chariots", "chariots", "chariots", "chariots", "chariots"]
+  },
+  "11": {
+   "s": ["because", "for", "since"],
+   "r": "Gives their reason for trusting the chariots.",
+   "t": ["because", "because", "because", "because", "because", "because", null]
+  },
+  "12": {
+   "s": ["they are many", "it is great", "they are numerous"],
+   "r": "Their sheer number is what makes them trusted.",
+   "n": "The word is a singular adjective, 'much, many', agreeing with the collective 'chariotry': literally 'because it is many'.",
+   "t": ["they are many", "they are many", "they are many", "they are many", "they are many", "many", "abundance of"]
+  },
+  "13": {
+   "s": ["and in", "and on"],
+   "r": "Adds the horsemen to what they trust in.",
+   "t": ["and in", "and in", "and in", "and in", "and in", "And on", "and in"]
+  },
+  "14": {
+   "s": ["horsemen", "cavalry", "riders"],
+   "r": "Mounted soldiers, Egypt's cavalry.",
+   "n": "Gesenius gives 'a horseman', one who rides a horse, not an ass or a camel.",
+   "t": ["horsemen", "horsemen", "horsemen", "horsemen", "horsemen", "horsemen", "horsemen"]
+  },
+  "15": {
+   "s": ["because", "for"],
+   "r": "Gives their reason for trusting the horsemen.",
+   "t": ["because", "because", "because", "because", "because", "because", null]
+  },
+  "16": {
+   "s": ["they are strong", "they are mighty", "they are numerous"],
+   "r": "The horsemen's strength is what makes them trusted.",
+   "n": "The verb means to be vast, mighty, or numerous; Gesenius gives 'to be strong, powerful', and STEPBible glosses it 'numerous'. Both fit a great cavalry, and the BSB's 'multitude' takes the second.",
+   "t": ["they are ... strong", "they be ... strong", "they are ... strong", "they are ... mighty", "they are ... strong", "strong", "multitude of"]
+  },
+  "17": {
+   "s": ["very", "exceedingly", "greatly"],
+   "r": "Strengthens the verb: very strong indeed.",
+   "t": ["very", "very", "very", "exceeding", "very", "very", null]
+  },
+  "18": {
+   "s": ["and not", "but not"],
+   "r": "Turns to what they have failed to do.",
+   "n": "The joining word is 'and'; set against their trust in Egypt it carries the force of 'but', as most translations take it.",
+   "t": ["not", "not", "and have not", "not", "not", "And have not", "do not"]
+  },
+  "19": {
+   "s": ["looked", "looked for help", "regarded", "turned their eyes"],
+   "r": "They have not looked to God for help.",
+   "n": "Gesenius gives 'to look', specially 'to look to any one for aid', and cites this verse. The form is perfect, which YLT keeps with 'have not looked'.",
+   "t": ["but they look", "but they looke", "trusted", "but they look", "but they look", "looked", "look"]
+  },
+  "20": {
+   "s": ["to", "on", "toward"],
+   "r": "Marks the one they should have looked to.",
+   "n": "Literally 'on', the same word used for leaning on horses and trusting on chariots, so the verse sets God beside the things they rely on.",
+   "t": ["unto", "vnto", "in", "unto", "unto", "on", "to"]
+  },
+  "21": {
+   "s": ["the Holy One of", "the holy God of"],
+   "r": "God, set apart from all else, as the God who belongs to Israel.",
+   "n": "Gesenius explains the word's proper sense as 'pure, clean', free from defilement; BDB gives 'of God, as separate, apart, and so sacred, holy'.",
+   "t": ["the Holy One of", "the holy one of", "the Holy One of", "the Holy One of", "the Holy One of", "the Holy One of", "the Holy One of"]
+  },
+  "22": {
+   "s": ["Israel"],
+   "r": "God's people, whose God the Holy One is.",
+   "t": ["Israel", "Israel", "Israel", "Israel", "Israel", "Israel", "Israel"]
+  },
+  "23": {
+   "s": ["and", "nor"],
+   "r": "Joins the second failure to the first.",
+   "n": "The word also carries the object marker, pointing to 'the LORD' as what they have not sought.",
+   "t": [null, null, "and", null, null, "And", null]
+  },
+  "24": {
+   "s": ["the LORD", "Yahweh"],
+   "r": "The personal name of Israel's God.",
+   "n": "In the Hebrew the name comes before the verb, 'and the LORD they have not sought', which our English keeps, as YLT does.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "25": {
+   "s": ["not"],
+   "r": "Denies that they sought God.",
+   "t": ["neither", "nor", "have not", "neither", "neither", "have not", "do not"]
+  },
+  "26": {
+   "s": ["sought", "inquired of", "consulted", "resorted to"],
+   "r": "They have not turned to God for guidance or aid.",
+   "n": "BDB gives 'resort to, seek', and specially 'seek deity in prayer and worship'. Going to Egypt is what they did instead.",
+   "t": ["seek", "seeke vnto", "sought after", "seek", "seek", "sought", "seek"]
+  }
+ },
+ "lxx": {
+  "01": {"i": [0], "m": 0, "n": "οὐαί, 'woe', the same cry used in the New Testament."},
+  "02": {"i": [1, 2], "m": 2},
+  "03": {"i": [3, 4], "m": 4},
+  "04": {"i": [5, 6], "m": 6, "n": "βοήθεια, 'help'."},
+  "05": {"i": [8], "m": 8, "lemma": "ἐπί", "strong": "G1909", "n": "ἐφ’, the elided form of ἐπί, 'on'; the brief gives no dictionary form."},
+  "06": {"i": [9], "m": 9},
+  "07": {"i": [7, 10], "m": 10, "lemma": "πείθω", "strong": "G3982", "n": "οἱ ... πεποιθότες, 'those who have put their trust', perfect participle of πείθω; the brief gives no dictionary form. One Greek participle covers both 'lean on horses' and 'trust in chariots'."},
+  "08": {"i": [11], "m": 11, "n": "Only καὶ, 'and': the Greek has no second verb, joining chariots to horses under the one participle."},
+  "09": {"i": [12], "m": 12, "lemma": "ἐπί", "strong": "G1909"},
+  "10": {"i": [13], "m": 13},
+  "11": {"i": [15], "m": 15},
+  "12": {"i": [14, 16], "m": 16, "n": "ἔστιν ... πολλά, 'they are many'."},
+  "13": {"i": [17, 18], "m": 18, "lemma": "ἐπί", "strong": "G1909"},
+  "14": {"i": [19], "m": 19, "n": "ἵπποις, 'horses': the Greek has horses again where the Hebrew has horsemen."},
+  "16": {"i": [20], "m": 20, "n": "πλῆθος, 'a multitude': the Greek takes the verb in its 'numerous' sense, 'a very great number'."},
+  "17": {"i": [21], "m": 21},
+  "18": {"i": [22, 23], "m": 23},
+  "19": {"i": [24, 25], "m": 25, "lemma": "πείθω", "strong": "G3982", "n": "οὐκ ἦσαν πεποιθότες, 'they were not trusting': the Greek repeats the verb of trusting where the Hebrew has 'looked'."},
+  "20": {"i": [26], "m": 26},
+  "21": {"i": [27, 28], "m": 28, "n": "τᾶν is printed so in the brief; likely the article τὸν. ἅγιος, 'holy'."},
+  "22": {"i": [29, 30], "m": 30},
+  "23": {"i": [31], "m": 31},
+  "24": {"i": [32, 33], "m": 33, "n": "The Greek has θεός, 'God', here for the divine name, not κύριος."},
+  "25": {"i": [34], "m": 34},
+  "26": {"i": [35], "m": 35, "lemma": "ἐκζητέω", "strong": "G1567", "n": "ἐξεζήτησαν, aorist of ἐκζητέω, 'seek out'; the brief gives no dictionary form."}
+ }
+}

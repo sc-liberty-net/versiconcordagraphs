@@ -1,0 +1,26 @@
+{
+ "id": "x14",
+ "en": [
+  {"t": "But", "w": ["02"]}, " ",
+  {"t": "having turned", "w": ["01"]}, ", ",
+  {"t": "he rebuked", "w": ["03"]}, " ",
+  {"t": "them", "w": ["04"]}, "."
+ ],
+ "words": {
+  "01": {"s": ["having turned", "turning", "turning around"],
+         "r": "Jesus turns toward the two disciples.",
+         "n": "The form is passive, which Abbott-Smith records as used reflexively: to turn oneself.",
+         "t": ["turned", "turned about", "turning", "turned", "having turned", "turned"]},
+  "02": {"s": ["but", "then", "and"],
+         "r": "Sets his response against their proposal.",
+         "t": ["But", "But", "And", "But", "and", "But"]},
+  "03": {"s": ["rebuked", "reproved", "censured", "warned"],
+         "r": "He rejects their proposal sharply.",
+         "n": "Abbott-Smith's senses for this verb run from \"to honour\" and \"to raise in price\" to \"to mete out due measure\", and so \"to censure, rebuke, admonish\", the sense here.",
+         "t": ["rebuked", "rebuked", "rebuked", "rebuked", "rebuked", "rebuked"]},
+  "04": {"s": ["them"],
+         "r": "James and John, who offered to call down fire.",
+         "t": ["them", "them", "them", "them", "them", "them"]}
+ },
+ "tr_note": "The KJV's Greek adds \"and said, You do not know what kind of spirit you are of\", which the KJV, Geneva, DRC and YLT render; the ASV and BSB, following a text without it, end at \"rebuked them\"."
+}

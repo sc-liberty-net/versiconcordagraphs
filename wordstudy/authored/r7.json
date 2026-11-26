@@ -1,0 +1,136 @@
+{
+ "id": "r7",
+ "en": [
+  "And ",
+  {"t": "all", "w": ["02"]}, " ",
+  {"t": "this", "w": ["04"]}, " ",
+  {"t": "assembly", "w": ["03"]}, " ",
+  {"t": "will know", "w": ["01"]}, " ",
+  {"t": "that", "w": ["05"]}, " ",
+  {"t": "the LORD", "w": ["10"]}, " ",
+  {"t": "saves", "w": ["09"]}, " ",
+  {"t": "not", "w": ["06"]}, " ",
+  {"t": "by sword", "w": ["07"]}, " ",
+  {"t": "and by spear", "w": ["08"]}, ", ",
+  {"t": "for", "w": ["11"]}, " ",
+  {"t": "the battle", "w": ["13"]}, " ",
+  {"t": "is the LORD's", "w": ["12"]}, ", ",
+  {"t": "and he will give", "w": ["14"]}, " ",
+  {"t": "you", "w": ["15"]}, " ",
+  {"t": "into our hand", "w": ["16"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["will know", "may know", "will learn", "will see"],
+   "r": "Everyone watching will learn from what is about to happen.",
+   "n": "The 'And' at the start of our English is the prefix on this verb. The form is an imperfect with 'and', which can express purpose, 'so that they may know', as several translations take it.",
+   "t": ["shall know", "may know", "shall know", "may know", "may know", "do know", "will know"]
+  },
+  "02": {
+   "s": ["all", "the whole of"],
+   "r": "Everyone gathered, both armies.",
+   "t": ["all", "all", "all", "all", "all", "all", "all"]
+  },
+  "03": {
+   "s": ["assembly", "gathering", "company", "congregation"],
+   "r": "The crowd of soldiers drawn up for battle.",
+   "n": "Gesenius gives 'congregation, assembly', especially the congregation of Israel; the lexicon line lists an assembly gathered for war. The Hebrew has the article, 'the assembly'.",
+   "t": ["assembly", "assembly", "assembly", "assembly", "assembly", "assembly", "assembled"]
+  },
+  "04": {
+   "s": ["this", "here"],
+   "r": "The assembly present at the fight.",
+   "t": ["this", "this", "this", "this", "this", "this", "here"]
+  },
+  "05": {
+   "s": ["that"],
+   "r": "Introduces what they will know.",
+   "t": ["that", "that", "that", "that", "that", "that", "that"]
+  },
+  "06": {
+   "s": ["not"],
+   "r": "Denies that weapons are God's means of saving.",
+   "n": "In the Hebrew 'not by sword and by spear' comes first, before the verb, for emphasis, as YLT keeps it: 'not by sword and by spear does the LORD save'.",
+   "t": ["not", "not", "not", "not", "not", "not", "not"]
+  },
+  "07": {
+   "s": ["by sword", "with a sword"],
+   "r": "Goliath's weapon, and the ordinary means of war.",
+   "t": ["with sword", "with sworde", "with sword", "with sword", "with sword", "by sword", "by sword"]
+  },
+  "08": {
+   "s": ["and by spear", "or by spear", "and with a spear"],
+   "r": "The second weapon Goliath carries.",
+   "n": "Gesenius explains the word as a spear, so called from its flexibility.",
+   "t": ["and spear", "nor with speare", "and spear", "and spear", "and spear", "and by spear", "or spear"]
+  },
+  "09": {
+   "s": ["saves", "delivers", "gives victory"],
+   "r": "God rescues his people and wins the fight for them.",
+   "n": "The lexicon line lists 'to give victory to' among the senses of this form, which fits a battle.",
+   "t": ["saveth", "saueth", "saveth", "saveth", "saveth", "doth ... save", "saves"]
+  },
+  "10": {
+   "s": ["the LORD", "Yahweh"],
+   "r": "The personal name of Israel's God.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "11": {
+   "s": ["for", "because", "that"],
+   "r": "Gives the reason God needs no weapons.",
+   "n": "The same word as 'that' earlier; YLT keeps 'that' both times.",
+   "t": ["for", "for", "for", "for", "for", "that", "for"]
+  },
+  "12": {
+   "s": ["is the LORD's", "belongs to the LORD"],
+   "r": "The battle is God's own, his to fight and to decide.",
+   "n": "Literally 'to the LORD', the prefix marking possession. The Hebrew has no verb; 'is' is English glue.",
+   "t": ["is the Lord’s", "is the Lords", "is his", "is HaShem'S", "is Jehovah’s", "is Jehovah's", "is the LORD’s"]
+  },
+  "13": {
+   "s": ["the battle", "the fight", "the war"],
+   "r": "This fight between David and Goliath, and the armies behind them.",
+   "n": "Here it is one fight, so our register's 'battle'.",
+   "t": ["the battle", "the battel", "battle", "the battle", "the battle", "the battle", "the battle"]
+  },
+  "14": {
+   "s": ["and he will give", "and he will hand over", "and he will deliver"],
+   "r": "God will hand the Philistines over to Israel.",
+   "n": "A perfect with 'and', which here looks forward; YLT renders it as a past, 'hath given'.",
+   "t": ["and he will give", "and he will giue", "and he will deliver", "and He will give", "and he will give", "and He hath given", "and He will give"]
+  },
+  "15": {
+   "s": ["you", "all of you"],
+   "r": "Goliath and the Philistines with him.",
+   "n": "The pronoun is plural, so David speaks past Goliath to the whole Philistine army.",
+   "t": ["you", "you", "you", "you", "you", "you", "all of you"]
+  },
+  "16": {
+   "s": ["into our hand", "into our power", "into our hands"],
+   "r": "Into Israel's power.",
+   "n": "The word is singular, 'hand', and STEPBible tags it with the sense 'power'. The KJV, Geneva, Douay-Rheims and BSB make it plural.",
+   "t": ["into our hands", "into our handes", "into our hands", "into our hand", "into our hand", "into our hand", "into our hands"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "21": "Κύριος (Lord): added by the Greek translators, who name the subject of 'will give'; the Hebrew leaves it in the verb."
+  },
+  "01": {"i": [0, 1], "m": 1, "n": "γινώσκω, 'know'."},
+  "02": {"i": [2], "m": 2},
+  "03": {"i": [3, 4], "m": 4, "n": "ἐκκλησία, the word the New Testament uses for the assembly of believers, the church."},
+  "04": {"i": [5], "m": 5, "lemma": "οὗτος", "strong": "G3778", "n": "αὕτη, feminine of οὗτος, 'this'; the brief gives no dictionary form."},
+  "05": {"i": [6], "m": 6},
+  "06": {"i": [7], "m": 7},
+  "07": {"i": [8, 9], "m": 9, "n": "ῥομφαία, which our register renders 'long sword' where it stands in the New Testament."},
+  "08": {"i": [10, 11], "m": 11, "n": "δόρυ, 'spear'."},
+  "09": {"i": [12], "m": 12},
+  "10": {"i": [13], "m": 13, "n": "The Greek translators wrote κύριος, 'Lord', for the divine name."},
+  "11": {"i": [14], "m": 14},
+  "12": {"i": [15, 16], "m": 16},
+  "13": {"i": [17, 18], "m": 18, "n": "πόλεμος, 'war, battle'."},
+  "14": {"i": [19, 20], "m": 20, "n": "παραδίδωμι, 'hand over', the verb used in the Gospels for Jesus being handed over."},
+  "15": {"i": [22], "m": 22},
+  "16": {"i": [23, 24, 25], "m": 24, "n": "χεῖρας, plural, 'hands', where the Hebrew has the singular."}
+ }
+}

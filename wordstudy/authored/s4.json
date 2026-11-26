@@ -1,0 +1,223 @@
+{
+ "id": "s4",
+ "en": [
+  {"t": "And you will speak", "w": ["01"]}, " ",
+  {"t": "to him", "w": ["02"]}, ", ",
+  {"t": "saying", "w": ["03"]}, ", ‘",
+  {"t": "Thus", "w": ["04"]}, " ",
+  {"t": "said", "w": ["05"]}, " ",
+  {"t": "the LORD", "w": ["06"]}, ": ",
+  {"t": "Have you murdered", "w": ["07"]}, ", ",
+  {"t": "and also", "w": ["08"]}, " ",
+  {"t": "taken possession", "w": ["09"]}, "?’ ",
+  {"t": "And you will speak", "w": ["10"]}, " ",
+  {"t": "to him", "w": ["11"]}, ", ",
+  {"t": "saying", "w": ["12"]}, ", ‘",
+  {"t": "Thus", "w": ["13"]}, " ",
+  {"t": "said", "w": ["14"]}, " ",
+  {"t": "the LORD", "w": ["15"]}, ": ",
+  {"t": "In the place", "w": ["16"]}, " ",
+  {"t": "where", "w": ["17"]}, " ",
+  {"t": "the dogs", "w": ["19"]}, " ",
+  {"t": "licked up", "w": ["18"]}, " ",
+  {"t": "the blood of", "w": ["21", "20"]}, " ",
+  {"t": "Naboth", "w": ["22"]}, ", ",
+  {"t": "the dogs", "w": ["24"]}, " ",
+  {"t": "will lick up", "w": ["23"]}, " ",
+  {"t": "your blood", "w": ["26", "25"]}, ", ",
+  {"t": "even", "w": ["27"]}, " ",
+  {"t": "yours", "w": ["28"]}, ".’"
+ ],
+ "words": {
+  "01": {
+   "s": ["and you will speak", "and you shall say", "tell"],
+   "r": "Elijah's commission: to take God's words to Ahab.",
+   "n": "A perfect with 'and', which here looks forward as an instruction; YLT renders it as a past, 'thou hast spoken'.",
+   "t": ["And thou shalt speak", "Therefore shalt thou say", "And thou shalt speak", "And thou shalt speak", "And thou shalt speak", "and thou hast spoken", "Tell"]
+  },
+  "02": {
+   "s": ["to him", "unto him"],
+   "r": "Ahab, the king.",
+   "t": ["unto him", "vnto him", "to him", "unto him", "unto him", "unto him", "him"]
+  },
+  "03": {
+   "s": ["saying", "as follows"],
+   "r": "Introduces the message.",
+   "t": ["saying", null, "saying", "saying", "saying", "saying", null]
+  },
+  "04": {
+   "s": ["thus", "this is what", "so"],
+   "r": "Points to the words that follow as the LORD's own.",
+   "n": "Gesenius notes 'thus said Jehovah' is frequent at the beginning of communications from God.",
+   "t": ["Thus", "Thus", "Thus", "Thus", "Thus", "Thus", "this is what"]
+  },
+  "05": {
+   "s": ["said", "says", "has said"],
+   "r": "The LORD's word, already spoken and now delivered.",
+   "n": "The form is perfect, 'said', as YLT keeps it; the others use the present, as English does for a message being delivered.",
+   "t": ["saith", "sayth", "saith", "saith", "saith", "said", "says"]
+  },
+  "06": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God, the one sending the charge.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "07": {
+   "s": ["have you murdered", "have you killed", "have you slain"],
+   "r": "Ahab is charged with Naboth's death.",
+   "n": "The question prefix is on this verb. STEPBible's lexicon gives 'to murder, slay, kill', and Gesenius records a root sense 'to break, dash in pieces'. YLT and the BSB say 'murdered'.",
+   "t": ["Hast thou killed", "Hast thou killed", "Thou hast slain", "Hast thou killed", "Hast thou killed", "Hast thou murdered", "Have you not murdered"]
+  },
+  "08": {
+   "s": ["and also", "and moreover", "and even"],
+   "r": "Adds the second crime to the first.",
+   "t": ["and also", "and also", "moreover also", "and also", "and also", "and also", "and"]
+  },
+  "09": {
+   "s": ["taken possession", "seized", "possessed", "inherited"],
+   "r": "Ahab has taken over Naboth's vineyard.",
+   "n": "Gesenius gives first 'to take, to take possession of, to occupy, especially by force', citing 1 Ki. 21:16, and argues this, not 'to inherit', is the primary sense. A reasonable reading is that the question is pointed: Ahab took possession as if he were the heir.",
+   "t": ["taken possession", "gotten possession", "thou hast taken possession", "taken possessions", "taken possession", "possessed", "seized"]
+  },
+  "10": {
+   "s": ["and you will speak", "and you shall say"],
+   "r": "The second part of Elijah's message.",
+   "t": ["And thou shalt speak", "And thou shalt speake", "thou shalt add", "and thou shalt speak", "And thou shalt speak", "and thou hast spoken", "Then tell"]
+  },
+  "11": {
+   "s": ["to him", "unto him"],
+   "r": "Ahab again.",
+   "t": ["unto him", "vnto him", null, "unto him", "unto him", "unto him", "him"]
+  },
+  "12": {
+   "s": ["saying", "as follows"],
+   "r": "Introduces the sentence.",
+   "t": ["saying", "saying", null, "saying", "saying", "saying", null]
+  },
+  "13": {
+   "s": ["thus", "this is what"],
+   "r": "Marks the sentence as the LORD's word.",
+   "t": ["Thus", "Thus", "Thus", "Thus", "Thus", "Thus", "this is also what"]
+  },
+  "14": {
+   "s": ["said", "says"],
+   "r": "The same form as before.",
+   "t": ["saith", "sayth", "saith", "saith", "saith", "said", "says"]
+  },
+  "15": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The LORD, passing sentence.",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "16": {
+   "s": ["in the place", "at the spot", "on the very ground"],
+   "r": "The same spot where Naboth's blood was spilled.",
+   "t": ["In the place", "In the place", "In this place", "In the place", "In the place", "In the place", "In the place"]
+  },
+  "17": {
+   "s": ["where", "in which"],
+   "r": "Ties the place to what happened there.",
+   "t": ["where", "where", "wherein", "where", "where", "where", "where"]
+  },
+  "18": {
+   "s": ["licked up", "lapped", "licked"],
+   "r": "The dogs drank Naboth's blood from the ground.",
+   "n": "Gesenius calls the verb onomatopoetic, 'to lick, to lap', used of dogs drinking by lapping, and cites this verse.",
+   "t": ["licked", "licked", "have licked", "licked", "licked", "licked", "licked up"]
+  },
+  "19": {
+   "s": ["the dogs", "dogs"],
+   "r": "Scavenging dogs, a sign of a shameful death.",
+   "n": "Gesenius describes troops of fierce, half-famished dogs without masters wandering around Eastern towns. A reasonable reading is that dogs at the blood mark the death as unburied and disgraced.",
+   "t": ["dogs", "dogs", "the dogs", "dogs", "dogs", "the dogs", "the dogs"]
+  },
+  "20": {
+   "s": ["(object marker)"],
+   "r": "Marks Naboth's blood as what was licked; not translated in English.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "21": {
+   "s": ["the blood of", "the lifeblood of"],
+   "r": "Naboth's blood, spilled at his execution.",
+   "t": ["the blood of", "the blood of", "the blood of", "the blood of", "the blood of", "the blood of", "the blood of"]
+  },
+  "22": {
+   "s": ["Naboth"],
+   "r": "The owner of the vineyard Ahab wanted.",
+   "n": "Gesenius explains the name as 'fruit, produce', and calls him a Jezreelite put to death by the artifices of Ahab, or rather of Jezebel.",
+   "t": ["Naboth", "Naboth", "Naboth", "Naboth", "Naboth", "Naboth", "Naboth"]
+  },
+  "23": {
+   "s": ["will lick up", "will lap"],
+   "r": "The same end awaits Ahab.",
+   "t": ["shall ... lick", "shall ... licke", "they shall lick", "shall ... lick", "shall ... lick", "do ... lick", "will lick up"]
+  },
+  "24": {
+   "s": ["the dogs", "dogs"],
+   "r": "The same dogs, or their like.",
+   "t": ["dogs", "dogs", null, "dogs", "dogs", "the dogs", "the dogs"]
+  },
+  "25": {
+   "s": ["(object marker)"],
+   "r": "Marks Ahab's blood as what will be licked; not translated in English.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "26": {
+   "s": ["your blood", "your own blood"],
+   "r": "Ahab's own blood, in return for Naboth's.",
+   "t": ["thy blood", "thy blood", "thy blood", "thy blood", "thy blood", "thy blood", "your blood"]
+  },
+  "27": {
+   "s": ["even", "also", "yes"],
+   "r": "Presses the point home.",
+   "n": "Gesenius notes that this particle is put between repeated words for emphasis, as here: 'your blood, also you'.",
+   "t": ["even", "euen ... also", "also", "even", "even", "even", "yes"]
+  },
+  "28": {
+   "s": ["yours", "you yourself"],
+   "r": "Ahab himself, and no one else.",
+   "n": "Literally 'you'. Gesenius notes this pronoun can stand for the oblique case 'of thee, thine', and cites this very verse.",
+   "t": ["thine", null, null, "thine", "thine", "thine", "yours"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "13": "διὰ (on account of): with τοῦτο, 'therefore', which the Greek has in place of the second 'And you will speak to him, saying'.",
+   "14": "τοῦτο (this): with διὰ, 'therefore'.",
+   "19": "παντὶ (every): 'in every place'; the Hebrew has 'in the place'.",
+   "23": "αἱ (the): with ὕες, 'the swine', added by the Greek.",
+   "24": "ὕες (swine): the Greek has 'the swine and the dogs'; nothing in the Hebrew answers to it.",
+   "25": "καὶ (and): joins the added swine to the dogs.",
+   "31": "ἐκεῖ (there): added by the Greek.",
+   "38": "καὶ (and): begins a clause the Greek adds at the end of the verse.",
+   "39": "αἱ (the): part of the added clause.",
+   "40": "πόρωαι: printed so in the brief, likely πόρναι, 'prostitutes'. The Greek adds 'and the prostitutes will bathe in your blood'.",
+   "41": "λούσονται (they will bathe): part of the added clause.",
+   "42": "ἐν (in): part of the added clause.",
+   "43": "τῷ (the): part of the added clause.",
+   "44": "αἵματί (blood): part of the added clause.",
+   "45": "σου (your): part of the added clause."
+  },
+  "01": {"i": [0, 1], "m": 1},
+  "02": {"i": [2, 3], "m": 2},
+  "03": {"i": [4], "m": 4},
+  "04": {"i": [5], "m": 5, "lemma": "ὅδε", "strong": "G3592", "n": "τάδε, 'these things': τάδε λέγει, 'thus says'."},
+  "05": {"i": [6], "m": 6},
+  "06": {"i": [7], "m": 7},
+  "07": {"i": [8, 9, 10], "m": 10, "n": "Ὡς σὺ ἐφόνευσας, 'since you murdered': the Greek makes a statement where the Hebrew asks a question. φονεύω is the New Testament verb for murder."},
+  "08": {"i": [11], "m": 11},
+  "09": {"i": [12], "m": 12, "n": "κληρονομέω, 'inherit': the Greek takes the inheriting sense of the Hebrew verb."},
+  "13": {"i": [15], "m": 15, "lemma": "ὅδε", "strong": "G3592", "n": "The brief's Greek (numbered 3 Kingdoms 20:19) is this verse but shorter: it has no second 'And you will speak to him, saying', so those Hebrew words are left unpaired."},
+  "14": {"i": [16], "m": 16},
+  "15": {"i": [17], "m": 17},
+  "16": {"i": [18, 20], "m": 20},
+  "17": {"i": [21], "m": 21},
+  "18": {"i": [22], "m": 22, "n": "ἔλιξαν, from λείχω, 'lick'; the brief gives no dictionary form."},
+  "19": {"i": [26, 27], "m": 27},
+  "21": {"i": [28, 29], "m": 29},
+  "22": {"i": [30], "m": 30},
+  "23": {"i": [32], "m": 32},
+  "24": {"i": [33, 34], "m": 34, "n": "κύωες is printed so in the brief, likely a slip for κύνες, 'dogs'."},
+  "26": {"i": [35, 36, 37], "m": 36}
+ }
+}

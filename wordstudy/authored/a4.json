@@ -1,0 +1,80 @@
+{
+ "id": "a4",
+ "en": [
+  {"t": "In those days", "w": ["01", "02"]}, " ",
+  {"t": "there was no", "w": ["03"]}, " ",
+  {"t": "king", "w": ["04"]}, " ",
+  {"t": "in Israel", "w": ["05"]}, "; ",
+  {"t": "each man", "w": ["06"]}, " ",
+  {"t": "would do", "w": ["09"]}, " ",
+  {"t": "what was right", "w": ["07"]}, " ",
+  {"t": "in his own eyes", "w": ["08"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["in the days", "at the time"],
+   "r": "The period the book of Judges has described.",
+   "t": ["In ... days", "In ... dayes", "In ... days", "In ... days", "In ... days", "In ... days", "In ... days"]
+  },
+  "02": {
+   "s": ["those", "the same"],
+   "r": "Points back to the time just narrated.",
+   "n": "In the Hebrew it follows its noun, 'in the days those'; English puts it first, so our English joins the two words in one phrase.",
+   "t": ["those", "those", "those", "those", "those", "those", "those"]
+  },
+  "03": {
+   "s": ["there was no", "there was not", "without"],
+   "r": "States the absence of a king.",
+   "n": "The word is properly a noun, 'nothing, nought', which, as Gesenius and BDB record, carries its own 'is not, was not'. The Hebrew has no verb, so YLT renders it as present, 'there is no'.",
+   "t": ["there was no", "there was no", "there was no", "there was no", "there was no", "there is no", "there was no"]
+  },
+  "04": {
+   "s": ["king"],
+   "r": "No king ruled Israel in that time.",
+   "t": ["king", "King", "king", "king", "king", "king", "king"]
+  },
+  "05": {
+   "s": ["in Israel", "over Israel"],
+   "r": "The whole nation, without a king.",
+   "t": ["in Israel", "in Israel", "in Israel", "in Israel", "in Israel", "in Israel", "in Israel"]
+  },
+  "06": {
+   "s": ["each man", "every man", "everyone"],
+   "r": "Each person, acting on his own.",
+   "n": "The word is 'man', used here, as STEPBible's lexicon records, in the sense 'each'.",
+   "t": ["every man", "euery man", "every one", "every man", "every man", "each", "everyone"]
+  },
+  "07": {
+   "s": ["what was right", "the right thing", "what was upright", "what was fitting"],
+   "r": "What each judged to be right, by no standard but his own.",
+   "n": "The adjective means straight or upright, here used as a noun with the article: 'the right'. Geneva says 'good'.",
+   "t": ["that which was right", "that which was good", "that which seemed right", "that which was right", "that which was right", "that which is right", "what was right"]
+  },
+  "08": {
+   "s": ["in his own eyes", "in his sight", "to himself"],
+   "r": "By his own judgement alone.",
+   "n": "Literally 'in his eyes'; BDB lists the eyes as showing mental qualities. The 'own' of most translations is English for the stress, not a separate word.",
+   "t": ["in his own eyes", "in his eyes", "to himself", "in his own eyes", "in his own eyes", "in his own eyes", "in his own eyes"]
+  },
+  "09": {
+   "s": ["would do", "did", "kept doing"],
+   "r": "What each man habitually did.",
+   "n": "The form is imperfect, which in a past setting likely describes what was done again and again. In the Hebrew the verb comes last: 'each man what was right in his eyes would do'.",
+   "t": ["did", "did", "did", "did", "did", "doth", "did"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "1": "δὲ (and, now): added by the Greek translators; nothing in the Hebrew answers to it."
+  },
+  "01": {"i": [0, 2, 3], "m": 3},
+  "02": {"i": [4], "m": 4},
+  "03": {"i": [5, 6], "m": 5},
+  "04": {"i": [7], "m": 7},
+  "05": {"i": [8, 9], "m": 9},
+  "06": {"i": [10], "m": 10},
+  "07": {"i": [11, 12], "m": 12, "n": "εὐθής, 'straight, right'."},
+  "08": {"i": [13, 14], "m": 13, "n": "ἐνώπιον αὐτοῦ, 'before him, in his sight'."},
+  "09": {"i": [15], "m": 15, "n": "ἐποίει, imperfect, 'kept doing': the Greek, like the Hebrew, describes a habit."}
+ }
+}
