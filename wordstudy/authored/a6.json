@@ -1,0 +1,164 @@
+{
+ "id": "a6",
+ "en": [
+  "And ",
+  {"t": "the LORD", "w": ["02"]}, " ",
+  {"t": "said", "w": ["01"]}, " ",
+  {"t": "to", "w": ["03"]}, " ",
+  {"t": "Samuel", "w": ["04"]}, ", “",
+  {"t": "Listen", "w": ["05"]}, " ",
+  {"t": "to the voice of", "w": ["06"]}, " ",
+  {"t": "the people", "w": ["07"]}, " ",
+  {"t": "in all", "w": ["08"]}, " ",
+  {"t": "that", "w": ["09"]}, " ",
+  {"t": "they say", "w": ["10"]}, " ",
+  {"t": "to you", "w": ["11"]}, ", ",
+  {"t": "for", "w": ["12"]}, " ",
+  {"t": "not", "w": ["13"]}, " ",
+  {"t": "you", "w": ["14"]}, " ",
+  {"t": "have they rejected", "w": ["15"]}, ", ",
+  {"t": "but", "w": ["16"]}, " ",
+  {"t": "me", "w": ["17"]}, " ",
+  {"t": "they have rejected", "w": ["18"]}, ", ",
+  {"t": "from reigning", "w": ["19"]}, " ",
+  {"t": "over them", "w": ["20"]}, ".”"
+ ],
+ "words": {
+  "01": {
+   "s": ["said", "spoke", "answered"],
+   "r": "The LORD answers Samuel's prayer about the people's request.",
+   "n": "The 'And' at the start of our English is the prefix on this verb, the form Hebrew uses to carry a story forward. English puts the subject first, so the verb follows 'the LORD'.",
+   "t": ["said", "said", "said", "said", "said", "saith", "said"]
+  },
+  "02": {
+   "s": ["the LORD", "Yahweh", "Jehovah", "HaShem"],
+   "r": "The personal name of Israel's God, the speaker here.",
+   "n": "The translations show four traditions for the name: 'the Lord', small capitals 'LORD' (BSB), 'Jehovah' (ASV, YLT) and 'HaShem', 'the Name' (JPS).",
+   "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
+  },
+  "03": {
+   "s": ["to", "toward"],
+   "r": "Marks Samuel as the one spoken to.",
+   "t": ["unto", "vnto", "to", "unto", "unto", "unto", "to"]
+  },
+  "04": {
+   "s": ["Samuel"],
+   "r": "The prophet and judge whom the people asked for a king.",
+   "n": "Gesenius records the name's explanation from the narrative of his birth as 'heard of God', and also the alternative 'name of God'.",
+   "t": ["Samuel", "Samuel", "Samuel", "Samuel", "Samuel", "Samuel", "Samuel"]
+  },
+  "05": {
+   "s": ["listen", "hear", "heed", "obey"],
+   "r": "A command: do what the people ask.",
+   "n": "The verb means to hear, and with 'to the voice of' it means to heed or comply. STEPBible's tag here is the 'obey' sense, so this is permission to grant the request, not only to hear it.",
+   "t": ["Hearken", "Heare", "Hearken", "Hearken", "Hearken", "Hearken", "Listen"]
+  },
+  "06": {
+   "s": ["to the voice of", "to the words of", "to what is said by"],
+   "r": "What the people are saying, their demand for a king.",
+   "t": ["unto the voice", "the voyce", "to the voice", "unto the voice", "unto the voice", "to the voice", "to the voice"]
+  },
+  "07": {
+   "s": ["the people", "the nation"],
+   "r": "Israel, gathered in its elders to ask for a king.",
+   "n": "Gesenius notes the word is very often used of Israel as the people of God, which sharpens what follows: God's own people reject him as king.",
+   "t": ["the people", "the people", "the people", "the people", "the people", "the people", "the people"]
+  },
+  "08": {
+   "s": ["in all", "in everything", "to all"],
+   "r": "Nothing in their request is to be refused.",
+   "n": "The Hebrew has 'to all', the preposition repeating the 'to' of 'listen to'. YLT keeps it; the others say 'in all'.",
+   "t": ["in all", "in all", "in all", "in all", "in all", "to all", "in all"]
+  },
+  "09": {
+   "s": ["that", "which", "what"],
+   "r": "Introduces what the people say.",
+   "t": ["that", "that", "that", "that", "that", "that", "that"]
+  },
+  "10": {
+   "s": ["they say", "they are saying", "they will say"],
+   "r": "The people's continuing demand.",
+   "n": "The form is imperfect, which can point to ongoing or future speech. Geneva reads it as future, 'they shall say'.",
+   "t": ["they say", "they shall say", "they say", "they say", "they say", "they say", "they say"]
+  },
+  "11": {
+   "s": ["to you"],
+   "r": "Addressed to Samuel.",
+   "t": ["unto thee", "vnto thee", "to thee", "unto thee", "unto thee", "unto thee", "to you"]
+  },
+  "12": {
+   "s": ["for", "because"],
+   "r": "Gives the reason Samuel should not take the request as against himself.",
+   "t": ["for", "for", "For", "for", "for", "for", "For"]
+  },
+  "13": {
+   "s": ["not"],
+   "r": "Denies that Samuel is the one rejected.",
+   "t": ["not", "not", "not", "not", "not", "not", "not"]
+  },
+  "14": {
+   "s": ["you"],
+   "r": "Samuel, placed first for emphasis.",
+   "n": "In the Hebrew the object comes before the verb in both halves: 'not you have they rejected, but me they have rejected'. Our English keeps that order, as YLT does, because the contrast is the point.",
+   "t": ["thee", "thee", "thee", "thee", "thee", "thee", "you"]
+  },
+  "15": {
+   "s": ["rejected", "refused", "cast away", "despised"],
+   "r": "Their request is not a refusal of Samuel.",
+   "n": "Gesenius gives TO REJECT as the first sense, the opposite of 'to choose', and lists men rejecting God as one of its common uses. Geneva says 'cast away'.",
+   "t": ["they have ... rejected", "they haue ... cast ... away", "they have ... rejected", "they have ... rejected", "they have ... rejected", "they have ... rejected", "they have rejected"]
+  },
+  "16": {
+   "s": ["but", "rather"],
+   "r": "Turns from the denial to the truth: it is God they reject.",
+   "n": "After a negative this particle means 'but'; STEPBible's lexicon lists that sense. It is the same word as 'for' earlier in the verse.",
+   "t": ["but", "but", "but", "but", "but", "but", "but"]
+  },
+  "17": {
+   "s": ["me"],
+   "r": "God himself, placed first for emphasis.",
+   "t": ["me", "me", "me", "Me", "me", "Me", "Me"]
+  },
+  "18": {
+   "s": ["rejected", "refused", "cast away"],
+   "r": "Asking for a king is a rejection of God.",
+   "n": "The same verb and form as before, repeated so that the two objects stand side by side. The Douay-Rheims does not repeat it.",
+   "t": ["they have rejected", "they haue cast ... away", null, "they have rejected", "they have rejected", "they have rejected", "they have rejected"]
+  },
+  "19": {
+   "s": ["from reigning", "from being king", "so that I should not reign", "as king"],
+   "r": "What they reject is God's reign as their king.",
+   "n": "Literally 'from reigning', the preposition 'from' marking what they want God kept from. Gesenius cites this very verse for the verb 'to reign' followed by 'over'. A reasonable reading is that the people's demand for a king amounts to deposing God from that office.",
+   "t": ["that I should not reign", "that I should not reigne", "that I should not reign", "that I should not be king", "that I should not be king", "from reigning", "as ... king"]
+  },
+  "20": {
+   "s": ["over them", "upon them"],
+   "r": "The people over whom God has been king.",
+   "t": ["over them", "ouer the", "over them", "over them", "over them", "over them", "their"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "11": "ὂν: printed so in the brief; likely the particle ἄν, which with καθά makes 'just as whatever'. Nothing separate in the Hebrew answers to it."
+  },
+  "01": {"i": [0, 1], "m": 1},
+  "02": {"i": [2], "m": 2, "n": "The Greek translators wrote κύριος, 'Lord', for the divine name."},
+  "03": {"i": [3], "m": 3},
+  "04": {"i": [4], "m": 4},
+  "05": {"i": [5], "m": 5},
+  "06": {"i": [6, 7], "m": 7},
+  "07": {"i": [8, 9], "m": 9},
+  "09": {"i": [10], "m": 10, "n": "καθά, 'just as, according as', covers 'in all that'; the Greek has no word for 'all'."},
+  "10": {"i": [12], "m": 12, "n": "The Greek uses λαλέω, 'speak', where the Hebrew repeats the verb 'say' from the start of the verse."},
+  "11": {"i": [13], "m": 13},
+  "12": {"i": [14], "m": 14},
+  "13": {"i": [15], "m": 15},
+  "14": {"i": [16], "m": 16},
+  "15": {"i": [17], "m": 17, "n": "ἐξουδενόω means to treat as nothing, to despise: a stronger word than 'reject'."},
+  "16": {"i": [18, 19], "m": 18},
+  "17": {"i": [20], "m": 20},
+  "18": {"i": [21], "m": 21},
+  "19": {"i": [22, 23, 24], "m": 24, "n": "τοῦ μὴ βασιλεύειν, 'so as not to reign': βασιλεύω, the New Testament verb for reigning, from the same root as βασιλεύς, king."},
+  "20": {"i": [25, 26], "m": 25}
+ }
+}

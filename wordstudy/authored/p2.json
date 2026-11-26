@@ -1,0 +1,193 @@
+{
+ "id": "p2",
+ "en": [
+  {"t": "And he will judge", "w": ["01"]}, " ",
+  {"t": "between", "w": ["02"]}, " ",
+  {"t": "many", "w": ["04"]}, " ",
+  {"t": "peoples", "w": ["03"]}, ", ",
+  {"t": "and he will decide", "w": ["05"]}, " ",
+  {"t": "for mighty nations", "w": ["06", "07"]}, ", ",
+  {"t": "even", "w": ["08"]}, " ",
+  {"t": "far away", "w": ["09"]}, "; ",
+  {"t": "and they will beat", "w": ["10"]}, " ",
+  {"t": "their swords", "w": ["11"]}, " ",
+  {"t": "into plowshares", "w": ["12"]}, ", ",
+  {"t": "and their spears", "w": ["13"]}, " ",
+  {"t": "into pruning knives", "w": ["14"]}, ". ",
+  {"t": "Nation", "w": ["17"]}, " ",
+  {"t": "will not", "w": ["15"]}, " ",
+  {"t": "lift up", "w": ["16"]}, " ",
+  {"t": "a sword", "w": ["20"]}, " ",
+  {"t": "against", "w": ["18"]}, " ",
+  {"t": "nation", "w": ["19"]}, ", ",
+  {"t": "and they will not learn", "w": ["22", "21"]}, " ",
+  {"t": "war", "w": ["24"]}, " ",
+  {"t": "any more", "w": ["23"]}, "."
+ ],
+ "words": {
+  "01": {
+   "s": ["and he will judge", "and he will govern", "and he will rule between"],
+   "r": "God settles the disputes of the nations.",
+   "n": "BDB gives 'judge, govern' and specifically 'decide controversy'. The form is a perfect with 'and', which in a prophecy like this looks forward; YLT renders it as a past, 'hath judged'.",
+   "t": ["And he shall judge", "And he shall iudge", "And he shall judge", "And He shall judge", "and he will judge", "And He hath judged", "Then He will judge"]
+  },
+  "02": {
+   "s": ["between", "among"],
+   "r": "God stands between the peoples as their judge.",
+   "n": "The word means the space between two things; BDB even lists the space between two armies. 'Between' keeps the picture of a judge settling a dispute, where 'among' (KJV) loses it.",
+   "t": ["among", "among", "among", "between", "between", "between", "between"]
+  },
+  "03": {
+   "s": ["peoples", "nations", "races"],
+   "r": "The many peoples of the earth.",
+   "t": ["people", "people", "people", "peoples", "peoples", "peoples", "peoples"]
+  },
+  "04": {
+   "s": ["many", "numerous", "great"],
+   "r": "Not one people but a great number of them.",
+   "t": ["many", "many", "many", "many", "many", "many", "many"]
+  },
+  "05": {
+   "s": ["and he will decide", "and he will arbitrate", "and he will rebuke", "and he will set right"],
+   "r": "God rules on the nations' quarrels and sets them right.",
+   "n": "The verb runs from 'decide, judge' to 'reprove, rebuke'; BDB gives 'decide, adjudge, prove'. Next to 'judge' it is likely the deciding sense, though the KJV, Geneva and Douay-Rheims read 'rebuke'.",
+   "t": ["and rebuke", "and rebuke", "and rebuke", "and shall decide", "and will decide", "And given a decision", "and arbitrate"]
+  },
+  "06": {
+   "s": ["nations", "peoples"],
+   "r": "The nations, here the powerful ones.",
+   "n": "The word usually means the non-Israelite nations, as STEPBible's lexicon records. The 'for' is a prefix on this word; English puts 'mighty' between them, so our English joins the two Hebrew words in one phrase.",
+   "t": ["nations", "nations", "nations", "concerning ... nations", "concerning ... nations", "to ... nations", "for ... nations"]
+  },
+  "07": {
+   "s": ["mighty", "strong", "powerful", "numerous"],
+   "r": "Nations great in strength and numbers.",
+   "n": "Gesenius gives 'strong, robust, powerful', used of a people, and a second sense 'numerous'. Both fit nations that rely on force.",
+   "t": ["strong", "mightie", "strong", "mighty", "strong", "mighty", "strong"]
+  },
+  "08": {
+   "s": ["even", "as far as", "up to"],
+   "r": "Extends the judgement to the most distant nations.",
+   "t": [null, null, null, null, null, null, null]
+  },
+  "09": {
+   "s": ["far away", "afar off", "distant"],
+   "r": "Nations at the far ends of the earth.",
+   "n": "With the word before it, literally 'as far as far away': the judgement reaches every distance.",
+   "t": ["afar off", "a farre off", "afar off", "afar off", "afar off", "afar off", "far and wide"]
+  },
+  "10": {
+   "s": ["and they will beat", "and they will hammer", "and they will crush"],
+   "r": "The nations hammer their weapons into new shapes.",
+   "n": "The verb means to beat or hammer, also to crush to pieces. Here it is the smith's work of reshaping metal. Geneva's 'breake' takes the crushing sense.",
+   "t": ["and they shall beat", "and they shall breake", "and they shall beat", "and they shall beat", "and they shall beat", "They have beaten", "Then they will beat"]
+  },
+  "11": {
+   "s": ["their swords", "their blades"],
+   "r": "The weapons of war, given up.",
+   "t": ["their swords", "their swordes", "their swords", "their swords", "their swords", "their swords", "their swords"]
+  },
+  "12": {
+   "s": ["into plowshares", "into ploughs", "into mattocks", "into hoes"],
+   "r": "Farming tools made from the swords' metal.",
+   "n": "Gesenius describes an iron farming tool with an edge, a plough-share according to most of the old versions, but a mattock according to Symmachus and the Hebrew interpreters. Geneva's 'mattockes' follows that second view.",
+   "t": ["into plowshares", "into mattockes", "into ploughshares", "into plowshares", "into plowshares", "to ploughshares", "into plowshares"]
+  },
+  "13": {
+   "s": ["and their spears", "and their spearheads"],
+   "r": "The second weapon of war, given up.",
+   "n": "Gesenius cites this verse for the feminine plural form used here and suggests it denotes spear heads, the metal part that can be reworked.",
+   "t": ["and their spears", "and their speares", "and their spears", "and their spears", "and their spears", "And their spears", "and their spears"]
+  },
+  "14": {
+   "s": ["into pruning knives", "into pruning hooks", "into vine knives"],
+   "r": "Tools for tending vines, made from the spears.",
+   "n": "Gesenius derives the word from the root 'to prune a vine' and gives 'a pruning hook'. Geneva's 'sithes' are scythes; the Douay-Rheims has 'spades'.",
+   "t": ["into pruninghooks", "into sithes", "into spades", "into pruninghooks", "into pruning-hooks", "to pruning-hooks", "into pruning hooks"]
+  },
+  "15": {
+   "s": ["not", "no longer"],
+   "r": "Denies that any nation will take up arms.",
+   "t": ["not", "not", "not", "not", "not", "not", "no longer"]
+  },
+  "16": {
+   "s": ["lift up", "raise", "take up", "wield"],
+   "r": "To raise a weapon to fight.",
+   "n": "The verb is the common one for lifting or carrying; STEPBible tags this use as 'fight, lift (a weapon)'. It is plural, 'they will lift', with the singular 'nation' as a collective subject.",
+   "t": ["shall ... lift up", "shall ... lift vp", "shall ... take", "shall ... lift up", "shall ... lift up", "lifteth ... up", "will ... take up"]
+  },
+  "17": {
+   "s": ["nation", "people"],
+   "r": "Any nation, as the attacker.",
+   "t": ["nation", "nation", "nation", "nation", "nation", "Nation", "Nation"]
+  },
+  "18": {
+   "s": ["against", "toward"],
+   "r": "Hostile direction: raised at another nation.",
+   "n": "The preposition usually means 'to, toward'; STEPBible's lexicon lists 'against' for motion of a hostile character, which is the sense here. YLT keeps 'unto'.",
+   "t": ["against", "against", "against", "against", "against", "unto", "against"]
+  },
+  "19": {
+   "s": ["nation", "people"],
+   "r": "Any nation, as the one attacked.",
+   "t": ["nation", "nation", "nation", "nation", "nation", "nation", "nation"]
+  },
+  "20": {
+   "s": ["a sword", "the sword"],
+   "r": "The same word as 'swords' earlier, now in the singular: not one sword raised.",
+   "n": "In the Hebrew the sword comes last in the clause: 'nation will not lift up against nation a sword'.",
+   "t": ["a sword", "a sword", "sword", "sword", "sword", "sword", "the sword"]
+  },
+  "21": {
+   "s": ["and not", "nor", "neither"],
+   "r": "Adds a second denial to the first.",
+   "t": ["neither", "neither", "neither", "neither", "neither", "Nor", "nor"]
+  },
+  "22": {
+   "s": ["learn", "train for", "practise"],
+   "r": "No one will train for war any longer.",
+   "n": "Gesenius gives the first sense as to chastise, and so to discipline or train, and lists 'to learn, e.g. war, Isa. 2:4', the parallel verse. The form ends in an extra 'n', a fuller ending that gives weight to the verb. The BSB's 'train' follows the training sense.",
+   "t": ["shall they learn", "shall they learne", "shall they learn", "shall they learn", "shall they learn", "do they learn", "will they train"]
+  },
+  "23": {
+   "s": ["any more", "again", "still", "any longer"],
+   "r": "The end of war-training for good.",
+   "t": ["any more", "any more", "anymore", "any more", "any more", "any more", "anymore"]
+  },
+  "24": {
+   "s": ["war", "warfare", "battle", "fighting"],
+   "r": "War as a craft that is no longer taught.",
+   "n": "Gesenius notes the word began as a verbal noun, 'a fighting', and from there 'battle' and 'war'. Geneva keeps the verbal sense with 'to fight'.",
+   "t": ["war", "to fight", "war", "war", "war", "war", "for war"]
+  }
+ },
+ "lxx": {
+  "_extra": {
+   "26": "καὶ (and): added by the Greek translators; the Hebrew has no 'and' before 'not'."
+  },
+  "01": {"i": [0, 1], "m": 1},
+  "02": {"i": [2, 3], "m": 2},
+  "03": {"i": [4], "m": 4},
+  "04": {"i": [5], "m": 5},
+  "05": {"i": [6, 7], "m": 7, "n": "ἐξελέγχω, 'convict, reprove': the Greek takes the rebuking sense, as the KJV does."},
+  "06": {"i": [8], "m": 8},
+  "07": {"i": [9], "m": 9},
+  "08": {"i": [10], "m": 10},
+  "09": {"i": [11, 12], "m": 12},
+  "10": {"i": [13, 14], "m": 14, "n": "κατακόπτω, 'cut down, break in pieces'."},
+  "11": {"i": [15, 16, 17], "m": 16, "lemma": "ῥομφαία", "strong": "G4501", "n": "The brief prints όομφαίας, likely a slip for ῥομφαίας. The Greek word is ῥομφαία, which our register renders 'long sword' where it stands in the New Testament."},
+  "12": {"i": [18, 19], "m": 19, "n": "ἄροτρον, 'plough'."},
+  "13": {"i": [20, 21, 22, 23], "m": 22},
+  "14": {"i": [24, 25], "m": 25, "n": "δρέπανον, 'sickle, pruning hook'."},
+  "15": {"i": [27, 28], "m": 27, "n": "οὐκέτι μή, 'no longer at all': the Greek adds 'no longer' here, where the Hebrew has 'any more' only in the last clause."},
+  "16": {"i": [29], "m": 29, "n": "ἀνταίρω, 'raise against'; singular, agreeing with ἔθνος."},
+  "17": {"i": [30], "m": 30},
+  "18": {"i": [31], "m": 31},
+  "19": {"i": [32], "m": 32},
+  "20": {"i": [33], "m": 33},
+  "21": {"i": [34, 36], "m": 36},
+  "22": {"i": [37], "m": 37, "lemma": "μανθάνω", "strong": "G3129", "n": "μάθωσιν, aorist of μανθάνω, 'learn'; the brief gives no dictionary form."},
+  "23": {"i": [35], "m": 35},
+  "24": {"i": [38], "m": 38, "n": "πολεμεῖν, the verb 'to make war', where the Hebrew has the noun."}
+ }
+}
