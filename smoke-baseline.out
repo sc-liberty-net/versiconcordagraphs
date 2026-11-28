@@ -35,6 +35,8 @@ zoom fitted: 0.2575
 zoom afterButtons: 0.2575
 zoom afterWheel: 0.2575
 zoom zoomedIn: 0.3219
+zoom keyIn: True
+zoom keyFit: True
 page heading: Taxes, Tithes, & Tribute
 head icon links: 4 linked, all present
 preview card size: 1200x630
@@ -77,6 +79,25 @@ motif treasure lights: 14
 motif treasure dims edges: 290
 motif unticked restores to: 0
 search "tithe" hides: 231
+back shown before anything: False
+back shown after one pick: False
+back second panel: the arc Matthew 23:23 – Luke 11:42
+back label: Back to Matthew 23:23
+back in the top right corner: True
+back returns to: Matthew 23:23
+back shown after going back to the first: False
+panel connection chips: 24
+panel connection note in body ink: True
+panel compare link size: 12.5px
+panel read in full link size: 13px
+gesture hint on desktop: hidden
+resize edges: 2
+resize filters column grew by: 100
+resize details panel grew by: 100
+resize graph still fills the middle: True
+resize kept after reload: True
+resize filters column stops at: 480
+resize double-click restores: True
 console errors during the probes: 0
 wordstudy.js present: True
 study desktop passages: 244
@@ -102,9 +123,20 @@ phone graph labels: 22
 phone groups folded: True
 phone testament brackets inside the screen width: True
 phone link and motif folds folded: true true true
+study phone gesture hint on first visit: Pinch to zoom · Drag to move · Tap a dot
+study phone zoom button size px: 44x44 44x44 44x44
+study phone passage names shown at the fitted view: 0
+study phone filter header height px: 44
+study phone search font size: 16px
 study phone tap after a drag selects: True
 study phone near-miss tap selects: a passage
 study phone readout lit after a tap: False
+study phone gesture hint after first touch: hidden
+study phone pinch out zoom ratio: 4.0
+study phone pinch keeps the point under the fingers: True
+study phone pinch selects nothing: True
+study phone pinch in stops at the floor: True
+study phone height-only resize keeps the zoom: True
 study phone motif tip on tap: shown
 study phone passages: 244
 study phone empty note: Each passage opens in this project's own liter
@@ -114,6 +146,8 @@ study phone words: 34
 study phone summary: True
 study phone connections: 12
 study phone panel: sheet on screen
+study phone low passage brought above the sheet: True
+study phone back in the sheet bar: True
 study phone sheet handle taps open a word: False
 study phone word pos: Matthew 23:23, word 4 of 37
 study phone word orig: καὶ

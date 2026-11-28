@@ -64,7 +64,7 @@ def P(label, value):
     print('%s: %s' % (label, value))
 
 
-def ev(page, expr, default='UNAVAILABLE'):
+def ev(page, expr, default='UNAVAILABLE', arg=None):
     """Evaluate in the page, but never let a dead page crash the suite.
 
     When the script has not run, the elements it creates do not exist and
@@ -74,7 +74,7 @@ def ev(page, expr, default='UNAVAILABLE'):
     a printed value instead.
     """
     try:
-        return page.evaluate(expr)
+        return page.evaluate(expr) if arg is None else page.evaluate(expr, arg)
     except Exception as exc:
         return '%s (%s)' % (default, str(exc).splitlines()[0][:60])
 
@@ -241,17 +241,25 @@ try:
             document.getElementById('zin').click();
             const zoomedIn = vs;
             document.getElementById('zfit').click();
+            // keyboard zoom (28 Nov): + zooms in, 0 fits again
+            document.body.dispatchEvent(new KeyboardEvent('keydown', {key: '+', bubbles: true}));
+            const keyIn = vs > fitted;
+            document.body.dispatchEvent(new KeyboardEvent('keydown', {key: '0', bubbles: true}));
+            const keyFit = Math.abs(vs - fitted) < 1e-6;
             const r4 = x => Math.round(x * 10000) / 10000;
             return {
                 floor: r4(floorThen),
                 fitted: r4(fitted),
                 afterButtons: r4(afterButtons),
                 afterWheel: r4(afterWheel),
-                zoomedIn: r4(zoomedIn)
+                zoomedIn: r4(zoomedIn),
+                keyIn, keyFit
             };
         }''', {})
-        for key in ('floor', 'fitted', 'afterButtons', 'afterWheel', 'zoomedIn'):
+        for key in ('floor', 'fitted', 'afterButtons', 'afterWheel', 'zoomedIn', 'keyIn', 'keyFit'):
             P('zoom %s' % key, pick(z, key))
+        if pick(z, 'keyIn') is not True or pick(z, 'keyFit') is not True:
+            fatal.append('keyboard zoom did not work')
         floor, ab, aw = pick(z, 'floor'), pick(z, 'afterButtons'), pick(z, 'afterWheel')
         if not isinstance(floor, (int, float)) or ab < floor - 1e-6 or aw < floor - 1e-6:
             fatal.append('zoom-out went below the fitted floor: floor %s, buttons %s, wheel %s'
@@ -442,6 +450,94 @@ try:
             return n;
         }'''))
 
+        # --- Back in the panel (Kings port, 28 Nov) ---------------------------
+        bk = ev(page, '''() => {
+            const btn = () => document.querySelector('.panel .backbtn');
+            const shown = () => !!btn() && !btn().hidden && btn().offsetParent !== null;
+            picked = null; backStack.length = 0; render(); draw();
+            const before = shown();
+            const n = [...document.querySelectorAll('.node')]
+                .find(g => g.getAttribute('aria-label') === 'Matthew 23:23');
+            n.dispatchEvent(new MouseEvent('click', {bubbles: true}));
+            const afterOne = shown();
+            document.querySelector('.panel .link').click();
+            const second = (picked && picked.s ? 'the arc ' : '') + nameOf(picked);
+            const label = btn().getAttribute('aria-label');
+            const pr = panel.getBoundingClientRect(), br = btn().getBoundingClientRect();
+            const corner = pr.right - br.right < 40 && br.top - pr.top < 30;
+            btn().click();
+            const back = (document.querySelector('.panel .ref a') || {}).textContent;
+            const afterBack = shown();
+            picked = null; backStack.length = 0; render(); draw();
+            return {before, afterOne, second, label, corner, back, afterBack};
+        }''', {})
+        for key, label in (('before', 'shown before anything'), ('afterOne', 'shown after one pick'),
+                           ('second', 'second panel'), ('label', 'label'),
+                           ('corner', 'in the top right corner'), ('back', 'returns to'),
+                           ('afterBack', 'shown after going back to the first')):
+            P('back %s' % label, pick(bk, key))
+        if pick(bk, 'back') != 'Matthew 23:23' or pick(bk, 'corner') is not True or pick(bk, 'before') is not False:
+            fatal.append('the Back button did not return to the last panel')
+
+        # --- readability of the panel (Kings port, 28 Nov) ---------------------
+        rd = ev(page, '''() => {
+            const n = [...document.querySelectorAll('.node')]
+                .find(g => g.getAttribute('aria-label') === 'Matthew 23:23');
+            n.dispatchEvent(new MouseEvent('click', {bubbles: true}));
+            const note = document.querySelector('.panel .lnote'), gist = document.querySelector('.panel .gist');
+            const out = {
+                chips: document.querySelectorAll('.panel .link .chip').length,
+                noteInBodyInk: !!note && !!gist && getComputedStyle(note).color === getComputedStyle(gist).color,
+                compareSize: getComputedStyle(document.querySelector('.ref .ext')).fontSize,
+                readSize: getComputedStyle(document.querySelector('.ref .chap')).fontSize
+            };
+            picked = null; backStack.length = 0; render(); draw();
+            return out;
+        }''', {})
+        for key, label in (('chips', 'connection chips'), ('noteInBodyInk', 'connection note in body ink'),
+                           ('compareSize', 'compare link size'), ('readSize', 'read in full link size')):
+            P('panel %s' % label, pick(rd, key))
+        if pick(rd, 'chips') in (0, 'MISSING') or pick(rd, 'noteInBodyInk') is not True:
+            fatal.append('connection rows lost their chips or their body-ink note')
+        P('gesture hint on desktop', ev(page,
+            '() => { const h = document.getElementById("gestureHint"); return h ? (h.hidden ? "hidden" : "shown") : "NONE"; }'))
+
+        # --- the side columns resize by their edges (Kings port, 28 Nov) -------
+        # Last of the desktop probes: it reloads the page.
+        try:
+            W = lambda sel: ev(page, '(s) => Math.round(document.querySelector(s).getBoundingClientRect().width)', arg=sel)
+            GUT = '''() => [...document.querySelectorAll('.gutter')].map(g => {
+                const r = g.getBoundingClientRect(); return [r.left, r.top + r.height / 2]; })'''
+            gut = ev(page, GUT)
+            P('resize edges', len(gut) if isinstance(gut, list) else gut)
+            r0, p0 = W('.rail'), W('.panel')
+
+            def drag(x, y, dx):
+                page.mouse.move(x, y); page.mouse.down()
+                page.mouse.move(x + dx, y, steps=6); page.mouse.up()
+                page.wait_for_timeout(150)
+            drag(gut[0][0], gut[0][1], 100)
+            drag(gut[1][0], gut[1][1], -100)
+            r1, p1 = W('.rail'), W('.panel')
+            P('resize filters column grew by', r1 - r0)
+            P('resize details panel grew by', p1 - p0)
+            P('resize graph still fills the middle', ev(page,
+                '() => Math.round(document.querySelector(".stage").getBoundingClientRect().width) > 300'))
+            page.reload(wait_until='load'); page.wait_for_timeout(1000)
+            P('resize kept after reload', W('.rail') == r1 and W('.panel') == p1)
+            gut = ev(page, GUT)
+            drag(gut[0][0], gut[0][1], 2000)
+            P('resize filters column stops at', W('.rail'))
+            for i in (0, 1):
+                gut = ev(page, GUT)
+                page.mouse.dblclick(gut[i][0], gut[i][1]); page.wait_for_timeout(150)
+            P('resize double-click restores', W('.rail') == r0 and W('.panel') == p0)
+            if r1 - r0 != 100 or p1 - p0 != 100:
+                fatal.append('dragging a column edge did not resize it')
+        except Exception as exc:
+            P('resize probe failed', str(exc).splitlines()[0][:80])
+            fatal.append('column resize probe failed')
+
         # --- errors raised by anything above, not just by loading -------------
         # The load-time count ran before any probe touched the page, so a
         # handler that threw on every wheel turn or filter click went unseen
@@ -494,6 +590,19 @@ try:
                             return r.left >= 0 && r.right <= innerWidth; }) : 'NONE'; }'''))
                     P('phone link and motif folds folded', ev(wp,
                         '() => ["grpWarrants","grpTypes","grpMotifs"].map(i => { const d = document.getElementById(i); return d ? !d.open : "NONE"; }).join(" ")'))
+                    P(pre + 'gesture hint on first visit', ev(wp,
+                        '() => { const h = document.getElementById("gestureHint"); return h ? (h.hidden ? "hidden" : h.textContent) : "NONE"; }'))
+                    P(pre + 'zoom button size px', ev(wp,
+                        '() => [...document.querySelectorAll(".zoom button")].map(b => Math.round(b.getBoundingClientRect().width) + "x" + Math.round(b.getBoundingClientRect().height)).join(" ")'))
+                    ph = ev(wp, '''() => ({
+                        names: [...document.querySelectorAll('.node text')].filter(t => getComputedStyle(t).display !== 'none').length,
+                        summary: Math.round(document.querySelector('.grpfold > summary').getBoundingClientRect().height),
+                        search: getComputedStyle(document.getElementById('q')).fontSize })''')
+                    P(pre + 'passage names shown at the fitted view', pick(ph, 'names'))
+                    P(pre + 'filter header height px', pick(ph, 'summary'))
+                    P(pre + 'search font size', pick(ph, 'search'))
+                    if pick(ph, 'names') != 0 or not isinstance(pick(ph, 'summary'), int) or pick(ph, 'summary') < 44:
+                        fatal.append('phone: unreadable passage names shown, or filter headers under 44px')
                     # real touch (CDP): a finger drag on the graph, then two taps
                     # on a dot (the first after a drag may produce no click in
                     # emulation), then a near miss 12px off a dot. A drag once left
@@ -530,6 +639,49 @@ try:
                         P(pre + 'readout lit after a tap', ev(wp, "() => document.getElementById('readout').classList.contains('on')"))
                         ev(wp, '() => { picked = null; render(); draw(); }')
                         wp.wait_for_timeout(400)
+                        P(pre + 'gesture hint after first touch', ev(wp,
+                            '() => { const h = document.getElementById("gestureHint"); return h ? (h.hidden ? "hidden" : "shown") : "NONE"; }'))
+                        # two fingers spread apart: the scale grows, about the midpoint
+                        ev(wp, "() => document.getElementById('zfit').click()")
+                        wp.wait_for_timeout(200)
+                        cx, cy = ev(wp, "() => { const r = document.querySelector('svg#net').getBoundingClientRect(); return [r.left + r.width * 0.5, Math.max(r.top, 0) + 200]; }")
+                        s0 = ev(wp, '() => vs')
+                        GP = '''([x, y]) => { const r = svg.getBoundingClientRect();
+                            return [(x - r.left - vx) / vs, (y - r.top - vy) / vs]; }'''
+                        gpt = ev(wp, GP, arg=[cx, cy])
+                        T('touchStart', [(cx, cy - 30), (cx, cy + 30)])
+                        for k in range(1, 11):
+                            T('touchMove', [(cx, cy - 30 - 9 * k), (cx, cy + 30 + 9 * k)])
+                        wp.wait_for_timeout(100)
+                        s1 = ev(wp, '() => vs')
+                        gpt1 = ev(wp, GP, arg=[cx, cy])
+                        T('touchEnd', [])
+                        wp.wait_for_timeout(500)
+                        ratio = round(s1 / s0, 1) if isinstance(s1, (int, float)) and isinstance(s0, (int, float)) and s0 else 'NONE'
+                        P(pre + 'pinch out zoom ratio', ratio)
+                        held = (isinstance(gpt, list) and isinstance(gpt1, list)
+                                and abs(gpt[0] - gpt1[0]) < 2 and abs(gpt[1] - gpt1[1]) < 2)
+                        P(pre + 'pinch keeps the point under the fingers', held)
+                        P(pre + 'pinch selects nothing', ev(wp, '() => !picked'))
+                        if not isinstance(ratio, float) or ratio < 2.5 or not held:
+                            fatal.append('pinch did not zoom in on a phone')
+                        for _ in range(2):
+                            T('touchStart', [(cx, cy - 120), (cx, cy + 120)])
+                            for k in range(1, 11):
+                                T('touchMove', [(cx, cy - 120 + 11 * k), (cx, cy + 120 - 11 * k)])
+                            T('touchEnd', [])
+                            wp.wait_for_timeout(500)
+                        P(pre + 'pinch in stops at the floor', ev(wp, '() => vs < %r && vs >= minScale - 1e-9' % s1))
+                        # the address bar sliding away changes only the height: the view must stay
+                        ev(wp, "() => document.getElementById('zin').click()")
+                        hb = ev(wp, '() => [vx, vy, vs].map(x => Math.round(x))')
+                        wp.set_viewport_size({'width': 390, 'height': 760})
+                        wp.wait_for_timeout(300)
+                        P(pre + 'height-only resize keeps the zoom', ev(wp, '() => [vx, vy, vs].map(x => Math.round(x))') == hb)
+                        wp.set_viewport_size({'width': 390, 'height': 844})
+                        wp.wait_for_timeout(300)
+                        ev(wp, "() => document.getElementById('zfit').click()")
+                        wp.wait_for_timeout(300)
                     except Exception as exc:
                         P(pre + 'touch probe failed', str(exc).splitlines()[0][:60])
                     # the motif explanation, by tap: a title attribute never showed on a phone
@@ -576,6 +728,36 @@ try:
                         : 'column ' + Math.round(r.width) + 'px';
                 }'''))
                 if vargs.get('has_touch'):
+                    low = ev(wp, '''() => {
+                        picked = null; backStack.length = 0; render(); draw();
+                        document.querySelector('.stage').scrollIntoView();   // the graph, not the folded filters
+                        fit(true);   // the opening view: fully fitted, nothing sits low enough to test
+                        const c = nodes.filter(n => { const r = n.circle.getBoundingClientRect();
+                            return r.top > innerHeight * 0.7 && r.bottom < innerHeight - 20; });
+                        if (!c.length) return 'no passage low on screen';
+                        c[0].el.dispatchEvent(new MouseEvent('click', {bubbles: true}));
+                        const r = picked.circle.getBoundingClientRect(), y = r.top + r.height / 2;
+                        return y > 0 && y < innerHeight * 0.45;
+                    }''')
+                    P(pre + 'low passage brought above the sheet', low)
+                    if low is not True:
+                        fatal.append('phone: a picked passage stayed under the sheet')
+                    pb = ev(wp, '''() => {
+                        const n = [...document.querySelectorAll('.node')]
+                            .find(g => g.getAttribute('aria-label') === 'Matthew 23:23');
+                        n.dispatchEvent(new MouseEvent('click', {bubbles: true}));
+                        const first = picked;
+                        document.querySelector('.panel .link').click();
+                        const b = document.querySelector('.sheetbar .backbtn');
+                        const r = b && b.getBoundingClientRect();
+                        const ok = !!b && !b.hidden && r.width >= 40;
+                        if (ok) b.click();
+                        return ok && picked === first;
+                    }''')
+                    P(pre + 'back in the sheet bar', pb)
+                    if pb is not True:
+                        fatal.append('the Back button is missing from the phone sheet')
+                    wp.wait_for_timeout(400)
                     # tapping the sheet handle twice (full, then half) must not
                     # open a word: the tap's click once leaked through to the word
                     # that moved under the finger (13 Oct)

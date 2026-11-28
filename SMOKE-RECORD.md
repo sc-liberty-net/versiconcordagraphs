@@ -149,3 +149,8 @@ source: C:/Users/ethan/AppData/Local/Temp/claude/C--Users-ethan-Desktop-Biblogra
 cause: Audit F3, 22 Oct: the desktop pass counted console errors only right after load, so a handler that threw during the probes (wheel, filters, groups, About) went unseen and the run passed. New line counts errors raised during the probes and makes each one fatal. Proved: a copy whose wheel handler throws after its first call printed 'console errors during the probes: 2' and exited 1; the real page prints 0 and exits 0.
 moved: 0 changed, 1 new, 0 gone (0 allowed, not counted)
 source: C:/Users/ethan/AppData/Local/Temp/claude/C--Users-ethan-Desktop-Biblography/17e8bdf6-db9e-4e8a-bb09-e91292949cb3/scratchpad/new15.out -> smoke-baseline.out
+
+## 2026-11-28 - baseline refreshed: smoke-baseline.out
+cause: Kings port (28 Nov): Back button, resizable side columns, connection chips and link colour, phone touch sizes and hidden tiny names, pinch and keyboard zoom, gesture hint, height-only resize, sheet keeps the pick in view. 34 new probe lines, no existing line moved; all 8 new gates red on the pre-port page (9 fatal).
+moved: 0 changed, 34 new, 0 gone (0 allowed, not counted)
+source: C:/Users/ethan/AppData/Local/Temp/claude/0262951ad32e9d6c/17e8bdf6-db9e-4e8a-bb09-e91292949cb3/scratchpad/port/new.out -> smoke-baseline.out
