@@ -35,7 +35,7 @@
      corpus_clusters.csv are NOT themed — they carry meaning, not style. */
   --paper:#EEF0F2; --surface:#FFFFFF; --sunk:#D3D3D3;
   --ink:#36454F; --ink-2:#4E5D68; --ink-3:#5C6B76; --line:#C3C9CE;
-  --focus:#36454F;
+  --focus:#36454F; --link:#2C6390;
   --states:#14493A; --supports:#98620F; --spec:#8A8F96;
   --anchor:#7C8B96; --bridge:#B4553C; --imperial:#52707F; --collector:#7E6E9B;
   --critique:#6E8A5E; --hebrews:#9A8352; --giving:#5F8C86; --debt:#94707A; --market:#857A6A;
@@ -45,7 +45,7 @@
 :root:not([data-theme="light"]){ @media (prefers-color-scheme:dark){
   --paper:#1B2228; --surface:#242D34; --sunk:#151A1F;
   --ink:#ECEFF1; --ink-2:#B4C0C8; --ink-3:#96A4AD; --line:#3C4750;
-  --focus:#C2CED6;
+  --focus:#C2CED6; --link:#8DBEE0;
   --states:#5FBF9F; --supports:#E0A552; --spec:#8A9199;
   --anchor:#93A3AE; --bridge:#D97B60; --imperial:#7FA3B4; --collector:#A392C4;
   --critique:#93B182; --hebrews:#C2A86E; --giving:#7FB5AE; --debt:#BE939D; --market:#A99B87;
@@ -53,7 +53,7 @@
 :root[data-theme="dark"]{
   --paper:#1B2228; --surface:#242D34; --sunk:#151A1F;
   --ink:#ECEFF1; --ink-2:#B4C0C8; --ink-3:#96A4AD; --line:#3C4750;
-  --focus:#C2CED6;
+  --focus:#C2CED6; --link:#8DBEE0;
   --states:#5FBF9F; --supports:#E0A552; --spec:#8A9199;
   --anchor:#93A3AE; --bridge:#D97B60; --imperial:#7FA3B4; --collector:#A392C4;
   --critique:#93B182; --hebrews:#C2A86E; --giving:#7FB5AE; --debt:#BE939D; --market:#A99B87;
@@ -126,7 +126,7 @@ h1{font-family:Spectral,Georgia,serif; font-weight:600; font-size:26px; margin:0
 @media (prefers-reduced-motion:reduce){ .gname::after{transition:none} }
 
 .main{display:flex; flex:1; min-height:0}
-.rail{width:236px; flex:none; border-right:1px solid var(--line); overflow-y:auto; padding:16px 16px 40px; background:var(--surface)}
+.rail{width:var(--rail-w, 236px); flex:none; border-right:1px solid var(--line); overflow-y:auto; padding:16px 16px 40px; background:var(--surface)}
 .stage{flex:1; min-width:0; background:var(--paper); display:flex; flex-direction:column}
 .canvas{flex:1; position:relative; min-height:0}
 svg#net{display:block; width:100%; height:100%; touch-action:none; cursor:grab}
@@ -134,9 +134,31 @@ svg#net.drag{cursor:grabbing}
 .panel{
   /* Grows with the window (Ethan's C2, 13 Oct): 320px was cramped for the word
      study while the graph beside it had room to spare. */
-  width:clamp(320px, 28vw, 440px); flex:none; border-left:1px solid var(--line); background:var(--surface);
+  width:var(--panel-w, clamp(320px, 28vw, 440px)); flex:none; border-left:1px solid var(--line); background:var(--surface);
   overflow-y:auto; padding:18px 18px 44px;
 }
+/* Back: the panel's own history (Ethan, 18 Nov). A sticky bar of no height, so
+   the button stays in the top right corner as the panel scrolls. */
+.backbar{position:sticky; top:0; z-index:2; height:0; display:flex; justify-content:flex-end; align-items:flex-start}
+.backbtn{
+  display:inline-flex; align-items:center; gap:5px; padding:5px 12px; border:1px solid var(--line);
+  border-radius:99px; background:var(--surface); color:var(--ink-2); font:inherit; font-size:13px;
+  cursor:pointer; box-shadow:0 1px 3px rgba(0,0,0,.14); white-space:nowrap;
+}
+.backbtn:hover{background:var(--sunk); color:var(--ink)}
+.backbtn:focus-visible{outline:2px solid var(--focus); outline-offset:2px}
+.backbtn[hidden]{display:none}
+.panel.has-back .ref{padding-right:84px}
+/* Drag handles on the edges of the two side columns (Ethan, 18 Nov). The
+   element has no width; its ::before is the 10px strip the pointer grabs. */
+.gutter{flex:none; width:0; position:relative; z-index:6; outline:none}
+.gutter::before{content:''; position:absolute; top:0; bottom:0; left:-5px; width:10px; cursor:col-resize; touch-action:none}
+.gutter::after{content:''; position:absolute; top:0; bottom:0; left:-1px; width:3px; background:var(--focus); opacity:0; transition:opacity .15s; pointer-events:none}
+.gutter:hover::after, .gutter.drag::after, .gutter:focus-visible::after{opacity:.55}
+body.resizing, body.resizing *{cursor:col-resize !important; user-select:none}
+@media (pointer:coarse){ .gutter::before{left:-12px; width:24px} }
+@media (max-width:900px){ .gutter{display:none} }
+@media (prefers-reduced-motion:reduce){ .gutter::after{transition:none} }
 .sheetbar{display:none}
 .grp{margin-bottom:20px}
 .grp h2{font-family:Archivo; font-size:12px; font-weight:600; letter-spacing:.04em; color:var(--ink-3); margin:0 0 9px; text-transform:none}
@@ -174,6 +196,14 @@ button.reset:hover{background:var(--sunk)}
 .link:hover .lref{text-decoration:underline}
 .lref{font-family:Spectral,Georgia,serif; font-size:15px}
 .lmeta{display:block; font-size:12.5px; color:var(--ink-2); margin-top:1px}
+/* A connection row (Ethan, 20 Nov): the kind and the strength as two small
+   chips, the strength's colour on its swatch only, and the note in body ink.
+   The note was the whole line in green or orange, which tired the eye. */
+.lchips{display:flex; flex-wrap:wrap; gap:5px; margin:4px 0 4px}
+.chip{display:inline-flex; align-items:center; gap:5px; padding:0 8px; border:1px solid var(--line);
+  border-radius:99px; font-size:11.5px; line-height:19px; color:var(--ink-2); white-space:nowrap}
+.chip .sw{width:12px; height:0; border-top:2px solid; flex:none}
+.lnote{display:block; font-size:13.5px; line-height:1.5; color:var(--ink)}
 .empty{color:var(--ink-2); font-size:14px}
 .note{font-size:12.5px; color:var(--ink-3); line-height:1.5; margin-top:22px; border-top:1px solid var(--line); padding-top:12px}
 .zoom{position:absolute; right:12px; bottom:12px; display:flex; gap:6px}.motifbar{
@@ -219,6 +249,27 @@ button.reset:hover{background:var(--sunk)}
   color:var(--ink-2); font-size:16px; line-height:1; cursor:pointer;
 }
 .zoom button:hover{background:var(--sunk)}
+/* Fingers: controls at least 44 px (Apple's and WCAG's touch-target size),
+   and clear of the home bar on phones with no bottom bezel. */
+@media (pointer:coarse){
+  /* The filters too (Ethan, 20 Nov): rows were 27px, tick boxes 13px. */
+  .row{min-height:44px}
+  .row input{width:20px; height:20px}
+  .grpfold > summary{min-height:44px; align-items:center; margin-bottom:0}
+  .bulk button{min-height:44px}
+  input[type=search]{min-height:44px; font-size:16px}   /* 16px: iOS zooms the page on a smaller input */
+  .zoom{gap:8px; right:max(12px, env(safe-area-inset-right)); bottom:max(12px, env(safe-area-inset-bottom))}
+  .zoom button{width:44px; height:44px; font-size:20px}
+  .reset.floating{min-height:44px}
+}
+.gesture-hint{
+  position:absolute; left:50%; bottom:68px; transform:translateX(-50%); z-index:3;
+  max-width:calc(100% - 32px); padding:8px 14px; border-radius:99px;
+  background:var(--ink); color:var(--surface); font:500 13px/1.3 Archivo,sans-serif;
+  box-shadow:0 4px 14px rgba(0,0,0,.22); transition:opacity .35s; white-space:nowrap;
+}
+.gesture-hint.gone{opacity:0}
+@media (prefers-reduced-motion:reduce){ .gesture-hint{transition:none} }
 .node circle{cursor:pointer}
 .node:focus{outline:none}
 .node:focus-visible circle,.node.sel circle{stroke:var(--ink); stroke-width:1.25}
@@ -228,6 +279,7 @@ button.reset:hover{background:var(--sunk)}
 .era{stroke:var(--ink-3); stroke-width:1; stroke-dasharray:3 4}
 .tbracket{fill:none; stroke:var(--ink-3); stroke-width:1.25; vector-effect:non-scaling-stroke}
 .tlab{font-family:Archivo,sans-serif; font-size:13px; font-weight:600; letter-spacing:.04em; fill:var(--ink-2)}.node text{font-family:Spectral,Georgia,serif; font-size:11.5px; fill:var(--ink); pointer-events:auto; cursor:pointer}
+svg.tinylab .node text:not(.mag){display:none}
 .dim{opacity:.12}
 .hide{display:none}
 
@@ -271,11 +323,13 @@ button.reset:hover{background:var(--sunk)}
 .ref a{color:inherit; text-decoration:none; border-bottom:1px solid var(--line)}
 .ref a:hover{border-bottom-color:var(--ink-2)}
 .ref a:focus-visible{outline:2px solid var(--focus); outline-offset:3px; border-radius:3px}
-.ref .ext{font-family:Archivo,sans-serif; font-size:11px; color:var(--ink-3); margin-left:7px; letter-spacing:.02em}
-.ref .chap{display:block; font-family:Archivo,sans-serif; font-size:12px;
-  color:var(--ink-2); margin:4px 0 2px; letter-spacing:.02em; border-bottom:0;
+/* Compare and Read In Full in a link colour, a size up (Ethan, 20 Nov): they
+   were 11-12px grey and easy to miss. */
+.ref .ext{font-family:Archivo,sans-serif; font-size:12.5px; font-weight:500; color:var(--link); margin-left:8px; letter-spacing:.02em}
+.ref .chap{display:block; font-family:Archivo,sans-serif; font-size:13px; font-weight:500;
+  color:var(--link); margin:5px 0 3px; letter-spacing:.02em; border-bottom:0;
   text-decoration:none}
-.ref .chap:hover{color:var(--ink); text-decoration:underline}
+.ref .chap:hover{text-decoration:underline}
 .ref .arrow{display:block; font-family:Archivo,sans-serif; font-size:12px; color:var(--ink-2); margin:3px 0 1px; letter-spacing:.04em}
 /* Arc strokes are measured in SCREEN pixels, not in the drawing's own units.
    Without this they scale with the zoom, and the graph opens fitted at roughly
@@ -297,6 +351,10 @@ path.edge.ehov{opacity:1; stroke-width:3; stroke-opacity:1}
 /* Phones: the graph is turned to run down the screen, so give it more height. */
 @media (max-width:767px){
   .stage{height:80vh}
+  /* Less space between the folded filters and the graph (Ethan, 20 Nov). */
+  .rail{padding-bottom:6px}
+  .rail > .grp{margin-bottom:6px}
+  .rail > .grp:empty{display:none}
   /* The panel is a bottom sheet (Ethan's C2, 13 Oct): selecting something
      slides it up over the lower half, the graph still in view above it. The
      handle switches half and full; Close (or Escape) clears the selection. */
@@ -323,6 +381,8 @@ path.edge.ehov{opacity:1; stroke-width:3; stroke-opacity:1}
     flex:1; height:30px; border:0; background:none; cursor:grab; display:grid; place-items:center;
   }
   .sheetbar .grab::before{content:''; width:44px; height:5px; border-radius:3px; background:var(--line)}
+  .sheetbar .backbtn{box-shadow:none; background:var(--paper); padding:5px 13px}
+  .panel.has-back .ref{padding-right:0}
   .sheetbar .sheetx{
     flex:none; padding:5px 13px; border:1px solid var(--line); border-radius:99px;
     background:var(--paper); color:var(--ink-2); font:inherit; font-size:13px; cursor:pointer;
@@ -441,6 +501,7 @@ path.edge.ehov{opacity:1; stroke-width:3; stroke-opacity:1}
         <button id="zout" title="Zoom out" aria-label="Zoom out">−</button>
         <button id="zfit" title="Fit to view" aria-label="Fit to view">⤢</button>
       </div>
+      <div class="gesture-hint" id="gestureHint" role="status" hidden>Pinch to zoom · Drag to move · Tap a dot</div>
     </div>
   </div>
   <div class="panel" id="panel"></div>
@@ -1367,7 +1428,12 @@ place();
 
 // ---- viewport --------------------------------------------------------------
 let vx=0, vy=0, vs=1;
-function apply(){ gRoot.setAttribute('transform',`translate(${vx},${vy}) scale(${vs})`); placeBookLabels(); placeTestaments(); }
+function apply(){
+  gRoot.setAttribute('transform',`translate(${vx},${vy}) scale(${vs})`); placeBookLabels(); placeTestaments();
+  // Phone, turned: the passage names along the spine are hidden until zoom makes
+  // them readable (Ethan, 20 Nov). At the fitted view they were 4px tall, noise.
+  svg.classList.toggle('tinylab', VERT && 11.5*vs < 8);
+}
 // Book labels are counter-scaled so they stay the same size on screen at any
 // zoom. Drawn in the graph's own units they shrank with it: the fitted view
 // opens at about a quarter scale, which put 10.5-unit text at roughly 3 px, and
@@ -1447,7 +1513,11 @@ function fit(opening){
   }
   vx=left+(r.width-left-bb.width*vs)/2-bb.x*vs; vy=top+(r.height-top-bottom-bb.height*vs)/2-bb.y*vs; apply();
 }
-window.addEventListener('resize',fit);
+// Refit only when the width changes. On a phone the address bar sliding in and
+// out fires resize with a new height, and refitting then threw away the reader's
+// zoom and place every time the page scrolled (16 Nov).
+let fitW = innerWidth;
+window.addEventListener('resize',()=>{ if(innerWidth===fitW) return; fitW=innerWidth; fit(); });
 VERT_MQ.addEventListener('change', e=>{
   VERT = e.matches;
   buildAxis(); labelVs = null;
@@ -1511,6 +1581,73 @@ svg.addEventListener('wheel',e=>{e.preventDefault();const k=e.deltaY<0?1.1:1/1.1
   const mx=e.clientX-r.left, my=e.clientY-r.top;
   const want=clamp(vs*k), actual=want/vs;
   vx=mx-(mx-vx)*actual; vy=my-(my-vy)*actual; vs=want; apply();},{passive:false});
+
+// Two fingers: pinch to zoom, and move both to pan (Ethan, 16 Nov). The point
+// of the graph under the fingers' midpoint at the start stays under their
+// midpoint throughout, so the graph follows the hand. The one-finger pan above
+// stands aside while two are down; when one lifts, the other carries on
+// panning from where the graph now is. A pinch ends in no tap, so nothing is
+// selected by the fingers coming off the glass.
+const touches = new Map();
+let pinch = null, pinchEnded = 0;
+const pinchState = () => {
+  const [a, b] = [...touches.values()], r = svg.getBoundingClientRect();
+  return {d: Math.hypot(a.x-b.x, a.y-b.y) || 1, mx: (a.x+b.x)/2 - r.left, my: (a.y+b.y)/2 - r.top};
+};
+svg.addEventListener('pointerdown', e=>{
+  if(e.pointerType!=='touch') return;
+  touches.set(e.pointerId, {x:e.clientX, y:e.clientY});
+  if(touches.size===2){
+    panFrom=null; panning=false; svg.classList.remove('drag');
+    pinch = {...pinchState(), vs, vx, vy};
+  }
+});
+window.addEventListener('pointermove', e=>{
+  if(!touches.has(e.pointerId)) return;
+  touches.set(e.pointerId, {x:e.clientX, y:e.clientY});
+  if(!pinch || touches.size<2) return;
+  const now = pinchState(), want = clamp(pinch.vs * now.d / pinch.d), k = want / pinch.vs;
+  vx = now.mx - (pinch.mx - pinch.vx) * k;
+  vy = now.my - (pinch.my - pinch.vy) * k;
+  vs = want; apply();
+}, true);
+const touchUp = e=>{
+  if(!touches.delete(e.pointerId)) return;
+  if(pinch && touches.size<2){
+    pinch = null; pinchEnded = performance.now();
+    const [rest] = touches.values();
+    // After this tick: the one-finger pan's own pointerup listener runs next
+    // and clears panFrom.
+    if(rest) setTimeout(()=>{ if(touches.size===1) panFrom = {x:rest.x, y:rest.y, vx, vy}; }, 0);
+  }
+};
+window.addEventListener('pointerup', touchUp, true);
+window.addEventListener('pointercancel', touchUp, true);
+svg.addEventListener('click', e=>{
+  if(pinch || performance.now() - pinchEnded < 450){ e.stopPropagation(); e.preventDefault(); }
+}, true);
+
+// Keyboard zoom: + and - zoom about the centre, 0 fits. Not while typing.
+document.addEventListener('keydown', e=>{
+  if(e.ctrlKey || e.metaKey || e.altKey || e.target.closest('input, textarea, select')) return;
+  const id = {'+':'zin', '=':'zin', '-':'zout', '_':'zout', '0':'zfit'}[e.key];
+  if(id){ e.preventDefault(); document.getElementById(id).click(); }
+});
+
+// First visit on a touch screen: one line on how to move the graph. It goes on
+// the first touch of the graph, or after a few seconds, and is not shown again.
+(()=>{
+  if(!matchMedia('(pointer:coarse)').matches) return;
+  try{ if(localStorage.getItem('cg-gesture-hint')) return; }catch(_){}
+  const h = document.getElementById('gestureHint');
+  if(!h) return;
+  h.hidden = false;
+  const done = ()=>{ h.classList.add('gone'); setTimeout(()=>{ h.hidden = true; }, 400);
+    try{ localStorage.setItem('cg-gesture-hint', '1'); }catch(_){} };
+  svg.addEventListener('pointerdown', done, {once:true});
+  h.addEventListener('click', done);
+  setTimeout(done, 6000);
+})();
 
 // ---- filters ---------------------------------------------------------------
 const onCl=new Set(Object.keys(CL)), onWa=new Set(Object.keys(WA)), onTy=new Set(Object.keys(TY));
@@ -1626,7 +1763,7 @@ document.getElementById('reset').onclick=()=>{
   document.querySelectorAll('.rail input[type=checkbox]').forEach(c=>{if(!c.checked){c.checked=true;c.dispatchEvent(new Event('change'))}});
   document.querySelectorAll('#motifs input[type=checkbox]').forEach(c=>{
     if(c.checked){ c.checked=false; c.dispatchEvent(new Event('change')); }});
-  document.getElementById('q').value=''; query=''; picked=null; hovered=null;
+  document.getElementById('q').value=''; query=''; remember(picked); picked=null; hovered=null;
   render(); draw(); fit();   // render() too, or the panel keeps the cleared selection
 };
 
@@ -1780,7 +1917,48 @@ const panel=document.getElementById('panel');
 // A passage, an arc or a book can all be selected, and all three toggle off
 // when picked again. draw() already treats the three alike; the panel below
 // is what differs.
-function select(f){ picked = (picked===f ? null : f); studyWord = null; render(); draw(); }
+// Back (Ethan, 18 Nov): every time the panel moves off something, that thing is
+// kept, newest last, and the Back button returns to it. The Word Study's own
+// "Back To The Passage" and Prev/Next stay inside one passage; this Back steps
+// between picks (Ethan, 28 Nov).
+const backStack = [];
+function remember(f){
+  if(!f || backStack[backStack.length-1]===f) return;
+  backStack.push(f); if(backStack.length>50) backStack.shift();
+}
+function select(f){
+  const next = (picked===f ? null : f);
+  if(next!==picked) remember(picked);
+  picked = next; studyWord = null; render(); draw(); keepInView(picked);
+}
+// Phone: the sheet covers the lower half, so a passage or arc picked there was
+// hidden by its own details (Ethan, 20 Nov). Bring it into the strip above.
+function keepInView(f){
+  if(!PHONE_MQ.matches || !f) return;
+  const pts = isEdge(f) ? [f.s, f.t] : (f.circle ? [f] : null);
+  if(!pts) return;
+  const st = document.querySelector('.stage').getBoundingClientRect();
+  if(st.top > 8) window.scrollBy(0, st.top);
+  const room = innerHeight*0.45 - 16;            // the sheet is 55vh
+  const ys = pts.map(n=>{ const r=n.circle.getBoundingClientRect(); return r.top+r.height/2; });
+  const top = Math.min(...ys), bot = Math.max(...ys);
+  if(top >= 64 && bot <= room) return;
+  const want = (bot-top) > room-80 ? 64 - top : (64+room)/2 - (top+bot)/2;
+  vy += want; apply();
+}
+function goBack(){
+  if(!backStack.length) return;
+  picked = backStack.pop(); studyWord = null; render(); draw(); keepInView(picked);
+  (backStack.length ? backBtn : panel).focus({preventScroll:true});
+}
+const nameOf = f => isBook(f) ? f.book : isCluster(f) ? titleCase(CL[f.cl].name)
+                  : isEdge(f) ? f.s.ref+' – '+f.t.ref : f.ref;
+const backBar = document.createElement('div'); backBar.className='backbar';
+const backBtn = document.createElement('button');
+backBtn.type='button'; backBtn.className='backbtn'; backBtn.innerHTML='<span aria-hidden="true">←</span> Back';
+backBtn.addEventListener('click', goBack);
+backBar.append(backBtn);
+panel.tabIndex = -1;
 
 // The Word Study (wordstudy.js, when present). A passage shows its reading; selecting a word in it
 // swaps the panel to that word's study until the passage is picked again or "Back" is pressed.
@@ -1791,6 +1969,7 @@ function openWord(id){
   const v = WS.verseOf(id); if(!v) return;
   const n = nodes.find(x=>bareId(x)===v); if(!n) return;
   const moved = picked!==n;
+  if(moved) remember(picked);
   picked = n; studyWord = id; render();
   if(moved) draw();
   if(PHONE_MQ.matches) sheetFull(true);            // the bottom sheet: a study wants the room
@@ -1859,6 +2038,20 @@ function linkRow(ref, meta, colourVar, onClick){
   b.append(r,m); b.onclick=onClick;
   return b;
 }
+function connRow(ref, e, onClick){
+  const b=document.createElement('button'); b.className='link';
+  const r=document.createElement('span'); r.className='lref'; r.textContent=ref;
+  const cs=document.createElement('span'); cs.className='lchips';
+  const kind=document.createElement('span'); kind.className='chip'; kind.textContent=titleCase(TY[e.ty].name);
+  const wa=document.createElement('span'); wa.className='chip';
+  const sw=document.createElement('span'); sw.className='sw'; sw.style.borderTopColor=`var(${WA[e.wa].v})`;
+  wa.append(sw, titleCase(WA[e.wa].name));
+  cs.append(kind, wa);
+  b.append(r, cs);
+  if(e.note){ const m=document.createElement('span'); m.className='lnote'; m.textContent=e.note; b.append(m); }
+  b.onclick=onClick;
+  return b;
+}
 function renderEmpty(){
   const p=document.createElement('p'); p.className='empty';
   p.textContent='Pick a passage, an arc or a book on the graph to see what it connects to and why.';
@@ -1907,9 +2100,7 @@ function renderNode(n){
   mine.sort((a,b)=>['states','supports','spec'].indexOf(a.wa)-['states','supports','spec'].indexOf(b.wa));
   mine.forEach(e=>{
     const other = e.s===n ? e.t : e.s;
-    panel.append(linkRow(other.ref,
-      TY[e.ty].name+' · '+WA[e.wa].name + (e.note? ' — '+e.note : ''),
-      WA[e.wa].v, ()=>select(e)));   // clicking a connection selects the ARC
+    panel.append(connRow(other.ref, e, ()=>select(e)));   // clicking a connection selects the ARC
   });
 }
 
@@ -1977,6 +2168,7 @@ function focusTarget(f){
 }
 function sheetClose(){
   const was=picked;
+  remember(picked);
   picked=null; studyWord=null; panel.classList.remove('full'); render(); draw();
   const t=focusTarget(was);
   if(t){ t.focus({preventScroll:true}); hover(null); }
@@ -2015,6 +2207,16 @@ document.addEventListener('keydown', e=>{
 function render(){
   panel.innerHTML='';
   panel.append(sheetBar);
+  const back = backStack.length>0;
+  backBtn.hidden = !back;
+  panel.classList.toggle('has-back', back);
+  if(back){
+    const to = 'Back to '+nameOf(backStack[backStack.length-1]);
+    backBtn.setAttribute('aria-label', to); backBtn.title = to;
+  }
+  // In the phone's sheet the button sits in the sheet's own bar, beside Close.
+  if(PHONE_MQ.matches) sheetBar.insertBefore(backBtn, sheetBar.querySelector('.sheetx'));
+  else { backBar.append(backBtn); panel.append(backBar); }
   const open = !!picked;
   panel.classList.toggle('open', open);
   if(!open) panel.classList.remove('full');
@@ -2060,6 +2262,97 @@ function render(){
   x.onclick=()=>show(false);
   scrim.onclick=()=>show(false);
   document.addEventListener('keydown',e=>{ if(e.key==='Escape' && !dlg.hidden) show(false); });
+})();
+
+// ---- the side columns' widths, dragged by their edges (Ethan, 18 Nov) ---------
+// Like the desktop app's side panels: grab the edge, drag, let go. Double-click
+// an edge to put it back; arrow keys move a focused edge. Kept per reader.
+(function panelWidths(){
+  const main=document.querySelector('.main'), rail=document.querySelector('.rail');
+  const KEY='cg-panel-widths', STAGE_MIN=320;
+  const LIM={rail:[180,480], panel:[280,760]};
+  const VAR={rail:'--rail-w', panel:'--panel-w'};
+  const el={rail, panel};
+  let saved={};
+  try{ saved=JSON.parse(localStorage.getItem(KEY)||'{}')||{}; }catch(_){ saved={}; }
+  const store=()=>{ try{ localStorage.setItem(KEY, JSON.stringify(saved)); }catch(_){} };
+  const width=side=>el[side].getBoundingClientRect().width;
+  const g={};
+  function limit(side, w){
+    const other = width(side==='rail' ? 'panel' : 'rail');
+    const max = Math.max(LIM[side][0], Math.min(LIM[side][1], innerWidth-other-STAGE_MIN));
+    return Math.round(Math.max(LIM[side][0], Math.min(max, w)));
+  }
+  function set(side, w){
+    w = limit(side, w);
+    main.style.setProperty(VAR[side], w+'px');
+    g[side].setAttribute('aria-valuenow', w);
+    return w;
+  }
+  function unset(side){
+    main.style.removeProperty(VAR[side]); delete saved[side]; store();
+    g[side].setAttribute('aria-valuenow', Math.round(width(side)));
+  }
+  // The graph keeps its place while a column moves; if it was showing the
+  // whole graph, it refits so it still does.
+  let raf=0;
+  function settle(){
+    cancelAnimationFrame(raf);
+    raf=requestAnimationFrame(()=>{
+      if(vs <= minScale*1.001) fit();
+      else { minScale=fitScale(); vs=clamp(vs); apply(); }
+    });
+  }
+  function make(side, label){
+    const d=document.createElement('div');
+    d.className='gutter'; d.tabIndex=0;
+    d.setAttribute('role','separator'); d.setAttribute('aria-orientation','vertical');
+    d.setAttribute('aria-label', label);
+    d.setAttribute('aria-valuemin', LIM[side][0]); d.setAttribute('aria-valuemax', LIM[side][1]);
+    d.title='Drag to resize · double-click to reset';
+    const dir = side==='rail' ? 1 : -1;          // the panel grows as its edge moves left
+    let x0=null, w0=0;
+    d.addEventListener('pointerdown', e=>{
+      if(e.button!==0) return;
+      e.preventDefault();
+      x0=e.clientX; w0=width(side);
+      d.setPointerCapture(e.pointerId); d.classList.add('drag'); document.body.classList.add('resizing');
+    });
+    d.addEventListener('pointermove', e=>{
+      if(x0===null) return;
+      set(side, w0+dir*(e.clientX-x0)); settle();
+    });
+    const end=()=>{
+      if(x0===null) return;
+      x0=null; d.classList.remove('drag'); document.body.classList.remove('resizing');
+      saved[side]=Math.round(width(side)); store(); settle();
+    };
+    d.addEventListener('pointerup', end);
+    d.addEventListener('pointercancel', end);
+    d.addEventListener('dblclick', ()=>{ unset(side); settle(); });
+    d.addEventListener('keydown', e=>{
+      const step = e.shiftKey ? 64 : 16;
+      let w=null;
+      if(e.key==='ArrowLeft')  w=width(side)-dir*step;
+      if(e.key==='ArrowRight') w=width(side)+dir*step;
+      if(e.key==='Home') { e.preventDefault(); unset(side); settle(); return; }
+      if(w===null) return;
+      e.preventDefault();
+      saved[side]=set(side, w); store(); settle();
+    });
+    return d;
+  }
+  g.rail=make('rail', 'Resize the filters column');
+  g.panel=make('panel', 'Resize the details panel');
+  rail.after(g.rail); panel.before(g.panel);
+  function restore(){
+    for(const side of ['rail','panel']){
+      if(saved[side]) set(side, saved[side]);
+      else g[side].setAttribute('aria-valuenow', Math.round(width(side)));
+    }
+  }
+  restore();
+  window.addEventListener('resize', restore);
 })();
 
 render(); draw();
