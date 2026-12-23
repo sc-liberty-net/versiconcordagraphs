@@ -18,7 +18,7 @@ graph bbox h: 1650
 book labels shown at fit: 20
 book label height on screen px: 24
 NRSV payload present: False
-empty panel note: This copy shows references and summaries. To r
+empty panel note: Each passage opens in this project's own liter
 panel found node: True
 panel ref: Matthew 23:23
 panel verse href: https://biblehub.com/matthew/23-23.htm
@@ -91,6 +91,17 @@ panel connection note in body ink: True
 panel compare link size: 12.5px
 panel read in full link size: 13px
 gesture hint on desktop: hidden
+filters: panel drops the hidden connections: True
+filters: panel says: 5 more hidden by the filters.
+filters: connections return: True
+filters: hidden pick is let go: True
+filters: passages dimmed by it: 0
+filters: Back offers it while hidden: False
+filters: Back offers it once showing: True
+filters: Back returns to it: True
+zoom ceiling: 5
+width resize keeps the zoom and the middle: True
+width resize refits an untouched view: True
 resize edges: 2
 resize filters column grew by: 100
 resize details panel grew by: 100
@@ -156,4 +167,12 @@ study phone word credit: True
 study phone word overflowX: 0
 study phone back to passage: True
 study phone console errors: 0
+web copy asks for verses.js: False
+web copy asks for the Word Study before a pick: False
+web copy while it loads: Loading the word study…
+web copy reading arrives after a pick: True
+web copy Word Study requests: 1
+Back, desktop to phone to desktop: in the panel corner, in the sheet bar, in the panel corner
+phone sheet space left on desktop: False
+web copy errors: 0
 fatal: 0

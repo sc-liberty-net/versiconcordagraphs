@@ -66,7 +66,7 @@ python test_page.py   # runs the page in Chromium, renders all 4,242 word panels
 Clicking a passage in `../concordagraph.html` shows our literal English with the KJV beneath and the
 summary below; hovering a word shows its synonyms; selecting a word swaps the panel to its full study
 ("Back to the passage" returns). The data and code are `../wordstudy.js` (Ethan chose a separate file
-over inlining, 12 Oct), loaded deferred with `onerror`, so without it the page shows summaries as before.
+over inlining, 12 Oct), fetched when something is first picked (23 Dec), so until then, or without it, the page shows summaries as before.
 `../smoke_concordagraph.py` checks both: its first pass runs without `wordstudy.js`, its second with it,
 at 1400x900 and 390x844.
 

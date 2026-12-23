@@ -502,6 +502,59 @@ try:
         P('gesture hint on desktop', ev(page,
             '() => { const h = document.getElementById("gestureHint"); return h ? (h.hidden ? "hidden" : "shown") : "NONE"; }'))
 
+        # --- filters and the panel agree (audit F7, 23 Dec) --------------------
+        # Hiding the picked passage's group used to leave it picked and dim all
+        # that was still showing; the panel kept its old connections.
+        fp = ev(page, '''() => {
+            const at = r => [...document.querySelectorAll('.node')].find(g => g.getAttribute('aria-label') === r);
+            const box = k => document.querySelectorAll('#clusters input')[Object.keys(CL).indexOf(k)];
+            const back = () => !!document.querySelector('.panel .backbtn') && !document.querySelector('.panel .backbtn').hidden;
+            document.getElementById('reset').click(); picked = null; backStack.length = 0; render(); draw();
+            at('Matthew 23:23').dispatchEvent(new MouseEvent('click', {bubbles: true}));
+            const n = picked, links = () => document.querySelectorAll('.panel .link').length, all = links();
+            const other = edges.filter(e => e.s === n || e.t === n).map(e => e.s === n ? e.t : e.s).find(m => m.cl !== n.cl);
+            box(other.cl).click();
+            const fewer = links() < all && picked === n;
+            const note = (document.querySelector('.panel .hid') || {}).textContent || 'NONE';
+            box(other.cl).click();
+            const restored = links() === all;
+            box(n.cl).click();
+            const letGo = picked === null, dimmed = document.querySelectorAll('.node.dim:not(.hide)').length, hiddenBack = back();
+            box(n.cl).click();
+            const backAgain = back();
+            if (backAgain) document.querySelector('.panel .backbtn').click();
+            const returned = picked === n;
+            picked = null; backStack.length = 0; render(); draw();
+            return {fewer, note, restored, letGo, dimmed, hiddenBack, backAgain, returned};
+        }''', {})
+        for key, label in (('fewer', 'panel drops the hidden connections'), ('note', 'panel says'),
+                           ('restored', 'connections return'), ('letGo', 'hidden pick is let go'),
+                           ('dimmed', 'passages dimmed by it'), ('hiddenBack', 'Back offers it while hidden'),
+                           ('backAgain', 'Back offers it once showing'), ('returned', 'Back returns to it')):
+            P('filters: ' + label, pick(fp, key))
+        if (pick(fp, 'fewer') is not True or pick(fp, 'letGo') is not True
+                or pick(fp, 'dimmed') != 0 or pick(fp, 'returned') is not True):
+            fatal.append('the panel and the filters disagree')
+
+        # --- zoom: a ceiling, and a width change keeps it (audit F8, 23 Dec) ---
+        top = ev(page, '''() => { fit(); for (let i = 0; i < 60; i++) document.getElementById('zin').click();
+            const t = vs; fit(); return Math.round(t); }''')
+        P('zoom ceiling', top)
+        MID = '''() => { const r = svg.getBoundingClientRect(); return [vs, (r.width/2 - vx)/vs, (r.height/2 - vy)/vs]; }'''
+        ev(page, "() => { for (let i = 0; i < 5; i++) document.getElementById('zin').click(); vx -= 120; apply(); }")
+        m0 = ev(page, MID)
+        page.set_viewport_size({'width': 1250, 'height': 900}); page.wait_for_timeout(250)
+        m1 = ev(page, MID)
+        kept = (isinstance(m0, list) and isinstance(m1, list) and abs(m0[0] - m1[0]) < 1e-6
+                and abs(m0[1] - m1[1]) < 1 and abs(m0[2] - m1[2]) < 1)
+        P('width resize keeps the zoom and the middle', kept)
+        ev(page, '() => fit()')
+        page.set_viewport_size({'width': 1400, 'height': 900}); page.wait_for_timeout(250)
+        refit = ev(page, '() => Math.abs(vs - fitScale()) < 1e-6')
+        P('width resize refits an untouched view', refit)
+        if not isinstance(top, int) or top > 10 or not kept or refit is not True:
+            fatal.append('zoom has no ceiling, or a width change loses it')
+
         # --- the side columns resize by their edges (Kings port, 28 Nov) -------
         # Last of the desktop probes: it reloads the page.
         try:
@@ -567,6 +620,9 @@ try:
                 wp.on('console', lambda m: werr.append(m.text) if m.type == 'error' else None)
                 wp.on('pageerror', lambda e: werr.append('pageerror: %s' % e))
                 wp.goto(url2, wait_until='load')
+                # fetched on the first pick now; asked for here so the probes below can read
+                # it at once (the pick itself is covered by the web-copy probe further down)
+                ev(wp, '() => { if (typeof loadStudy === "function") loadStudy(); }')
                 wp.wait_for_timeout(1500)
                 pre = 'study %s ' % vlabel
                 if vargs.get('has_touch'):
@@ -806,6 +862,58 @@ try:
                 if pick(st, 'words') in (0, 'MISSING') or pick(sd, 'orig') in ('NONE', 'MISSING'):
                     fatal.append('the Word Study did not open at %s width' % vlabel)
                 ctx.close()
+
+        # --- as the web serves it: what is asked for, and when (audit F5, F12) -
+        # A made-up https host answered from tmp2, since a file:// or localhost
+        # copy is allowed to ask for verses.js and the live page is not.
+        ctx = browser.new_context(viewport={'width': 1400, 'height': 900})
+        wp = ctx.new_page()
+        asked, werr = [], []
+
+        def serve(route):
+            name = route.request.url.split('/')[-1] or 'index.html'
+            asked.append(name)
+            f = os.path.join(tmp2, name)
+            if os.path.exists(f):
+                route.fulfill(path=f)
+            else:
+                route.fulfill(status=404, body='')
+        wp.route('https://smoke.test/**', serve)
+        wp.on('pageerror', lambda e: werr.append(str(e)))
+        wp.goto('https://smoke.test/', wait_until='load'); wp.wait_for_timeout(500)
+        P('web copy asks for verses.js', 'verses.js' in asked)
+        early = 'wordstudy.js' in asked
+        P('web copy asks for the Word Study before a pick', early)
+        CLICK = '''(r) => { [...document.querySelectorAll('.node')].find(g => g.getAttribute('aria-label') === r)
+            .dispatchEvent(new MouseEvent('click', {bubbles: true})); }'''
+        ev(wp, CLICK, arg='Matthew 23:23')
+        P('web copy while it loads', ev(wp, '() => (document.querySelector(".panel [role=status]") || {}).textContent || "NONE"'))
+        try:
+            wp.wait_for_selector('.ws-reading', timeout=8000); came = True
+        except Exception:
+            came = False
+        P('web copy reading arrives after a pick', came)
+        ev(wp, CLICK, arg='Luke 11:42')
+        P('web copy Word Study requests', asked.count('wordstudy.js'))
+        if 'verses.js' in asked or early or not came or asked.count('wordstudy.js') != 1:
+            fatal.append('the web copy loads the wrong files, or at the wrong time')
+
+        # --- phone to desktop and back with a passage open (audit F8) ----------
+        BACK = '''() => { const b = [...document.querySelectorAll('.backbtn')][0];
+            return !!b && b.offsetParent !== null ? (b.closest('.sheetbar') ? 'in the sheet bar' : 'in the panel corner') : 'not on screen'; }'''
+        where = [ev(wp, BACK)]
+        for w, h in ((390, 844), (1400, 900)):
+            wp.set_viewport_size({'width': w, 'height': h}); wp.wait_for_timeout(400)
+            where.append(ev(wp, BACK))
+        P('Back, desktop to phone to desktop', ', '.join(map(str, where)))
+        left = ev(wp, '() => document.body.classList.contains("sheet-open")')
+        P('phone sheet space left on desktop', left)
+        if where != ['in the panel corner', 'in the sheet bar', 'in the panel corner'] or left is not False:
+            fatal.append('changing layout with a passage open misplaces Back')
+        P('web copy errors', len(werr))
+        for e in werr:
+            fatal.append('web copy: %s' % e)
+        ctx.close()
 
         browser.close()
 finally:

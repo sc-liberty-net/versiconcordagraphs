@@ -154,3 +154,8 @@ source: C:/Users/ethan/AppData/Local/Temp/claude/C--Users-ethan-Desktop-Biblogra
 cause: Kings port (28 Nov): Back button, resizable side columns, connection chips and link colour, phone touch sizes and hidden tiny names, pinch and keyboard zoom, gesture hint, height-only resize, sheet keeps the pick in view. 34 new probe lines, no existing line moved; all 8 new gates red on the pre-port page (9 fatal).
 moved: 0 changed, 34 new, 0 gone (0 allowed, not counted)
 source: C:/Users/ethan/AppData/Local/Temp/claude/0262951ad32e9d6c/17e8bdf6-db9e-4e8a-bb09-e91292949cb3/scratchpad/port/new.out -> smoke-baseline.out
+
+## 2026-12-23 - baseline refreshed: smoke-baseline.out
+cause: Audit F5, F7, F8, F12 (Ethan, 23 Dec): the Word Study file is fetched on the first pick, not at load, so the empty note now describes it before it arrives (one changed line); verses.js is asked for only on file:// or localhost; a pick hidden by a filter is let go and the panel lists only what is showing; zoom ceiling 5, width change keeps zoom and middle; Back survives a phone/desktop layout change. 19 new lines. Proved: the pre-fix page gives 4 fatal, one per new gate.
+moved: 1 changed, 19 new, 0 gone (0 allowed, not counted)
+source: C:/Users/ethan/AppData/Local/Temp/claude/0262951ad32e9d6c/17e8bdf6-db9e-4e8a-bb09-e91292949cb3/scratchpad/audit2/new.out -> smoke-baseline.out

@@ -27,3 +27,9 @@ translations-data/
 
 # elementalist overview pictures: local only, rebuilt by each /elementalist run
 elementalist/
+
+# private: never commit or publish (audit F10, 23 Dec)
+Gemini Convos/
+STEP-email-draft.md
+resolution-graphic/
+resolution-letter/
