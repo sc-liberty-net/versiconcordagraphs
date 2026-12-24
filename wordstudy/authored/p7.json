@@ -2,7 +2,7 @@
  "id": "p7",
  "en": [
   {"t": "To the increase of", "w": ["01"]}, " ",
-  {"t": "the dominion", "w": ["02"]}, " ",
+  {"t": "the government", "w": ["02"]}, " ",
   {"t": "and to peace", "w": ["03"]}, " ",
   {"t": "there will be no", "w": ["04"]}, " ",
   {"t": "end", "w": ["05"]}, ", ",
@@ -28,20 +28,20 @@
  "words": {
   "01": {
    "s": ["to the increase of", "of the growth of", "to the abundance of"],
-   "r": "The dominion keeps growing.",
+   "r": "The government keeps growing.",
    "n": "The word is rare (STEPBible counts two verses), and BDB gives 'abundance', with 'increase' marked as uncertain. The 'to' is a prefix on the word; YLT keeps it, while most translations say 'of the increase'.",
    "t": ["Of the increase of", "The increase of", "shall be multiplied", "may be increased", "Of the increase of", "To the increase of", "Of the increase of"]
   },
   "02": {
-   "s": ["the dominion", "the rule", "the government", "the authority"],
+   "s": ["the government", "the dominion", "the rule", "the authority"],
    "r": "The royal rule of the child born in this passage.",
-   "n": "Gesenius gives 'dominion', from a root meaning to rule, and cites the word only from this passage. It is neither the usual verb for ruling nor the word for kingdom, so our English keeps it apart as 'dominion'. The Hebrew has 'the dominion'; the 'his' in most translations is supplied.",
+   "n": "Gesenius gives 'dominion', from a root meaning to rule, and cites the word only from this passage; it is neither the usual verb for ruling nor the word for kingdom. Our text has 'government', as most of the translations do. The Hebrew has 'the government'; the 'his' in most translations is supplied.",
    "t": ["his government", "his gouernement", "His empire", "the government", "his government", "the princely power", "His government"]
   },
   "03": {
    "s": ["and to peace", "and of peace", "and to welfare"],
-   "r": "Peace grows with the dominion, without limit.",
-   "n": "The same 'to' prefix as on 'increase' stands here, so the Hebrew reads 'to the increase of the dominion, and to peace, there is no end'.",
+   "r": "Peace grows with the government, without limit.",
+   "n": "The same 'to' prefix as on 'increase' stands here, so the Hebrew reads 'to the increase of the government, and to peace, there is no end'.",
    "t": ["and peace", "and peace", "of peace", "and of peace", "and of peace", "And of peace", "and peace"]
   },
   "04": {
@@ -52,13 +52,13 @@
   },
   "05": {
    "s": ["end", "limit", "boundary"],
-   "r": "No limit in time to the growth of the dominion and its peace.",
+   "r": "No limit in time to the growth of the government and its peace.",
    "n": "Gesenius gives 'end, extremity', of space or time, and cites this verse for the end of a condition of things.",
    "t": ["end", "end", "end", "end", "end", "end", "end"]
   },
   "06": {
    "s": ["on", "upon", "over"],
-   "r": "The place from which the dominion is exercised.",
+   "r": "The place from which the government is exercised.",
    "n": "Geneva, the Douay-Rheims and the BSB supply a verb ('he shall sit', 'he will reign'); the Hebrew has only the preposition.",
    "t": ["upon", "vpon", "upon", "upon", "upon", "On", "on"]
   },
@@ -163,10 +163,10 @@
  },
  "lxx": {
   "_extra": {
-   "3": "αὐτοῦ (his): added by the Greek translators; the Hebrew has 'the dominion'.",
+   "3": "αὐτοῦ (his): added by the Greek translators; the Hebrew has 'the government'.",
    "7": "αὐτοῦ (his): added by the Greek translators; nothing in the Hebrew answers to it."
   },
-  "01": {"i": [0], "m": 0, "n": "Μεγάλη, 'great': the Greek says 'great is his rule' where the Hebrew has 'to the increase of the dominion'."},
+  "01": {"i": [0], "m": 0, "n": "Μεγάλη, 'great': the Greek says 'great is his rule' where the Hebrew has 'to the increase of the government'."},
   "02": {"i": [1, 2], "m": 2, "n": "ἀρχή, 'rule, rulership', also 'beginning'."},
   "03": {"i": [4, 5, 6], "m": 6},
   "04": {"i": [8, 9], "m": 8},

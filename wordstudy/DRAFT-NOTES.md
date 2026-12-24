@@ -18,15 +18,19 @@ with a difference in their content words, read by hand). Most differ because the
   (v7 ἄρχομαι, o11 τίς).
 - GUIDE.md's register has the settled words.
 
-### Waiting on Ethan: readings that go against the majority (nothing changed)
+### Readings that went against the majority: ALL SETTLED by Ethan, 24 Dec 2026
 The 24 Dec check passed these over as fixed wordings, but the register does not fix them and the
 sense differs. Ours / most translations:
-- W1 h1 John 18:36: my "attendants" would be fighting / "servants" (5 of 6).
-- W2 s8 Revelation 17:6: the blood of the "witnesses" of Jesus / "martyrs" (4 of 6).
-- W3 d4, u8 Daniel 3:6, 3:18: "do homage" to the statue / "worship" (5 of 7).
-- W4 p6, p7 Isaiah 9:6, 9:7: the "dominion" is on his shoulder / "government" (6 of 7; 5 of 7).
-- W5 v11, v14 Matthew 23:35, James 4:2: you "murdered", you "murder" / slew, kill (5 of 6; 4 of 6).
-- W6 n1, n4, n5 Matthew 20:25, Mark 10:42, Luke 22:25: rulers of the "nations" / "Gentiles" (5 of 6).
+- W1 SETTLED (Ethan, 24 Dec) h1 John 18:36: "servants" in the text; "attendants", "officers" in the note.
+- W2 SETTLED (Ethan, 24 Dec) s8 Revelation 17:6: "martyrs" in the text and summary; "witnesses" and the link to 1:5 in the note.
+- W3 SETTLED (Ethan, 24 Dec) d4, u8 Daniel 3:6, 3:18: "worship" in the text; "do homage" in the note.
+- W4 SETTLED (Ethan, 24 Dec) p6, p7 Isaiah 9:6, 9:7: "government" in the text; "dominion" in the note.
+- W5 SETTLED (Ethan, 24 Dec) v11, v14 Matthew 23:35, James 4:2, and s4 1 Kings 21:19 (the same case): "kill" in the text; "murder" in the note.
+- W6 SETTLED (Ethan, 24 Dec) n1, n4, n5 Matthew 20:25, Mark 10:42, Luke 22:25: "nations" stays, his exception to the majority; "Gentiles" in the note.
+Found late, by checking words where the translations split between synonyms (153 read by hand):
+- W7 SETTLED (Ethan, 24 Dec) h12 Revelation 1:5: "released" stays, an exception: "washed" (4 of 6) translates a different Greek word, λούσαντι (Textus Receptus, Byzantine). Both in the note.
+- W8 SETTLED (Ethan, 24 Dec) c22 Habakkuk 1:11: "wind" stays. The five with "spirit" or "mind" split on the verb (changes: KJV, Geneva, DRC; passes on: JPS, YLT), so no one reading has a majority. Both in the note.
+- W9 SETTLED (Ethan, 24 Dec) g1 Daniel 4:17: "the demand" in the text; "the matter" in the note.
 
 ## Consistency to settle across the corpus (ALL SETTLED, 24 Dec 2026: see the pass above)
 - גִּבּוֹר: "warrior" (B03: r-ids) vs "mighty men" (B06: c-ids). Pick one.
@@ -38,12 +42,12 @@ sense differs. Ours / most translations:
 - חָקַק/חֵקֶק "enact"/"statutes"; דַּל "the weak" vs עָנִי "poor"; מִשְׁפָּט "justice", דִּין "judgment"; שָׁלָל "spoil", בָּזַז "plunder"; פָּרַר "annul", נוּא "frustrate"; עֵצָה "counsel", מַחֲשָׁבָה "plans"; מְלוּכָה "royal rule" in d11 (B07).
 - קָצִין "commander", מִבְצָר "fortress", עֵרֶב "mixed people", קְרָב "war" (B04).
 - אָטָד "bramble", סֵפֶר "scroll", תּוֹרָה "law", אֵת merged into its noun (B02).
-- Aramaic (B01): פְּלַח "serve" vs סְגִד "do homage"; שָׁלְטָן "dominion"; קְיָם "statute", אֱסָר "interdict"; יְקָר "honour"; דְּקַק "shatter"; חֲבַל "be destroyed"; תְּקָף "might", חֵסֶן "power"; מַלְכוּ noted "royal rule" in k7 k8 g2.
+- Aramaic (B01): פְּלַח "serve" vs סְגִד "worship" (W3); שָׁלְטָן "dominion"; קְיָם "statute", אֱסָר "interdict"; יְקָר "honour"; דְּקַק "shatter"; חֲבַל "be destroyed"; תְּקָף "might", חֵסֶן "power"; מַלְכוּ noted "royal rule" in k7 k8 g2.
 - B01 supplied many Greek dictionary forms (lemma/strong) in g2, u7, u8, d4, d5, g3: spot-check.
 - B05: חָרַם "devote to destruction"; מְלָאכָה "property"; כַּחַשׁ "deceit"; צוּר "lay siege to"; לָשׁוֹן (gold) "wedge". c16: the brief's Gesenius entry is a different verb ("to feel"); the Greek reads it so too, noted.
 - B14: ὑπεροχή "high position"; ἀρχιερεύς pl. "chief priests"; חָנֵף "pollute", כִּפֶּר "atone", שָׁפַךְ "shed", חָמָס "violence"; גִּבּוֹר "a mighty one" in v7 (the third rendering of it: settle). v7 Genesis 10:8: the YLT line stops after "Nimrod" (verse division), so YLT renderings are blank for the rest. v8: Greek damaged ("let us build" missing).
-- B20: μάρτυς "witnesses"; ὑπομονή "endurance"; καλός "honourable" vs ἀγαθός "good"; νικάω "overcome"; ῥαπίζω "slaps"; παραδίδωμι "entrusting" in x10 (1 Pet 2:23) vs "handed over" in h1. x8 Romans 12:19: YLT line stops at "Vengeance is Mine," (second truncated YLT line: check the YLT data across all briefs). x10: DRC "judged him unjustly", noted.
-- ὑπηρέτης "attendants" (h1), σφάζω "slaughtered" (h14) (pilot).
+- B20: μάρτυς "martyrs" in s8 (W2), "witness" of Jesus in h12; ὑπομονή "endurance"; καλός "honourable" vs ἀγαθός "good"; νικάω "overcome"; ῥαπίζω "slaps"; παραδίδωμι "entrusting" in x10 (1 Pet 2:23) vs "handed over" in h1. x8 Romans 12:19: YLT line stops at "Vengeance is Mine," (second truncated YLT line: check the YLT data across all briefs). x10: DRC "judged him unjustly", noted.
+- ὑπηρέτης "servants" (h1, W1), σφάζω "slaughtered" (h14) (pilot).
 
 ## Against the majority rule: SETTLED (Ethan, 24 Dec 2026: apply to all eight)
 The majority reading is now in each text and the wording below is in its note. Summaries of o3, v1,
@@ -75,12 +79,12 @@ From majority_check.py's 403 candidates, read by hand; the rest are synonyms or 
 - B15: σφάζω "slaughter"; χιλίαρχος "commanders"; ἀναιρέω "put to death"; ἐμπαίζω "mocked"; μάγος "Magi"; ἁρπάζω "seize" (h2, John 6:15); παρίστημι "provide"; ἐάω "Allow" in h5 (Luke 22:51, sense uncertain, noted).
 - Supplied copula ("is"): pilot g1 and r3 mark it `sup` (italic); B12 (x2, x3) writes it as plain glue. Settle one way.
 - B12: עַד עוֹלָם after "not" "ever"; נֵצַח "forever"; "Thus said the LORD"; בְּנֵי עַמּוֹן "the children of Ammon". s1 2 Sam 12:9: written "my eyes", read "his" (followed "his", noted).
-- B09/B10: שַׂר "prince(s)"; שָׂרַר "govern"; מִשְׂרָה "dominion"; רֹמַח "lances" vs חֲנִית "spears"; עֲגָלָה "wagons"; חֶסֶד "kindness"; קְרָב "war" (merges with מִלְחָמָה); עָנִי "poor" in Zech 9:9 with Gesenius's "meek" noted.
+- B09/B10: שַׂר "prince(s)"; שָׂרַר "govern"; מִשְׂרָה "government" (W4); רֹמַח "lances" vs חֲנִית "spears"; עֲגָלָה "wagons"; חֶסֶד "kindness"; קְרָב "war" (merges with מִלְחָמָה); עָנִי "poor" in Zech 9:9 with Gesenius's "meek" noted.
 - B13: נָכָה "strike down"; הָרַג "kill"; אָדוֹן "master"/"my lord"; גְּדוּד "raiding bands"; חָשַׁב "plan". v1 Genesis 4:8: STEP's text has "let us go into the field", which KJV/Geneva/JPS/ASV lack; noted.
 - B16: ἀνίστημι "rose up"/"stood up"; διαλύω "were dispersed"; ἀφίστημι "withdraw"; βουλή "plan"; συνέδριον "council"; Ναζωραῖος "the Nazarene".
 - B08: שָׁלַט "domineer", רָדָה "dominate"; חָזְקָה "force"; פֶּרֶךְ "harshness"; שְׁאֵר "flesh" vs בָּשָׂר "meat" (o5); נָהַם "growling".
 - B19: κυριεύω "lord over"; ἐξουσιάζω "hold authority over"; δυνάστης "potentates"; ἡγέομαι "the one leading".
-- B21: φονεύω "murder"; μάχη/μάχομαι "quarrels"/"quarrel"; πολεμέω "wage war"; στρατεύομαι "campaign"; ναός "sanctuary"; ἀφίημι "forgive".
+- B21: φονεύω "kill" (W5); μάχη/μάχομαι "quarrels"/"quarrel"; πολεμέω "wage war"; στρατεύομαι "campaign"; ναός "sanctuary"; ἀφίημι "forgive".
 
 ## Septuagint and numbering
 - Fixed in extract.py: STEPBible's bracket keys ("Php.2.7[2.8]") were dropped, so Philippians

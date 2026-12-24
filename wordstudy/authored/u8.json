@@ -16,7 +16,7 @@
   {"t": "gold", "w": ["13"]}, " ",
   {"t": "which", "w": ["14"]}, " ",
   {"t": "you have set up", "w": ["15"]}, " ",
-  {"t": "we will not do homage", "w": ["17", "16"]}, "."
+  {"t": "we will not worship", "w": ["17", "16"]}, "."
  ],
  "words": {
   "01": {"s": ["but if", "and if", "even if"],
@@ -62,7 +62,7 @@
          "t": ["will ... serve", "will ... serue", "will ... worship", "will ... serve", "will ... serve", "serving", "will ... serve"]},
   "12": {"s": ["and to the image of", "and to the statue of", "and to the idol of"],
          "r": "The statue the king set up, the second thing the men refuse to honour.",
-         "n": "Gesenius: an image, idol, citing this chapter. The preposition 'to' marks the one to whom homage would be done.",
+         "n": "Gesenius: an image, idol, citing this chapter. The preposition 'to' marks the one to whom worship would be given.",
          "t": ["the ... image", "the ... image", "the ... statue", "the ... image", "the ... image", "and to the ... image", "the ... statue"]},
   "13": {"s": ["gold", "golden"],
          "r": "The image is made of gold.",
@@ -76,11 +76,11 @@
          "n": "The causative form of the verb 'arise, stand': 'you caused to stand'. Gesenius gives 'to erect, to set up', for example a statue.",
          "t": ["thou hast set up", "thou hast set vp", "thou hast set up", "thou hast set up", "thou hast set up", "thou hast raised up", "you have set up"]},
   "16": {"s": ["not", "never"],
-         "r": "Negates the men's homage to the image.",
+         "r": "Negates the men's worship of the image.",
          "t": ["nor", "nor", "nor", "nor", "nor", "no", null]},
-  "17": {"s": ["we will do homage", "we will bow down", "we will worship", "we will prostrate ourselves"],
+  "17": {"s": ["we will worship", "we will do homage", "we will bow down", "we will prostrate ourselves"],
          "r": "Falling down before the image as an act of worship.",
-         "n": "Gesenius: to fall down to worship an idol; BDB: do homage. We render it 'do homage' to keep it apart from 'serve' earlier in the verse; the translations' 'worship' joins the two.",
+         "n": "Gesenius: to fall down to worship an idol; BDB: do homage. Our text has 'worship', as most of the translations do; 'do homage' keeps the bodily act of bowing. It is a different word from 'serve' earlier in the verse.",
          "t": ["worship", "worship", "adore", "worship", "worship", "we do ... obeisance", "worship"]}
  },
  "lxx": {

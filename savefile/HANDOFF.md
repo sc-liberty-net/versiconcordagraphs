@@ -110,6 +110,17 @@ on the page. Not published.**
 - `check_page.py`'s smoke test does not click into the Word Study (the Taxes one does). It
   was checked by hand at desktop and phone width on 26 Nov.
 
+## Added 24 Dec (Ethan): Rulings And The Consistency Pass
+
+- Ethan calls this work **verselation** (`..\Biblography\lexicon.md`).
+- His rule, in `wordstudy/GUIDE.md`: at a real fork in meaning the majority of the translations
+  goes in the text, the other readings in the note. `majority_check.py` finds candidates.
+- He has ruled on 20 readings (3 first questions, 8 from the first check, 9 from the consistency
+  pass), all listed in `wordstudy/DRAFT-NOTES.md`. Do not reopen them.
+- Every original word used in two or more passages was compared
+  (`audit_renderings.py --content`); the register has the settled words.
+- Still not published. He has not read through the rest of the 216 readings.
+
 ## Not Done
 
 - **Word Study:** Ethan's review of the readings; the smoke test's Word Study pass; publishing.

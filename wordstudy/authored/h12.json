@@ -87,7 +87,7 @@
   "24": {"s": ["and"], "r": "Adds what he did.",
          "t": ["and", "and", "and", "and", "and", "and"]},
   "25": {"s": ["released", "freed", "loosed", "set free"], "r": "He set us free from our sins.",
-         "n": "Abbott-Smith gives 'to loose, unbind, release'. Aorist participle: a past act. The KJV's 'washed' reflects a different word in its Greek (see the note on the Textus Receptus).",
+         "n": "Abbott-Smith gives 'to loose, unbind, release'. Aorist participle: a past act. Our text follows the critical Greek text, λύσαντι; the KJV, Geneva, Douay-Rheims and YLT have 'washed' or 'bathe', from λούσαντι, the reading of the Textus Receptus and the Byzantine text.",
          "t": ["washed", "washed", "washed", "loosed", "did bathe", "has released"]},
   "26": {"s": ["us"], "r": "The same people.",
          "t": ["us", "vs", "us", "us", "us", "us"]},
@@ -109,5 +109,5 @@
   "34": {"s": ["his", "of him"], "r": "Jesus Christ's own blood.",
          "t": ["his own", "his", "his own", "his", "his", "His"]}
  },
- "tr_note": "The Textus Receptus adds ἐκ, 'out of', before 'the dead' (the YLT's 'out of'), reads the aorist 'loved' for 'loves', and has 'from' as ἀπὸ. It lacks the verb 'released'; the KJV's 'washed' likely renders a different word there."
+ "tr_note": "The Textus Receptus adds ἐκ, 'out of', before 'the dead' (the YLT's 'out of'), reads the aorist 'loved' for 'loves', and has 'from' as ἀπὸ. For λύσαντι, 'released', it has λούσαντι, 'washed', which the KJV renders."
 }

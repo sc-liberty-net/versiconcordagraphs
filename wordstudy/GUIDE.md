@@ -62,7 +62,9 @@ How to translate:
   24 Dec 2026). Follow the reading most of the brief's translations have; put the others in
   the note and the hover, with who supports them, on equal footing. This is for real forks in
   meaning (Luke 17:21 "within you" / "among you"; 2 Samuel 11:1 "kings" / "messengers";
-  Matthew 18:22 "seventy times seven" / "seventy-seven times"). It does not touch the
+  Matthew 18:22 "seventy times seven" / "seventy-seven times"). Ethan may except a verse: he kept
+  "nations" (Matthew 20:25), "released" (Revelation 1:5, where the majority translate a different
+  Greek word) and "wind" (Habakkuk 1:11, where no one reading has a majority). It does not touch the
   register: a fixed rendering stays even where most translations differ. If a finished draft
   goes against the majority, list it for Ethan; do not change it unasked.
 - **Modern English.** "you", not "thou"; "look", not "behold"; no archaic verb endings.
@@ -215,7 +217,9 @@ Added 26 Nov 2026, for Kings & The Kingdom. Rule, force and war: keep these apar
 | שָׂרַר | govern | rule |
 | שָׁלַט; רָדָה | domineer; dominate | rule |
 | שָׁלְטָן (Aramaic) | dominion | |
+| מִשְׂרָה | government (note "dominion") | |
 | קָצִין, χιλίαρχος | commander | |
+| גּוֹי, ἔθνος | nation | Gentile (Ethan, 24 Dec: an exception to the majority rule; keep "Gentiles" in the note) |
 | κυριεύω; ἐξουσιάζω | lord over; hold authority over | |
 | δυνάστης | potentate | ruler |
 | ἰσχυρός (of people) | mighty | strong |
@@ -223,6 +227,7 @@ Added 26 Nov 2026, for Kings & The Kingdom. Rule, force and war: keep these apar
 | מִשְׁפָּט; דִּין | justice; judgment | |
 | עֵצָה; מַחֲשָׁבָה | counsel; plan | |
 | נָכָה; הָרַג | strike down; kill | |
+| φονεύω, רָצַח | kill (note "murder") | |
 | ἀναιρέω | put to death | kill |
 | σφάζω | slaughter | slay |
 | חָרַם | devote to destruction | |

@@ -11,7 +11,7 @@ import collections, glob, json, os, re
 HERE = os.path.dirname(os.path.abspath(__file__))
 STOP = set("the a an and of to in for with by from on at upon unto vnto into that which who he she it they his her "
            "its their him them is are was were be been shall will let do did not no as so then thy thee thou ye you "
-           "your my me i we us our have has had hath this these those up out".split())
+           "your my me i we us our haue have has had hath hast hauing having doth dost doest did didst art wast this these those up out".split())
 
 
 def stems(t):

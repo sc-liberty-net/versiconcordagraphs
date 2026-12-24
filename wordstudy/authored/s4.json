@@ -7,7 +7,7 @@
   {"t": "Thus", "w": ["04"]}, " ",
   {"t": "said", "w": ["05"]}, " ",
   {"t": "the LORD", "w": ["06"]}, ": ",
-  {"t": "Have you murdered", "w": ["07"]}, ", ",
+  {"t": "Have you killed", "w": ["07"]}, ", ",
   {"t": "and also", "w": ["08"]}, " ",
   {"t": "taken possession", "w": ["09"]}, "?’ ",
   {"t": "And you will speak", "w": ["10"]}, " ",
@@ -63,9 +63,9 @@
    "t": ["the Lord", "the Lord", "the Lord", "HaShem", "Jehovah", "Jehovah", "the LORD"]
   },
   "07": {
-   "s": ["have you murdered", "have you killed", "have you slain"],
+   "s": ["have you killed", "have you murdered", "have you slain"],
    "r": "Ahab is charged with Naboth's death.",
-   "n": "The question prefix is on this verb. STEPBible's lexicon gives 'to murder, slay, kill', and Gesenius records a root sense 'to break, dash in pieces'. YLT and the BSB say 'murdered'.",
+   "n": "The question prefix is on this verb. STEPBible's lexicon gives 'to murder, slay, kill', and Gesenius records a root sense 'to break, dash in pieces'. Our text has 'killed', in line with most of the translations; YLT and the BSB say 'murdered'.",
    "t": ["Hast thou killed", "Hast thou killed", "Thou hast slain", "Hast thou killed", "Hast thou killed", "Hast thou murdered", "Have you not murdered"]
   },
   "08": {
