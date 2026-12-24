@@ -37,8 +37,8 @@ harshness (Ezekiel 34:4).
 
 **F3 · Violence begins in the family and escalates by boast.** Cain kills his brother,
 and the blood cries from the ground (Genesis 4:8, 10). *States.* Lamech turns
-sevenfold vengeance into seventy-sevenfold (4:24). *States.* Jesus' "seventy-seven
-times" for forgiveness (Matthew 18:22) reverses Lamech. *Supports only*: the Gospel
+sevenfold vengeance into seventy-sevenfold (4:24). *States.* Jesus' "seventy times
+seven" for forgiveness (Matthew 18:22) reverses Lamech. *Supports only*: the Gospel
 does not cite Genesis. Hebrews does name Abel's blood, and sets a better blood against
 it (Hebrews 12:24). *States.* James locates the source of killing in desire that
 cannot get what it wants (James 4:1–2). *States.*

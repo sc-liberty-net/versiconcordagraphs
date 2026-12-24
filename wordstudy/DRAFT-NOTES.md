@@ -25,8 +25,8 @@ GUIDE.md is the ruling.
   The Leningrad codex has "messengers"; "kings" is the Cairo codex (not a margin reading, as
   this file first said), the Septuagint, 1 Chronicles 20:1 and six of the seven translations.
 - g4, Jeremiah 27:6: the Greek has no "my servant".
-- SETTLED (Ethan, 24 Dec) v10, Matthew 18:22: "seventy-seven times", with "seventy times
-  seven" in the note. The Septuagint of Genesis 4:24 (v4, Lamech) has the same two Greek words.
+- SETTLED (Ethan, 24 Dec) v10, Matthew 18:22: "seventy times seven", as most
+  translations have it; "seventy-seven times" and the Lamech link are in the note. The Septuagint of Genesis 4:24 (v4, Lamech) has the same two Greek words.
 - SETTLED (Ethan, 24 Dec) k28, Luke 17:21: "among you" in the text. He likes Abbott-Smith's
   giving both, so the note and hover keep "within you" beside it on equal footing.
 - B18: ὀψώνιον "pay" (vs μισθός "wage"); ἔθνη "nations"; στράτευμα "army/armies"; διασείω "shake down"; τέλος "end" with note on "toll"; ἀκοή "reports".
