@@ -20,6 +20,19 @@ GUIDE.md is the ruling.
 - B20: μάρτυς "witnesses"; ὑπομονή "endurance"; καλός "honourable" vs ἀγαθός "good"; νικάω "overcome"; ῥαπίζω "slaps"; παραδίδωμι "entrusting" in x10 (1 Pet 2:23) vs "handed over" in h1. x8 Romans 12:19: YLT line stops at "Vengeance is Mine," (second truncated YLT line: check the YLT data across all briefs). x10: DRC "judged him unjustly", noted.
 - ὑπηρέτης "attendants" (h1), σφάζω "slaughtered" (h14) (pilot).
 
+## Against the majority rule (24 Dec 2026; waiting on Ethan, nothing changed)
+From majority_check.py's 403 candidates, read by hand; the rest are synonyms or fixed renderings.
+- F1 o3 Ecclesiastes 8:9: "to his harm" leaves whose harm open, and our summary says the one
+  ruled; 5 of 7 say the ruler's own ("his own hurt"). READING.md F2 rests on our summary.
+- F2 v1 Genesis 4:8: "Let us go into the field" is not in the Leningrad Hebrew; STEPBible adds it
+  from the Septuagint (type X). 4 of 7 leave it out.
+- F3 p4 Psalm 46:9: "wagons"; 5 of 7 "chariots"; our summary says "shields" (DRC, BSB, Greek).
+- F4 r3 Psalm 33:17: the horse is a deception "for victory"; 5 of 7 "for safety".
+- F5 a12 1 Samuel 15:22: "to listen is better than sacrifice"; 6 of 7 "to obey"/"obedience".
+- F6 p3 Joel 3:10: "I am a warrior"; 6 of 7 "I am strong". (Our register has gibbor as "warrior".)
+- F7 k22 1 Corinthians 2:8: rulers of this "age"; 4 of 6 "world".
+- F8 a2 Judges 9:8: the trees went "in earnest"; 4 of 7 "on a time"/"one day".
+
 ## For Ethan
 - SETTLED (Ethan, 24 Dec) c1, 2 Samuel 11:1: "the kings", with "the messengers" in the note.
   The Leningrad codex has "messengers"; "kings" is the Cairo codex (not a margin reading, as

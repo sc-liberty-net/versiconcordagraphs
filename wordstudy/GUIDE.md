@@ -53,6 +53,13 @@ How to translate:
   order. Keep tense, voice and person. Do not paraphrase, smooth, or explain in the text;
   explanations go in notes. Where a literal rendering would mislead a modern reader, use
   the closest faithful English and say in a note what the literal form is.
+- **Where the original allows more than one reading, the majority goes in the text** (Ethan,
+  24 Dec 2026). Follow the reading most of the brief's translations have; put the others in
+  the note and the hover, with who supports them, on equal footing. This is for real forks in
+  meaning (Luke 17:21 "within you" / "among you"; 2 Samuel 11:1 "kings" / "messengers";
+  Matthew 18:22 "seventy times seven" / "seventy-seven times"). It does not touch the
+  register: a fixed rendering stays even where most translations differ. If a finished draft
+  goes against the majority, list it for Ethan; do not change it unasked.
 - **Modern English.** "you", not "thou"; "look", not "behold"; no archaic verb endings.
 - **Consistent.** Use the renderings in the register below. The point of the register is
   that our English keeps apart what the original keeps apart: if the Greek has three
