@@ -3,7 +3,32 @@
 Helpers' reports, kept for the consistency pass and for Ethan. Not a ruling: the register in
 GUIDE.md is the ruling.
 
-## Consistency to settle across the corpus
+## Consistency pass (24 Dec 2026, Ethan: "Consistency pass")
+Every original word used in two or more passages was compared (audit_renderings.py --content: 152
+with a difference in their content words, read by hand). Most differ because the sense does. Settled:
+- Changed: νικάω "overcome" (h13); ἰσχυρός "mighty" (g18); ἀναιρέω "put to death" (k2); πολεμέω
+  "wage war" (k25); חָקַק "enact" (g6); כֹּחַ "power" (c6, c22); חַיָּה "beasts" (p5); שָׁבַר "broke"
+  (p8); עָלַם "forever" (k7); the supplied "is/are/am" always italic (k11, n11, o11, p3, x2, x3, x17).
+- Checked and kept: גִּבּוֹר was settled earlier; מִלְחָמָה follows the register in all 16 places (a7
+  "our wars" is a plural, not one fight; r12 and p8 say why in their notes); תְּשׁוּעָה is "safety" in
+  r3 and "victory" in r6, now cross-noted.
+- The YLT lines of v7 and x8 are NOT cut off, as this file first said: the YLT starts its next verse
+  there. The two notes were corrected.
+- The 194 supplied Greek dictionary forms were each read against their word: 192 right, 2 fixed
+  (v7 ἄρχομαι, o11 τίς).
+- GUIDE.md's register has the settled words.
+
+### Waiting on Ethan: readings that go against the majority (nothing changed)
+The 24 Dec check passed these over as fixed wordings, but the register does not fix them and the
+sense differs. Ours / most translations:
+- W1 h1 John 18:36: my "attendants" would be fighting / "servants" (5 of 6).
+- W2 s8 Revelation 17:6: the blood of the "witnesses" of Jesus / "martyrs" (4 of 6).
+- W3 d4, u8 Daniel 3:6, 3:18: "do homage" to the statue / "worship" (5 of 7).
+- W4 p6, p7 Isaiah 9:6, 9:7: the "dominion" is on his shoulder / "government" (6 of 7; 5 of 7).
+- W5 v11, v14 Matthew 23:35, James 4:2: you "murdered", you "murder" / slew, kill (5 of 6; 4 of 6).
+- W6 n1, n4, n5 Matthew 20:25, Mark 10:42, Luke 22:25: rulers of the "nations" / "Gentiles" (5 of 6).
+
+## Consistency to settle across the corpus (ALL SETTLED, 24 Dec 2026: see the pass above)
 - גִּבּוֹר: "warrior" (B03: r-ids) vs "mighty men" (B06: c-ids). Pick one.
 - חַיִל: "army" where STEP tags H2428A, "strength" where H2428G (B03). Agrees with the register.
 - כֹּחַ "power"; תְּשׁוּעָה "victory"; רֹב "by the greatness of"; הָמוֹן "multitude"; קָשַׁב "pay attention" (B03).

@@ -2,7 +2,7 @@
  "id": "p8",
  "en": [
   {"t": "There", "w": ["01"]}, " ",
-  {"t": "he shattered", "w": ["02"]}, " ",
+  {"t": "he broke", "w": ["02"]}, " ",
   {"t": "the flames of", "w": ["03"]}, " ",
   {"t": "the bow", "w": ["04"]}, ", ",
   {"t": "shield", "w": ["05"]}, " ",
@@ -18,9 +18,9 @@
    "t": ["There", "There", "There", "There", "There", "There", "There"]
   },
   "02": {
-   "s": ["he shattered", "he broke", "he smashed"],
+   "s": ["he broke", "he shattered", "he smashed"],
    "r": "God broke the enemy's weapons to pieces.",
-   "n": "Gesenius gives 'to break, to break to pieces'; this is the intensive stem, which the brief lexicon gives as 'to shatter'. YLT's 'shivered' means broken into splinters.",
+   "n": "Gesenius gives 'to break, to break to pieces'; this is the intensive stem, which the brief lexicon gives as 'to shatter'. Our English says 'broke', as for the same verb and stem in Psalm 46:9; YLT's 'shivered' means broken into splinters.",
    "t": ["brake he", "brake he", "hath he broken", "He broke", "he brake", "he hath shivered", "He shattered"]
   },
   "03": {

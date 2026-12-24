@@ -13,7 +13,7 @@
   {"t": "comes", "w": ["10"]}, " ",
   {"t": "to you", "w": ["11"]}, "; ",
   {"t": "righteous", "w": ["12"]}, " ",
-  {"t": "and saved", "w": ["13"]}, " is ",
+  {"t": "and saved", "w": ["13"]}, " ", {"t": "is", "sup": "Supplied in English. The Hebrew has no verb here."}, " ",
   {"t": "he", "w": ["14"]}, ", ",
   {"t": "poor", "w": ["15"]}, " ",
   {"t": "and riding", "w": ["16"]}, " ",

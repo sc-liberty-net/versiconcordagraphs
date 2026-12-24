@@ -9,7 +9,7 @@
   {"t": "and you will love", "w": ["08"]}, " ",
   {"t": "your neighbour", "w": ["09"]}, " ",
   {"t": "as yourself", "w": ["10"]}, ": ",
-  {"t": "I", "w": ["11"]}, " am ",
+  {"t": "I", "w": ["11"]}, " ", {"t": "am", "sup": "Supplied in English. The Hebrew has no verb here."}, " ",
   {"t": "the LORD", "w": ["12"]}, "."
  ],
  "words": {

@@ -17,7 +17,7 @@
   {"t": "rich", "w": ["14"]}, ", ",
   {"t": "and", "w": ["15"]}, " ",
   {"t": "the", "w": ["16"]}, " ",
-  {"t": "strong", "w": ["17"]}, ", ",
+  {"t": "mighty", "w": ["17"]}, ", ",
   {"t": "and", "w": ["18"]}, " ",
   {"t": "every", "w": ["19"]}, " ",
   {"t": "slave", "w": ["20"]}, " ",
@@ -84,11 +84,11 @@
          "r": "Adds the next group.",
          "t": ["and", "and", "and", "and", "and", null]},
   "16": {"s": ["the"],
-         "r": "Article with strong.",
+         "r": "Article with mighty.",
          "t": ["the", "the", "the", "the", "the", "the"]},
-  "17": {"s": ["strong", "mighty", "powerful"],
+  "17": {"s": ["mighty", "strong", "powerful"],
          "r": "Those strong in body or in standing.",
-         "n": "Abbott-Smith gives \"strong, mighty, powerful\". The KJV's Greek has a different word here, rendered \"mighty men\".",
+         "n": "Abbott-Smith gives \"strong, mighty, powerful\"; it is the word our English renders \"mighty men\" in Revelation 19:18. The KJV's Greek has a different word here, rendered \"mighty men\".",
          "t": ["mighty men", "mighty men", "strong", "strong", "mighty", "mighty"]},
   "18": {"s": ["and"],
          "r": "Adds the last pair.",
@@ -144,5 +144,5 @@
          "r": "The mountains where the rocks are.",
          "t": ["mountains", "mountaines", "mountains", "mountains", "mountains", "mountains"]}
  },
- "tr_note": "The KJV's Greek lists the commanders after the rich, has \"mighty\" (a different word, without the article) for \"strong\", and repeats \"every\" before \"free man\". The meaning is the same."
+ "tr_note": "The KJV's Greek lists the commanders after the rich, has a different word, without the article, for \"the mighty\", and repeats \"every\" before \"free man\". The meaning is the same."
 }

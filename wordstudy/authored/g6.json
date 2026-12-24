@@ -5,7 +5,7 @@
   {"t": "kings", "w": ["02"]}, " ",
   {"t": "reign", "w": ["03"]}, ", ",
   {"t": "and princes", "w": ["04"]}, " ",
-  {"t": "decree", "w": ["05"]}, " ",
+  {"t": "enact", "w": ["05"]}, " ",
   {"t": "righteousness", "w": ["06"]}, "."
  ],
  "words": {
@@ -33,14 +33,14 @@
    "t": ["and princes", "and princes", "and lawgivers", "and princes", "And princes", "and princes", "and rulers"]
   },
   "05": {
-   "s": ["decree", "enact", "inscribe", "lay down"],
+   "s": ["enact", "decree", "inscribe", "lay down"],
    "r": "They lay down what is right as law.",
-   "n": "Gesenius gives the root sense 'to cut, to cut into'; BDB gives 'cut in, inscribe, decree', used of engraving a law and figuratively for enacting it.",
+   "n": "Gesenius gives the root sense 'to cut, to cut into'; BDB gives 'cut in, inscribe, decree', used of engraving a law and figuratively for enacting it. Our English says 'enact', as for the same verb in Isaiah 10:1, and keeps 'decree' for other words; most of the translations have 'decree'.",
    "t": ["decree", "decree", "decree", "decree", "decree", "decree", "enact"]
   },
   "06": {
    "s": ["righteousness", "what is right", "justice", "just laws"],
-   "r": "What is right and just, the content of their decrees.",
+   "r": "What is right and just, the content of the laws they enact.",
    "n": "Gesenius gives the physical sense 'straightness' and the ethical sense 'what is right and just'; the brief lexicon lists 'righteousness in government' of judges, rulers and kings. Most translations here say 'justice'; YLT keeps 'righteousness'.",
    "t": ["justice", "iustice", "just things", "justice", "justice", "righteousness", "just laws"]
   }

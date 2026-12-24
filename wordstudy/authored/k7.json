@@ -10,7 +10,7 @@
   {"t": "will set up", "w": ["05"]}, " ",
   {"t": "a kingdom", "w": ["08"]}, " ",
   {"t": "which", "w": ["09"]}, " ",
-  {"t": "for ever", "w": ["10"]}, " ",
+  {"t": "forever", "w": ["10"]}, " ",
   {"t": "will not be destroyed", "w": ["12", "11"]}, ", ",
   {"t": "and the kingdom", "w": ["13"]}, " ",
   {"t": "will not be left", "w": ["17", "16"]}, " ",
@@ -22,7 +22,7 @@
   {"t": "kingdoms", "w": ["22"]}, ", ",
   {"t": "and it", "w": ["23"]}, " ",
   {"t": "will stand", "w": ["24"]}, " ",
-  {"t": "for ever", "w": ["25"]}, "."
+  {"t": "forever", "w": ["25"]}, "."
  ],
  "words": {
   "01": {"s": ["and in the days", "and in the time", "and in the reigns"],
@@ -59,7 +59,7 @@
   "09": {"s": ["which", "that"],
          "r": "Introduces what sets this kingdom apart.",
          "t": ["which", "which", "that", "which", "which", "that", "that"]},
-  "10": {"s": ["for ever", "to the ages", "everlastingly"],
+  "10": {"s": ["forever", "to the ages", "everlastingly"],
          "r": "With 'not', says the kingdom will at no time be destroyed.",
          "n": "A plural noun, 'to ages', from the word Gesenius renders 'remote time (eternity)'. Most translations fold it and 'not' into 'never'.",
          "t": ["never", "neuer", "never", "never", "never", "to the age", "never"]},
@@ -115,9 +115,9 @@
          "r": "The kingdom will last.",
          "n": "The simple form of the verb 'arise, stand'. Gesenius gives 'to endure, to remain' for this sense, citing this verse.",
          "t": ["shall stand", "shall stand", "shall stand", "shall stand", "shall stand", "standeth", "will ... stand"]},
-  "25": {"s": ["for ever", "to the ages", "everlastingly"],
+  "25": {"s": ["forever", "to the ages", "everlastingly"],
          "r": "Its endurance has no end.",
-         "n": "The same noun as 'for ever' earlier in the verse, here with the article: 'to the ages'.",
+         "n": "The same noun as 'forever' earlier in the verse, here with the article: 'to the ages'.",
          "t": ["for ever", "for euer", "for ever", "for ever", "for ever", "to the age", "forever"]}
  },
  "lxx": {

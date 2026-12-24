@@ -7,7 +7,7 @@
   {"t": "and your pruning knives", "w": ["04"]}, " ",
   {"t": "into lances", "w": ["05"]}, "; ",
   {"t": "let the weak man say", "w": ["07", "06"]}, ", ‘",
-  {"t": "I", "w": ["09"]}, " am ",
+  {"t": "I", "w": ["09"]}, " ", {"t": "am", "sup": "Supplied in English. The Hebrew has no verb here."}, " ",
   {"t": "strong", "w": ["08"]}, ".’"
  ],
  "words": {

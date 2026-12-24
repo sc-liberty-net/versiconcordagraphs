@@ -8,7 +8,7 @@
   {"t": "and passes over", "w": ["04"]}, ", ",
   {"t": "and becomes guilty", "w": ["05"]}, ": ",
   {"t": "he whose", "w": ["06"]}, " ",
-  {"t": "strength", "w": ["07"]}, " ",
+  {"t": "power", "w": ["07"]}, " ",
   {"t": "is", "sup": "Supplied in English. The Hebrew has no verb here."}, " ",
   {"t": "his god", "w": ["08"]}, "."
  ],
@@ -44,18 +44,18 @@
   },
   "06": {
    "s": ["he whose", "this one whose", "this"],
-   "r": "Points to the invader as the one who makes a god of his strength.",
+   "r": "Points to the invader as the one who makes a god of his power.",
    "n": "The word can be a pointer, 'this', or a relative, 'who, which'. Gesenius takes it here as a pointer and renders the clause 'this his strength (is) for a god to him'; BDB takes it as relative, 'whose power is his god'. Our English follows BDB.",
    "t": ["this", "this", "this", "even they who", "even he whose", "this", null]
   },
   "07": {
-   "s": ["strength", "power", "might"],
+   "s": ["power", "strength", "might"],
    "r": "His military power, which he trusts in as a god.",
    "t": ["his power", "their power", "his strength", "their might", "might", "his power", "their own strength"]
   },
   "08": {
    "s": ["his god", "a god to him", "for his god"],
-   "r": "He worships his own strength.",
+   "r": "He worships his own power.",
    "n": "Literally 'to his god' or 'for a god to him', the Hebrew way of saying what something becomes or counts as. BDB cites this verse: 'whose power is his god'. The KJV, Geneva, JPS and YLT add a verb, 'imputing' or 'ascribing' his power to his god.",
    "t": ["imputing ... unto his god", "imputing ... vnto their god", "of his god", "impute ... unto their god", "is his god", "And doth ascribe ... to his god", "is their god"]
   }

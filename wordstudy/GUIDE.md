@@ -1,7 +1,10 @@
 # Drafting guide: the word-study readings
 
-This is the method of the Biblography Word Study, written down so that every verse is
-drafted the same way, by whoever drafts it. This copy serves Kings & The Kingdom (copied
+This is the method of **verselation**: writing this project's own literal English for a
+passage, word by word from the Hebrew or Greek, with notes on the choices made (Ethan's word,
+24 Dec 2026; see `..\..\Biblography\lexicon.md`; the page's own label is "This Project's
+Literal English"). It is written down so that every verse is drafted the same way, by whoever
+drafts it. This copy serves Kings & The Kingdom (copied
 26 Nov 2026); the method is unchanged, and the register below adds a Kings section. The
 finished examples are the Taxes drafts `C:\Users\ethan\Desktop\Biblography\wordstudy\authored\`
 `p2.json` (Greek), `q4.json` and `h5.json` (Hebrew); those ids are Taxes ids, not this
@@ -40,7 +43,9 @@ This is **our own literal translation** of the verse, built as a list of pieces:
   first: `{"t": "you did not sow", "w": ["20", "19"]}`.
 - `{"t": "one", "sup": "Supplied in English. The Greek leaves the subject unstated."}`:
   English that adds meaning nothing in the original carries. It is shown in italics, as
-  the KJV prints its added words. Use it sparingly and give the reason.
+  the KJV prints its added words. Use it sparingly and give the reason. A supplied "is", "are"
+  or "am" standing on its own, where the original sets two phrases side by side with no verb, is
+  always marked this way, never written as glue (settled 24 Dec 2026).
 - `" and "`, `", "`, `".’"`: plain strings are punctuation, spaces, and small English
   glue (an "a", an "and" joining a participle to its verb) that adds no meaning.
 
@@ -202,6 +207,32 @@ Added 26 Nov 2026, for Kings & The Kingdom. Rule, force and war: keep these apar
 | אֲדֹנָי יְהוִה | the Lord GOD | |
 | ἀρχή (of a power) | rule; plural principalities | |
 | סוּס, ἵππος | horse | |
+| קְרָב | war (the rarer, poetic word; מִלְחָמָה beside it is then "battle", Psalm 144:1) | |
+| πολεμέω | wage war | |
+| νικάω | overcome | conquer |
+| כֹּחַ | power | strength (kept for חַיִל) |
+| שַׂר, רֹזֵן | prince | ruler |
+| שָׂרַר | govern | rule |
+| שָׁלַט; רָדָה | domineer; dominate | rule |
+| שָׁלְטָן (Aramaic) | dominion | |
+| קָצִין, χιλίαρχος | commander | |
+| κυριεύω; ἐξουσιάζω | lord over; hold authority over | |
+| δυνάστης | potentate | ruler |
+| ἰσχυρός (of people) | mighty | strong |
+| חָקַק, חֵקֶק | enact, statute | decree (kept for דָּת, גְּזֵרָה) |
+| מִשְׁפָּט; דִּין | justice; judgment | |
+| עֵצָה; מַחֲשָׁבָה | counsel; plan | |
+| נָכָה; הָרַג | strike down; kill | |
+| ἀναιρέω | put to death | kill |
+| σφάζω | slaughter | slay |
+| חָרַם | devote to destruction | |
+| שָׁלָל; בָּזַז | spoil; plunder | |
+| שָׁבַר | break | shatter (kept for Aramaic דְּקַק) |
+| תְּשׁוּעָה | victory, or safety: choose by context and note it | |
+| חַיָּה (of the field) | beast | animal |
+| דַּל | weak | poor (kept for עָנִי) |
+| עוֹלָם; Aramaic עָלַם | forever (one word), everlasting | for ever |
+| סֵפֶר | scroll; letter where it is sent | book |
 | רֶכֶב, ἅρμα | chariot(s) | |
 | נָקָם, נְקָמָה, ἐκδίκησις | vengeance | revenge |
 | נָקַם, ἐκδικέω | avenge, take vengeance | |

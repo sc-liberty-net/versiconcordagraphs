@@ -38,7 +38,7 @@
   "05": {
    "s": ["he", "who"],
    "r": "Resumes Nimrod as the subject of the new clause.",
-   "n": "The YLT line in the brief stops after 'Nimrod', so it has no rendering for the rest of the verse.",
+   "n": "The YLT ends this verse at 'Nimrod' and puts the rest in its next verse, so it has no rendering here for those words.",
    "t": ["he", "who", "he", "he", "he", null, "who"]
   },
   "06": {
@@ -69,7 +69,7 @@
   "02": {"i": [2], "m": 2},
   "04": {"i": [3, 4], "m": 4},
   "05": {"i": [5], "m": 5},
-  "06": {"i": [6], "m": 6, "lemma": "ἄρχω", "strong": "G0756", "n": "ἤρξατο, aorist middle of ἄρχω, 'begin'; the brief gives no dictionary form."},
+  "06": {"i": [6], "m": 6, "lemma": "ἄρχομαι", "strong": "G0756", "n": "ἤρξατο, from ἄρχομαι, the middle of ἄρχω, 'begin'; the brief gives no dictionary form."},
   "07": {"i": [7], "m": 7},
   "08": {"i": [8], "m": 8, "n": "γίγας, 'giant': the Greek translators made the mighty man a giant."},
   "09": {"i": [9, 10, 11], "m": 11}

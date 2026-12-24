@@ -3,7 +3,7 @@
  "en": [
   {"t": "For", "w": ["01"]}, " ",
   {"t": "he has said", "w": ["02"]}, ", “",
-  {"t": "By the strength of", "w": ["03"]}, " ",
+  {"t": "By the power of", "w": ["03"]}, " ",
   {"t": "my hand", "w": ["04"]}, " ",
   {"t": "I have acted", "w": ["05"]}, ", ",
   {"t": "and by my wisdom", "w": ["06"]}, ", ",
@@ -31,9 +31,9 @@
    "t": ["he saith", "he said", "he hath said", "he hath said", "he hath said", "he hath said", "he says"]
   },
   "03": {
-   "s": ["by the strength of", "by the power of", "by the might of"],
+   "s": ["by the power of", "by the strength of", "by the might of"],
    "r": "The king credits his own force.",
-   "n": "Gesenius gives 'strength, power, might', and records a bad sense, 'violence'.",
+   "n": "Gesenius gives 'strength, power, might', and records a bad sense, 'violence'. Our English keeps 'power' for this word throughout; most of the translations have 'strength' here.",
    "t": ["By the strength of", "By ye power of", "By the strength of", "by the strength of", "By the strength of", "By the power of", "By the strength of"]
   },
   "04": {

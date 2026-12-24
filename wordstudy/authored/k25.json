@@ -2,7 +2,7 @@
  "id": "k25",
  "en": [
   {"t": "These", "w": ["01"]}, " ",
-  {"t": "will make war", "w": ["05"]}, " ",
+  {"t": "will wage war", "w": ["05"]}, " ",
   {"t": "with", "w": ["02"]}, " ",
   {"t": "the", "w": ["03"]}, " ",
   {"t": "Lamb", "w": ["04"]}, ", ",
@@ -45,7 +45,7 @@
          "r": "The Lamb, the figure for Christ in this book, as the one attacked.",
          "n": "Abbott-Smith calls the word a diminutive and gives \"a little lamb, a lamb\".",
          "t": ["Lamb", "Lambe", "Lamb", "Lamb", "Lamb", "Lamb"]},
-  "05": {"s": ["will make war", "will fight", "will wage war"],
+  "05": {"s": ["will wage war", "will make war", "will fight"],
          "r": "Future: the kings will go to war.",
          "n": "Abbott-Smith gives \"to make war, fight\". The noun it comes from is the one this study renders \"war\".",
          "t": ["shall make war", "shall fight", "shall fight", "shall war", "shall make war", "will make war"]},

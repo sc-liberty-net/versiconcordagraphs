@@ -1,7 +1,7 @@
 {
  "id": "k11",
  "en": [
-  {"t": "Many", "w": ["01"]}, " are ",
+  {"t": "Many", "w": ["01"]}, " ", {"t": "are", "sup": "Supplied in English. The Hebrew has no verb here."}, " ",
   {"t": "the plans", "w": ["02"]}, " ",
   {"t": "in the heart of", "w": ["03"]}, " ",
   {"t": "a man", "w": ["04"]}, ", ",

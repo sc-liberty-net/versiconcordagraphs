@@ -1,14 +1,14 @@
 {
  "id": "x3",
  "en": [
-  {"t": "Mine", "w": ["01"]}, " are ",
+  {"t": "Mine", "w": ["01"]}, " ", {"t": "are", "sup": "Supplied in English. The Hebrew has no verb here."}, " ",
   {"t": "vengeance", "w": ["02"]}, " ",
   {"t": "and recompense", "w": ["03"]}, ", ",
   {"t": "at the time", "w": ["04"]}, " ",
   {"t": "their foot", "w": ["06"]}, " ",
   {"t": "will slip", "w": ["05"]}, "; ",
   {"t": "for", "w": ["07"]}, " ",
-  {"t": "near", "w": ["08"]}, " is ",
+  {"t": "near", "w": ["08"]}, " ", {"t": "is", "sup": "Supplied in English. The Hebrew has no verb here."}, " ",
   {"t": "the day of", "w": ["09"]}, " ",
   {"t": "their calamity", "w": ["10"]}, ", and ",
   {"t": "the things prepared", "w": ["12"]}, " ",

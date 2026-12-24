@@ -17,7 +17,7 @@
   {"t": "my hand", "w": ["15"]}, " ",
   {"t": "against him", "w": ["16"]}, ", ",
   {"t": "for", "w": ["17"]}, " ",
-  {"t": "he", "w": ["20"]}, " is ",
+  {"t": "he", "w": ["20"]}, " ", {"t": "is", "sup": "Supplied in English. The Hebrew has no verb here."}, " ",
   {"t": "the anointed of", "w": ["18"]}, " ",
   {"t": "the LORD", "w": ["19"]}, ".”"
  ],

@@ -6,7 +6,7 @@
   {"t": "a covenant", "w": ["03"]}, " ",
   {"t": "in that day", "w": ["04", "05"]}, " ",
   {"t": "with", "w": ["06"]}, " ",
-  {"t": "the animals of", "w": ["07"]}, " ",
+  {"t": "the beasts of", "w": ["07"]}, " ",
   {"t": "the field", "w": ["08"]}, ", ",
   {"t": "and with", "w": ["09"]}, " ",
   {"t": "the birds of", "w": ["10"]}, " ",
@@ -59,7 +59,7 @@
    "t": ["with", "with", "with", "with", "with", "with", "with"]
   },
   "07": {
-   "s": ["the animals of", "the wild beasts of", "the living creatures of"],
+   "s": ["the beasts of", "the animals of", "the wild beasts of", "the living creatures of"],
    "r": "Wild animals, which will no longer threaten the people.",
    "n": "The word is from the root 'to live', 'a living thing', and is singular here, used for the whole class. Joined with 'field', it means wild animals, which Geneva makes explicit.",
    "t": ["the beasts of", "the wilde beasts", "the beasts of", "the beasts of", "the beasts of", "the beast of", "the beasts of"]
@@ -130,7 +130,7 @@
   "19": {
    "s": ["the land", "the earth", "the country"],
    "r": "Israel's land, now free of war.",
-   "n": "The word can mean 'earth' or 'land'; the brief lexicon lists both. Next to the ground and the field of the animals, a reasonable reading is the people's own land, as most modern translations take it.",
+   "n": "The word can mean 'earth' or 'land'; the brief lexicon lists both. Next to the ground and the field of the beasts, a reasonable reading is the people's own land, as most modern translations take it.",
    "t": ["the earth", "the earth", "the land", "the land", "the land", "the land", "the land"]
   },
   "20": {
