@@ -27,8 +27,8 @@ GUIDE.md is the ruling.
 - g4, Jeremiah 27:6: the Greek has no "my servant".
 - SETTLED (Ethan, 24 Dec) v10, Matthew 18:22: "seventy times seven", as most
   translations have it; "seventy-seven times" and the Lamech link are in the note. The Septuagint of Genesis 4:24 (v4, Lamech) has the same two Greek words.
-- SETTLED (Ethan, 24 Dec) k28, Luke 17:21: "among you" in the text. He likes Abbott-Smith's
-  giving both, so the note and hover keep "within you" beside it on equal footing.
+- SETTLED (Ethan, 24 Dec) k28, Luke 17:21: "within you" in the text, as most translations have it. He likes Abbott-Smith's
+  giving both, so the note and hover keep "among you" beside it on equal footing.
 - B18: ὀψώνιον "pay" (vs μισθός "wage"); ἔθνη "nations"; στράτευμα "army/armies"; διασείω "shake down"; τέλος "end" with note on "toll"; ἀκοή "reports".
 - B17: ἀρχή "principalities" (pl.), "rule" (sing.) vs ἄρχων "ruler": add to register; κοσμοκράτωρ "world rulers"; αἰών "age"; καταργέω "abolish"; νικάω "overcome"; τέλος "end" (k23), ψυχή "life" (k24).
 - B11: רֹזֵן "princes"; עֶבֶד "servant" in g4 (as c1); נָגַשׂ Niphal "was hard pressed" (n14); חָלַשׁ עַל "triumphed over". g7 2 Kings 19:35: Greek damaged. Five Greek dictionary forms supplied.

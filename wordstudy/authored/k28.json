@@ -13,7 +13,7 @@
   {"t": "kingdom", "w": ["11"]}, " ",
   {"t": "of God", "w": ["13", "12"]}, " ",
   {"t": "is", "w": ["16"]}, " ",
-  {"t": "among", "w": ["14"]}, " ",
+  {"t": "within", "w": ["14"]}, " ",
   {"t": "you", "w": ["15"]}, ".”"
  ],
  "words": {
@@ -56,9 +56,9 @@
   "13": {"s": ["of God"],
          "r": "Whose kingdom it is.",
          "t": ["of God", "of God", "of God", "of God", "of God", "of God"]},
-  "14": {"s": ["among", "within", "in the midst of", "inside"],
-         "r": "Where the kingdom is: among the people Jesus is speaking to, or within them.",
-         "n": "Abbott-Smith, citing this verse, gives both readings: \"among you\", and \"within you\", meaning in your hearts. The Greek allows either, and both are worth hearing here. This study's text has \"among\", as the BSB does and as Thayer prefers from the context; the other translations have \"within\", the word's plain sense.",
+  "14": {"s": ["within", "among", "in the midst of", "inside"],
+         "r": "Where the kingdom is: within the people Jesus is speaking to, or among them.",
+         "n": "Abbott-Smith, citing this verse, gives both readings: \"within you\", meaning in your hearts, and \"among you\". The Greek allows either, and both are worth hearing here. This study's text has \"within\", the word's plain sense and what most translations have; the BSB has \"in your midst\", which Thayer prefers from the context.",
          "t": ["within", "within", "within", "within", "within", "in ... midst"]},
   "15": {"s": ["you"],
          "r": "Plural: the Pharisees who asked, and those listening.",
