@@ -17,7 +17,7 @@
   {"t": "man", "w": ["17"]}, " ",
   {"t": "has domineered", "w": ["16"]}, " ",
   {"t": "over man", "w": ["18"]}, " ",
-  {"t": "to his harm", "w": ["19", "20"]}, "."
+  {"t": "to his own harm", "w": ["19", "20"]}, "."
  ],
  "words": {
   "01": {
@@ -123,9 +123,9 @@
    "t": ["to ... hurt", "to ... hurt", "to ... hurt", "to ... hurt", "to ... hurt", "to ... evil", "to ... detriment"]
   },
   "20": {
-   "s": ["his", "of him", "to him"],
-   "r": "The one harmed: either the ruled or the ruler himself.",
-   "n": "Literally 'to him'. The Hebrew does not say whether the harm falls on the one ruled or on the ruler; the KJV's 'his own hurt' takes it as the ruler. Both are reasonable readings.",
+   "s": ["his own", "his", "to him"],
+   "r": "The one harmed: the ruler himself, or else the one he rules.",
+   "n": "Literally 'to him'. The Hebrew does not say whether the harm falls on the ruler or on the one he rules, and both are reasonable readings. Our text follows most of the translations, which take it as the ruler's 'own'; the JPS and ASV leave it open with 'his hurt'.",
    "t": ["his own", "his owne", "his own", "his", "his", "his own", "his own"]
   }
  }

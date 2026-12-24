@@ -107,6 +107,11 @@ def greek_words(rows):
 def hebrew_words(rows):
     words = []
     for c in rows:
+        # STEPBible type X: words it adds from the Septuagint, not in the Hebrew manuscript. Left out, as
+        # most of the translations do (Ethan, 24 Dec 2026). In this corpus: only Genesis 4:8, "Let us go into
+        # the field", which the note on "spoke" there records.
+        if c[0].rsplit("=", 1)[-1].startswith("X"):
+            continue
         hebs, tl, en = c[1].split("/"), c[2].split("/"), c[3].split("/")
         sts, grs = c[4].split("/"), c[5].split("/")
         exp = c[11].split("/") if len(c) > 11 else []

@@ -10,7 +10,7 @@
   {"t": "he breaks", "w": ["07"]}, " ",
   {"t": "and cuts in two", "w": ["08"]}, " ",
   {"t": "the spear", "w": ["09"]}, "; ",
-  {"t": "wagons", "w": ["10"]}, " ",
+  {"t": "chariots", "w": ["10"]}, " ",
   {"t": "he burns", "w": ["11"]}, " ",
   {"t": "with fire", "w": ["12"]}, "."
  ],
@@ -69,14 +69,14 @@
    "t": ["the spear", "the speare", "the weapons", "the spear", "the spear", "the spear", "the spear"]
   },
   "10": {
-   "s": ["wagons", "war wagons", "carts", "chariots"],
+   "s": ["chariots", "wagons", "war wagons", "carts"],
    "r": "Wheeled vehicles of war, burned so they cannot be used again.",
-   "n": "The word is the ordinary one for a wagon or cart, not the word our register renders 'chariot'. Gesenius lists 'a military car' for this verse. The Douay-Rheims and BSB say 'shield', as the Greek does.",
+   "n": "The word is the ordinary one for a wagon or cart, not the usual Hebrew word for a chariot. Gesenius lists 'a military car' for this verse, and most of the translations have 'chariots', as our text does. The Douay-Rheims and BSB say 'shield', as the Greek does.",
    "t": ["the chariot", "the chariots", "the shield", "the chariots", "the chariots", "Chariots", "the shields"]
   },
   "11": {
    "s": ["he burns", "he burns up", "he sets on fire"],
-   "r": "God destroys the war wagons by fire.",
+   "r": "God destroys the chariots by fire.",
    "n": "BDB notes the verb with an object usually means to burn in order to destroy.",
    "t": ["he burneth", "burneth", "he shall burn", "He burneth", "He burneth", "he doth burn", "He burns"]
   },

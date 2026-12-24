@@ -27,8 +27,8 @@ his kin (Deuteronomy 17:16, 20). Hosea says later kings were made without God's
 choosing (Hosea 8:4).
 
 **F2 · Man's rule, as the text observes it.** *States* for each passage, *supports* as
-a pattern. Ecclesiastes sees one person exercise power over another to that person's
-harm (8:9), with power on the oppressors' side (4:1). Jesus says the same of the
+a pattern. Ecclesiastes sees one person exercise power over another to his own harm (8:9;
+the Hebrew can also mean the harm of the one ruled), with power on the oppressors' side (4:1). Jesus says the same of the
 nations: their rulers lord it over them (Matthew 20:25, Mark 10:42). In Luke's
 version the rulers are also hailed as benefactors (Luke 22:25): the ruler calls his
 domination a gift. The prophets' charge sheet is literal about bodies: rulers who

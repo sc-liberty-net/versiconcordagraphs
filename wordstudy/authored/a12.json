@@ -8,11 +8,11 @@
   {"t": "for the LORD", "w": ["04"]}, " ",
   {"t": "in burnt offerings", "w": ["05"]}, " ",
   {"t": "and sacrifices", "w": ["06"]}, " ",
-  {"t": "as in listening", "w": ["07"]}, " ",
-  {"t": "to the voice of", "w": ["08"]}, " ",
+  {"t": "as in obeying", "w": ["07"]}, " ",
+  {"t": "the voice of", "w": ["08"]}, " ",
   {"t": "the LORD", "w": ["09"]}, "? ",
   {"t": "Look", "w": ["10"]}, ", ",
-  {"t": "to listen", "w": ["11"]}, " ",
+  {"t": "to obey", "w": ["11"]}, " ",
   {"t": "is better", "w": ["13"]}, " ",
   {"t": "than sacrifice", "w": ["12"]}, ", ",
   {"t": "to pay attention", "w": ["14"]}, " ",
@@ -57,13 +57,13 @@
    "t": ["and sacrifices", "and sacrifices", "and victims", "and sacrifices", "and sacrifices", "and sacrifices", "and sacrifices"]
   },
   "07": {
-   "s": ["as in listening", "as in obeying", "as in heeding"],
+   "s": ["as in obeying", "as in listening to", "as in heeding"],
    "r": "Hearing the LORD's voice and doing what it says.",
-   "n": "The verb is 'hear', and with 'to the voice of' it means to heed; STEPBible tags it here with the 'obey' sense. Our English keeps 'listen' so the reader sees the hearing-word the Hebrew uses, as in 1 Samuel 8:7.",
+   "n": "The verb is 'hear', the one our English renders 'listen' in 1 Samuel 8:7; with 'to the voice of' it means to heed. STEPBible tags it here with the 'obey' sense, and most of the translations say 'obey', as our text does. The JPS and YLT keep the hearing-word with 'hearkening'.",
    "t": ["as in obeying", "as when ... is obeyed", "should be obeyed", "as in hearkening", "as in obeying", "as in hearkening", "as much as in obedience"]
   },
   "08": {
-   "s": ["to the voice of", "to the word of"],
+   "s": ["the voice of", "the word of"],
    "r": "What the LORD said, his command to Saul.",
    "t": ["the voice of", "the voyce of", "the voice of", "to the voice of", "the voice of", "to the voice of", "to ... voice"]
   },
@@ -79,9 +79,9 @@
    "t": ["Behold", "beholde", null, "Behold", "Behold", "lo", "Behold"]
   },
   "11": {
-   "s": ["to listen", "to obey", "obedience", "hearing"],
+   "s": ["to obey", "to listen", "obedience", "hearing"],
    "r": "Hearing God and doing what he says.",
-   "n": "The same verb and form as before, now standing alone as the subject: 'to listen is better'. STEPBible tags it 'obey'; most translations say 'to obey'.",
+   "n": "The same verb and form as before, now standing alone as the subject; literally, 'to listen is better'. STEPBible tags it 'obey', and most of the translations say 'to obey'.",
    "t": ["to obey", "to obey", "obedience", "to obey", "to obey", "hearkening", "obedience"]
   },
   "12": {
@@ -92,14 +92,14 @@
   },
   "13": {
    "s": ["is better", "is good", "is preferable"],
-   "r": "Ranks listening above sacrifice.",
+   "r": "Ranks obeying above sacrifice.",
    "n": "The Hebrew has the plain adjective 'good'; with the 'from' on 'sacrifice' it means 'better'.",
    "t": ["is better", "is better", "is better", "is better", "is better", "is better", "is better"]
   },
   "14": {
    "s": ["to pay attention", "to heed", "to hearken", "attentiveness"],
-   "r": "Attentive heeding, set beside listening.",
-   "n": "Gesenius takes the original idea to be sharpening, as of an animal pricking up its ears; in this form, 'to give attention'. It is a different word from 'listen', so our English uses a different phrase.",
+   "r": "Attentive heeding, set beside obeying.",
+   "n": "Gesenius takes the original idea to be sharpening, as of an animal pricking up its ears; in this form, 'to give attention'. It is a different word from the one rendered 'obey', so our English uses a different phrase.",
    "t": ["to hearken", "to hearken", "to hearken", "to hearken", "to hearken", "to give attention", "attentiveness"]
   },
   "15": {

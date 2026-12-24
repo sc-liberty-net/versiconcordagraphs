@@ -1,9 +1,9 @@
 {
  "id": "a2",
  "en": [
-  {"t": "The trees", "w": ["03"]}, " ",
+  {"t": "One day", "w": ["01"]}, " ",
+  {"t": "the trees", "w": ["03"]}, " ",
   {"t": "went", "w": ["02"]}, " ",
-  {"t": "in earnest", "w": ["01"]}, " ",
   {"t": "to anoint", "w": ["04"]}, " ",
   {"t": "a king", "w": ["06"]}, " ",
   {"t": "over them", "w": ["05"]}, "; ",
@@ -14,9 +14,9 @@
  ],
  "words": {
   "01": {
-   "s": ["in earnest", "indeed", "once", "going"],
-   "r": "Strengthens the verb that follows: the trees really did set out.",
-   "n": "This is the infinitive absolute of the same verb, 'going they went', a Hebrew way of stressing an action. A reasonable reading is that it stresses their resolve; the KJV, JPS and ASV turn it into 'on a time', the BSB into 'One day', and YLT into 'diligently'.",
+   "s": ["one day", "once", "in earnest", "indeed"],
+   "r": "Opens the fable; in form it strengthens the verb that follows.",
+   "n": "This is the infinitive absolute of the same verb, 'going they went', a Hebrew way of stressing an action. Most of the translations turn it into a story opening, 'on a time' (KJV, JPS, ASV) or 'One day' (BSB), as our text does. It can also stress the trees' resolve, 'in earnest'; YLT has 'diligently'.",
    "t": ["on a time", null, null, "on a time", "on a time", "diligently", "One day"]
   },
   "02": {

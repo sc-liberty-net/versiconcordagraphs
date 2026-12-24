@@ -3,12 +3,10 @@
  "en": [
   "And ",
   {"t": "Cain", "w": ["02"]}, " ",
-  {"t": "said", "w": ["01"]}, " ",
+  {"t": "spoke", "w": ["01"]}, " ",
   {"t": "to", "w": ["03"]}, " ",
   {"t": "Abel", "w": ["04"]}, " ",
-  {"t": "his brother", "w": ["05"]}, ", “",
-  {"t": "Let us go", "w": ["0501"]}, " ",
-  {"t": "into the field", "w": ["0502"]}, ".” ",
+  {"t": "his brother", "w": ["05"]}, ". ",
   {"t": "And it happened", "w": ["06"]}, ", ",
   {"t": "when they were", "w": ["07"]}, " ",
   {"t": "in the field", "w": ["08"]}, ", that ",
@@ -21,9 +19,9 @@
  ],
  "words": {
   "01": {
-   "s": ["said", "spoke", "talked"],
+   "s": ["spoke", "said", "talked"],
    "r": "Cain speaks to his brother.",
-   "n": "The 'And' at the start of our English is the prefix on this verb, the form Hebrew uses to carry a story forward. The verb is 'say', which normally introduces the words said; the KJV's 'talked' and the ASV's 'told' are what translations say when no words follow.",
+   "n": "The verb is 'say', which normally introduces the words said, but the Hebrew manuscript STEPBible follows (the Leningrad codex) gives none. The Septuagint has Cain say 'Let us go into the field', and the Douay-Rheims, YLT and BSB include it. Our text leaves it out, as the KJV, Geneva, JPS and ASV do, and says 'spoke' because no words follow.",
    "t": ["talked", "spake", "said", "spoke", "told", "saith", "said"]
   },
   "02": {
@@ -47,17 +45,6 @@
    "s": ["his brother"],
    "r": "Their kinship, named before the killing.",
    "t": ["his brother", "his brother", "his brother", "his brother", "his brother", "his brother", "his brother"]
-  },
-  "0501": {
-   "s": ["let us go", "let us go out", "come, let us go"],
-   "r": "Cain's invitation to his brother.",
-   "n": "These two words are in STEPBible's text, but KJV, Geneva, JPS and ASV have nothing for them. A reasonable reading is that the Hebrew text those translations follow lacks Cain's words here; the Septuagint has them, and the Douay-Rheims, YLT and BSB give them.",
-   "t": [null, null, "Let us go forth", null, null, "Let us go", "Let us go out"]
-  },
-  "0502": {
-   "s": ["into the field", "out to the field", "into the open country"],
-   "r": "Out of sight, into the open country.",
-   "t": [null, null, "abroad", null, null, "into the field", "to the field"]
   },
   "06": {
    "s": ["and it happened", "and it was", "and it came to pass"],
@@ -112,13 +99,17 @@
   }
  },
  "lxx": {
+  "_extra": {
+    "8": "Διέλθωμεν (let us go out), from διέρχομαι: with the next three words, Cain's words to Abel, which the Hebrew manuscript lacks.",
+    "9": "εἰς (into): part of Cain's words.",
+    "10": "τὸ (the): part of Cain's words.",
+    "11": "πεδίον (plain): part of Cain's words, the same word as 'field' later in the verse."
+  },
   "01": {"i": [0, 1], "m": 1},
   "02": {"i": [2], "m": 2},
   "03": {"i": [3], "m": 3},
   "04": {"i": [4], "m": 4},
   "05": {"i": [5, 6, 7], "m": 6},
-  "0501": {"i": [8], "m": 8, "lemma": "διέρχομαι", "strong": "G1330", "n": "Διέλθωμεν, 'let us go through, go out', from διέρχομαι; the brief gives no dictionary form."},
-  "0502": {"i": [9, 10, 11], "m": 11, "n": "πεδίον, 'plain', the same word as 'field' later in the verse."},
   "06": {"i": [12, 13], "m": 13},
   "07": {"i": [14, 15, 16, 17], "m": 16},
   "08": {"i": [18, 19, 20], "m": 20},

@@ -8,7 +8,7 @@
   {"t": "into lances", "w": ["05"]}, "; ",
   {"t": "let the weak man say", "w": ["07", "06"]}, ", ‘",
   {"t": "I", "w": ["09"]}, " am ",
-  {"t": "a warrior", "w": ["08"]}, ".’"
+  {"t": "strong", "w": ["08"]}, ".’"
  ],
  "words": {
   "01": {
@@ -42,26 +42,26 @@
   },
   "06": {
    "s": ["the weak man", "the weak", "the feeble"],
-   "r": "Even the one with no strength is to claim to be a fighter.",
+   "r": "Even the one with no strength is to claim to be strong.",
    "n": "Gesenius records this word only here, 'weak'.",
    "t": ["the weak", "the weake", "the weak", "the weak", "the weak", "the weak", "the weak"]
   },
   "07": {
    "s": ["let him say", "he is to say", "he must say"],
-   "r": "The weak man is called to declare himself a warrior.",
+   "r": "The weak man is called to declare himself strong.",
    "n": "The form is imperfect; in a call to arms like this a reasonable reading is a command, 'let him say', as every translation takes it. Our English joins it with 'the weak man' in one phrase because English needs 'let' first.",
    "t": ["let ... say", "let ... say", "Let ... say", "let ... say", "let ... say", "Let ... say", "Let ... say"]
   },
   "08": {
-   "s": ["a warrior", "mighty", "strong", "a hero"],
-   "r": "A strong fighting man.",
-   "n": "Gesenius gives 'strong, mighty', and says it is commonly used of an impetuous soldier, a hero. The translations make it an adjective, 'strong'; STEPBible's gloss is 'a warrior'.",
+   "s": ["strong", "a warrior", "mighty", "a hero"],
+   "r": "Strong, as a fighting man is strong.",
+   "n": "Gesenius gives 'strong, mighty', and says it is commonly used of an impetuous soldier, a hero. Most of the translations have 'strong' here, as our text does. STEPBible's gloss is 'a warrior', which is how our English renders the word elsewhere.",
    "t": ["strong", "strong", "strong", "strong", "strong", "mighty", "strong"]
   },
   "09": {
    "s": ["I", "I myself"],
    "r": "The weak man speaking of himself.",
-   "n": "Hebrew needs no verb here: literally 'a warrior I'. The 'am' is supplied in English. The pronoun comes last, which gives it weight.",
+   "n": "Hebrew needs no verb here: literally 'strong I', or 'a warrior I'. The 'am' is supplied in English. The pronoun comes last, which gives it weight.",
    "t": ["I am", "I am", "I am", "I am", "I am", "I am", "I am"]
   }
  },

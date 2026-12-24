@@ -4,7 +4,7 @@
   {"t": "A deception", "w": ["01"]}, " ",
   {"t": "is", "sup": "Supplied in English. The Hebrew sets the two nouns side by side with no verb."}, " ",
   {"t": "the horse", "w": ["02"]}, " ",
-  {"t": "for victory", "w": ["03"]}, ", ",
+  {"t": "for safety", "w": ["03"]}, ", ",
   {"t": "and by the greatness of", "w": ["04"]}, " ",
   {"t": "its strength", "w": ["05"]}, " ",
   {"t": "it does not deliver", "w": ["07", "06"]}, "."
@@ -12,7 +12,7 @@
  "words": {
   "01": {
    "s": ["a deception", "a lie", "a false hope", "a disappointment", "a vain thing"],
-   "r": "The horse promises a victory it cannot give.",
+   "r": "The horse promises a safety it cannot give.",
    "n": "The word is the ordinary Hebrew word for a lie. BDB glosses it as what deceives, disappoints, and betrays one, which is the sense here: the horse is not lying, it lets down whoever trusts it. The word stands first in the Hebrew for emphasis.",
    "t": ["a vain thing", "a vaine", "Vain", "a vain thing", "a vain thing", "A false thing", "a vain hope"]
   },
@@ -23,9 +23,9 @@
    "t": ["An horse", "A horse", "the horse", "A horse", "A horse", "the horse", "A horse"]
   },
   "03": {
-   "s": ["for victory", "for deliverance", "for salvation", "for safety"],
-   "r": "What the horse is trusted to bring: winning, and with it rescue.",
-   "n": "Gesenius gives two senses, 'deliverance, help, welfare' and 'victory'; STEPBible tags this occurrence as 'victory'. Our 'victory' follows that tag; 'salvation' (BSB) and 'safety' (KJV) take the first sense.",
+   "s": ["for safety", "for victory", "for deliverance", "for salvation"],
+   "r": "What the horse is trusted to bring: rescue in battle, and with it victory.",
+   "n": "Gesenius gives two senses, 'deliverance, help, welfare' and 'victory'. Most of the translations take the first here, with 'safety', and our text follows them; the BSB has 'salvation'. STEPBible tags this occurrence as 'victory', which also fits a war horse.",
    "t": ["for safety", "helpe", "for safety", "for safety", "for safety", "for safety", "for salvation"]
   },
   "04": {
