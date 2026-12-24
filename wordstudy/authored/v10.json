@@ -10,8 +10,7 @@
   {"t": "seven times", "w": ["09"]}, ", ",
   {"t": "but", "w": ["10"]}, " ",
   {"t": "up to", "w": ["11"]}, " ",
-  {"t": "seventy times", "w": ["12"]}, " ",
-  {"t": "seven", "w": ["13"]}, ".”"
+  {"t": "seventy-seven times", "w": ["12", "13"]}, ".”"
  ],
  "words": {
   "01": {"s": ["says", "said", "answers"],
@@ -49,9 +48,9 @@
   "11": {"s": ["up to", "until"],
          "r": "Sets the new count.",
          "t": ["Until", "Vnto", "till", "Until", "till", null]},
-  "12": {"s": ["seventy times", "seventy"],
+  "12": {"s": ["seventy-seven times", "seventy times seven"],
          "r": "With the next word, a number past keeping count.",
-         "n": "Abbott-Smith records two readings of this phrase: \"seventy times seven\" and \"seventy-seven times\". The Septuagint of Genesis 4:24 has these same two Greek words for Lamech's boast of vengeance, where the Hebrew is \"seventy and seven\"; a reasonable reading is that this favours \"seventy-seven times\" and that Jesus' number answers Lamech's. This study keeps the literal \"seventy times seven\"; the BSB takes the other reading.",
+         "n": "Abbott-Smith records two readings of this phrase: \"seventy times seven\", which is the Greek word for word and what most translations have, and \"seventy-seven times\", as the BSB has it. The Septuagint of Genesis 4:24 has these same two Greek words for Lamech's boast of vengeance, where the Hebrew is \"seventy and seven\". This study follows that number; a reasonable reading is that Jesus' forgiveness answers Lamech's vengeance, though Matthew does not cite Genesis.",
          "t": ["seventy times", "seuentie times", "seventy times", "seventy times", "seventy times", "seventy"]},
   "13": {"s": ["seven"],
          "r": "Completes the number.",

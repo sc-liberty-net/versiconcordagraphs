@@ -6,7 +6,7 @@
   {"t": "the year", "w": ["03"]}, ", ",
   {"t": "at the time of", "w": ["04"]}, " ",
   {"t": "the going out of", "w": ["05"]}, " ",
-  {"t": "the messengers", "w": ["06"]}, ", that ",
+  {"t": "the kings", "w": ["06"]}, ", that ",
   {"t": "David", "w": ["08"]}, " ",
   {"t": "sent", "w": ["07"]}, " ",
   {"t": "Joab", "w": ["10", "09"]}, ", ",
@@ -57,9 +57,9 @@
    "t": ["go forth to battle", "goe forth to battell", "go forth to war", "go out to battle", "go out to battle", "the going out of", "march out to war"]
   },
   "06": {
-   "s": ["the messengers", "the kings"],
-   "r": "Those who go out at this season, most likely kings leading their armies.",
-   "n": "The word as written and as STEPBible tags it is 'the messengers', and YLT renders it so. The Septuagint (βασιλέων) and the other translations read 'kings', a word that differs from it in Hebrew by one letter. A reasonable reading is 'kings', which fits David staying at home while his army goes; our English keeps the word in the brief.",
+   "s": ["the kings", "the messengers"],
+   "r": "Kings, who go out to war with their armies at this season.",
+   "n": "The Hebrew shown here is the Leningrad codex's 'the messengers', which YLT follows; 'the kings' (הַמְּלָכִים) differs from it by one silent letter. STEPBible records 'the kings' in the Cairo codex, and the Septuagint (βασιλέων), the parallel account in 1 Chronicles and the other translations have it too. This study follows them: David stays home in the season when kings go out.",
    "t": ["kings", "Kinges", "kings", "kings", "kings", "the messengers", "kings"]
   },
   "07": {

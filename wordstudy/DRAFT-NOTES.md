@@ -21,15 +21,14 @@ GUIDE.md is the ruling.
 - ὑπηρέτης "attendants" (h1), σφάζω "slaughtered" (h14) (pilot).
 
 ## For Ethan
-- c1, 2 Samuel 11:1: the Hebrew as written reads "messengers"; the margin reading and the
-  translations have "kings". Our English has "the messengers", with "kings" in a note.
+- SETTLED (Ethan, 24 Dec) c1, 2 Samuel 11:1: "the kings", with "the messengers" in the note.
+  The Leningrad codex has "messengers"; "kings" is the Cairo codex (not a margin reading, as
+  this file first said), the Septuagint, 1 Chronicles 20:1 and six of the seven translations.
 - g4, Jeremiah 27:6: the Greek has no "my servant".
-- v10, Matthew 18:22: drafted "seventy times seven", with "seventy-seven times" in a note.
-  READING.md F3 reads it against Lamech's seventy-sevenfold (Genesis 4:24, v4). Worth
-  checking whether the Septuagint of Genesis 4:24 (in v4's brief) uses the same Greek, and
-  saying so in the note if it does.
-- k28, Luke 17:21: ἐντός drafted "within" you, with "among" in a note. A reading with
-  weight for this topic; Ethan may want to choose.
+- SETTLED (Ethan, 24 Dec) v10, Matthew 18:22: "seventy-seven times", with "seventy times
+  seven" in the note. The Septuagint of Genesis 4:24 (v4, Lamech) has the same two Greek words.
+- SETTLED (Ethan, 24 Dec) k28, Luke 17:21: "among you" in the text. He likes Abbott-Smith's
+  giving both, so the note and hover keep "within you" beside it on equal footing.
 - B18: ὀψώνιον "pay" (vs μισθός "wage"); ἔθνη "nations"; στράτευμα "army/armies"; διασείω "shake down"; τέλος "end" with note on "toll"; ἀκοή "reports".
 - B17: ἀρχή "principalities" (pl.), "rule" (sing.) vs ἄρχων "ruler": add to register; κοσμοκράτωρ "world rulers"; αἰών "age"; καταργέω "abolish"; νικάω "overcome"; τέλος "end" (k23), ψυχή "life" (k24).
 - B11: רֹזֵן "princes"; עֶבֶד "servant" in g4 (as c1); נָגַשׂ Niphal "was hard pressed" (n14); חָלַשׁ עַל "triumphed over". g7 2 Kings 19:35: Greek damaged. Five Greek dictionary forms supplied.
