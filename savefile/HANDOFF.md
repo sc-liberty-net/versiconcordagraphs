@@ -119,11 +119,15 @@ on the page. Not published.**
   pass), all listed in `wordstudy/DRAFT-NOTES.md`. Do not reopen them.
 - Every original word used in two or more passages was compared
   (`audit_renderings.py --content`); the register has the settled words.
-- Still not published. He has not read through the rest of the 216 readings.
+- **Shipped 24 Dec:** source 341be0d on `versicon` and `liberty`, live page gh-pages a7893a1
+  (`index.html` and `wordstudy.js`), checked live at 1400 px and 375 px. `wordstudy.js` loads on the
+  first pick; the page test has a Word Study pass. Ethan approved the badge "Draft By Claude,
+  Not Yet Reviewed" for the public page.
+- He has not read through the rest of the 216 readings; the page marks them as drafts.
 
 ## Not Done
 
-- **Word Study:** Ethan's review of the readings; the smoke test's Word Study pass; publishing.
+- **Word Study:** Ethan's review of the readings.
 - **No `lex` links.** `lemma.py` has not been run over this corpus. Some `con` links
   may share Hebrew or Greek wording, for example the "kings of the earth" passages.
 - No motifs, no Word Study, no `findings.pdf`.

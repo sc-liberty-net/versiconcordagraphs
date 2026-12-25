@@ -16,8 +16,8 @@ This folder's branch `kings-and-the-kingdom` is pushed, never with force, to:
 No `preserve` repo exists for this topic yet.
 
 The live page is the public repo's `gh-pages` branch, folder `kings-and-the-kingdom/`:
-take a fresh clone into the scratchpad, copy `concordagraph.html` in as `index.html` and
-the `icons/` folder beside it, keep the root `index.html` card's counts current, commit,
+take a fresh clone into the scratchpad, copy `concordagraph.html` in as `index.html`, with
+`wordstudy.js` (when it has changed) and the `icons/` folder beside it, keep the root `index.html` card's counts current, commit,
 push, wait for the Pages build, then check
 https://sc-liberty-net.github.io/versiconcordagraphs/kings-and-the-kingdom/ at desktop
 and phone width. Run `python check_page.py` first; never publish on a red.
