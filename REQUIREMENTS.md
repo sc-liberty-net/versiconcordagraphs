@@ -1,7 +1,7 @@
 # Requirements: Kings & The Kingdom
 
 Ethan's decisions for this page, newest last. A line with a marker is checked at every
-ship by the `ship` skill's `check_requirements.py`. Never edit or delete a line to make
+ship by the `publish` skill's `check_requirements.py`. Never edit or delete a line to make
 the check pass.
 
 - Title is "Kings & The Kingdom", in Ethan's title case (16 Nov 2026). check: Kings &amp; The Kingdom  in: concordagraph.html
@@ -22,3 +22,5 @@ the check pass.
 - Compare and Read In Full links in a link colour, a size up (20 Nov 2026). check: --link:#8DBEE0  in: concordagraph.html
 - The crown emblem on the favicon, icons and card (16 Nov 2026). check: M21.5 21.5 L19.5 9.5  in: icons/favicon.svg
 - Every passage in our own literal English with the KJV beneath; hover a word for its alternatives, select it for the Hebrew or Greek study, as on the Taxes page (26 Nov 2026). check: window.WORDSTUDY  in: wordstudy.js
+- At a real fork in meaning, the majority of the translations goes in the text and the other readings in the note (24 Dec 2026). check: the majority goes in the text  in: wordstudy/GUIDE.md
+- The word studies are on the live page, marked as drafts not yet reviewed; the file loads when something is first picked, as on the Taxes page (24 Dec 2026). check: function loadStudy  in: concordagraph.html

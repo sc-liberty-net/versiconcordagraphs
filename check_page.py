@@ -39,6 +39,7 @@ sys.stdout.reconfigure(encoding='utf-8', errors='replace')
 SKILL = os.path.expanduser(r'~\.claude\skills\smoke-gate\scripts')
 BASELINE = 'smoke-baseline.out'
 PAGE = 'concordagraph.html'
+STUDY = os.path.join('wordstudy', 'embed.js')   # the Word Study's markup lives here, not in PAGE
 
 
 
@@ -75,7 +76,7 @@ if run('2/3  gate every printed line',
 
 if run('3/3  lint the suite\'s selectors',
        [sys.executable, os.path.join(SKILL, 'dead_selector_lint.py'),
-        'smoke_concordagraph.py', PAGE]):
+        'smoke_concordagraph.py', PAGE, STUDY]):
     sys.exit('FAILED: the suite holds a selector the page cannot satisfy.')
 
 os.remove(tmp)

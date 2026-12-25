@@ -1,8 +1,9 @@
 """smoke_concordagraph.py - load the built page in a real browser and print
 what it actually produced. Adapted on 16 Nov 2026 from the Taxes, Tithes, &
 Tribute suite (../Biblography/smoke_concordagraph.py, which explains WHY a page
-must be run, not read). This topic has no motifs and no Word Study, so those
-probes are gone; the phone probes gained pinch zoom.
+must be run, not read). This topic has no motifs, so those probes are gone; the
+phone probes gained pinch zoom. The first passes run without wordstudy.js (the
+page's fallback); a second copy carries it and is served as the web serves it.
 
 Every line is `label: value` and prints the population it examined, not a
 verdict. check_page.py gates every line against smoke-baseline.out.
@@ -28,6 +29,8 @@ if not os.path.exists(args.page):
 from playwright.sync_api import sync_playwright
 
 tmp = tempfile.mkdtemp(prefix='concordagraph-smoke-')
+tmp2 = tempfile.mkdtemp(prefix='concordagraph-smoke-ws-')
+shutil.copy(args.page, os.path.join(tmp2, 'index.html'))
 shutil.copy(args.page, os.path.join(tmp, 'index.html'))
 base = os.path.dirname(os.path.abspath(args.page))
 if os.path.isdir(os.path.join(base, 'icons')):
@@ -525,9 +528,110 @@ try:
             fatal.append('phone: %s' % e)
         ctx.close()
 
+        # --- the Word Study, served as the web serves it ------------------------
+        # A made-up https host answered from tmp2: a file:// copy may ask for
+        # verses.js, and the live page must not.
+        ws_src = os.path.join(base, 'wordstudy.js')
+        P('wordstudy.js present', os.path.exists(ws_src))
+        if not os.path.exists(ws_src):
+            fatal.append('wordstudy.js missing: run wordstudy/build.py')
+        else:
+            shutil.copy(ws_src, os.path.join(tmp2, 'wordstudy.js'))
+            CLICK = """(r) => { [...document.querySelectorAll('.node')].find(g => g.getAttribute('aria-label') === r)
+                .dispatchEvent(new MouseEvent('click', {bubbles: true})); }"""
+            for vlabel, vargs in (('desktop', dict(viewport={'width': 1400, 'height': 900})),
+                                  ('phone', dict(viewport={'width': 390, 'height': 844},
+                                                 is_mobile=True, has_touch=True))):
+                pre = 'word study %s ' % vlabel
+                touch = bool(vargs.get('has_touch'))
+                ctx = browser.new_context(**vargs)
+                wp = ctx.new_page()
+                asked, werr = [], []
+
+                def serve(route):
+                    name = route.request.url.split('/')[-1] or 'index.html'
+                    asked.append(name)
+                    f = os.path.join(tmp2, name)
+                    if os.path.exists(f):
+                        route.fulfill(path=f)
+                    else:
+                        route.fulfill(status=404, body='')
+                wp.route('https://smoke.test/**', serve)
+                wp.on('pageerror', lambda e: werr.append(str(e)))
+                wp.goto('https://smoke.test/', wait_until='load'); wp.wait_for_timeout(500)
+                early = 'wordstudy.js' in asked
+                P(pre + 'asked for before a pick', early)
+                ev(wp, CLICK, arg=HUB_REF)
+                try:
+                    wp.wait_for_selector('.ws-reading', timeout=15000)
+                except Exception:
+                    pass
+                st = ev(wp, """() => ({
+                    count: window.WS ? WS.count : 'NONE',
+                    reading: (document.querySelector('.ws-reading')||{}).textContent?.slice(58, 118) || 'NONE',
+                    kjv: (document.querySelector('.ws-kjv')||{}).textContent?.slice(0, 50) || 'NONE',
+                    words: document.querySelectorAll('.ws-e').length,
+                    summary: !!document.querySelector('.panel .gist-sm'),
+                    connections: document.querySelectorAll('.panel .link').length
+                })""")
+                for k in ('count', 'reading', 'kjv', 'words', 'summary', 'connections'):
+                    P(pre + k, pick(st, k))
+                w = wp.locator('.ws-e', has_text='kingdom').first
+                try:
+                    if not touch:
+                        w.hover(timeout=5000); wp.wait_for_timeout(150)
+                        P(pre + 'hover tip', ev(wp, """() => { const t = document.querySelector('.ws-tip');
+                            return t && !t.hidden ? t.textContent.replace(/\\s+/g, ' ').trim() : 'hidden'; }"""))
+                    (w.tap if touch else w.click)(timeout=5000)
+                    wp.wait_for_timeout(200)
+                except Exception as exc:
+                    P(pre + 'select failed', str(exc).splitlines()[0][:60])
+                sd = ev(wp, """() => ({
+                    pos: (document.querySelector('.ws-pos')||{}).textContent || 'NONE',
+                    orig: (document.querySelector('.ws-orig')||{}).textContent || 'NONE',
+                    lexicons: document.querySelectorAll('.ws-lex details').length,
+                    credit: !!document.querySelector('.ws-credit'),
+                    overflowX: document.documentElement.scrollWidth - innerWidth
+                })""")
+                for k in ('pos', 'orig', 'lexicons', 'credit', 'overflowX'):
+                    P(pre + 'word ' + k, pick(sd, k))
+                # following the same word to another passage, and Back again
+                hop = ev(wp, """() => {
+                    const b = [...document.querySelectorAll('[data-ws-goto]')]
+                        .find(x => WS.verseOf(x.dataset.wsGoto) !== bareId(picked));
+                    if (!b) return 'no link to another passage';
+                    b.click();
+                    const there = picked.ref, k = document.querySelector('.backbtn');
+                    if (!k || k.hidden) return there + ', no Back';
+                    k.click();
+                    return there + ', back at ' + picked.ref;
+                }""")
+                P(pre + 'same word elsewhere', hop)
+                back = ev(wp, """() => {
+                    document.querySelectorAll('.ws-e')[0].click();
+                    const b = document.querySelector('[data-ws-back]');
+                    if (!b) return 'NONE';
+                    b.click();
+                    return !!document.querySelector('.ws-reading');
+                }""")
+                P(pre + 'back to the passage', back)
+                P(pre + 'file requests', asked.count('wordstudy.js'))
+                P(pre + 'asks for verses.js', 'verses.js' in asked)
+                P(pre + 'page errors', len(werr))
+                for e in werr:
+                    fatal.append('word study %s: %s' % (vlabel, e))
+                if pick(st, 'words') in (0, 'MISSING') or pick(sd, 'orig') in ('NONE', 'MISSING') or back is not True:
+                    fatal.append('the Word Study did not open at %s width' % vlabel)
+                if early or 'verses.js' in asked or asked.count('wordstudy.js') != 1:
+                    fatal.append('the web copy loads the wrong files, or at the wrong time')
+                if not str(hop).endswith('back at ' + HUB_REF):
+                    fatal.append('Back does not return from a word followed to another passage')
+                ctx.close()
+
         browser.close()
 finally:
     shutil.rmtree(tmp, ignore_errors=True)
+    shutil.rmtree(tmp2, ignore_errors=True)
 
 P('fatal', len(fatal))
 for f in fatal:

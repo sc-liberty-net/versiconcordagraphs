@@ -97,4 +97,40 @@ phone back in the sheet bar: True
 phone near-miss tap selects: a passage
 phone height-only resize keeps the zoom: True
 phone console errors: 0
+wordstudy.js present: True
+word study desktop asked for before a pick: False
+word study desktop count: 216
+word study desktop reading: Jesus answered, “My kingdom is not of this world. If my king
+word study desktop kjv: King James VersionJesus answered, My kingdom is no
+word study desktop words: 30
+word study desktop summary: True
+word study desktop connections: 8
+word study desktop hover tip: βασιλεία, kingdom kingdom, reign, royal rule, kingship Select for the full study
+word study desktop word pos: John 18:36, word 4 of 42
+word study desktop word orig: βασιλεία
+word study desktop word lexicons: 2
+word study desktop word credit: True
+word study desktop word overflowX: 0
+word study desktop same word elsewhere: Matthew 4:8, back at John 18:36
+word study desktop back to the passage: True
+word study desktop file requests: 1
+word study desktop asks for verses.js: False
+word study desktop page errors: 0
+word study phone asked for before a pick: False
+word study phone count: 216
+word study phone reading: Jesus answered, “My kingdom is not of this world. If my king
+word study phone kjv: King James VersionJesus answered, My kingdom is no
+word study phone words: 30
+word study phone summary: True
+word study phone connections: 8
+word study phone word pos: John 18:36, word 4 of 42
+word study phone word orig: βασιλεία
+word study phone word lexicons: 2
+word study phone word credit: True
+word study phone word overflowX: 0
+word study phone same word elsewhere: Matthew 4:8, back at John 18:36
+word study phone back to the passage: True
+word study phone file requests: 1
+word study phone asks for verses.js: False
+word study phone page errors: 0
 fatal: 0

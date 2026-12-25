@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Concordagraph - Kings &amp; The Kingdom</title>
-<!-- Icons and the link preview card: written by make_icons.py into icons/ (Ethan, 22 Oct).
+<!-- Icons and the link preview card: written by make_icons.py into icons/ (22 Oct).
      The card's address must be absolute, so it names the live page's folder. -->
 <link rel="icon" href="icons/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="icons/favicon-32.png" sizes="32x32" type="image/png">
@@ -132,12 +132,12 @@ h1{font-family:Spectral,Georgia,serif; font-weight:600; font-size:26px; margin:0
 svg#net{display:block; width:100%; height:100%; touch-action:none; cursor:grab}
 svg#net.drag{cursor:grabbing}
 .panel{
-  /* Grows with the window (Ethan's C2, 13 Oct): 320px was cramped for the word
+  /* Grows with the window (C2, 13 Oct): 320px was cramped for the word
      study while the graph beside it had room to spare. */
   width:var(--panel-w, clamp(320px, 28vw, 440px)); flex:none; border-left:1px solid var(--line); background:var(--surface);
   overflow-y:auto; padding:18px 18px 44px;
 }
-/* Back: the panel's own history (Ethan, 18 Nov). A sticky bar of no height, so
+/* Back: the panel's own history (18 Nov). A sticky bar of no height, so
    the button stays in the top right corner as the panel scrolls. */
 .backbar{position:sticky; top:0; z-index:2; height:0; display:flex; justify-content:flex-end; align-items:flex-start}
 .backbtn{
@@ -149,7 +149,7 @@ svg#net.drag{cursor:grabbing}
 .backbtn:focus-visible{outline:2px solid var(--focus); outline-offset:2px}
 .backbtn[hidden]{display:none}
 .panel.has-back .ref{padding-right:84px}
-/* Drag handles on the edges of the two side columns (Ethan, 18 Nov). The
+/* Drag handles on the edges of the two side columns (18 Nov). The
    element has no width; its ::before is the 10px strip the pointer grabs. */
 .gutter{flex:none; width:0; position:relative; z-index:6; outline:none}
 .gutter::before{content:''; position:absolute; top:0; bottom:0; left:-5px; width:10px; cursor:col-resize; touch-action:none}
@@ -196,7 +196,7 @@ button.reset:hover{background:var(--sunk)}
 .link:hover .lref{text-decoration:underline}
 .lref{font-family:Spectral,Georgia,serif; font-size:15px}
 .lmeta{display:block; font-size:12.5px; color:var(--ink-2); margin-top:1px}
-/* A connection row (Ethan, 20 Nov): the kind and the strength as two small
+/* A connection row (20 Nov): the kind and the strength as two small
    chips, the strength's colour on its swatch only, and the note in body ink.
    The note was the whole line in green or orange, which tired the eye. */
 .lchips{display:flex; flex-wrap:wrap; gap:5px; margin:4px 0 4px}
@@ -252,7 +252,7 @@ button.reset:hover{background:var(--sunk)}
 /* Fingers: controls at least 44 px (Apple's and WCAG's touch-target size),
    and clear of the home bar on phones with no bottom bezel. */
 @media (pointer:coarse){
-  /* The filters too (Ethan, 20 Nov): rows were 27px, tick boxes 13px. */
+  /* The filters too (20 Nov): rows were 27px, tick boxes 13px. */
   .row{min-height:44px}
   .row input{width:20px; height:20px}
   .grpfold > summary{min-height:44px; align-items:center; margin-bottom:0}
@@ -323,7 +323,7 @@ svg.tinylab .node text:not(.mag){display:none}
 .ref a{color:inherit; text-decoration:none; border-bottom:1px solid var(--line)}
 .ref a:hover{border-bottom-color:var(--ink-2)}
 .ref a:focus-visible{outline:2px solid var(--focus); outline-offset:3px; border-radius:3px}
-/* Compare and Read In Full in a link colour, a size up (Ethan, 20 Nov): they
+/* Compare and Read In Full in a link colour, a size up (20 Nov): they
    were 11-12px grey and easy to miss. */
 .ref .ext{font-family:Archivo,sans-serif; font-size:12.5px; font-weight:500; color:var(--link); margin-left:8px; letter-spacing:.02em}
 .ref .chap{display:block; font-family:Archivo,sans-serif; font-size:13px; font-weight:500;
@@ -351,11 +351,11 @@ path.edge.ehov{opacity:1; stroke-width:3; stroke-opacity:1}
 /* Phones: the graph is turned to run down the screen, so give it more height. */
 @media (max-width:767px){
   .stage{height:80vh}
-  /* Less space between the folded filters and the graph (Ethan, 20 Nov). */
+  /* Less space between the folded filters and the graph (20 Nov). */
   .rail{padding-bottom:6px}
   .rail > .grp{margin-bottom:6px}
   .rail > .grp:empty{display:none}
-  /* The panel is a bottom sheet (Ethan's C2, 13 Oct): selecting something
+  /* The panel is a bottom sheet (C2, 13 Oct): selecting something
      slides it up over the lower half, the graph still in view above it. The
      handle switches half and full; Close (or Escape) clears the selection. */
   .panel{
@@ -458,7 +458,7 @@ path.edge.ehov{opacity:1; stroke-width:3; stroke-opacity:1}
       <h2>Find A Passage</h2>
       <input type="search" id="q" placeholder="John 18, sword, king…" autocomplete="off">
     </div>
-    <!-- Folds away on phones, closed by default there (Ethan's A4, 14 Oct), so the
+    <!-- Folds away on phones, closed by default there (A4, 14 Oct), so the
          graph is not twenty rows down the page. Open on desktop. -->
     <details class="grp grpfold" id="grpGroups" open>
       <summary><h2>Groups</h2><span class="gcount" id="gcount"></span></summary>
@@ -468,7 +468,7 @@ path.edge.ehov{opacity:1; stroke-width:3; stroke-opacity:1}
       </div>
       <div id="clusters"></div>
     </details>
-    <!-- The link filters and the motifs fold like the groups (Ethan, 21 Oct):
+    <!-- The link filters and the motifs fold like the groups (21 Oct):
          open on desktop, closed by default on phones. -->
     <details class="grp grpfold" id="grpWarrants" open>
       <summary><h2>How Strong Is The Link</h2><span class="gcount" id="wcount"></span></summary>
@@ -486,7 +486,7 @@ path.edge.ehov{opacity:1; stroke-width:3; stroke-opacity:1}
       <summary><h2>Motifs</h2><span class="gcount" id="mcount"></span></summary>
       <div class="mbody">
         <!-- A real tooltip, not a title attribute: a title shows only after the
-             pointer rests a second, and never on a phone (Ethan, 13 Oct). -->
+             pointer rests a second, and never on a phone (13 Oct). -->
         <button type="button" class="mlabel" id="mlabel" aria-describedby="mtip" aria-expanded="false">Trace A Motif <span class="mq" aria-hidden="true">?</span></button>
         <div class="mtip" id="mtip" role="tooltip" hidden>A motif is a Hebrew or Greek word, not a group. A passage belongs to one group but carries as many motifs as it has words. The second number is how many verses in the whole Bible use that word: shared with four is evidence, shared with four hundred is vocabulary.</div>
         <div id="motifs"></div>
@@ -508,10 +508,8 @@ path.edge.ehov{opacity:1; stroke-width:3; stroke-opacity:1}
 </div>
 </div>
 
-<script src="verses.js" onerror="void 0"></script>
-<!-- The Word Study (wordstudy/build.py writes it). Deferred: it is large, and the graph should not
-     wait for it. Without it a passage shows its summary, as before. -->
-<script src="wordstudy.js" defer onerror="void 0"></script>
+<!-- Two data files are loaded by the script below, not here: verses.js (on this machine only, never
+     published) and wordstudy.js (large, so fetched when something is first picked). -->
 <script>
 // <corpus>  generated by build_graph.py — edit the CSVs, not this block
 const MOD = "king";
@@ -1035,7 +1033,7 @@ const TY = {
   con:{name:"Same idea", dash:"1.5 4"}
 };
 
-// The "by group" network arrangement was removed on 21 Oct (Ethan): hidden since
+// The "by group" network arrangement was removed on 21 Oct: hidden since
 // 20 Sept, it showed a tangle rather than a finding, and its layout cost 60 ms
 // on every load (about 250 ms on a mid phone). Bible order is the only layout.
 
@@ -1190,7 +1188,7 @@ nodes.forEach(n=>{
 
 // ---- orientation -----------------------------------------------------------
 // On a phone (narrower than 768px) the whole arc diagram is turned 90 degrees
-// clockwise (Ethan, 13 Oct): Genesis at the top, the books running down the
+// clockwise (13 Oct): Genesis at the top, the books running down the
 // screen, arcs bulging to the right, text kept upright. The canon's long axis
 // then lies along the phone's long side, and you scroll down through the
 // Bible. rot() maps the horizontal layout onto the turned one, and arcs are
@@ -1248,7 +1246,7 @@ function buildAxis(){
     const x=prev ? (prev.ax+first.ax)/2 : first.ax-8;
     axisLine('era', x, BASE_Y-apex-24, x, BASE_Y+81);
   }
-  // Two brackets past the book names, one per testament (Ethan, 21 Oct), in place
+  // Two brackets past the book names, one per testament (21 Oct), in place
   // of a "New Testament begins" label that floated beside the top of the divider.
   // They run the length of each testament along the spine; how far out they sit
   // is in screen pixels (placeTestaments), because the book names they clear are
@@ -1311,7 +1309,7 @@ let vx=0, vy=0, vs=1;
 function apply(){
   gRoot.setAttribute('transform',`translate(${vx},${vy}) scale(${vs})`); placeBookLabels(); placeTestaments();
   // Phone, turned: the passage names along the spine are hidden until zoom makes
-  // them readable (Ethan, 20 Nov). At the fitted view they were 4px tall, noise.
+  // them readable (20 Nov). At the fitted view they were 4px tall, noise.
   svg.classList.toggle('tinylab', VERT && 11.5*vs < 8);
 }
 // Book labels are counter-scaled so they stay the same size on screen at any
@@ -1462,7 +1460,7 @@ svg.addEventListener('wheel',e=>{e.preventDefault();const k=e.deltaY<0?1.1:1/1.1
   const want=clamp(vs*k), actual=want/vs;
   vx=mx-(mx-vx)*actual; vy=my-(my-vy)*actual; vs=want; apply();},{passive:false});
 
-// Two fingers: pinch to zoom, and move both to pan (Ethan, 16 Nov). The point
+// Two fingers: pinch to zoom, and move both to pan (16 Nov). The point
 // of the graph under the fingers' midpoint at the start stays under their
 // midpoint throughout, so the graph follows the hand. The one-finger pan above
 // stands aside while two are down; when one lifts, the other carries on
@@ -1542,7 +1540,7 @@ const MO_IDS = Object.fromEntries(
         .map(([k,o]) => [k, new Set(o.nodes.split(' '))]));
 let query='', picked=null, hovered=null;
 
-// Ethan's rule for titles and labels: Title Case, every word, "and" as "&".
+// The rule for titles and labels: Title Case, every word, "and" as "&".
 // Display only: group, motif and link-kind names stay as the CSVs write them,
 // because search and the Word Study read the plain names.
 function titleCase(s){
@@ -1666,7 +1664,7 @@ function focused(){
   // discrete targets and keep highlighting on hover as before.
   // Once something IS selected, arc hover must not replace it either: reaching
   // for a lit arc means crossing others, and each one swapped the selection's
-  // highlight for its own two ends (Ethan, 13 Oct). The hovered arc is drawn
+  // highlight for its own two ends (13 Oct). The hovered arc is drawn
   // full-strength instead (.ehov) and the readout names it.
   if(isEdge(hovered)) return picked;
   return hovered || picked;
@@ -1797,7 +1795,7 @@ const panel=document.getElementById('panel');
 // A passage, an arc or a book can all be selected, and all three toggle off
 // when picked again. draw() already treats the three alike; the panel below
 // is what differs.
-// Back (Ethan, 18 Nov): every time the panel moves off something, that thing is
+// Back (18 Nov): every time the panel moves off something, that thing is
 // kept, newest last, and the Back button returns to it.
 const backStack = [];
 function remember(f){
@@ -1810,7 +1808,7 @@ function select(f){
   picked = next; studyWord = null; render(); draw(); keepInView(picked);
 }
 // Phone: the sheet covers the lower half, so a passage or arc picked there was
-// hidden by its own details (Ethan, 20 Nov). Bring it into the strip above.
+// hidden by its own details (20 Nov). Bring it into the strip above.
 function keepInView(f){
   if(!PHONE_MQ.matches || !f) return;
   const pts = isEdge(f) ? [f.s, f.t] : (f.circle ? [f] : null);
@@ -1847,6 +1845,7 @@ function openWord(id){
   const v = WS.verseOf(id); if(!v) return;
   const n = nodes.find(x=>bareId(x)===v); if(!n) return;
   const moved = picked!==n;
+  if(moved) remember(picked);
   picked = n; studyWord = id; render();
   if(moved) draw();
   if(PHONE_MQ.matches) sheetFull(true);            // the bottom sheet: a study wants the room
@@ -1861,7 +1860,25 @@ panel.addEventListener('click', e=>{
   if(s){ const next = WS.step(studyWord, +s.dataset.wsStep); if(next) openWord(next); return; }
   if(e.target.closest('[data-ws-back]')){ studyWord = null; render(); panel.scrollTop = 0; }
 });
-document.addEventListener('wordstudy:ready', ()=>render());
+// It is 1.6 MB to download and holds the page up while it unpacks, so it is
+// fetched when something is first picked, not on every visit (from the Taxes
+// page). Until it lands a passage shows its summary. A failed try is repeated
+// on a later pick, three times at most.
+let studyLoad = '', studyTries = 0;               // '', 'loading' or 'failed'
+function loadStudy(){
+  if(window.WS || studyLoad==='loading' || studyTries>=3) return;
+  studyLoad='loading'; studyTries++;
+  const s=document.createElement('script'); s.src='wordstudy.js';
+  s.onerror=()=>{ s.remove(); studyLoad='failed'; refreshPanel(); };
+  document.head.append(s);
+}
+document.addEventListener('wordstudy:ready', ()=>{ studyLoad=''; refreshPanel(); });
+// The verse text is on this machine only, so only a copy opened here asks for it.
+if(location.protocol==='file:' || ['localhost','127.0.0.1'].includes(location.hostname)){
+  const s=document.createElement('script'); s.src='verses.js';
+  s.onload=()=>refreshPanel();
+  document.head.append(s);
+}
 
 // Two links per reference, because they answer two different questions.
 //
@@ -1933,7 +1950,7 @@ function renderEmpty(){
   const p=document.createElement('p'); p.className='empty';
   p.textContent='Pick a passage, an arc or a book on the graph to see what it connects to and why.';
   const note=document.createElement('p'); note.className='note';
-  note.textContent = window.WS
+  note.textContent = window.WS || studyLoad!=='failed'
     ? 'Each passage opens in this project\'s own literal English, a draft not yet reviewed, with the King James beneath it. Select any word for the Hebrew or Greek behind it. Line color shows how much weight the text puts behind a link; line style shows what kind of link it is. Dotted grey lines are my own readings and carry no textual claim.'
     : window.NRSV
     ?'Verse text is read from verses.js on this machine. Line color shows how much weight the text puts behind a link; line style shows what kind of link it is. Dotted grey lines are my own readings and carry no textual claim.'
@@ -1968,6 +1985,11 @@ function renderNode(n){
   } else {
     const g=document.createElement('p'); g.className='gist'; g.textContent=n.gist;
     panel.append(g);
+  }
+  if(studyLoad==='loading'){
+    const l=document.createElement('p'); l.className='gist-sm'; l.setAttribute('role','status');
+    l.textContent='Loading the word study…';
+    panel.append(l);
   }
   const mine=edges.filter(e=>e.s===n||e.t===n)
     .filter(e=>onWa.has(e.wa)&&onTy.has(e.ty));
@@ -2081,7 +2103,12 @@ document.addEventListener('keydown', e=>{
      && document.getElementById('about').hidden) sheetClose();
 });
 
+// Redraw the panel in place: same pick, same scroll.
+function refreshPanel(){
+  const y=panel.scrollTop; render(); panel.scrollTop=y;
+}
 function render(){
+  if(picked) loadStudy();
   panel.innerHTML='';
   panel.append(sheetBar);
   const back = backStack.length>0;
@@ -2141,7 +2168,7 @@ function render(){
   document.addEventListener('keydown',e=>{ if(e.key==='Escape' && !dlg.hidden) show(false); });
 })();
 
-// ---- the side columns' widths, dragged by their edges (Ethan, 18 Nov) ---------
+// ---- the side columns' widths, dragged by their edges (18 Nov) ---------
 // Like the desktop app's side panels: grab the edge, drag, let go. Double-click
 // an edge to put it back; arrow keys move a focused edge. Kept per reader.
 (function panelWidths(){

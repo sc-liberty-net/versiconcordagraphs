@@ -21,3 +21,8 @@ source: C:/Users/ethan/AppData/Local/Temp/claude/0262951ad32e9d6c/8e68c5ec-effc-
 cause: Readability pass O1-O8 (Ethan, 20 Nov): connection chips and body-ink notes, hidden passage names at the phone's fitted view, 44px touch filters, picked passage kept above the sheet, link-coloured Compare/Read. 8 new lines, none moved. Red on the committed page (HEAD 59012dc).
 moved: 0 changed, 8 new, 0 gone (0 allowed, not counted)
 source: C:/Users/ethan/AppData/Local/Temp/claude/0262951ad32e9d6c/8e68c5ec-effc-4133-93b4-9c1eba11a9d1/scratchpad/new.out -> smoke-baseline.out
+
+## 2026-12-24 - baseline refreshed: smoke-baseline.out
+cause: Word Study pass added (Ethan, 24 Dec: ship the word studies): 36 new lines at desktop and phone width, served as the web serves it. wordstudy.js now loads on the first pick, verses.js is asked for only on this machine, and Back returns from a word followed to another passage. Red on the page at 8398041 for all three.
+moved: 0 changed, 36 new, 0 gone (0 allowed, not counted)
+source: C:/Users/ethan/AppData/Local/Temp/claude/0262951ad32e9d6c/8e68c5ec-effc-4133-93b4-9c1eba11a9d1/scratchpad/new.out -> smoke-baseline.out
